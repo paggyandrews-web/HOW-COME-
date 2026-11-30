@@ -6,6 +6,7 @@ import { useExams } from '../utils/examFeed'
 import FlipClock from '../components/FlipClock'
 import { useStreak } from '../hooks/useStreak'
 import { formatExamMode } from '../utils/examMode'
+import { POLICY_LINKS } from '../utils/policyLinks'
 
 const MAX_PINS = 5
 
@@ -479,6 +480,13 @@ export default function Home() {
           </Link>
         </div>
       )}
+
+      {/* Policy links (required by our payment partner on the website) */}
+      <div className="text-xs text-center flex flex-wrap justify-center gap-x-3 gap-y-1 mt-8" style={{ color: 'var(--text2)' }}>
+        {POLICY_LINKS.map(([t, h]) => (
+          <a key={h} href={h} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text2)' }}>{t}</a>
+        ))}
+      </div>
 
       <RemoveDialog
         exam={removeExamData}
