@@ -34,6 +34,9 @@ WA_VERIFY_TOKEN = params.StringParam("WHATSAPP_VERIFY_TOKEN")
 WA_NUMBER = params.StringParam("WHATSAPP_DISPLAY_NUMBER", default="917012609326")
 SITE = params.StringParam("PUBLIC_SITE", default="https://howcome.in")
 TEST_PRICE = params.StringParam("TEST_PRICE_RUPEES", default="")   # e.g. "1" for a live ₹1 test; leave empty for real prices
+# While Razorpay is in TEST mode, anyone could "pay" with a test card and get real books.
+# So test-mode orders are allowed only for these emails (comma-separated). Live keys: open to everyone (2026-12-01).
+TESTERS = params.StringParam("SHOP_TEST_EMAILS", default="paggyandrews@gmail.com")
 GRAPH = "https://graph.facebook.com/v25.0"
 
 PRODUCTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "products.json"), encoding="utf-8"))
@@ -121,6 +124,8 @@ def create_order(req: https_fn.CallableRequest):
         raise err("INVALID_ARGUMENT", "Please type your full name (letters only). It is printed on your copy.")
     name = name.title() if name.isascii() else name
     email = (tok.get("email") or "").lower()
+    if RZP_KEY_ID.value.startswith("rzp_test_") and email not in [e.strip().lower() for e in TESTERS.value.split(",") if e.strip()]:
+        raise err("FAILED_PRECONDITION", "The HOW COME store opens very soon. Please check back in a day or two.")
 
     owned = [d.to_dict() for d in db().collection("orders").where("uid", "==", uid).where("productId", "==", pid).stream()]
     done = [o for o in owned if o.get("status") in PAID_STATES]

@@ -64,7 +64,7 @@ function VerifyEmail({ user }) {
       <div className="text-sm font-semibold mb-1">Step 1: Confirm your email</div>
       <p className="text-xs mb-3" style={{ color: 'var(--text2)' }}>
         Your email <b>{user.email}</b> is printed on your copy, so we need to know it's really yours.
-        {sent ? ' We sent you a link. Open it, then come back here.' : ''}
+        {sent ? ' We sent you a link from noreply@how-come-80e31.firebaseapp.com. Open it (check Spam / Promotions too), then come back here.' : ''}
       </p>
       {msg && <p className="text-xs mb-2" style={{ color: '#dc2626' }}>{msg}</p>}
       <div className="flex gap-2">
