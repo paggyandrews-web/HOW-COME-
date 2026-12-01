@@ -1,0 +1,10 @@
+{
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "runtime": "python312",
+      "ignore": ["venv", ".git", "_preview", "__pycache__", "*.local", ".env.example"]
+    }
+  ]
+}

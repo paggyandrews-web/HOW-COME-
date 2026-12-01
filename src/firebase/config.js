@@ -7,6 +7,7 @@ import { initializeApp } from 'firebase/app'
 import { getAuth } from 'firebase/auth'
 import { getFirestore } from 'firebase/firestore'
 import { getMessaging, isSupported } from 'firebase/messaging'
+import { getFunctions } from 'firebase/functions'
 
 const firebaseConfig = {
   apiKey: "AIzaSyDUVOg7Gjr7wHGD6dhYmaovUgLwcMTbvGY",
@@ -21,6 +22,8 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig)
 export const auth = getAuth(app)
 export const db = getFirestore(app)
+// Shop server functions run in Mumbai (see /functions/main.py)
+export const functions = getFunctions(app, 'asia-south1')
 
 // Push notifications (Firebase Cloud Messaging) — not every browser/context
 // supports this (e.g. Safari outside a home-screen install, or plain HTTP),

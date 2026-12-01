@@ -5,6 +5,7 @@ import {
   signOut,
   onAuthStateChanged,
   updateProfile,
+  sendEmailVerification,
   sendPasswordResetEmail,
   deleteUser,
   reauthenticateWithCredential,
@@ -109,6 +110,8 @@ export function AuthProvider({ children }) {
   async function signup(email, password, name, district) {
     const cred = await createUserWithEmailAndPassword(auth, email, password)
     await updateProfile(cred.user, { displayName: name })
+    // Needed before buying anything: the email is printed on purchased copies.
+    sendEmailVerification(cred.user, { url: window.location.origin + '/store' }).catch(() => {})
     // isPaid: flip to true in Firestore after payment to grant full access.
     const profileData = { name, district, email, createdAt: new Date().toISOString(), pinnedExams: [], isPaid: false }
     await setDoc(doc(db, 'users', cred.user.uid), profileData)

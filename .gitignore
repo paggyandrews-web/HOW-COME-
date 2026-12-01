@@ -2,3 +2,10 @@ node_modules
 dist
 .env
 .env.local
+scripts/serviceAccountKey.json
+functions/venv
+functions/__pycache__
+functions/_preview
+functions/.env
+shop-setup/*.log
+_shop_preview
