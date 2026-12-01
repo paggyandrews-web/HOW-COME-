@@ -82,7 +82,8 @@ Run it again after you update a book; it only uploads books that changed.
 2. Add the **same webhook again in Live mode** (step C). Test and live webhooks are separate.
 3. Optional real-money test: **`TEST PRICE Rs 1 ON.bat`**, buy once for ₹1, then
    **`TEST PRICE OFF (real prices).bat`**. **Don't forget the second one.**
-4. Share **howcome.in/store** on Telegram.
+4. Open the Store on the Home page: in `src/utils/shop.js` set `STORE_OPEN = true`, then push (the Home card changes from "Coming soon" to "View →").
+5. Share **howcome.in/store** on Telegram.
 
 ## Good to know
 

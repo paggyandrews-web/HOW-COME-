@@ -7,6 +7,7 @@ import FlipClock from '../components/FlipClock'
 import { useStreak } from '../hooks/useStreak'
 import { formatExamMode } from '../utils/examMode'
 import { POLICY_LINKS } from '../utils/policyLinks'
+import { listPurchases, isAndroidApp, STORE_OPEN } from '../utils/shop'
 
 const MAX_PINS = 5
 
@@ -353,6 +354,38 @@ function TelegramBanner() {
   )
 }
 
+/* PSC PYQ Pack card: owners see "My Purchases"; everyone else sees the Store (or "coming soon" until it opens).
+   Inside the Android app nothing is sold (Google Play billing rules), so non-owners see no card there. */
+function ShopCard({ user }) {
+  const [owned, setOwned] = useState(false)
+  useEffect(() => {
+    let live = true
+    setOwned(false)
+    if (user) listPurchases().then(o => { if (live) setOwned(o.some(x => x.status === 'paid' || x.status === 'verified')) }).catch(() => {})
+    return () => { live = false }
+  }, [user])
+  const android = isAndroidApp()
+  if (!owned && android) return null
+  const to = owned ? '/purchases' : (STORE_OPEN ? '/store' : null)
+  const inner = (
+    <div className="card rounded-2xl p-4 flex items-center gap-3"
+      style={{ background: 'radial-gradient(110% 120% at 0% 50%, var(--accent-soft) 0%, transparent 60%), var(--card)' }}>
+      <div className="text-2xl" aria-hidden>📚</div>
+      <div className="flex-1 min-w-0">
+        <div className="font-semibold text-[15px]">{owned ? 'Your PSC PYQ Pack is ready' : 'PSC Full Papers + Topic-wise PYQ Pack'}</div>
+        <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>
+          {owned ? 'Open My Purchases to download your personal books.'
+            : STORE_OPEN ? '40 books · Full papers + topic-wise, with final answer keys.'
+            : 'Coming soon: 40 books · Full papers + topic-wise, with final answer keys.'}
+        </div>
+      </div>
+      {to ? <span className="text-sm font-semibold shrink-0" style={{ color: 'var(--accent)' }}>{owned ? 'My Purchases →' : 'View →'}</span>
+          : <span className="text-xs px-2 py-1 rounded-full font-semibold shrink-0" style={{ background: 'var(--accent-soft)', color: 'var(--accent)' }}>Soon</span>}
+    </div>
+  )
+  return to ? <Link to={to} style={{ textDecoration: 'none', color: 'inherit', display: 'block' }}>{inner}</Link> : inner
+}
+
 export default function Home() {
   const { user, pinnedExams: pinnedIds, pinExam, unpinExam } = useAuth()
   const { exams } = useExams()
@@ -407,6 +440,8 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      <ShopCard user={user} />
 
       {/* ── Study Streak card ─────────────────────────────────────── */}
       {streak > 0 && (
