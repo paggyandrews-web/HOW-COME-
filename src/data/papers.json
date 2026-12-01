@@ -2293,5 +2293,15 @@
     "year": "2026",
     "categoryCode": "647/2025,883/2025",
     "answerKeyStatus": "provisional"
+  },
+  {
+    "id": "101-2026-M",
+    "paperCode": "101/2026 M",
+    "post": "Junior Assistant - Kerala State Backward Classes Development Corporation",
+    "date": "01-Dec-2026",
+    "medium": "M",
+    "year": "2026",
+    "categoryCode": "020/2026",
+    "answerKeyStatus": "provisional"
   }
 ]

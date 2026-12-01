@@ -58554,5 +58554,190 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Optimist\n• 'എല്ലാ കാര്യത്തിലും നല്ലതു മാത്രം പ്രതീക്ഷിക്കുന്ന ശുഭാപ്തിവിശ്വാസി' എന്നർത്ഥം.\n• സേവനം ചെയ്യുന്നതുമായി ബന്ധമില്ല — മനോഭാവത്തെയാണ് ഇത് സൂചിപ്പിക്കുന്നത്.\n• 🪤 PSC Trap: നല്ല അർത്ഥമുള്ള വാക്കായതിനാൽ 'നല്ല മനുഷ്യൻ' എന്ന് തോന്നിപ്പിക്കും.\n\n• (B) Theist\n• 'ദൈവത്തിൽ വിശ്വസിക്കുന്ന ആൾ' എന്നർത്ഥം (Greek 'theos' = ദൈവം).\n• സേവനവുമായി ഇതിന് ബന്ധമില്ല.\n• 🪤 PSC Trap: സേവനത്തെ മതവിശ്വാസവുമായി ബന്ധിപ്പിക്കുന്നവരെ വീഴ്ത്താനുള്ള option.\n\n• (C) Novice\n• 'ഒരു ജോലിയിലോ മേഖലയിലോ പുതുതായി വന്ന തുടക്കക്കാരൻ' എന്നർത്ഥം.\n• പരിചയക്കുറവാണ് ഇത് കാണിക്കുന്നത്, സേവനമനോഭാവമല്ല.\n• 🪤 PSC Trap: പുതിയ volunteer-ഉം ഒരു തുടക്കക്കാരനാകാം എന്ന തോന്നൽ ഉണ്ടാക്കുന്ന കെണി.",
       "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Volunteer-ലെ VOL = Voluntary = സ്വമനസ്സാലെ' — ആരും നിർബന്ധിക്കാതെ മുന്നോട്ട് വരുന്നവൻ!\n• ഒരുമിച്ച് പഠിക്കേണ്ടവ: Philanthropist (മനുഷ്യസ്നേഹി), Altruist (പരോപകാരി), Volunteer (സന്നദ്ധസേവകൻ), Mercenary (പണത്തിനു വേണ്ടി മാത്രം സേവിക്കുന്നവൻ).\n• PSC strategy: One word ചോദ്യത്തിൽ ഓരോ option-ന്റെയും അർത്ഥം ഒറ്റവാക്കിൽ മനസ്സിൽ പറയുക; നിർവചനവുമായി ഒത്തുപോകുന്നത് മാത്രം നിൽക്കും. ഒരിക്കലും miss ആകില്ല!"
     }
+  },
+  {
+    "id": "101-2026-M-Q81",
+    "paperId": "101-2026-M",
+    "questionNumber": 81,
+    "topic": "Subject-Verb Agreement",
+    "subtopic": "Collective & Uncountable Nouns",
+    "questionText": "The news about the floods _______ alarming.",
+    "optionA": "are",
+    "optionB": "were",
+    "optionC": "is",
+    "optionD": "have been",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) is\n• 'News' കാണുമ്പോൾ അവസാനം 's' ഉള്ളതുകൊണ്ട് plural ആണെന്ന് തോന്നും — പക്ഷേ ഇത് ഒരു uncountable noun ആണ്, എപ്പോഴും singular ആയിട്ടാണ് പെരുമാറുന്നത്.\n• അതുകൊണ്ട് singular verb ആയ 'is' തന്നെ വേണം → 'The news ... is alarming.'\n• 'വെള്ളപ്പൊക്കത്തെക്കുറിച്ചുള്ള വാർത്ത ആശങ്കാജനകമാണ്' എന്നർത്ഥം.\n• ഇടയ്ക്കുള്ള 'about the floods' എന്ന plural വാക്ക് കണ്ട് വീഴരുത് — verb തീരുമാനിക്കുന്നത് യഥാർത്ഥ subject ആയ 'news' ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n• 🔑 Quick Formula: 's'-ൽ അവസാനിച്ചാലും News / Mathematics / Physics / Economics / Measles → Singular verb!\n• 's'-ൽ അവസാനിക്കുന്ന ചില nouns-ന് plural അർത്ഥമില്ല — ഇവയ്ക്ക് എപ്പോഴും singular verb ആണ് വരുന്നത്.\n• Subject-നും verb-നും ഇടയിൽ വരുന്ന prepositional phrase (about the floods, of the boys) verb-നെ ബാധിക്കില്ല.\n• ഒരേ കുടുംബം: news, innings, politics, civics, billiards, mumps — എല്ലാം singular.\n• ⭐ PSC ആവർത്തനം: 'The news is / was' — PSC പലതവണ ചോദിച്ചിട്ടുള്ള ഒരു favourite ചോദ്യം!\n• ഉദാഹരണ sentences:\n1. No news is good news.\n2. Mathematics is my favourite subject.\n3. The news of his success was received with joy.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n(A) are\n• Plural subject-ന് ഉപയോഗിക്കുന്ന verb ആണിത്.\n• 'News' singular ആയതുകൊണ്ട് ഇവിടെ ചേരില്ല.\n• 🪤 PSC Trap: 'news'-ലെ 's'-ഉം 'floods' എന്ന plural വാക്കും കണ്ട് 'are' എടുക്കാൻ പ്രേരിപ്പിക്കുന്ന കെണി!\n\n(B) were\n• Plural past form ആണ് — ഒന്നാമത് plural, രണ്ടാമത് tense-ഉം മാറുന്നു.\n• 🪤 PSC Trap: 'are' ഒഴിവാക്കിയവരെ വീണ്ടും plural-ലേക്ക് വലിക്കാനുള്ള option.\n\n(D) have been\n• 'have' plural subject-നാണ് — singular-ന് 'has been' വേണം.\n• 🪤 PSC Trap: Perfect tense കണ്ട് 'ഗംഭീരമായ' ഉത്തരം എന്ന് തോന്നിക്കാനുള്ള കെണി.",
+      "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'News ഒരു പത്രം പോലെ — ഒരു കെട്ട് ആണെങ്കിലും ഒന്നായി എണ്ണും!' News = ഒന്ന് = is.\n• ഒരുമിച്ച് പഠിക്കാം: news, mathematics, physics, economics, politics, measles, mumps, innings → എല്ലാം singular verb.\n• PSC strategy: Blank-ന് മുമ്പുള്ള വാക്ക് നോക്കരുത് — 'of / about / with' phrase വെട്ടിമാറ്റി യഥാർത്ഥ subject കണ്ടുപിടിക്കുക. പിന്നെ guaranteed mark!"
+    }
+  },
+  {
+    "id": "101-2026-M-Q82",
+    "paperId": "101-2026-M",
+    "questionNumber": 82,
+    "topic": "Active and Passive Voice",
+    "subtopic": "Questions in Passive",
+    "questionText": "Choose the correct passive form of:\nWho wrote this letter?",
+    "optionA": "By whom was this letter written?",
+    "optionB": "By whom is this letter written?",
+    "optionC": "By who was this letter written?",
+    "optionD": "Who has this letter been written by?",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) By whom was this letter written?\n• 'Who' കൊണ്ട് തുടങ്ങുന്ന ചോദ്യത്തിന്റെ passive-ൽ 'Who' മാറി 'By whom' ആകും.\n• Active sentence 'wrote' — simple past ആണ്. അതുകൊണ്ട് passive-ലും simple past വേണം → was + V3 (written).\n• Object ആയ 'this letter' singular ആയതുകൊണ്ട് 'was'.\n• 'ഈ കത്ത് ആരാൽ എഴുതപ്പെട്ടു?' എന്നർത്ഥം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n• 🔑 Quick Formula: Who + V2 + O? → By whom + was/were + O + V3?\n• Active voice-ലെ tense തന്നെ passive-ലും നിലനിൽക്കണം — tense ഒരിക്കലും മാറില്ല.\n• Who → By whom | Whom → Who ... by? | What → What ... by?\n• ⭐ PSC ആവർത്തനം: 'Who' question-ന്റെ passive PSC-യിൽ ഏറ്റവും കൂടുതൽ ആവർത്തിക്കുന്ന passive ചോദ്യങ്ങളിൽ ഒന്നാണ്!\n• ഉദാഹരണ sentences:\n1. Who broke the glass? → By whom was the glass broken?\n2. Who teaches you English? → By whom are you taught English?\n3. Who has done this? → By whom has this been done?",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n(B) By whom is this letter written?\n• ഇത് simple present passive ആണ്.\n• Active-ൽ 'wrote' (past) ആയതുകൊണ്ട് 'is' തെറ്റാണ് — tense മാറിപ്പോയി.\n• 🪤 PSC Trap: 'By whom' ശരിയാണല്ലോ എന്ന് കണ്ട് പെട്ടെന്ന് tick ചെയ്യിക്കാനുള്ള കെണി.\n\n(C) By who was this letter written?\n• Preposition 'by'-ക്ക് ശേഷം objective form 'whom' തന്നെ വേണം, 'who' പറ്റില്ല.\n• 🪤 PSC Trap: Tense ശരിയാണ് — ഒരു ചെറിയ 'm' മാത്രം ഇല്ല! ശ്രദ്ധയില്ലാതെ വായിക്കുന്നവരെ പിടിക്കാൻ.\n\n(D) Who has this letter been written by?\n• ഇത് present perfect passive ആണ്.\n• 'wrote' simple past ആയതുകൊണ്ട് 'has been' തെറ്റ്.\n• 🪤 PSC Trap: 'Who ... by' ഘടന പരിചിതമായതിനാൽ ശരിയെന്ന് തോന്നും.",
+      "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Who പോയി, By whom വന്നു; tense അവിടെത്തന്നെ നിന്നു!'\n• ഒരുമിച്ച് പഠിക്കാം: Who → By whom, Whom → Who...by, What → What...by, Why/When/How → അതേപടി + passive.\n• PSC strategy: ആദ്യം active-ലെ tense കണ്ടുപിടിക്കുക (wrote = past). പിന്നെ tense ചേരാത്ത options വെട്ടുക. ബാക്കിയുള്ളതിൽ 'whom' ഉണ്ടോ എന്ന് നോക്കുക — ഒരിക്കലും miss ആകില്ല!"
+    }
+  },
+  {
+    "id": "101-2026-M-Q83",
+    "paperId": "101-2026-M",
+    "questionNumber": 83,
+    "topic": "Conditionals",
+    "subtopic": "Inverted, Unless & Wish",
+    "questionText": "Had she studied harder, she _________ the examination.",
+    "optionA": "will pass",
+    "optionB": "would pass",
+    "optionC": "can pass",
+    "optionD": "would have passed",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) would have passed\n• 'Had she studied harder' എന്നത് 'If she had studied harder' എന്നതിന്റെ inverted form ആണ് — 'If' മാറ്റി 'Had' മുന്നിലേക്ക് വന്നു.\n• If + had + V3 വന്നാൽ അത് Third Conditional ആണ് → main clause-ൽ would have + V3 വേണം.\n• 'അവൾ കൂടുതൽ കഠിനമായി പഠിച്ചിരുന്നെങ്കിൽ, പരീക്ഷ പാസ്സാകുമായിരുന്നു' — കഴിഞ്ഞുപോയ, നടക്കാതെ പോയ കാര്യം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n• 🔑 Quick Formula: If + had + V3 → would have + V3 | Had + S + V3 → would have + V3\n• Third conditional ഭൂതകാലത്തിലെ സാങ്കൽപ്പിക സാഹചര്യം കാണിക്കുന്നു — ഇനി മാറ്റാൻ പറ്റാത്ത കാര്യം.\n• Inversion: 'If' ഒഴിവാക്കി 'Had' വാക്യത്തിന്റെ ആദ്യം കൊണ്ടുവരാം — അർത്ഥം അതേപടി.\n• കുടുംബം: First (If + V1 → will), Second (If + V2 → would), Third (If + had V3 → would have V3).\n• ⭐ PSC ആവർത്തനം: 'Had I known...', 'Had he come...' — inverted third conditional PSC-യുടെ പ്രിയപ്പെട്ട ചോദ്യമാണ്!\n• ഉദാഹരണ sentences:\n1. Had I known the truth, I would have helped you.\n2. If he had left early, he would have caught the bus.\n3. Had they invited us, we would have attended the party.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n(A) will pass\n• First conditional-ന്റെ main clause ആണിത് (If + present).\n• 'Had studied' (past perfect)-ന് ഒപ്പം ചേരില്ല.\n• 🪤 PSC Trap: 'If' കാണാത്തതുകൊണ്ട് conditional ആണെന്ന് തിരിച്ചറിയാത്തവർ എടുക്കുന്ന ഉത്തരം.\n\n(B) would pass\n• Second conditional-ന്റേതാണ് (If + V2 → would + V1).\n• ഇവിടെ 'had studied' ഉള്ളതുകൊണ്ട് 'have' കൂടി വേണം.\n• 🪤 PSC Trap: 'would' ശരിയാണെന്ന് തോന്നിക്കുന്ന ഏറ്റവും അടുത്ത കെണി — 'have' ഇല്ല!\n\n(C) can pass\n• Conditional ഘടനയിൽ ഒന്നിലും ചേരാത്ത present modal ആണ്.\n• 🪤 PSC Trap: അർത്ഥം നോക്കി മാത്രം ഉത്തരം എഴുതുന്നവരെ വഴിതെറ്റിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Had കണ്ടാൽ Have വേണം!' — Had she... → would HAVE passed.\n• ഒരുമിച്ച് പഠിക്കാം: Had I known / Were I you (Second) / Should it rain (First) — മൂന്ന് inverted forms.\n• PSC strategy: വാക്യം 'Had + subject' കൊണ്ട് തുടങ്ങിയാൽ കണ്ണടച്ച് 'would have + V3' ഉള്ള option എടുക്കുക. Guaranteed mark!"
+    }
+  },
+  {
+    "id": "101-2026-M-Q84",
+    "paperId": "101-2026-M",
+    "questionNumber": 84,
+    "topic": "Subject-Verb Agreement",
+    "subtopic": "Each, Every, None & One of",
+    "questionText": "Identify the grammatically correct sentence.",
+    "optionA": "He don't know the answer",
+    "optionB": "Each of the boys has finished his work",
+    "optionC": "Each of the boys have finished their work",
+    "optionD": "Each of the boys are finished his work",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) Each of the boys has finished his work\n• 'Each of the boys' — ആൺകുട്ടികളിൽ 'ഓരോരുത്തനും' എന്നാണ് അർത്ഥം. 'Each' singular ആണ്, അതുകൊണ്ട് verb-ഉം singular വേണം → 'has'.\n• Pronoun-ഉം singular ആയിരിക്കണം → 'his work'.\n• 'ആൺകുട്ടികളിൽ ഓരോരുത്തനും തന്റെ ജോലി പൂർത്തിയാക്കി' എന്നർത്ഥം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n• 🔑 Quick Formula: Each / Every / Either / Neither / One of + plural noun → Singular verb + singular pronoun\n• 'of the boys'-ലെ plural noun verb-നെ നിയന്ത്രിക്കില്ല — subject 'Each' ആണ്.\n• He / She / It (third person singular) → doesn't / has / is.\n• ⭐ PSC ആവർത്തനം: 'Each of the students has...', 'One of my friends is...' — PSC ഏറ്റവും കൂടുതൽ ചോദിക്കുന്ന agreement ചോദ്യങ്ങൾ!\n• ഉദാഹരണ sentences:\n1. Each of the girls has brought her book.\n2. Every student has to submit his record.\n3. One of my friends is a doctor.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n(A) He don't know the answer\n• 'He' third person singular ആണ് — 'doesn't' വേണം, 'don't' അല്ല.\n• ശരിയായ രൂപം: He doesn't know the answer.\n• 🪤 PSC Trap: സംസാരഭാഷയിൽ കേട്ടുപരിചയമുള്ളതുകൊണ്ട് ശരിയെന്ന് തോന്നും.\n\n(C) Each of the boys have finished their work\n• 'have'-ഉം 'their'-ഉം plural ആണ് — 'Each'-ന് ചേരില്ല.\n• 🪤 PSC Trap: 'boys' എന്ന plural വാക്ക് തൊട്ടുമുന്നിൽ ഉള്ളതുകൊണ്ട് plural verb എടുക്കാൻ തോന്നിപ്പിക്കുന്ന classic കെണി!\n\n(D) Each of the boys are finished his work\n• 'are' plural ആണ്; കൂടാതെ 'are finished' എന്നത് അർത്ഥവും ഘടനയും തെറ്റിക്കുന്നു.\n• 🪤 PSC Trap: 'his' ശരിയായതിനാൽ പകുതി ശരി കണ്ട് tick ചെയ്യിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Each = ഓരോരുത്തൻ = ഒരാൾ' — ഒരാൾക്ക് has, his!\n• ഒരുമിച്ച് പഠിക്കാം: each, every, either, neither, one of, everyone, somebody, nobody → എല്ലാം singular.\n• PSC strategy: 'Correct sentence' ചോദ്യങ്ങളിൽ ആദ്യം subject-verb agreement നോക്കുക — മിക്ക തെറ്റായ options-ഉം അവിടെ തന്നെ പുറത്താകും!"
+    }
+  },
+  {
+    "id": "101-2026-M-Q85",
+    "paperId": "101-2026-M",
+    "questionNumber": 85,
+    "topic": "Degrees of Comparison",
+    "subtopic": "Degree Transformation",
+    "questionText": "Choose the positive degree of:\nRahul is the tallest boy in the class.",
+    "optionA": "Rahul is taller than any boy in the class",
+    "optionB": "Rahul is as tall as any other boy in the class",
+    "optionC": "Rahul is not so tall as other boys in the class",
+    "optionD": "No other boy in the class is as tall as Rahul",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) No other boy in the class is as tall as Rahul\n• Superlative 'the tallest'-നെ positive degree ആക്കുമ്പോൾ 'No other + noun + is as + adjective + as' എന്ന ഘടന വേണം.\n• 'ക്ലാസ്സിലെ മറ്റൊരു കുട്ടിയും രാഹുലിനോളം ഉയരമില്ല' — അർത്ഥം മാറാതെ രാഹുൽ തന്നെ ഏറ്റവും ഉയരമുള്ളവൻ.\n• 'as tall as' എന്നത് positive degree-യുടെ അടയാളമാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n• 🔑 Quick Formula: Superlative → Positive: No other + N + is as + adj + as + X\n• Superlative → Comparative: X is + -er + than any other + N\n• 'other' എന്ന വാക്ക് ഒഴിവാക്കിയാൽ X-നെ X-നോട് തന്നെ താരതമ്യം ചെയ്യുന്ന യുക്തിപരമായ തെറ്റ് വരും.\n• ⭐ PSC ആവർത്തനം: Degree transformation PSC-യിൽ ഏതാണ്ട് എല്ലാ വർഷവും വരുന്ന ചോദ്യമാണ്!\n• ഉദാഹരണ sentences:\n1. Everest is the highest peak. → No other peak is as high as Everest.\n2. Kerala is the most literate state. → No other state is as literate as Kerala.\n3. Gold is the most precious metal. → Gold is more precious than any other metal.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n(A) Rahul is taller than any boy in the class\n• ഇത് comparative degree ആണ്, positive അല്ല.\n• കൂടാതെ 'other' ഇല്ല — രാഹുൽ ക്ലാസ്സിലെ കുട്ടിയായതുകൊണ്ട് 'any other boy' വേണം.\n• 🪤 PSC Trap: അർത്ഥം ഏകദേശം ശരിയായതുകൊണ്ട് degree നോക്കാതെ എടുക്കുന്നവരെ പിടിക്കാൻ.\n\n(B) Rahul is as tall as any other boy in the class\n• ഇതിന്റെ അർത്ഥം 'രാഹുൽ മറ്റുള്ളവരോളം ഉയരമുണ്ട്' എന്നാണ് — ഏറ്റവും ഉയരമുള്ളവൻ എന്നല്ല.\n• 🪤 PSC Trap: 'as tall as' കണ്ട് positive degree ആണല്ലോ എന്ന് ഉറപ്പിക്കുന്നവർക്കുള്ള കെണി — അർത്ഥം മാറി!\n\n(C) Rahul is not so tall as other boys in the class\n• 'രാഹുലിന് മറ്റുള്ളവരോളം ഉയരമില്ല' — നേരെ വിപരീത അർത്ഥം!\n• 🪤 PSC Trap: 'not so...as' എന്ന positive ഘടന ശരിയാണ്, പക്ഷേ meaning തലകീഴായി.",
+      "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'NO OTHER ... AS ... AS' — 'ഇവനോളം ആരുമില്ല!' എന്ന് മനസ്സിൽ പറയുക.\n• ഒരുമിച്ച് പഠിക്കാം: Superlative → 'No other...as...as' (Positive) | '...-er than any other...' (Comparative).\n• PSC strategy: Superlative-ൽ നിന്ന് positive ചോദിച്ചാൽ 'No other' കൊണ്ട് തുടങ്ങുന്ന option ആദ്യം നോക്കുക — 90% ഇതായിരിക്കും ഉത്തരം!"
+    }
+  },
+  {
+    "id": "101-2026-M-Q86",
+    "paperId": "101-2026-M",
+    "questionNumber": 86,
+    "topic": "Antonyms",
+    "questionText": "Choose the antonym of the word \"ANCIENT\".",
+    "optionA": "Antique",
+    "optionB": "Archaic",
+    "optionC": "Aged",
+    "optionD": "Modern",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) Modern\n• 'Ancient' എന്നാൽ 'വളരെ പഴയ, പുരാതനമായ' — ആയിരക്കണക്കിന് വർഷം പഴക്കമുള്ളത്.\n• 'Modern' എന്നാൽ 'ആധുനികമായ, ഇക്കാലത്തെ' — നേരെ വിപരീത അർത്ഥം.\n• Ancient Rome ↔ Modern Rome — ഭൂതകാലവും വർത്തമാനകാലവും.\n• Etymology: 'Ancient' ലാറ്റിൻ 'ante' (മുമ്പ്) എന്നതിൽ നിന്ന്; 'Modern' ലാറ്റിൻ 'modo' (ഇപ്പോൾ തന്നെ) എന്നതിൽ നിന്ന്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n• 🔑 Quick Formula: Ancient = പഴയത് → Antonym = Modern / New / Recent / Contemporary\n• Antonym ചോദ്യത്തിൽ options-ൽ പലപ്പോഴും synonyms നിരത്തിവെച്ചിട്ടുണ്ടാകും — ഒറ്റപ്പെട്ട് നിൽക്കുന്ന വാക്ക് കണ്ടുപിടിക്കുക.\n• Synonyms of ancient: antique, archaic, aged, old, primeval.\n• ⭐ PSC ആവർത്തനം: Ancient/Modern, Ascend/Descend, Optimist/Pessimist — PSC-യുടെ സ്ഥിരം antonym ജോഡികൾ.\n• ഉദാഹരണ sentences:\n1. Hampi is famous for its ancient temples.\n2. Kochi has modern shopping malls.\n3. The museum displays ancient coins.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n(A) Antique\n• 'പുരാവസ്തുവായ, പഴക്കം ചെന്ന' — ancient-ന്റെ synonym ആണ്.\n• 🪤 PSC Trap: 'Ant-' എന്ന് തുടങ്ങുന്നതുകൊണ്ട് 'anti' (വിപരീതം) എന്ന് തെറ്റിദ്ധരിപ്പിക്കാനുള്ള കെണി!\n\n(B) Archaic\n• 'കാലഹരണപ്പെട്ട, പ്രാചീനമായ' — ഇതും synonym ആണ്.\n• 🪤 PSC Trap: കഠിനമായ വാക്ക് ആയതുകൊണ്ട് അർത്ഥം അറിയാത്തവർ ഊഹിച്ച് എടുക്കാൻ സാധ്യത.\n\n(C) Aged\n• 'പ്രായമായ, പഴകിയ' — ancient-നോട് അടുത്ത അർത്ഥം.\n• 🪤 PSC Trap: Synonym-നെ antonym ആയി tick ചെയ്യിക്കാനുള്ള PSC-യുടെ സ്ഥിരം തന്ത്രം.",
+      "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Ancient = അമ്മൂമ്മയുടെ കാലം, Modern = മൊബൈൽ കാലം!'\n• ഒരുമിച്ച് പഠിക്കാം: ancient–modern, antique–new, archaic–current, obsolete–up-to-date.\n• PSC strategy: നാല് options-ൽ മൂന്നെണ്ണം ഒരേ അർത്ഥമാണെങ്കിൽ, വേറിട്ട് നിൽക്കുന്ന നാലാമത്തേതാണ് antonym — ഒരിക്കലും miss ആകില്ല!"
+    }
+  },
+  {
+    "id": "101-2026-M-Q87",
+    "paperId": "101-2026-M",
+    "questionNumber": 87,
+    "topic": "One Word Substitutes",
+    "questionText": "One word substitute for \"a person who walks in sleep\":",
+    "optionA": "Somnambulist",
+    "optionB": "Insomniac",
+    "optionC": "Narcoleptic",
+    "optionD": "Hypnotist",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) Somnambulist\n• 'Somnambulist' എന്നാൽ 'ഉറക്കത്തിൽ നടക്കുന്ന ആൾ' — ഉറക്കത്തിനിടയിൽ എഴുന്നേറ്റ് നടക്കുന്നവൻ.\n• Etymology: ലാറ്റിൻ 'somnus' (ഉറക്കം) + 'ambulare' (നടക്കുക) = ഉറക്കത്തിൽ നടക്കുക.\n• 'Ambulance' എന്ന വാക്കിലും ഇതേ 'ambul' (നീങ്ങുക) root ആണ് — ഓർക്കാൻ എളുപ്പം!",
+      "rule": "📌 വ്യാകരണ നിയമം\n• 🔑 Quick Formula: Somn (ഉറക്കം) + Ambul (നടക്കുക) + ist (ആൾ) = Somnambulist\n• Root അറിഞ്ഞാൽ ഒരു കുടുംബം മുഴുവൻ പഠിക്കാം.\n• 'somn' കുടുംബം: insomnia (ഉറക്കമില്ലായ്മ), somnolent (ഉറക്കം തൂങ്ങുന്ന), somniloquist (ഉറക്കത്തിൽ സംസാരിക്കുന്നവൻ).\n• 'ambul' കുടുംബം: ambulance, perambulate (ചുറ്റിനടക്കുക), funambulist (കയറിന്മേൽ നടക്കുന്നവൻ).\n• ⭐ PSC ആവർത്തനം: Somnambulist, Somniloquist, Insomnia — PSC ഒന്നിലധികം തവണ ചോദിച്ചിട്ടുണ്ട്!\n• ഉദാഹരണ sentences:\n1. The somnambulist walked into the kitchen at midnight.\n2. Doctors say a somnambulist should not be woken suddenly.\n3. He was a somnambulist in his childhood.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n(B) Insomniac\n• 'ഉറക്കം വരാത്ത രോഗമുള്ള ആൾ' — ഉറങ്ങാൻ കഴിയാത്തവൻ.\n• 🪤 PSC Trap: 'somn' root ഒന്നുതന്നെ ആയതുകൊണ്ട് ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.\n\n(C) Narcoleptic\n• 'പകൽ പോലും പെട്ടെന്ന് ഉറങ്ങിപ്പോകുന്ന അവസ്ഥയുള്ള ആൾ'.\n• 🪤 PSC Trap: ഉറക്കവുമായി ബന്ധമുള്ള മറ്റൊരു medical term — കേട്ടുപരിചയം ഇല്ലാത്തവരെ കുഴക്കാൻ.\n\n(D) Hypnotist\n• 'മറ്റുള്ളവരെ hypnotism ചെയ്യുന്ന ആൾ' — മയക്കുന്നവൻ.\n• 🪤 PSC Trap: 'Hypnos' ഗ്രീക്കിൽ 'ഉറക്കം' ആയതുകൊണ്ട് ബന്ധമുണ്ടെന്ന് തോന്നിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Ambulance നീങ്ങുന്നു, Somnambulist ഉറക്കത്തിൽ നീങ്ങുന്നു!'\n• ഒരുമിച്ച് പഠിക്കാം: Somnambulist (ഉറക്കത്തിൽ നടക്കുന്നവൻ), Somniloquist (ഉറക്കത്തിൽ സംസാരിക്കുന്നവൻ), Insomniac (ഉറക്കമില്ലാത്തവൻ).\n• PSC strategy: One word substitute-ൽ വാക്കിനെ root-കളായി മുറിക്കുക — root-ന്റെ അർത്ഥം ചേർത്തുവെച്ചാൽ ഉത്തരം തനിയെ കിട്ടും!"
+    }
+  },
+  {
+    "id": "101-2026-M-Q88",
+    "paperId": "101-2026-M",
+    "questionNumber": 88,
+    "topic": "Idioms",
+    "questionText": "Choose the correct meaning of the idiom \"to burn the midnight oil\".",
+    "optionA": "to waste resources",
+    "optionB": "to start a fire",
+    "optionC": "to work or study late into the night",
+    "optionD": "to be extremely angry",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) to work or study late into the night\n• 'Burn the midnight oil' എന്നാൽ 'രാത്രി വൈകുവോളം ഉറക്കമൊഴിഞ്ഞ് പഠിക്കുകയോ ജോലി ചെയ്യുകയോ ചെയ്യുക'.\n• പണ്ട് വൈദ്യുതി ഇല്ലാത്ത കാലത്ത് രാത്രി പഠിക്കാൻ എണ്ണവിളക്ക് കത്തിക്കണമായിരുന്നു — അവിടെ നിന്നാണ് ഈ idiom വന്നത്.\n• PSC പരീക്ഷയ്ക്ക് വേണ്ടി രാത്രി വൈകി പഠിക്കുന്ന നിങ്ങൾ ഇപ്പോൾ ചെയ്യുന്നതും ഇതുതന്നെ!",
+      "rule": "📌 വ്യാകരണ നിയമം\n• 🔑 Quick Formula: Midnight oil = രാത്രി വിളക്ക് = രാത്രി വൈകിയുള്ള കഠിനാധ്വാനം\n• Idiom-ന്റെ അർത്ഥം വാക്കുകളുടെ നേർ അർത്ഥമല്ല — ആലങ്കാരിക അർത്ഥമാണ്.\n• കഠിനാധ്വാനം കുടുംബം: burn the candle at both ends (അമിതമായി അധ്വാനിക്കുക), keep one's nose to the grindstone (നിരന്തരം അധ്വാനിക്കുക).\n• ⭐ PSC ആവർത്തനം: 'Burn the midnight oil' PSC-യുടെ ഏറ്റവും പ്രിയപ്പെട്ട idioms-ൽ ഒന്നാണ്!\n• ഉദാഹരണ sentences:\n1. She burnt the midnight oil to clear the PSC exam.\n2. The engineers burnt the midnight oil to finish the project.\n3. You need not burn the midnight oil if you study daily.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n(A) to waste resources\n• 'വിഭവങ്ങൾ പാഴാക്കുക' — എണ്ണ കത്തിച്ചു കളയുന്നു എന്ന നേർ അർത്ഥത്തിൽ നിന്ന് ഊഹിച്ചത്.\n• 🪤 PSC Trap: 'burn oil' = പാഴാക്കൽ എന്ന് literal ആയി ചിന്തിക്കുന്നവരെ വീഴ്ത്താൻ.\n\n(B) to start a fire\n• 'തീ കൊളുത്തുക' — 'burn' എന്ന വാക്കിന്റെ നേർ അർത്ഥം മാത്രം.\n• 🪤 PSC Trap: Idiom-നെ literal ആയി വായിക്കുന്നവർക്കുള്ള ഏറ്റവും എളുപ്പമുള്ള കെണി.\n\n(D) to be extremely angry\n• 'അങ്ങേയറ്റം ദേഷ്യപ്പെടുക' — ഇതിന് 'to see red', 'to blow one's top' എന്നൊക്കെയാണ് idioms.\n• 🪤 PSC Trap: 'burn' = ദേഷ്യം കൊണ്ട് കത്തുക എന്ന ചിന്തയിലേക്ക് നയിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അർദ്ധരാത്രി, എണ്ണവിളക്ക്, പുസ്തകം തുറന്ന് ഒരു വിദ്യാർത്ഥി' — ഈ ചിത്രം മനസ്സിൽ വരച്ചാൽ മതി!\n• ഒരുമിച്ച് പഠിക്കാം: burn the midnight oil, burn the candle at both ends, burn one's boats (പിന്മാറാൻ വഴിയില്ലാതാക്കുക).\n• PSC strategy: Idiom ചോദ്യത്തിൽ literal അർത്ഥമുള്ള options ആദ്യം വെട്ടുക — ബാക്കിയുള്ള ആലങ്കാരിക അർത്ഥമാണ് ശരിയുത്തരം!"
+    }
+  },
+  {
+    "id": "101-2026-M-Q89",
+    "paperId": "101-2026-M",
+    "questionNumber": 89,
+    "topic": "Words Often Confused",
+    "questionText": "The new law will __________ all citizens equally.",
+    "optionA": "effect",
+    "optionB": "affect",
+    "optionC": "defect",
+    "optionD": "infect",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) affect\n• 'Affect' ഒരു verb ആണ് — 'ബാധിക്കുക, സ്വാധീനിക്കുക' എന്നർത്ഥം.\n• 'will'-ന് ശേഷം verb വേണം, 'പുതിയ നിയമം എല്ലാ പൗരന്മാരെയും ഒരുപോലെ ബാധിക്കും' എന്ന അർത്ഥവും ചേരുന്നു.\n• Etymology: ലാറ്റിൻ 'afficere' — 'ഒന്നിന്മേൽ പ്രവർത്തിക്കുക'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n• 🔑 Quick Formula: Affect = Action (Verb) | Effect = End result (Noun)\n• Affect (v) = ബാധിക്കുക; Effect (n) = ഫലം, പരിണാമം.\n• 'Effect' verb ആയി വന്നാൽ 'നടപ്പിലാക്കുക / ഉണ്ടാക്കുക' എന്നാണ് അർത്ഥം (to effect a change) — ഇവിടെ ആ അർത്ഥം ചേരില്ല.\n• ⭐ PSC ആവർത്തനം: Affect/Effect PSC-യുടെ ഏറ്റവും സ്ഥിരമായ confusing pair ആണ്!\n• ഉദാഹരണ sentences:\n1. Smoking affects your health.\n2. The medicine had a quick effect.\n3. The rain affected the cricket match.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n(A) effect\n• സാധാരണയായി noun ആണ് — 'ഫലം'. Verb ആയാൽ 'നടപ്പിലാക്കുക' എന്നാണ് അർത്ഥം.\n• 'നിയമം പൗരന്മാരെ നടപ്പിലാക്കും' എന്നത് അർത്ഥശൂന്യമാണ്.\n• 🪤 PSC Trap: ഉച്ചാരണം ഏകദേശം ഒന്നായതുകൊണ്ട് കുഴപ്പിക്കുന്ന പ്രധാന കെണി!\n\n(C) defect\n• 'കുറവ്, ന്യൂനത' (noun) അല്ലെങ്കിൽ 'കൂറുമാറുക' (verb).\n• 🪤 PSC Trap: '-fect' എന്ന് അവസാനിക്കുന്ന സാമ്യമുള്ള വാക്ക് ചേർത്ത് ആശയക്കുഴപ്പം കൂട്ടാൻ.\n\n(D) infect\n• 'രോഗാണു പകർത്തുക' — രോഗം ബാധിപ്പിക്കുക.\n• 🪤 PSC Trap: 'ബാധിക്കുക' എന്ന മലയാള അർത്ഥം ഇതിനും വരുന്നതുക�ൊണ്ട് തെറ്റിദ്ധരിക്കാം — പക്ഷേ ഇത് രോഗത്തിന് മാത്രം.",
+      "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'RAVEN' — Remember: Affect = Verb, Effect = Noun!\n• ഒരുമിച്ച് പഠിക്കാം: affect/effect, accept/except, advice/advise, principal/principle.\n• PSC strategy: Blank-ന് മുമ്പ് will / can / may / to ഉണ്ടെങ്കിൽ verb വേണം → affect. 'the / an / a' ഉണ്ടെങ്കിൽ noun → effect. Guaranteed mark!"
+    }
+  },
+  {
+    "id": "101-2026-M-Q90",
+    "paperId": "101-2026-M",
+    "questionNumber": 90,
+    "topic": "Foreign Words and Phrases",
+    "questionText": "What does the Latin phrase \"Persona non grata\" mean?",
+    "optionA": "a person of high rank",
+    "optionB": "a famous author",
+    "optionC": "an unwelcome or unacceptable person",
+    "optionD": "a foreign diplomat",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) an unwelcome or unacceptable person\n• 'Persona non grata' എന്നാൽ 'സ്വാഗതം ചെയ്യപ്പെടാത്ത, അംഗീകരിക്കപ്പെടാത്ത വ്യക്തി'.\n• ലാറ്റിൻ: persona (വ്യക്തി) + non (അല്ല) + grata (സ്വീകാര്യമായ) = സ്വീകാര്യനല്ലാത്ത വ്യക്തി.\n• ഒരു രാജ്യം മറ്റൊരു രാജ്യത്തിന്റെ നയതന്ത്രജ്ഞനെ പുറത്താക്കുമ്പോൾ 'persona non grata' ആയി പ്രഖ്യാപിക്കുന്നു — വാർത്തകളിൽ കാണുന്ന പ്രയോഗം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n• 🔑 Quick Formula: Grata = സ്വീകാര്യം; Non grata = സ്വീകാര്യമല്ല\n• 'grat' root കുടുംബം: gratitude (നന്ദി), gratis (സൗജന്യമായി), gratuity (പാരിതോഷികം) — എല്ലാം 'ഇഷ്ടം/പ്രീതി' എന്ന അർത്ഥവുമായി ബന്ധപ്പെട്ടത്.\n• വിപരീതം: Persona grata = സ്വീകാര്യനായ വ്യക്തി.\n• ⭐ PSC ആവർത്തനം: Persona non grata, Bona fide, Status quo, Ad hoc — PSC-യുടെ സ്ഥിരം Latin phrases!\n• ഉദാഹരണ sentences:\n1. The diplomat was declared persona non grata and asked to leave.\n2. After the scandal, he became persona non grata in the club.\n3. The journalist was persona non grata in that country.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n(A) a person of high rank\n• 'ഉന്നത പദവിയുള്ള വ്യക്തി' — ഇതിന് dignitary / VIP എന്നാണ് പറയുക.\n• 🪤 PSC Trap: 'Persona' കണ്ട് 'personality, പ്രമുഖൻ' എന്ന് ചിന്തിപ്പിക്കാൻ.\n\n(B) a famous author\n• 'പ്രശസ്തനായ എഴുത്തുകാരൻ' — ഈ phrase-മായി ഒരു ബന്ധവുമില്ല.\n• 🪤 PSC Trap: അർത്ഥം അറിയാത്തവരെ ഊഹത്തിലേക്ക് തള്ളാനുള്ള filler option.\n\n(D) a foreign diplomat\n• 'വിദേശ നയതന്ത്രജ്ഞൻ' — ഈ phrase പലപ്പോഴും diplomats-നെക്കുറിച്ചാണ് ഉപയോഗിക്കുന്നത്, പക്ഷേ അർത്ഥം അതല്ല.\n• 🪤 PSC Trap: Context-ഉം meaning-ഉം കൂട്ടിക്കുഴയ്ക്കുന്നവരെ പിടിക്കാനുള്ള ഏറ്റവും സമർത്ഥമായ കെണി!",
+      "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Non grata = No gratitude' — ആർക്കും ഇഷ്ടമില്ലാത്ത, 'വേണ്ടാത്ത' ആൾ!\n• ഒരുമിച്ച് പഠിക്കാം: persona non grata, bona fide (യഥാർത്ഥമായ), status quo (നിലവിലെ അവസ്ഥ), ad hoc (താൽക്കാലികം), alma mater (പഠിച്ച സ്ഥാപനം).\n• PSC strategy: Latin phrase-നെ വാക്കുകളായി പിരിച്ച് 'non' പോലെയുള്ള negative വാക്ക് ഉണ്ടോ എന്ന് നോക്കുക — negative അർത്ഥമുള്ള option ആയിരിക്കും ശരി!"
+    }
   }
 ]
