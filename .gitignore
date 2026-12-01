@@ -9,3 +9,5 @@ functions/_preview
 functions/.env
 shop-setup/*.log
 _shop_preview
+shop-setup/FREE MEMBERS.txt
+shop-setup/free_members_given.csv

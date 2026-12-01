@@ -63,10 +63,11 @@ def write_env():
     cur.setdefault("WHATSAPP_DISPLAY_NUMBER", "917012609326")
     cur.setdefault("PUBLIC_SITE", "https://howcome.in")
     cur.setdefault("TEST_PRICE_RUPEES", "")
+    cur.setdefault("SHOP_TEST_EMAILS", "paggyandrews@gmail.com")
     with open(path, "w", encoding="utf-8") as f:
         f.write("# HOW COME shop settings (not secret). Written by shop-setup.\n")
         for k in ("RAZORPAY_KEY_ID", "WHATSAPP_PHONE_NUMBER_ID", "WHATSAPP_VERIFY_TOKEN", "WHATSAPP_DISPLAY_NUMBER",
-                  "PUBLIC_SITE", "TEST_PRICE_RUPEES"):
+                  "PUBLIC_SITE", "TEST_PRICE_RUPEES", "SHOP_TEST_EMAILS"):
             f.write(f"{k}={cur.get(k, '')}\n")
     print(f"\nSaved {path}")
     print(f"WhatsApp webhook VERIFY TOKEN (you'll paste this in Meta): {cur['WHATSAPP_VERIFY_TOKEN']}")
@@ -160,10 +161,31 @@ def test_price(v):
     deploy()
 
 
+def razorpay_keys():
+    """Re-enter the Razorpay Key ID + Key Secret as a matching pair, then redeploy (2026-12-01)."""
+    path = os.path.join(FN, ".env")
+    s = open(path, encoding="utf-8").read()
+    cur = re.search(r"(?m)^RAZORPAY_KEY_ID=(.*)$", s).group(1)
+    print("Razorpay dashboard > Account & Settings > Websites & API keys shows your Key ID.")
+    print(f"Key ID saved now: {cur}")
+    while True:
+        v = input("Paste the Key ID shown in Razorpay (or press Enter to keep the one above): ").strip() or cur
+        if re.fullmatch(r"rzp_(test|live)_[A-Za-z0-9]+", v):
+            break
+        print("   That doesn't look right, please check and type it again.")
+    s = re.sub(r"(?m)^RAZORPAY_KEY_ID=.*$", f"RAZORPAY_KEY_ID={v}", s)
+    open(path, "w", encoding="utf-8").write(s)
+    print("\nNow the Key SECRET that belongs to this same Key ID (from Notepad).")
+    print("If you're not sure, click 'Regenerate Key' in Razorpay, run this file again and use the NEW Key ID and Secret.")
+    print("Paste it and press Enter (nothing shows while you paste).")
+    run(f"{FB} functions:secrets:set RAZORPAY_KEY_SECRET --force")
+    deploy()
+
+
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else ""
     try:
         {"setup": setup, "deploy": deploy, "upload": upload,
-         "test1": lambda: test_price("1"), "real": lambda: test_price("")}[what]()
+         "rzpkeys": razorpay_keys, "test1": lambda: test_price("1"), "real": lambda: test_price("")}[what]()
     finally:
         pause()

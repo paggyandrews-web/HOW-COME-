@@ -148,7 +148,8 @@ def letter(b, prod, out_path):
 
     def cell(k, v, w):
         return f"<td style='width:{w}pt'><div class='k'>{k}</div><div class='v'>{v}</div></td>"
-    amt = f"&#8377;{int(float(b['amount'])):,}.00 &#160;·&#160; Razorpay"
+    gift = int(float(b['amount'])) == 0   # free copy for a first-edition member (2026-12-01)
+    amt = "FREE &#160;·&#160; First-edition member" if gift else f"&#8377;{int(float(b['amount'])):,}.00 &#160;·&#160; Razorpay"
     got = f"{len(books)} personal PDFs · {pages_total:,} pages"
     ver = "<span class='tick'>&#10003;</span> Email &#160;&#160;<span class='tick'>&#10003;</span> WhatsApp"
     lic = (f"{esc(b['name'])} <span style='font-weight:normal;font-size:9pt'>&#160;·&#160; {esc(b['phone'])} "
@@ -168,15 +169,18 @@ arranged paper-wise and topic-wise, with the final answer keys marked.</p>
 <table class="sum">{trs}</table>
 <h2>Your member benefits</h2>
 <table class="chip"><tr>
-<td class="c1" style="width:158pt"><div class="cl" style="color:{TEAL}">THIS PACK</div><div class="cb" style="color:{TEAL}">&#8377;{int(float(b['amount']))}</div><div class="cl" style="color:{MUT}">PAID &#10003;</div></td>
+<td class="c1" style="width:158pt"><div class="cl" style="color:{TEAL}">THIS PACK</div><div class="cb" style="color:{TEAL}">{'FREE' if gift else '&#8377;' + str(int(float(b['amount'])))}</div><div class="cl" style="color:{MUT}">{'MEMBER GIFT &#10003;' if gift else 'PAID &#10003;'}</div></td>
 <td style="width:6pt"></td>
-<td class="c2" style="width:158pt"><div class="cl" style="color:{GOLD}">NEXT UPDATE</div><div class="cb" style="color:#ffffff">FREE</div><div class="cl" style="color:#cfe0e2">NEW PAPERS ADDED</div></td>
+<td class="c2" style="width:158pt"><div class="cl" style="color:{GOLD}">NEXT UPDATE</div><div class="cb" style="color:#ffffff">{'&#8377;' + str(up) if gift else 'FREE'}</div><div class="cl" style="color:#cfe0e2">{'MEMBER PRICE' if gift else 'NEW PAPERS ADDED'}</div></td>
 <td style="width:6pt"></td>
 <td class="c3" style="width:158pt"><div class="cl" style="color:#8a6a1e">EVERY UPDATE AFTER</div><div class="cb" style="color:{TEAL}">&#8377;{up}</div><div class="cl" style="color:{MUT}">MEMBER PRICE</div></td>
 </tr></table>
-<p style="margin-top:8pt">When the next updated pack is released, it appears <b>free</b> in My Purchases on howcome.in –
-nothing to fill in. After that, every new update is just <b>&#8377;{up}</b> for you. Please keep your
-Member ID <b>{esc(b['order_id'])}</b> safe.</p>
+{(f"<p style='margin-top:8pt'>This edition is our thank-you gift for supporting the first edition. Every new update is just "
+  f"<b>&#8377;{up}</b> for you – it will appear in My Purchases on howcome.in. Please keep your Member ID <b>{esc(b['order_id'])}</b> safe.</p>")
+ if gift else
+ (f"<p style='margin-top:8pt'>When the next updated pack is released, it appears <b>free</b> in My Purchases on howcome.in – "
+  f"nothing to fill in. After that, every new update is just <b>&#8377;{up}</b> for you. Please keep your "
+  f"Member ID <b>{esc(b['order_id'])}</b> safe.</p>")}
 <p style="margin-top:12pt">With every good wish for your exam,</p>
 <div class="sig">Team HOW COME?</div>
 <div class="small">{esc(prod['telegram'])} &#160;·&#160; Every failure is a lesson.</div>
@@ -186,7 +190,8 @@ Member ID <b>{esc(b['order_id'])}</b> safe.</p>
     c = pymupdf.Point(W - 112, bottom - 26)
     p.draw_circle(c, 32, color=rgb(GOLD), width=1.6)
     p.draw_circle(c, 27, color=rgb(GOLD), width=0.6)
-    p.insert_text((c.x - pymupdf.get_text_length("PAID", "hebo", 15) / 2, c.y + 6), "PAID", fontname="hebo", fontsize=15,
+    seal = "GIFT" if gift else "PAID"
+    p.insert_text((c.x - pymupdf.get_text_length(seal, "hebo", 15) / 2, c.y + 6), seal, fontname="hebo", fontsize=15,
                   color=rgb(GOLD), morph=(c, pymupdf.Matrix(-14)))
     _footer(p, 1, prod, arc)
 

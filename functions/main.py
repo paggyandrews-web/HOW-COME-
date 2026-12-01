@@ -292,7 +292,8 @@ def reply_for(state, o, code):
             f"📥 Download your personal books here:\n{site}/purchases\n"
             f"(sign in with {o.get('email')})\n\n"
             "🔒 Your name, email and this phone number are printed on every page. Please don't share your copy.\n"
-            "🎁 Your next update is FREE, then just ₹99 per update.\n\n"
+            + ("🎁 This edition is our free gift to you. Every new update is just ₹99.\n\n" if not o.get("amount") else
+               "🎁 Your next update is FREE, then just ₹99 per update.\n\n") +
             "ഡൗൺലോഡ് ചെയ്യാൻ മുകളിലെ ലിങ്ക് തുറക്കുക. എല്ലാ ആശംസകളും! 💪\n— HOW COME")
 
 
@@ -360,7 +361,7 @@ def token_url(bucket, blob, token):
 
 @https_fn.on_call(cors=CORS, memory=options.MemoryOption.GB_4, timeout_sec=900, concurrency=1, max_instances=20)
 def get_download_link(req: https_fn.CallableRequest):
-    uid, _ = need_user(req, verified=False)
+    uid, _ = need_user(req)   # confirmed email required (gift accounts prove their email here, 2026-12-01)
     d = req.data or {}
     code, book_id = d.get("orderCode", ""), d.get("bookId", "")
     snap = db().collection("orders").document(code).get()

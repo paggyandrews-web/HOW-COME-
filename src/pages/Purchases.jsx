@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import { listPurchases, getDownloadLink, errorText, isAndroidApp } from '../utils/shop'
-import { PolicyLinks } from './Store'
+import { PolicyLinks, VerifyEmail } from './Store'
 
 const box = { background: 'var(--surface)', border: '1px solid var(--border)' }
 const GROUPS = [['full', 'Full question papers'], ['ml', 'Topic-wise · Malayalam medium'], ['en', 'Topic-wise · English medium']]
@@ -42,7 +42,7 @@ function WhatsAppStep({ order, onCheck }) {
   const number = order.waLink.match(/wa\.me\/(\d+)/)?.[1] || ''
   return (
     <div className="rounded-xl p-4" style={{ ...box, borderColor: '#25D366' }}>
-      <div className="text-sm font-semibold mb-1">✅ Payment received. One last step:</div>
+      <div className="text-sm font-semibold mb-1">{order.amount ? '✅ Payment received. One last step:' : '🎁 Your free copy is ready. One last step:'}</div>
       <p className="text-xs mb-3" style={{ color: 'var(--text2)' }}>
         Tap the button and press <b>Send</b> in WhatsApp. This confirms your phone number, which is printed on your copy.
         Your books unlock here right after.
@@ -135,7 +135,7 @@ export default function Purchases() {
             <div>
               <div className="font-semibold leading-snug">{o.productName}</div>
               <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>
-                Order {o.code} · ₹{o.amount}{o.paidAt ? ` · ${new Date(o.paidAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}` : ''}
+                Order {o.code} · {o.amount ? `₹${o.amount}` : 'Free (member gift)'}{o.paidAt ? ` · ${new Date(o.paidAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}` : ''}
               </div>
             </div>
             <span className="text-xs px-2 py-1 rounded-full font-semibold" style={{
@@ -144,8 +144,9 @@ export default function Purchases() {
               {o.status === 'verified' ? 'Ready' : o.status === 'paid' ? 'Paid' : 'Refunded'}
             </span>
           </div>
+          {o.status !== 'refunded' && !user.emailVerified && <div className="mb-3"><VerifyEmail user={user} next="/purchases" /></div>}
           {o.status === 'paid' && <WhatsAppStep order={o} onCheck={poll} />}
-          {o.status === 'verified' && (
+          {o.status === 'verified' && user.emailVerified && (
             <>
               <p className="text-xs mb-3 p-3 rounded-lg" style={{ ...box, color: 'var(--text2)' }}>
                 Licensed to <b>{o.name}</b> · {o.phone} · {o.email}. Each book is stamped with these details when you download it.

@@ -37,14 +37,14 @@ export function PolicyLinks() {
   )
 }
 
-function VerifyEmail({ user }) {
+export function VerifyEmail({ user, next = '/store' }) {
   const [sent, setSent] = useState(false)
   const [msg, setMsg] = useState('')
   const [busy, setBusy] = useState(false)
   async function send() {
     setBusy(true); setMsg('')
     try {
-      await sendEmailVerification(user, { url: window.location.origin + '/store' })
+      await sendEmailVerification(user, { url: window.location.origin + next })
       setSent(true)
     } catch (e) {
       setMsg(e?.code === 'auth/too-many-requests' ? 'Email already sent. Please wait a few minutes before asking again.' : 'Could not send the email. Please try again.')
