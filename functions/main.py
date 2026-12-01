@@ -69,9 +69,23 @@ def need_user(req, verified=True):
     return req.auth.uid, tok
 
 
-def price_rupees(prod):
+def price_rupees(prod, base=None):
     t = (TEST_PRICE.value or "").strip()
-    return int(t) if t.isdigit() and int(t) > 0 else int(prod["price"])
+    return int(t) if t.isdigit() and int(t) > 0 else int(prod["price"] if base is None else base)
+
+
+def paid_orders(uid):
+    return [d.to_dict() for d in db().collection("orders").where("uid", "==", uid).stream()
+            if (d.to_dict() or {}).get("status") in PAID_STATES]
+
+
+def upgrade_from(owned, pid):
+    """An owned order whose product upgrades to pid (e.g. the ₹299 set -> the ₹699 pack), or None."""
+    for o in owned:
+        src = PRODUCTS.get(o.get("productId"), {})
+        if src.get("upgrade_to") == pid:
+            return o
+    return None
 
 
 def wa_link(code, key):
@@ -107,6 +121,10 @@ def public_order(o):
         out["waText"] = f"HOW COME order {o['code']} #{o.get('waKey', '')}"
         out["books"] = [dict(id=b["id"], title=b["title"], group=b["group"], pages=b["pages"], mb=round(b["bytes"] / 2**20, 1))
                         for b in prod.get("books", [])]
+        tgt = prod.get("upgrade_to")
+        if tgt in PRODUCTS:
+            out["upgradeTo"] = tgt
+            out["upgradePrice"] = int(PRODUCTS[tgt]["price"]) - int(prod["price"])
     return out
 
 
@@ -127,12 +145,17 @@ def create_order(req: https_fn.CallableRequest):
     if RZP_KEY_ID.value.startswith("rzp_test_") and email not in [e.strip().lower() for e in TESTERS.value.split(",") if e.strip()]:
         raise err("FAILED_PRECONDITION", "The HOW COME store opens very soon. Please check back in a day or two.")
 
-    owned = [d.to_dict() for d in db().collection("orders").where("uid", "==", uid).where("productId", "==", pid).stream()]
-    done = [o for o in owned if o.get("status") in PAID_STATES]
+    owned = paid_orders(uid)
+    done = [o for o in owned if o.get("productId") == pid]
     if done:
-        raise err("ALREADY_EXISTS", f"You already own this pack (order {done[0]['code']}). Open My Purchases.")
+        raise err("ALREADY_EXISTS", f"You already own this (order {done[0]['code']}). Open My Purchases.")
+    bigger = [o for o in owned if pid in PRODUCTS.get(o.get("productId"), {}).get("includes", [])]
+    if bigger:
+        raise err("ALREADY_EXISTS", f"Your {PRODUCTS[bigger[0]['productId']]['short']} (order {bigger[0]['code']}) already includes these books. Open My Purchases.")
 
-    amount = price_rupees(prod) * 100
+    up = upgrade_from(owned, pid)   # ₹299 set owners pay only the difference for the ₹699 pack
+    base = int(prod["price"]) - int(PRODUCTS[up["productId"]]["price"]) if up else None
+    amount = price_rupees(prod, base) * 100
     for _ in range(20):
         code = f"HC-{secrets.randbelow(90000) + 10000}"
         ref = db().collection("orders").document(code)
@@ -144,7 +167,7 @@ def create_order(req: https_fn.CallableRequest):
                                        "notes": {"orderCode": code, "uid": uid, "product": pid}})
     ref.create({"code": code, "uid": uid, "productId": pid, "amount": amount, "currency": "INR", "status": "created",
                 "name": name, "email": email, "phone": None, "waId": None, "rzpOrderId": ro["id"],
-                "rzpPaymentId": None, "createdAt": now(),
+                "rzpPaymentId": None, "createdAt": now(), "upgradeFrom": up["code"] if up else None,
                 "waKey": "".join(secrets.choice(KEY_CHARS) for _ in range(5))})
     return {"orderCode": code, "rzpOrderId": ro["id"], "amount": amount, "currency": "INR", "keyId": RZP_KEY_ID.value,
             "name": name, "email": email, "productName": prod["name"]}
@@ -288,12 +311,19 @@ def reply_for(state, o, code):
                 "or email howcomepsc@hotmail.com for help.")
     first = (o.get("name") or "").split(" ")[0]
     head = f"✅ Verified! Hi {first}," if state == "verified" else f"Hi {first},"
-    return (f"{head} your HOW COME PSC PYQ Pack (order {code}) is ready.\n\n"
+    prod = PRODUCTS.get(o.get("productId"), {})
+    if prod.get("update_price") is None:
+        extra = (f"⬆️ Want all 40 books? Upgrade to the full PYQ Pack for just ₹{int(PRODUCTS[prod['upgrade_to']]['price']) - int(prod['price'])} from My Purchases.\n\n"
+                 if prod.get("upgrade_to") in PRODUCTS else "")
+    elif not o.get("amount"):
+        extra = "🎁 This edition is our free gift to you. Every new update is just ₹99.\n\n"
+    else:
+        extra = "🎁 Your next update is FREE, then just ₹99 per update.\n\n"
+    return (f"{head} your HOW COME {prod.get('short', 'PSC PYQ Pack')} (order {code}) is ready.\n\n"
             f"📥 Download your personal books here:\n{site}/purchases\n"
             f"(sign in with {o.get('email')})\n\n"
             "🔒 Your name, email and this phone number are printed on every page. Please don't share your copy.\n"
-            + ("🎁 This edition is our free gift to you. Every new update is just ₹99.\n\n" if not o.get("amount") else
-               "🎁 Your next update is FREE, then just ₹99 per update.\n\n") +
+            + extra +
             "ഡൗൺലോഡ് ചെയ്യാൻ മുകളിലെ ലിങ്ക് തുറക്കുക. എല്ലാ ആശംസകളും! 💪\n— HOW COME")
 
 
@@ -396,11 +426,12 @@ def get_download_link(req: https_fn.CallableRequest):
         if book is None:
             paid = o.get("paidAt") or now()
             b.update(paid_on=paid.astimezone(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).strftime("%d %b %Y"),
-                     amount=o["amount"] // 100, payment_id=o.get("rzpPaymentId"))
+                     amount=o["amount"] // 100, payment_id=o.get("rzpPaymentId"), upgrade_from=o.get("upgradeFrom"))
             stamping.letter(b, prod, out)
         else:
             src = os.path.join(tmp, "src.pdf")
-            master = bucket.blob(f"masters/{o['productId']}/{fname}")
+            # a book shared with another product points at that product's master copy (no second upload)
+            master = bucket.blob("masters/" + (book.get("master") or f"{o['productId']}/{fname}"))
             if not master.exists():
                 print("missing master", master.name)
                 raise err("UNAVAILABLE", "This book is being updated. Please try again later or contact us.")

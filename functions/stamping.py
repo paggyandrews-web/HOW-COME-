@@ -16,6 +16,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, "fonts")
 FONT = os.path.join(FONTS, "NotoSansMalayalamMix-400.ttf")
 LOGO = os.path.join(HERE, "assets", "logo.png")
+import json
+PRODUCTS_FOR_LETTER = json.load(open(os.path.join(HERE, "products.json"), encoding="utf-8"))   # upgrade prices in the letter
 OWNER_PW = os.environ.get("PDF_OWNER_PASSWORD") or "HowCome#699-owner"
 
 
@@ -150,6 +152,8 @@ def letter(b, prod, out_path):
         return f"<td style='width:{w}pt'><div class='k'>{k}</div><div class='v'>{v}</div></td>"
     gift = int(float(b['amount'])) == 0   # free copy for a first-edition member (2026-12-01)
     amt = "FREE &#160;·&#160; First-edition member" if gift else f"&#8377;{int(float(b['amount'])):,}.00 &#160;·&#160; Razorpay"
+    if b.get("upgrade_from") and not gift:
+        amt += f" &#160;·&#160; upgrade from {esc(b['upgrade_from'])}"
     got = f"{len(books)} personal PDFs · {pages_total:,} pages"
     ver = "<span class='tick'>&#10003;</span> Email &#160;&#160;<span class='tick'>&#10003;</span> WhatsApp"
     lic = (f"{esc(b['name'])} <span style='font-weight:normal;font-size:9pt'>&#160;·&#160; {esc(b['phone'])} "
@@ -159,16 +163,19 @@ def letter(b, prod, out_path):
            f"<tr>{cell('WHAT YOU GET', got, 245)}{cell('VERIFIED', ver, 245)}</tr>"
            f"<tr><td colspan='2'><div class='k'>LICENSED TO</div><div class='v'>{lic}</div></td></tr>")
     up = prod["update_price"]
-    html = f"""
-<h1>Dear {esc(b['name'].title())},</h1>
-<p>Thank you for choosing <b>HOW COME?</b> for your Kerala PSC preparation. Your copy of the
-<b>{esc(prod['name'])}</b> was made specially for you – real PSC questions from 2020 to 2026,
-arranged paper-wise and topic-wise, with the final answer keys marked.</p>
-<p class="ml">നിങ്ങളുടെ വിശ്വാസത്തിന് ഹൃദയം നിറഞ്ഞ നന്ദി. ഓരോ ദിവസവും കുറച്ച് ചോദ്യങ്ങൾ – പതിവായി – അതാണ് വിജയത്തിന്റെ രഹസ്യം!</p>
-<h2>Your order</h2>
-<table class="sum">{trs}</table>
-<h2>Your member benefits</h2>
-<table class="chip"><tr>
+    if up is None:   # one-time product (₹299 English & Malayalam set): no update promise, offer the upgrade instead
+        tgt = PRODUCTS_FOR_LETTER.get(prod.get("upgrade_to")) if prod.get("upgrade_to") else None
+        diff = int(tgt["price"]) - int(prod["price"]) if tgt else None
+        chips = (f'<td class="c1" style="width:158pt"><div class="cl" style="color:{TEAL}">THIS SET</div><div class="cb" style="color:{TEAL}">&#8377;{int(float(b["amount"]))}</div><div class="cl" style="color:{MUT}">PAID &#10003;</div></td>'
+                 + (f'<td style="width:6pt"></td><td class="c2" style="width:324pt"><div class="cl" style="color:{GOLD}">UPGRADE ANYTIME</div><div class="cb" style="color:#ffffff">&#8377;{diff}</div>'
+                    f'<div class="cl" style="color:#cfe0e2">FOR THE FULL {len(tgt["books"])}-BOOK PSC PYQ PACK</div></td>' if tgt else ''))
+        benefit_p = (f"<p style='margin-top:8pt'>Want every subject? Upgrade to the full <b>{esc(tgt['name'])}</b> for just <b>&#8377;{diff}</b> "
+                     f"from My Purchases on howcome.in – you only pay the difference. Please keep your Member ID <b>{esc(b['order_id'])}</b> safe.</p>"
+                     if tgt else f"<p style='margin-top:8pt'>Please keep your Member ID <b>{esc(b['order_id'])}</b> safe.</p>")
+    if up is None:
+        benefits = '<table class="chip"><tr>' + chips + '</tr></table>' + benefit_p
+    else:
+        benefits = f"""<table class="chip"><tr>
 <td class="c1" style="width:158pt"><div class="cl" style="color:{TEAL}">THIS PACK</div><div class="cb" style="color:{TEAL}">{'FREE' if gift else '&#8377;' + str(int(float(b['amount'])))}</div><div class="cl" style="color:{MUT}">{'MEMBER GIFT &#10003;' if gift else 'PAID &#10003;'}</div></td>
 <td style="width:6pt"></td>
 <td class="c2" style="width:158pt"><div class="cl" style="color:{GOLD}">NEXT UPDATE</div><div class="cb" style="color:#ffffff">{'&#8377;' + str(up) if gift else 'FREE'}</div><div class="cl" style="color:#cfe0e2">{'MEMBER PRICE' if gift else 'NEW PAPERS ADDED'}</div></td>
@@ -181,6 +188,17 @@ arranged paper-wise and topic-wise, with the final answer keys marked.</p>
  (f"<p style='margin-top:8pt'>When the next updated pack is released, it appears <b>free</b> in My Purchases on howcome.in – "
   f"nothing to fill in. After that, every new update is just <b>&#8377;{up}</b> for you. Please keep your "
   f"Member ID <b>{esc(b['order_id'])}</b> safe.</p>")}
+"""
+    html = f"""
+<h1>Dear {esc(b['name'].title())},</h1>
+<p>Thank you for choosing <b>HOW COME?</b> for your Kerala PSC preparation. Your copy of the
+<b>{esc(prod['name'])}</b> was made specially for you – real PSC questions from 2020 to 2026,
+arranged paper-wise and topic-wise, with the final answer keys marked.</p>
+<p class="ml">നിങ്ങളുടെ വിശ്വാസത്തിന് ഹൃദയം നിറഞ്ഞ നന്ദി. ഓരോ ദിവസവും കുറച്ച് ചോദ്യങ്ങൾ – പതിവായി – അതാണ് വിജയത്തിന്റെ രഹസ്യം!</p>
+<h2>Your order</h2>
+<table class="sum">{trs}</table>
+<h2>Your member benefits</h2>
+{benefits}
 <p style="margin-top:12pt">With every good wish for your exam,</p>
 <div class="sig">Team HOW COME?</div>
 <div class="small">{esc(prod['telegram'])} &#160;·&#160; Every failure is a lesson.</div>
@@ -200,13 +218,20 @@ arranged paper-wise and topic-wise, with the final answer keys marked.</p>
 
     def col(items):
         return "".join(f"<tr><td><span class='tick'>&#10003;</span>&#160; {esc(x)}</td></tr>" for x in items)
-    html2 = f"""
-<h1 style="font-size:18pt">What's inside your pack</h1>
-<div class="box"><b>{esc(full[0]) if full else 'Full Question Papers'}</b> – every paper in exam order, with the final answer key marked.</div>
+    if ml or en:
+        inside = (f"""<div class="box"><b>{esc(full[0]) if full else 'Full Question Papers'}</b> – every paper in exam order, with the final answer key marked.</div>
 <table style="margin-top:8pt"><tr>
 <td style="width:50%;padding-right:8pt"><div class="k" style="margin-bottom:3pt">TOPIC-WISE BOOKS · MALAYALAM MEDIUM ({len(ml)})</div><table class="list">{col(ml)}</table></td>
 <td style="width:50%;padding-left:8pt"><div class="k" style="margin-bottom:3pt">TOPIC-WISE BOOKS · ENGLISH MEDIUM ({len(en)})</div><table class="list">{col(en)}</table></td>
-</tr></table>
+</tr></table>""")
+    else:
+        labels = prod.get("labels", {})
+        inside = "".join(
+            f'<div class="k" style="margin:8pt 0 3pt">{esc(labels.get(g, g)).upper()}</div><table class="list">{col([x["title"] + " · " + format(x.get("pages", 0), ",") + " pages" for x in books if x["group"] == g])}</table>'
+            for g in dict.fromkeys(x["group"] for x in books))
+    html2 = f"""
+<h1 style="font-size:18pt">What's inside your {'pack' if ml or en else 'set'}</h1>
+{inside}
 <h2>How to get the most from it</h2>
 <table class="list">
 <tr><td><b>1.</b>&#160; Start with the topic-wise books of your weakest subjects – questions on the same point sit together, so patterns jump out.</td></tr>
@@ -217,7 +242,7 @@ arranged paper-wise and topic-wise, with the final answer keys marked.</p>
 <h2>Your personal licence</h2>
 <p class="small">This copy is licensed only to <b>{esc(b['name'])}</b> ({esc(b['order_id'])}) for personal study. Your name, email and
 phone number are printed on every page, and every file carries a hidden ID unique to you. Please do not forward, upload,
-sell or print it for others – a shared copy is traced back to the buyer, the free and member-price updates are cancelled, and action may be taken under the Copyright Act, 1957.
+sell or print it for others – a shared copy is traced back to the buyer, {'the free and member-price updates are cancelled, ' if prod.get('update_price') is not None else 'member benefits are cancelled, '}and action may be taken under the Copyright Act, 1957.
 Printing and highlighting for your own study is welcome.</p>
 <p class="small">Need help or lost your files? Sign in on howcome.in and open My Purchases, or message us with your Member ID.</p>
 """

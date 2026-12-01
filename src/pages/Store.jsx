@@ -1,9 +1,9 @@
-import { useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { useEffect, useState } from 'react'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { sendEmailVerification } from 'firebase/auth'
 import { useAuth } from '../contexts/AuthContext'
 import { auth } from '../firebase/config'
-import { createOrder, confirmPayment, loadRazorpay, errorText, isAndroidApp, PRODUCT_ID, POLICY_LINKS } from '../utils/shop'
+import { createOrder, confirmPayment, loadRazorpay, errorText, isAndroidApp, listPurchases, PRODUCT_ID, SET_ID, POLICY_LINKS } from '../utils/shop'
 import products from '../../functions/products.json'
 
 const P = products[PRODUCT_ID]
@@ -83,14 +83,68 @@ export function VerifyEmail({ user, next = '/store' }) {
   )
 }
 
+function Inside({ prod }) {
+  const groups = [...new Set(prod.books.map(b => b.group))]
+  if (prod === P) {
+    return (
+      <>
+        <div className="rounded-lg p-3 mb-3 text-sm" style={box}>
+          <b>Full Question Papers 2020–2026</b> – every paper in exam order, answer key marked.
+        </div>
+        <div className="grid grid-cols-2 gap-3 text-xs" style={{ color: 'var(--text2)' }}>
+          <div>
+            <div className="font-semibold mb-1" style={{ color: 'var(--text)' }}>Topic-wise · Malayalam medium ({ML.length})</div>
+            {ML.map(t => <div key={t}>✓ {t}</div>)}
+          </div>
+          <div>
+            <div className="font-semibold mb-1" style={{ color: 'var(--text)' }}>Topic-wise · English medium ({EN.length})</div>
+            {EN.map(t => <div key={t}>✓ {t}</div>)}
+          </div>
+        </div>
+      </>
+    )
+  }
+  return groups.map(g => (
+    <div key={g} className="mb-3">
+      <div className="text-xs font-semibold mb-1" style={{ color: 'var(--text)' }}>{(prod.labels || {})[g] || g}</div>
+      {prod.books.filter(b => b.group === g).map(b => (
+        <div key={b.id} className="rounded-lg p-3 mb-2 text-sm" style={box}>
+          <b>{b.title}</b> <span className="text-xs" style={{ color: 'var(--text2)' }}>· {b.pages.toLocaleString('en-IN')} pages</span>
+        </div>
+      ))}
+    </div>
+  ))
+}
+
 export default function Store() {
   const { user, profile } = useAuth()
   const navigate = useNavigate()
+  const [params, setParams] = useSearchParams()
+  const pid = products[params.get('p')] ? params.get('p') : PRODUCT_ID
+  const prod = products[pid]
   const [name, setName] = useState('')
   const [error, setError] = useState('')
   const [owned, setOwned] = useState(false)
   const [busy, setBusy] = useState(false)
+  const [mine, setMine] = useState([])   // productIds this user already owns
   const shownName = name || profile?.name || user?.displayName || ''
+
+  useEffect(() => {
+    let live = true
+    if (user) listPurchases().then(o => { if (live) setMine(o.filter(x => x.status === 'paid' || x.status === 'verified').map(x => x.productId)) }).catch(() => {})
+    return () => { live = false }
+  }, [user])
+  useEffect(() => { setError(''); setOwned(false) }, [pid])
+
+  // ₹299 set owners pay only the difference for the full pack; full-pack owners already have the set.
+  const upgradeFrom = Object.entries(products).find(([id, p]) => p.upgrade_to === pid && mine.includes(id))
+  const price = upgradeFrom ? prod.price - upgradeFrom[1].price : prod.price
+  const ownsThis = mine.includes(pid)
+  const coveredBy = Object.entries(products).find(([id, p]) => (p.includes || []).includes(pid) && mine.includes(id))
+  const pages = prod.books.reduce((n, b) => n + b.pages, 0)
+  const priceNote = prod.update_price != null
+    ? `one-time · next update FREE, then ₹${prod.update_price} per update`
+    : prod.upgrade_to ? `one-time · upgrade to the full ${products[prod.upgrade_to].books.length}-book pack later for ₹${products[prod.upgrade_to].price - prod.price}` : 'one-time'
 
   if (isAndroidApp()) {
     return (
@@ -113,7 +167,7 @@ export default function Store() {
     try {
       const ok = await loadRazorpay()
       if (!ok) throw new Error('Could not open the payment window. Check your internet and try again.')
-      const o = await createOrder({ productId: PRODUCT_ID, name: nm })
+      const o = await createOrder({ productId: pid, name: nm })
       const rzp = new window.Razorpay({
         key: o.keyId,
         amount: o.amount,
@@ -144,34 +198,39 @@ export default function Store() {
 
   return (
     <div className="max-w-xl mx-auto px-4 py-6">
+      <div className="grid grid-cols-2 gap-2 mb-4">
+        {[[PRODUCT_ID, 'Full PYQ Pack', `${P.books.length} books · all subjects`], [SET_ID, 'English & Malayalam', `${products[SET_ID].books.length} books · 2 subjects`]].map(([id, t, s]) => (
+          <button key={id} onClick={() => setParams(id === PRODUCT_ID ? {} : { p: id })}
+            className="rounded-xl p-3 text-left"
+            style={{ ...box, borderColor: id === pid ? 'var(--accent)' : 'var(--border)', borderWidth: id === pid ? 2 : 1 }}>
+            <div className="text-sm font-semibold">{t}</div>
+            <div className="text-xs" style={{ color: 'var(--text2)' }}>{s}</div>
+            <div className="text-lg font-extrabold mt-1">₹{products[id].price}</div>
+          </button>
+        ))}
+      </div>
+
       <div className="card rounded-2xl p-5 mb-4">
-        <div className="text-xs font-semibold tracking-wide mb-1" style={{ color: 'var(--accent)' }}>HOW COME? STUDY PACK</div>
-        <h1 className="font-bold text-xl leading-snug">{P.name}</h1>
+        <div className="text-xs font-semibold tracking-wide mb-1" style={{ color: 'var(--accent)' }}>HOW COME? STUDY {pid === PRODUCT_ID ? 'PACK' : 'SET'}</div>
+        <h1 className="font-bold text-xl leading-snug">{prod.name}</h1>
         <p className="text-sm mt-2" style={{ color: 'var(--text2)' }}>
-          Real Kerala PSC questions from 2020 to 2026, paper-wise and topic-wise, with the final answer keys marked.
-          {` ${P.books.length} PDF books · ${PAGES.toLocaleString('en-IN')} pages.`}
+          {pid === PRODUCT_ID
+            ? 'Real Kerala PSC questions from 2020 to 2026, paper-wise and topic-wise, with the final answer keys marked.'
+            : 'Every General English and Malayalam (Regional Language) question PSC asked from 2020 to 2026 – paper-wise and topic-wise, with the final answer keys marked.'}
+          {` ${prod.books.length} PDF books · ${pages.toLocaleString('en-IN')} pages.`}
         </p>
         <div className="flex items-end gap-2 mt-4">
-          <div className="text-3xl font-extrabold">₹{P.price}</div>
-          <div className="text-xs mb-1.5" style={{ color: 'var(--text2)' }}>one-time · next update FREE, then ₹{P.update_price} per update</div>
+          {upgradeFrom && <div className="text-lg font-bold line-through mb-0.5" style={{ color: 'var(--text2)' }}>₹{prod.price}</div>}
+          <div className="text-3xl font-extrabold">₹{price}</div>
+          <div className="text-xs mb-1.5" style={{ color: 'var(--text2)' }}>
+            {upgradeFrom ? `upgrade price – you already own the ${upgradeFrom[1].short}` : priceNote}
+          </div>
         </div>
       </div>
 
       <div className="card rounded-2xl p-5 mb-4">
         <h2 className="font-semibold mb-2">What's inside</h2>
-        <div className="rounded-lg p-3 mb-3 text-sm" style={box}>
-          <b>Full Question Papers 2020–2026</b> – every paper in exam order, answer key marked.
-        </div>
-        <div className="grid grid-cols-2 gap-3 text-xs" style={{ color: 'var(--text2)' }}>
-          <div>
-            <div className="font-semibold mb-1" style={{ color: 'var(--text)' }}>Topic-wise · Malayalam medium ({ML.length})</div>
-            {ML.map(t => <div key={t}>✓ {t}</div>)}
-          </div>
-          <div>
-            <div className="font-semibold mb-1" style={{ color: 'var(--text)' }}>Topic-wise · English medium ({EN.length})</div>
-            {EN.map(t => <div key={t}>✓ {t}</div>)}
-          </div>
-        </div>
+        <Inside prod={prod} />
       </div>
 
       <div className="card rounded-2xl p-5 mb-4">
@@ -182,6 +241,7 @@ export default function Store() {
         <p className="text-xs mt-2 p-3 rounded-lg" style={{ ...box, color: 'var(--text2)' }}>
           🔒 Your name, email and phone number are printed on every page of your copy. Please don't share it – shared copies are traced back to the buyer.
         </p>
+        <p className="text-xs mt-2" style={{ color: 'var(--text2)' }}>Questions? Read the <Link to="/faq" style={{ color: 'var(--accent)' }}>FAQ</Link>.</p>
       </div>
 
       <div className="card rounded-2xl p-5">
@@ -194,6 +254,14 @@ export default function Store() {
               <Link to="/register" state={{ from: '/store' }} className="px-5 py-2.5 rounded-xl text-sm font-semibold"
                 style={{ border: '1px solid var(--border)' }}>Create account</Link>
             </div>
+          </div>
+        ) : ownsThis || coveredBy ? (
+          <div className="text-center">
+            <p className="text-sm mb-3" style={{ color: 'var(--text2)' }}>
+              {ownsThis ? 'You already own this.' : `Your ${coveredBy[1].short} already includes these books.`}
+            </p>
+            <Link to="/purchases" className="inline-block px-5 py-2.5 rounded-xl text-sm font-semibold"
+              style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Open My Purchases</Link>
           </div>
         ) : !user.emailVerified ? (
           <VerifyEmail user={user} />
@@ -210,7 +278,7 @@ export default function Store() {
             )}
             <button onClick={buy} disabled={busy} className="w-full py-3 rounded-xl font-semibold"
               style={{ background: 'var(--accent)', color: 'var(--accent-text)', opacity: busy ? 0.7 : 1 }}>
-              {busy ? 'Opening payment…' : `Pay ₹${P.price}`}
+              {busy ? 'Opening payment…' : `${upgradeFrom ? 'Upgrade for' : 'Pay'} ₹${price}`}
             </button>
             <p className="text-xs text-center mt-2" style={{ color: 'var(--text2)' }}>
               By paying you agree to our <a href="/terms-and-conditions.html" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>Terms</a> and <a href="/refund-policy.html" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>Refund Policy</a>.

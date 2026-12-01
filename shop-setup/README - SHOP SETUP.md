@@ -94,3 +94,14 @@ Run it again after you update a book; it only uploads books that changed.
 - **Stamped copies** are deleted from the server after 2 days and remade automatically when the buyer downloads again.
 - **Leak tracing**: every page has the hidden `HCID HC-12345 <fingerprint>` marker. The order code leads
   to the buyer in Firebase → Firestore → `orders`.
+
+
+## Products (2026-12-01)
+- `functions/products.json` holds every product. Each has a `folder` in `COMBINED PDF` with its master PDFs:
+  - `pyq-pack-2026` ₹699 (40 books) → `FULL PAPERS- 699`
+  - `en-ml-set-2026` ₹299 (3 books: English & Malayalam paper-wise, English topic-wise, Malayalam topic-wise) → `EN-ML SET- 299`.
+    No update promise. `upgrade_to` the full pack: set owners pay only the difference (₹400) in the Store.
+- The full pack `includes` the set, so full-pack owners can't buy the set by mistake.
+- Shared books: the set's English and Malayalam topic-wise books have `"master": "pyq-pack-2026/<file>"`, so they are stamped from the pack's uploaded copy (uploaded once). Update them in `FULL PAPERS- 699` only.
+- After changing a book: replace it in the product folder, update `bytes`/`pages` in products.json, run `3 UPLOAD BOOKS.bat`, then `2 DEPLOY SHOP.bat`.
+- FAQ page: `src/pages/Faq.jsx` (English + Malayalam), route /faq, linked in the footers.

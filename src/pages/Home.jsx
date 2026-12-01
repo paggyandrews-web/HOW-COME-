@@ -372,11 +372,11 @@ function ShopCard({ user }) {
       style={{ background: 'radial-gradient(110% 120% at 0% 50%, var(--accent-soft) 0%, transparent 60%), var(--card)' }}>
       <div className="text-2xl" aria-hidden>📚</div>
       <div className="flex-1 min-w-0">
-        <div className="font-semibold text-[15px]">{owned ? 'Your PSC PYQ Pack is ready' : 'PSC Full Papers + Topic-wise PYQ Pack'}</div>
+        <div className="font-semibold text-[15px]">{owned ? 'Your PYQ books are ready' : 'Kerala PSC PYQ Books 2020–2026'}</div>
         <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>
           {owned ? 'Open My Purchases to download your personal books.'
-            : STORE_OPEN ? '40 books · Full papers + topic-wise, with final answer keys.'
-            : 'Coming soon: 40 books · Full papers + topic-wise, with final answer keys.'}
+            : STORE_OPEN ? 'Full pack (40 books) ₹699 · English & Malayalam set ₹299 · final answer keys marked.'
+            : 'Coming soon: full pack (40 books) and an English & Malayalam set, with final answer keys.'}
         </div>
       </div>
       {to ? <span className="text-sm font-semibold shrink-0" style={{ color: 'var(--accent)' }}>{owned ? 'My Purchases →' : 'View →'}</span>

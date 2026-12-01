@@ -123,8 +123,12 @@ RETRY = DEFAULT_RETRY.with_timeout(1800) if hasattr(DEFAULT_RETRY, "with_timeout
 failed = []
 prods = json.load(open(os.path.join(fn, "products.json"), encoding="utf-8"))
 for pid, p in prods.items():
+    folder = os.path.join(os.path.dirname(books), p["folder"]) if p.get("folder") else books   # each product's own folder in COMBINED PDF
+    print(f"\n== {p['name']} ({len(p['books'])} books, from {folder})")
     for i, bk in enumerate(p["books"], 1):
-        src = os.path.join(books, bk["file"])
+        if bk.get("master"):
+            print(f"[{i}/{len(p['books'])}] shared with another product, no upload  {bk['file']}"); continue
+        src = os.path.join(folder, bk["file"])
         if not os.path.exists(src):
             print(f"[{i}/{len(p['books'])}] MISSING on this PC: {bk['file']}"); continue
         blob = b.blob(f"masters/{pid}/{bk['file']}")

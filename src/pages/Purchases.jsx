@@ -3,9 +3,11 @@ import { Link, useLocation } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import { listPurchases, getDownloadLink, errorText, isAndroidApp } from '../utils/shop'
 import { PolicyLinks, VerifyEmail } from './Store'
+import products from '../../functions/products.json'
 
 const box = { background: 'var(--surface)', border: '1px solid var(--border)' }
-const GROUPS = [['full', 'Full question papers'], ['ml', 'Topic-wise · Malayalam medium'], ['en', 'Topic-wise · English medium']]
+// section titles per product (products.json 'labels'), in the order the books are listed
+const groupsOf = o => Object.entries((products[o.productId] || {}).labels || { full: 'Books' })
 
 function DownloadButton({ order, id, label, sub }) {
   const [state, setState] = useState('idle')   // idle | working | done | error
@@ -152,7 +154,7 @@ export default function Purchases() {
                 Licensed to <b>{o.name}</b> · {o.phone} · {o.email}. Each book is stamped with these details when you download it.
               </p>
               <DownloadButton order={o} id="letter" label="⭐ Your thank-you letter & receipt" sub="2 pages" />
-              {GROUPS.map(([g, title]) => {
+              {groupsOf(o).map(([g, title]) => {
                 const list = (o.books || []).filter(b => b.group === g)
                 if (!list.length) return null
                 return (
@@ -163,6 +165,12 @@ export default function Purchases() {
                 )
               })}
             </>
+          )}
+          {o.upgradeTo && !isAndroidApp() && !orders.some(x => x.productId === o.upgradeTo && (x.status === 'paid' || x.status === 'verified')) && (
+            <Link to={`/store`} className="block mt-4 p-3 rounded-xl text-sm" style={{ ...box, borderColor: 'var(--accent)', textDecoration: 'none', color: 'inherit' }}>
+              ⬆️ <b>Upgrade to the full {products[o.upgradeTo].books.length}-book PSC PYQ Pack for ₹{o.upgradePrice}</b>
+              <span className="block text-xs mt-0.5" style={{ color: 'var(--text2)' }}>All subjects, paper-wise and topic-wise. You only pay the difference.</span>
+            </Link>
           )}
         </div>
       ))}

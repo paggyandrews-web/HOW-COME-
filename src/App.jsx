@@ -61,6 +61,7 @@ const Mock = lazy(() => import('./pages/Mock'))
 const FullHundred = lazy(() => import('./pages/FullHundred'))
 const Store = lazy(() => import('./pages/Store'))
 const Purchases = lazy(() => import('./pages/Purchases'))
+const Faq = lazy(() => import('./pages/Faq'))
 
 /* Lightweight fallback shown while a lazy page chunk downloads */
 function PageLoading() {
@@ -212,6 +213,7 @@ function AnimatedRoutes() {
           <Route path="/full100" element={<FullHundred />} />
           <Route path="/store" element={<Store />} />
           <Route path="/purchases" element={<Purchases />} />
+          <Route path="/faq" element={<Faq />} />
         </Routes>
       </Suspense>
     </div>

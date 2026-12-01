@@ -12,6 +12,7 @@ export const getDownloadLink = (orderCode, bookId) =>
   call('get_download_link', 900000)({ orderCode, bookId }).then(r => r.data)
 
 export const PRODUCT_ID = 'pyq-pack-2026'
+export const SET_ID = 'en-ml-set-2026'   // ₹299 English & Malayalam set (2026-12-01)
 
 // Store on the Home page: false = "coming soon" for everyone without a purchase (members with a gift
 // or paid order still see "My Purchases"). Flip to true once Razorpay live keys are in (2026-12-01).

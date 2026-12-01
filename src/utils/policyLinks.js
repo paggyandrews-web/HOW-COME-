@@ -6,4 +6,5 @@ export const POLICY_LINKS = [
   ['Delivery', '/shipping-policy.html'],
   ['Pricing', '/pricing.html'],
   ['Contact', '/contact-us.html'],
+  ['FAQ', '/faq'],
 ]
