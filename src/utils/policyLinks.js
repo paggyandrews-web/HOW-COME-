@@ -1,4 +1,5 @@
 // Website policy pages (required by Razorpay and Meta). Shown in the Home and Profile footers.
+import { isAndroidApp } from './platform'
 export const POLICY_LINKS = [
   ['Terms', '/terms-and-conditions.html'],
   ['Privacy', '/privacy-policy.html'],
@@ -8,3 +9,11 @@ export const POLICY_LINKS = [
   ['Contact', '/contact-us.html'],
   ['FAQ', '/faq'],
 ]
+
+// Pages that show prices or the buying process. Hidden inside the Play Store app,
+// where nothing may be sold or priced (Google Play Payments policy).
+const WEB_ONLY = ['/terms-and-conditions.html', '/refund-policy.html', '/shipping-policy.html', '/pricing.html']
+
+export function policyLinks() {
+  return isAndroidApp() ? POLICY_LINKS.filter(([, h]) => !WEB_ONLY.includes(h)) : POLICY_LINKS
+}

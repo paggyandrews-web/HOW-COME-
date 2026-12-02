@@ -92,6 +92,11 @@ public class MainActivity extends Activity {
         // in the app for users who've bumped up their phone's text size.
         settings.setTextZoom(100);
 
+        // Tell the website it is running inside the Play Store app, so it hides
+        // the shop and prices here (Google Play Payments policy). The site checks
+        // for "HowComeApp/" — see src/utils/platform.js.
+        settings.setUserAgentString(settings.getUserAgentString() + " HowComeApp/2.9");
+
         CookieManager.getInstance().setAcceptCookie(true);
         CookieManager.getInstance().setAcceptThirdPartyCookies(webView, true);
 

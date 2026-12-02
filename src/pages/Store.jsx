@@ -3,7 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { sendEmailVerification } from 'firebase/auth'
 import { useAuth } from '../contexts/AuthContext'
 import { auth } from '../firebase/config'
-import { createOrder, confirmPayment, loadRazorpay, errorText, isAndroidApp, listPurchases, PRODUCT_ID, SET_ID, POLICY_LINKS } from '../utils/shop'
+import { createOrder, confirmPayment, loadRazorpay, errorText, isAndroidApp, listPurchases, PRODUCT_ID, SET_ID, policyLinks } from '../utils/shop'
 import products from '../../functions/products.json'
 
 const P = products[PRODUCT_ID]
@@ -30,7 +30,7 @@ function Step({ n, title, children }) {
 export function PolicyLinks() {
   return (
     <div className="text-xs text-center flex flex-wrap justify-center gap-x-3 gap-y-1 mt-4" style={{ color: 'var(--text2)' }}>
-      {POLICY_LINKS.map(([t, h]) => (
+      {policyLinks().map(([t, h]) => (
         <a key={h} href={h} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text2)' }}>{t}</a>
       ))}
     </div>

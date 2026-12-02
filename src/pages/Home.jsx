@@ -6,7 +6,7 @@ import { useExams } from '../utils/examFeed'
 import FlipClock from '../components/FlipClock'
 import { useStreak } from '../hooks/useStreak'
 import { formatExamMode } from '../utils/examMode'
-import { POLICY_LINKS } from '../utils/policyLinks'
+import { policyLinks } from '../utils/policyLinks'
 import { listPurchases, isAndroidApp, STORE_OPEN } from '../utils/shop'
 
 const MAX_PINS = 5
@@ -342,9 +342,9 @@ function TelegramBanner() {
         </svg>
       </div>
       <div style={{ flex: 1, minWidth: 0 }}>
-        <div className="font-semibold text-[15px] leading-tight">PDF notes on Telegram</div>
+        <div className="font-semibold text-[15px] leading-tight">Free notes &amp; daily quizzes on Telegram</div>
         <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>
-          Join our channel for free study notes.
+          Free study notes and daily PSC quiz polls.
         </div>
       </div>
       <span className="btn-solid shrink-0 inline-flex items-center h-9 px-4 rounded-full text-xs font-bold">
@@ -518,7 +518,7 @@ export default function Home() {
 
       {/* Policy links (required by our payment partner on the website) */}
       <div className="text-xs text-center flex flex-wrap justify-center gap-x-3 gap-y-1 mt-8" style={{ color: 'var(--text2)' }}>
-        {POLICY_LINKS.map(([t, h]) => (
+        {policyLinks().map(([t, h]) => (
           <a key={h} href={h} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text2)' }}>{t}</a>
         ))}
       </div>

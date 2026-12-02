@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { PolicyLinks } from './Store'
+import { isAndroidApp } from '../utils/platform'
 
 /* FAQ about the free HOW COME? app and the paid PYQ books (2026-12-01).
    Each item: q/a in English, qm/am in Malayalam. Answers may contain simple JSX. */
@@ -17,8 +18,10 @@ const SECTIONS = [
       {
         q: 'Is the app really free?',
         a: <>Yes. Practice questions, explanations, mock tests and the exam calendar are currently free. You only need a free HOW COME? account. The only paid items are the optional PYQ PDF books below.</>,
+        aApp: <>Yes. Practice questions, explanations, mock tests and the exam calendar are currently free. You only need a free HOW COME? account.</>,
         qm: 'ആപ്പ് ശരിക്കും free ആണോ?',
         am: <>അതെ. Practice ചോദ്യങ്ങൾ, വിശദീകരണങ്ങൾ, mock test, exam calendar എന്നിവയെല്ലാം ഇപ്പോൾ free ആണ്. ഒരു free HOW COME? account മാത്രം മതി. താഴെ പറയുന്ന PYQ PDF books മാത്രമാണ് പണം നൽകി വാങ്ങേണ്ടത് (അത് നിർബന്ധമില്ല).</>,
+        amApp: <>അതെ. Practice ചോദ്യങ്ങൾ, വിശദീകരണങ്ങൾ, mock test, exam calendar എന്നിവയെല്ലാം ഇപ്പോൾ free ആണ്. ഒരു free HOW COME? account മാത്രം മതി.</>,
       },
       {
         q: 'Where can I use it?',
@@ -42,6 +45,7 @@ const SECTIONS = [
   },
   {
     title: 'PYQ books (PDF)', titleMl: 'PYQ books (PDF)',
+    webOnly: true,   // prices + buying: never shown inside the Play Store app
     items: [
       {
         q: 'What are the HOW COME? PYQ books?',
@@ -127,6 +131,11 @@ const SECTIONS = [
         qm: 'Refund കിട്ടുമോ?',
         am: <>ഓരോ കോപ്പിയും വ്യക്തിഗതമായതിനാൽ പണം അടച്ച ശേഷം order cancel ചെയ്യാൻ കഴിയില്ല. പണം അടച്ചിട്ടും books ലഭിക്കാതിരിക്കുക, രണ്ടുതവണ പണം പോകുക, file കേടായിരിക്കുകയും 72 മണിക്കൂറിനുള്ളിൽ മാറ്റിത്തരാൻ കഴിയാതിരിക്കുകയും ചെയ്താൽ മുഴുവൻ തുകയും തിരികെ ലഭിക്കും. വിശദമായി <a href="/refund-policy.html" target="_blank" rel="noopener noreferrer">Refund Policy</a> കാണുക.</>,
       },
+    ],
+  },
+  {
+    title: 'Help', titleMl: 'സഹായം',
+    items: [
       {
         q: 'How can I contact you?',
         a: <>Email <a href="mailto:howcomepsc@hotmail.com">howcomepsc@hotmail.com</a>, message us on <a href="https://t.me/howcomepsc" target="_blank" rel="noopener noreferrer">Telegram (t.me/howcomepsc)</a>, or see the <a href="/contact-us.html" target="_blank" rel="noopener noreferrer">Contact page</a>. We reply within 2 working days.</>,
@@ -137,7 +146,7 @@ const SECTIONS = [
   },
 ]
 
-function Item({ it, ml }) {
+function Item({ it, ml, app }) {
   const [open, setOpen] = useState(false)
   return (
     <div style={{ borderBottom: '1px solid var(--border)' }}>
@@ -145,13 +154,14 @@ function Item({ it, ml }) {
         <span className="text-sm font-semibold leading-snug">{ml ? it.qm : it.q}</span>
         <span className="shrink-0 text-lg leading-none" style={{ color: 'var(--accent)' }}>{open ? '−' : '+'}</span>
       </button>
-      {open && <div className="faq-a text-sm pb-4 leading-relaxed" style={{ color: 'var(--text2)' }}>{ml ? it.am : it.a}</div>}
+      {open && <div className="faq-a text-sm pb-4 leading-relaxed" style={{ color: 'var(--text2)' }}>{app ? (ml ? it.amApp || it.am : it.aApp || it.a) : (ml ? it.am : it.a)}</div>}
     </div>
   )
 }
 
 export default function Faq() {
   const [ml, setMl] = useState(false)
+  const app = isAndroidApp()
   return (
     <div className="max-w-xl mx-auto px-4 py-6">
       <style>{'.faq-a a{color:var(--accent);text-decoration:underline}'}</style>
@@ -164,10 +174,10 @@ export default function Faq() {
           ))}
         </div>
       </div>
-      {SECTIONS.map(s => (
+      {SECTIONS.filter(s => !(app && s.webOnly)).map(s => (
         <div key={s.title} className="card rounded-2xl px-5 pt-4 pb-1 mb-4">
           <div className="text-xs font-semibold tracking-wide mb-1" style={{ color: 'var(--accent)' }}>{(ml ? s.titleMl : s.title).toUpperCase()}</div>
-          {s.items.map(it => <Item key={it.q} it={it} ml={ml} />)}
+          {s.items.map(it => <Item key={it.q} it={it} ml={ml} app={app} />)}
         </div>
       ))}
       <div className="card rounded-2xl p-5 text-center text-sm">

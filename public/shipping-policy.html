@@ -137,5 +137,13 @@
       <p style="margin-top: 10px;"><a href="/">← Back to App</a></p>
     </div>
   </div>
+<script>
+/* Inside the HOW COME? Play Store app nothing is sold or priced (Google Play Payments policy):
+   hide links to pricing/purchase pages, and send the app back home if it lands on one. Same rule as src/utils/platform.js. */
+(function(){var ua=navigator.userAgent||'';var app=/HowComeApp\//.test(ua)||(/; wv\)/.test(ua)&&!/Instagram|FBAN|FBAV|FB_IAB|FBIOS|LinkedInApp|Line\/|Snapchat|Twitter|musical_ly|Pinterest/i.test(ua));if(!app)return;
+var web=['/terms-and-conditions.html','/refund-policy.html','/shipping-policy.html','/pricing.html'];
+if(web.indexOf(location.pathname)>=0){location.replace('/');return;}
+document.querySelectorAll('a[href]').forEach(function(a){if(web.indexOf(a.getAttribute('href'))>=0)a.style.display='none';});})();
+</script>
 </body>
 </html>

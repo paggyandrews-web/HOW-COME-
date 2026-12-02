@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
-import { POLICY_LINKS } from '../utils/policyLinks'
+import { policyLinks } from '../utils/policyLinks'
 import { useResults } from '../hooks/useResults'
 import { useTheme, themes } from '../contexts/ThemeContext'
 import { isVibrationEnabled, setVibrationEnabled, tap } from '../utils/haptics'
@@ -590,7 +590,7 @@ export default function Profile() {
 
       {/* Legal links */}
       <div className="text-xs text-center mb-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1" style={{ color: 'var(--text2)' }}>
-        {POLICY_LINKS.map(([t, h]) => (
+        {policyLinks().map(([t, h]) => (
           <a key={h} href={h} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text2)' }}>{t}</a>
         ))}
       </div>

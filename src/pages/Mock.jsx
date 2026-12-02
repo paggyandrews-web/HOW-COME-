@@ -678,7 +678,7 @@ function TelegramCTA({ paper, score, total }) {
             When is the next mock test?
           </div>
           <div className="text-xs mt-1 leading-relaxed" style={{ color: 'rgba(255,255,255,0.6)' }}>
-            Every new mock test and PDF note goes to the Telegram channel first. No sign-up — one tap.
+            Every new free mock test and study note goes to the Telegram channel first. No sign-up — one tap.
           </div>
         </div>
       </div>

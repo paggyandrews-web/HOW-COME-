@@ -19,10 +19,8 @@ export const SET_ID = 'en-ml-set-2026'   // ₹299 English & Malayalam set (2026
 export const STORE_OPEN = false
 
 // Inside the Android (Play Store) app we don't sell anything: Google Play requires its own
-// billing for digital goods. Android WebViews put "; wv)" in the user agent.
-export function isAndroidApp() {
-  return typeof navigator !== 'undefined' && /; wv\)/.test(navigator.userAgent)
-}
+// billing for digital goods. Detection lives in platform.js.
+export { isAndroidApp } from './platform'
 
 export function loadRazorpay() {
   if (window.Razorpay) return Promise.resolve(true)
@@ -43,4 +41,4 @@ export function errorText(e) {
   return m
 }
 
-export { POLICY_LINKS } from './policyLinks'
+export { POLICY_LINKS, policyLinks } from './policyLinks'
