@@ -4,6 +4,7 @@ import { ThemeProvider } from './contexts/ThemeContext'
 import { AuthProvider } from './contexts/AuthContext'
 import Navbar from './components/Navbar'
 import BottomNav from './components/BottomNav'
+import SubjectBar from './components/SubjectBar'
 import UpdateBanner from './components/UpdateBanner'
 import { tap } from './utils/haptics'
 import { listenForForegroundMessages } from './utils/notifications'
@@ -62,6 +63,7 @@ const FullHundred = lazy(() => import('./pages/FullHundred'))
 const Store = lazy(() => import('./pages/Store'))
 const Purchases = lazy(() => import('./pages/Purchases'))
 const Faq = lazy(() => import('./pages/Faq'))
+const Subjects = lazy(() => import('./pages/Subjects'))
 
 /* Lightweight fallback shown while a lazy page chunk downloads */
 function PageLoading() {
@@ -214,6 +216,7 @@ function AnimatedRoutes() {
           <Route path="/store" element={<Store />} />
           <Route path="/purchases" element={<Purchases />} />
           <Route path="/faq" element={<Faq />} />
+          <Route path="/subjects" element={<Subjects />} />
         </Routes>
       </Suspense>
     </div>
@@ -238,6 +241,7 @@ export default function App() {
               }}
               className="sm:pb-0"
             >
+              <SubjectBar />
               <AnimatedRoutes />
             </div>
             <BottomNav />

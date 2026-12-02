@@ -1,0 +1,35 @@
+import { Link, useLocation } from 'react-router-dom'
+import { isEnglishPath } from './BottomNav'
+
+const SECTION_NAMES = { '/papers': 'Papers', '/topics': 'Topics', '/quiz': 'Quiz', '/mock': 'Mock' }
+
+/* Mobile-only strip shown inside a subject (English for now): makes it clear
+ * which subject you're in and gives a way back to the Subjects screen, since
+ * the bottom bar switches to the subject's own buttons there. */
+export default function SubjectBar() {
+  const { pathname } = useLocation()
+  if (!isEnglishPath(pathname)) return null
+  const section = SECTION_NAMES['/' + pathname.split('/')[1]] || ''
+
+  return (
+    <div className="sm:hidden" style={{
+      display: 'flex', alignItems: 'center', gap: 4,
+      padding: '4px 8px 8px',
+      borderBottom: '1px solid var(--divider)',
+      marginBottom: 8,
+    }}>
+      <Link to="/subjects" aria-label="Back to Subjects" style={{
+        width: 44, height: 44, display: 'flex', alignItems: 'center', justifyContent: 'center',
+        color: 'var(--text)', textDecoration: 'none',
+      }}>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </Link>
+      <div style={{ lineHeight: 1.2 }}>
+        <div style={{ fontSize: 18, fontWeight: 700 }}>English</div>
+        {section && <div style={{ fontSize: 12, color: 'var(--text2)' }}>{section}</div>}
+      </div>
+    </div>
+  )
+}
