@@ -334,7 +334,9 @@
       "en": "Topic-wise · English medium"
     },
     "includes": [
-      "en-ml-set-2026"
+      "en-ml-set-2026",
+      "en-set-2026",
+      "ml-set-2026"
     ]
   },
   "en-ml-set-2026": {
@@ -369,6 +371,80 @@
       },
       {
         "id": "e03",
+        "file": "Malayalam Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Malayalam (Regional Language) Topic-wise PYQ Book",
+        "group": "tw",
+        "pages": 250,
+        "bytes": 10380752,
+        "master": "pyq-pack-2026/Malayalam Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      }
+    ],
+    "includes": [
+      "en-set-2026",
+      "ml-set-2026"
+    ]
+  },
+  "en-set-2026": {
+    "name": "Kerala PSC General English PYQ Set",
+    "short": "General English PYQ Set 2020-2026",
+    "price": 199,
+    "update_price": null,
+    "upgrade_to": [
+      "en-ml-set-2026",
+      "pyq-pack-2026"
+    ],
+    "telegram": "t.me/howcomepsc",
+    "folder": "EN SET- 199",
+    "labels": {
+      "full": "General English question papers (paper-wise)",
+      "tw": "Topic-wise book"
+    },
+    "books": [
+      {
+        "id": "s01",
+        "file": "General English Question Papers - 2020-2026- Combined.pdf",
+        "title": "General English Question Papers 2020-2026 (paper-wise)",
+        "group": "full",
+        "pages": 416,
+        "bytes": 16139971
+      },
+      {
+        "id": "s02",
+        "file": "English Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "General English Topic-wise PYQ Book",
+        "group": "tw",
+        "pages": 332,
+        "bytes": 9730096,
+        "master": "pyq-pack-2026/English Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      }
+    ]
+  },
+  "ml-set-2026": {
+    "name": "Kerala PSC Malayalam PYQ Set",
+    "short": "Malayalam PYQ Set 2020-2026",
+    "price": 199,
+    "update_price": null,
+    "upgrade_to": [
+      "en-ml-set-2026",
+      "pyq-pack-2026"
+    ],
+    "telegram": "t.me/howcomepsc",
+    "folder": "ML SET- 199",
+    "labels": {
+      "full": "Malayalam question papers (paper-wise)",
+      "tw": "Topic-wise book"
+    },
+    "books": [
+      {
+        "id": "m01",
+        "file": "Malayalam Question Papers - 2020-2026- Combined.pdf",
+        "title": "Malayalam (Regional Language) Question Papers 2020-2026 (paper-wise)",
+        "group": "full",
+        "pages": 397,
+        "bytes": 17059125
+      },
+      {
+        "id": "m02",
         "file": "Malayalam Topic-wise PYQ Book - 2020-2026- Combined.pdf",
         "title": "Malayalam (Regional Language) Topic-wise PYQ Book",
         "group": "tw",

@@ -66,16 +66,22 @@ const SECTIONS = [
         am: <><b>General English</b>, <b>Malayalam (Regional Language)</b> എന്നീ വിഷയങ്ങൾ മാത്രമുള്ള 3 PDF books: 2020–2026 വരെയുള്ള എല്ലാ പേപ്പറുകളിലെയും English &amp; Malayalam ചോദ്യങ്ങൾ (paper-wise, 549 പേജ്), English topic-wise book (332 പേജ്), Malayalam topic-wise book (250 പേജ്).</>,
       },
       {
-        q: 'Which one should I buy?',
-        a: <>If you are preparing for all subjects, take the <b>Full PYQ Pack</b> – it already contains everything in the set. If you only want to strengthen English and Malayalam, the <b>₹299 set</b> is enough. You can upgrade later and pay only the difference.</>,
-        qm: 'ഏതാണ് വാങ്ങേണ്ടത്?',
-        am: <>എല്ലാ വിഷയങ്ങളും പഠിക്കുന്നവർക്ക് <b>Full PYQ Pack</b> – set-ലുള്ളതെല്ലാം അതിൽ ഉണ്ട്. English-ഉം Malayalam-ഉം മാത്രം ശക്തിപ്പെടുത്തണമെങ്കിൽ <b>₹299 set</b> മതി. പിന്നീട് വ്യത്യാസത്തുക മാത്രം നൽകി upgrade ചെയ്യാം.</>,
+        q: 'What is in the English only and Malayalam only sets (₹199 each)?',
+        a: <>2 PDF books each. <b>English only:</b> the General English questions of every paper 2020–2026 (paper-wise, 416 pages) and the English topic-wise book (332 pages). <b>Malayalam only:</b> the Malayalam (Regional Language) questions of every paper 2020–2026 (paper-wise, 397 pages) and the Malayalam topic-wise book (250 pages).</>,
+        qm: 'English only, Malayalam only sets (₹199 വീതം)-ൽ എന്തൊക്കെയുണ്ട്?',
+        am: <>ഓരോന്നിലും 2 PDF books. <b>English only:</b> 2020–2026 വരെയുള്ള എല്ലാ പേപ്പറുകളിലെയും General English ചോദ്യങ്ങൾ (paper-wise, 416 പേജ്), English topic-wise book (332 പേജ്). <b>Malayalam only:</b> എല്ലാ പേപ്പറുകളിലെയും Malayalam (Regional Language) ചോദ്യങ്ങൾ (paper-wise, 397 പേജ്), Malayalam topic-wise book (250 പേജ്).</>,
       },
       {
-        q: 'Can I upgrade from the ₹299 set to the full pack?',
-        a: <>Yes. Set owners see an <b>Upgrade for ₹400</b> button in the Store and in My Purchases – you pay only the difference and get all 40 books.</>,
-        qm: '₹299 set-ൽ നിന്ന് full pack-ലേക്ക് upgrade ചെയ്യാമോ?',
-        am: <>ചെയ്യാം. Set വാങ്ങിയവർക്ക് Store-ലും My Purchases-ലും <b>Upgrade for ₹400</b> ബട്ടൺ കാണാം – വ്യത്യാസത്തുക മാത്രം നൽകി 40 books-ഉം ലഭിക്കും.</>,
+        q: 'Which one should I buy?',
+        a: <>If you are preparing for all subjects, take the <b>Full PYQ Pack</b> – it already contains everything in the set. If you only want to strengthen English and Malayalam, the <b>₹299 set</b> is enough, and if you need just one of them, take the <b>₹199 English only</b> or <b>Malayalam only</b> set. You can upgrade later and pay only the difference.</>,
+        qm: 'ഏതാണ് വാങ്ങേണ്ടത്?',
+        am: <>എല്ലാ വിഷയങ്ങളും പഠിക്കുന്നവർക്ക് <b>Full PYQ Pack</b> – set-ലുള്ളതെല്ലാം അതിൽ ഉണ്ട്. English-ഉം Malayalam-ഉം മാത്രം ശക്തിപ്പെടുത്തണമെങ്കിൽ <b>₹299 set</b> മതി; ഇവയിൽ ഒന്നു മാത്രം മതിയെങ്കിൽ <b>₹199</b>-ന്റെ <b>English only</b> അല്ലെങ്കിൽ <b>Malayalam only</b> set. പിന്നീട് വ്യത്യാസത്തുക മാത്രം നൽകി upgrade ചെയ്യാം.</>,
+      },
+      {
+        q: 'Can I upgrade to a bigger set later?',
+        a: <>Yes, you pay only the difference. ₹299 set owners upgrade to the full pack for <b>₹400</b>. ₹199 set owners upgrade to the English &amp; Malayalam set for <b>₹100</b> or to the full pack for <b>₹500</b>. The Upgrade button is in the Store and in My Purchases.</>,
+        qm: 'പിന്നീട് വലിയ set-ലേക്ക് upgrade ചെയ്യാമോ?',
+        am: <>ചെയ്യാം, വ്യത്യാസത്തുക മാത്രം നൽകിയാൽ മതി. ₹299 set-ൽ നിന്ന് full pack-ലേക്ക് <b>₹400</b>. ₹199 set-ൽ നിന്ന് English &amp; Malayalam set-ലേക്ക് <b>₹100</b>, full pack-ലേക്ക് <b>₹500</b>. Upgrade ബട്ടൺ Store-ലും My Purchases-ലും കാണാം.</>,
       },
       {
         q: 'Are the answers marked correctly?',
@@ -115,9 +121,9 @@ const SECTIONS = [
       },
       {
         q: 'Do I get updates when new papers come?',
-        a: <><b>Full PYQ Pack (₹699):</b> the next updated edition is free, then ₹99 per update. <b>English &amp; Malayalam Set (₹299):</b> this edition only – updates are not included, but you can upgrade to the full pack for ₹400.</>,
+        a: <><b>Full PYQ Pack (₹699):</b> the next updated edition is free, then ₹99 per update. <b>English &amp; Malayalam Set (₹299):</b> this edition only – updates are not included, but you can upgrade to the full pack for ₹400. <b>English only / Malayalam only sets (₹199):</b> this edition only, no updates.</>,
         qm: 'പുതിയ പേപ്പറുകൾ വരുമ്പോൾ update കിട്ടുമോ?',
-        am: <><b>Full PYQ Pack (₹699):</b> അടുത്ത updated edition free, പിന്നീട് ഓരോ update-നും ₹99. <b>English &amp; Malayalam Set (₹299):</b> ഈ edition മാത്രം – update ഉൾപ്പെടുന്നില്ല, എന്നാൽ ₹400 നൽകി full pack-ലേക്ക് upgrade ചെയ്യാം.</>,
+        am: <><b>Full PYQ Pack (₹699):</b> അടുത്ത updated edition free, പിന്നീട് ഓരോ update-നും ₹99. <b>English &amp; Malayalam Set (₹299):</b> ഈ edition മാത്രം – update ഉൾപ്പെടുന്നില്ല, എന്നാൽ ₹400 നൽകി full pack-ലേക്ക് upgrade ചെയ്യാം. <b>English only / Malayalam only sets (₹199):</b> ഈ edition മാത്രം, update ഇല്ല.</>,
       },
       {
         q: "Money was debited but nothing shows in My Purchases.",

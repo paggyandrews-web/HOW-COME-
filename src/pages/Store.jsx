@@ -10,6 +10,19 @@ const P = products[PRODUCT_ID]
 const ML = P.books.filter(b => b.group === 'ml').map(b => b.title)
 const EN = P.books.filter(b => b.group === 'en').map(b => b.title)
 const PAGES = P.books.reduce((n, b) => n + b.pages, 0)
+// "upgrade_to" is one product id or a list (₹199 sets upgrade to the ₹299 set or the ₹699 pack)
+export const upgradeTargets = p => [].concat(p?.upgrade_to || []).filter(id => products[id])
+const TABS = [
+  [PRODUCT_ID, 'Full PYQ Pack', 'all subjects'],
+  [SET_ID, 'English & Malayalam', '2 subjects'],
+  ['en-set-2026', 'English only', 'General English'],
+  ['ml-set-2026', 'Malayalam only', 'Regional Language'],
+].filter(([id]) => products[id])
+const BLURB = {
+  [SET_ID]: 'Every General English and Malayalam (Regional Language) question PSC asked from 2020 to 2026 – paper-wise and topic-wise, with the final answer keys marked.',
+  'en-set-2026': 'Every General English question PSC asked from 2020 to 2026 – paper-wise (by test date) and topic-wise (27 syllabus topics), with the final answer keys marked.',
+  'ml-set-2026': 'Every Malayalam (Regional Language) question PSC asked from 2020 to 2026 – paper-wise (by test date) and topic-wise (syllabus topics), with the final answer keys marked.',
+}
 
 const box = { background: 'var(--surface)', border: '1px solid var(--border)' }
 const input = { background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--text)' }
@@ -136,15 +149,16 @@ export default function Store() {
   }, [user])
   useEffect(() => { setError(''); setOwned(false) }, [pid])
 
-  // ₹299 set owners pay only the difference for the full pack; full-pack owners already have the set.
-  const upgradeFrom = Object.entries(products).find(([id, p]) => p.upgrade_to === pid && mine.includes(id))
+  // Set owners pay only the difference (the owned product with the biggest credit counts); bigger products already include smaller ones.
+  const upgradeFrom = Object.entries(products).filter(([id, p]) => upgradeTargets(p).includes(pid) && mine.includes(id))
+    .sort((a, b) => b[1].price - a[1].price)[0]
   const price = upgradeFrom ? prod.price - upgradeFrom[1].price : prod.price
   const ownsThis = mine.includes(pid)
   const coveredBy = Object.entries(products).find(([id, p]) => (p.includes || []).includes(pid) && mine.includes(id))
   const pages = prod.books.reduce((n, b) => n + b.pages, 0)
   const priceNote = prod.update_price != null
     ? `one-time · next update FREE, then ₹${prod.update_price} per update`
-    : prod.upgrade_to ? `one-time · upgrade to the full ${products[prod.upgrade_to].books.length}-book pack later for ₹${products[prod.upgrade_to].price - prod.price}` : 'one-time'
+    : upgradeTargets(prod).length ? `one-time · upgrade later by paying only the difference (${upgradeTargets(prod).map(t => `₹${products[t].price - prod.price} for the ${products[t].books.length}-book ${t === PRODUCT_ID ? 'full pack' : 'English & Malayalam set'}`).join(', ')})` : 'one-time'
 
   if (isAndroidApp()) {
     return (
@@ -199,7 +213,7 @@ export default function Store() {
   return (
     <div className="max-w-xl mx-auto px-4 py-6">
       <div className="grid grid-cols-2 gap-2 mb-4">
-        {[[PRODUCT_ID, 'Full PYQ Pack', `${P.books.length} books · all subjects`], [SET_ID, 'English & Malayalam', `${products[SET_ID].books.length} books · 2 subjects`]].map(([id, t, s]) => (
+        {TABS.map(([id, t, sub]) => [id, t, `${products[id].books.length} books · ${sub}`]).map(([id, t, s]) => (
           <button key={id} onClick={() => setParams(id === PRODUCT_ID ? {} : { p: id })}
             className="rounded-xl p-3 text-left"
             style={{ ...box, borderColor: id === pid ? 'var(--accent)' : 'var(--border)', borderWidth: id === pid ? 2 : 1 }}>
@@ -216,7 +230,7 @@ export default function Store() {
         <p className="text-sm mt-2" style={{ color: 'var(--text2)' }}>
           {pid === PRODUCT_ID
             ? 'Real Kerala PSC questions from 2020 to 2026, paper-wise and topic-wise, with the final answer keys marked.'
-            : 'Every General English and Malayalam (Regional Language) question PSC asked from 2020 to 2026 – paper-wise and topic-wise, with the final answer keys marked.'}
+            : BLURB[pid] || BLURB[SET_ID]}
           {` ${prod.books.length} PDF books · ${pages.toLocaleString('en-IN')} pages.`}
         </p>
         <div className="flex items-end gap-2 mt-4">

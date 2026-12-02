@@ -151,7 +151,7 @@ def letter(b, prod, out_path):
     def cell(k, v, w):
         return f"<td style='width:{w}pt'><div class='k'>{k}</div><div class='v'>{v}</div></td>"
     gift = int(float(b['amount'])) == 0   # free copy for a first-edition member (2026-12-01)
-    amt = "FREE &#160;·&#160; First-edition member" if gift else f"&#8377;{int(float(b['amount'])):,}.00 &#160;·&#160; Razorpay"
+    amt = "FREE &#160;·&#160; First-edition member" if gift else f"&#8377;{int(float(b['amount'])):,}.00 &#160;·&#160; {'Direct UPI' if str(b.get('method') or '').startswith('direct') else 'Razorpay'}"
     if b.get("upgrade_from") and not gift:
         amt += f" &#160;·&#160; upgrade from {esc(b['upgrade_from'])}"
     got = f"{len(books)} personal PDFs · {pages_total:,} pages"
@@ -164,13 +164,16 @@ def letter(b, prod, out_path):
            f"<tr><td colspan='2'><div class='k'>LICENSED TO</div><div class='v'>{lic}</div></td></tr>")
     up = prod["update_price"]
     if up is None:   # one-time product (₹299 English & Malayalam set): no update promise, offer the upgrade instead
-        tgt = PRODUCTS_FOR_LETTER.get(prod.get("upgrade_to")) if prod.get("upgrade_to") else None
+        _u = prod.get("upgrade_to") or []
+        _u = [PRODUCTS_FOR_LETTER[x] for x in ([_u] if isinstance(_u, str) else _u) if x in PRODUCTS_FOR_LETTER]
+        tgt = _u[-1] if _u else None   # the biggest upgrade (the full pack) goes in the chip
         diff = int(tgt["price"]) - int(prod["price"]) if tgt else None
+        also = "".join(f" (or the <b>{esc(x['name'])}</b> for &#8377;{int(x['price']) - int(prod['price'])})" for x in _u[:-1])
         chips = (f'<td class="c1" style="width:158pt"><div class="cl" style="color:{TEAL}">THIS SET</div><div class="cb" style="color:{TEAL}">&#8377;{int(float(b["amount"]))}</div><div class="cl" style="color:{MUT}">PAID &#10003;</div></td>'
                  + (f'<td style="width:6pt"></td><td class="c2" style="width:324pt"><div class="cl" style="color:{GOLD}">UPGRADE ANYTIME</div><div class="cb" style="color:#ffffff">&#8377;{diff}</div>'
                     f'<div class="cl" style="color:#cfe0e2">FOR THE FULL {len(tgt["books"])}-BOOK PSC PYQ PACK</div></td>' if tgt else ''))
         benefit_p = (f"<p style='margin-top:8pt'>Want every subject? Upgrade to the full <b>{esc(tgt['name'])}</b> for just <b>&#8377;{diff}</b> "
-                     f"from My Purchases on howcome.in – you only pay the difference. Please keep your Member ID <b>{esc(b['order_id'])}</b> safe.</p>"
+                     f"{also} from My Purchases on howcome.in – you only pay the difference. Please keep your Member ID <b>{esc(b['order_id'])}</b> safe.</p>"
                      if tgt else f"<p style='margin-top:8pt'>Please keep your Member ID <b>{esc(b['order_id'])}</b> safe.</p>")
     if up is None:
         benefits = '<table class="chip"><tr>' + chips + '</tr></table>' + benefit_p

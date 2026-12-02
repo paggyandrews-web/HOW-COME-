@@ -79,13 +79,21 @@ def paid_orders(uid):
             if (d.to_dict() or {}).get("status") in PAID_STATES]
 
 
+def upgrade_targets(prod):
+    """Products this one can be upgraded to by paying the difference ("upgrade_to" is one id or a list)."""
+    t = prod.get("upgrade_to") or []
+    return [x for x in ([t] if isinstance(t, str) else t) if x in PRODUCTS]
+
+
 def upgrade_from(owned, pid):
-    """An owned order whose product upgrades to pid (e.g. the ₹299 set -> the ₹699 pack), or None."""
+    """The owned order that gives the biggest credit towards pid (e.g. ₹199 set -> ₹299 set / ₹699 pack,
+    ₹299 set -> ₹699 pack), or None. The buyer pays pid's price minus that product's price."""
+    best = None
     for o in owned:
         src = PRODUCTS.get(o.get("productId"), {})
-        if src.get("upgrade_to") == pid:
-            return o
-    return None
+        if pid in upgrade_targets(src) and (best is None or int(src["price"]) > int(PRODUCTS[best["productId"]]["price"])):
+            best = o
+    return best
 
 
 def wa_link(code, key):
@@ -121,10 +129,10 @@ def public_order(o):
         out["waText"] = f"HOW COME order {o['code']} #{o.get('waKey', '')}"
         out["books"] = [dict(id=b["id"], title=b["title"], group=b["group"], pages=b["pages"], mb=round(b["bytes"] / 2**20, 1))
                         for b in prod.get("books", [])]
-        tgt = prod.get("upgrade_to")
-        if tgt in PRODUCTS:
-            out["upgradeTo"] = tgt
-            out["upgradePrice"] = int(PRODUCTS[tgt]["price"]) - int(prod["price"])
+        ups = [dict(to=t, price=int(PRODUCTS[t]["price"]) - int(prod["price"])) for t in upgrade_targets(prod)]
+        if ups:
+            out["upgrades"] = ups
+            out["upgradeTo"], out["upgradePrice"] = ups[-1]["to"], ups[-1]["price"]   # older app builds read these
     return out
 
 
@@ -153,7 +161,7 @@ def create_order(req: https_fn.CallableRequest):
     if bigger:
         raise err("ALREADY_EXISTS", f"Your {PRODUCTS[bigger[0]['productId']]['short']} (order {bigger[0]['code']}) already includes these books. Open My Purchases.")
 
-    up = upgrade_from(owned, pid)   # ₹299 set owners pay only the difference for the ₹699 pack
+    up = upgrade_from(owned, pid)   # ₹199 / ₹299 set owners pay only the difference
     base = int(prod["price"]) - int(PRODUCTS[up["productId"]]["price"]) if up else None
     amount = price_rupees(prod, base) * 100
     for _ in range(20):
@@ -313,8 +321,10 @@ def reply_for(state, o, code):
     head = f"✅ Verified! Hi {first}," if state == "verified" else f"Hi {first},"
     prod = PRODUCTS.get(o.get("productId"), {})
     if prod.get("update_price") is None:
-        extra = (f"⬆️ Want all 40 books? Upgrade to the full PYQ Pack for just ₹{int(PRODUCTS[prod['upgrade_to']]['price']) - int(prod['price'])} from My Purchases.\n\n"
-                 if prod.get("upgrade_to") in PRODUCTS else "")
+        tg = upgrade_targets(prod)
+        extra = ("⬆️ Want more? From My Purchases you can upgrade by paying only the difference: "
+                 + " or ".join(f"{PRODUCTS[t]['short']} for ₹{int(PRODUCTS[t]['price']) - int(prod['price'])}" for t in tg) + ".\n\n"
+                 if tg else "")
     elif not o.get("amount"):
         extra = "🎁 This edition is our free gift to you. Every new update is just ₹99.\n\n"
     else:
@@ -426,7 +436,8 @@ def get_download_link(req: https_fn.CallableRequest):
         if book is None:
             paid = o.get("paidAt") or now()
             b.update(paid_on=paid.astimezone(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).strftime("%d %b %Y"),
-                     amount=o["amount"] // 100, payment_id=o.get("rzpPaymentId"), upgrade_from=o.get("upgradeFrom"))
+                     amount=o["amount"] // 100, payment_id=o.get("rzpPaymentId") or o.get("paymentRef"), upgrade_from=o.get("upgradeFrom"),
+                     method=o.get("method"))   # direct UPI sales (2026-12-01)
             stamping.letter(b, prod, out)
         else:
             src = os.path.join(tmp, "src.pdf")

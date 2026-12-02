@@ -1,11 +1,25 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
-import { listPurchases, getDownloadLink, errorText, isAndroidApp } from '../utils/shop'
-import { PolicyLinks, VerifyEmail } from './Store'
+import { listPurchases, getDownloadLink, errorText, isAndroidApp, PRODUCT_ID } from '../utils/shop'
+import { PolicyLinks, VerifyEmail, upgradeTargets } from './Store'
 import products from '../../functions/products.json'
 
 const box = { background: 'var(--surface)', border: '1px solid var(--border)' }
+const OWNED = s => s === 'paid' || s === 'verified'
+// Upgrade offers shown under an order: targets the buyer doesn't already have (directly or inside a bigger product),
+// shown only under the owned product that gives the biggest credit, priced as the difference.
+function upgradeOffers(o, orders) {
+  if (!OWNED(o.status)) return []
+  const mine = orders.filter(x => OWNED(x.status)).map(x => x.productId)
+  const me = products[o.productId]
+  return upgradeTargets(me).filter(t => !mine.includes(t)
+      && !mine.some(id => (products[id]?.includes || []).includes(t))
+      && !mine.some(id => id !== o.productId && upgradeTargets(products[id]).includes(t)
+        && (products[id].price > me.price || (products[id].price === me.price && mine.indexOf(id) < mine.indexOf(o.productId)))))
+    .map(to => ({ to, price: products[to].price - me.price }))
+}
+
 // section titles per product (products.json 'labels'), in the order the books are listed
 const groupsOf = o => Object.entries((products[o.productId] || {}).labels || { full: 'Books' })
 
@@ -166,12 +180,12 @@ export default function Purchases() {
               })}
             </>
           )}
-          {o.upgradeTo && !isAndroidApp() && !orders.some(x => x.productId === o.upgradeTo && (x.status === 'paid' || x.status === 'verified')) && (
-            <Link to={`/store`} className="block mt-4 p-3 rounded-xl text-sm" style={{ ...box, borderColor: 'var(--accent)', textDecoration: 'none', color: 'inherit' }}>
-              ⬆️ <b>Upgrade to the full {products[o.upgradeTo].books.length}-book PSC PYQ Pack for ₹{o.upgradePrice}</b>
-              <span className="block text-xs mt-0.5" style={{ color: 'var(--text2)' }}>All subjects, paper-wise and topic-wise. You only pay the difference.</span>
+          {!isAndroidApp() && upgradeOffers(o, orders).map(({ to, price }) => (
+            <Link key={to} to={to === PRODUCT_ID ? '/store' : `/store?p=${to}`} className="block mt-4 p-3 rounded-xl text-sm" style={{ ...box, borderColor: 'var(--accent)', textDecoration: 'none', color: 'inherit' }}>
+              ⬆️ <b>Upgrade to the {products[to].books.length}-book {to === PRODUCT_ID ? 'full PSC PYQ Pack' : products[to].short.replace(/ 20\d\d-20\d\d$/, '')} for ₹{price}</b>
+              <span className="block text-xs mt-0.5" style={{ color: 'var(--text2)' }}>{to === PRODUCT_ID ? 'All subjects' : 'English and Malayalam'}, paper-wise and topic-wise. You only pay the difference.</span>
             </Link>
-          )}
+          ))}
         </div>
       ))}
       <p className="text-xs text-center mt-2" style={{ color: 'var(--text2)' }}>
