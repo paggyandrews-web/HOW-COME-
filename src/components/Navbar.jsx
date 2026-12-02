@@ -95,7 +95,7 @@ export default function Navbar() {
           {/* Search icon */}
           <Link to="/search"
             title="Search"
-            className="flex items-center justify-center rounded-full transition-colors"
+            className="hidden sm:flex items-center justify-center rounded-full transition-colors"
             style={{ background: 'var(--nav-btn)', border: '1px solid var(--nav-border)', color: 'var(--nav-text)', width: 38, height: 38 }}>
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" strokeWidth="2" strokeLinecap="round">
@@ -107,7 +107,7 @@ export default function Navbar() {
           {/* Profile icon */}
           <Link to={user ? '/profile' : '/login'}
             title={user ? 'Profile' : 'Login'}
-            className="flex items-center justify-center rounded-full transition-colors"
+            className="hidden sm:flex items-center justify-center rounded-full transition-colors"
             style={{ background: 'var(--nav-btn)', border: '1px solid var(--nav-border)', color: 'var(--nav-text)', width: 38, height: 38 }}>
             {user ? (
               <div className="flex items-center justify-center rounded-full font-bold text-sm"

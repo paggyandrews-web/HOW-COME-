@@ -441,7 +441,6 @@ export default function Home() {
         </div>
       </section>
 
-      <ShopCard user={user} />
 
       {/* ── Study Streak card ─────────────────────────────────────── */}
       {streak > 0 && (

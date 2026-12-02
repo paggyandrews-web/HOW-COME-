@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import papers from '../data/papers.json'
 
 const card = {
   borderRadius: 20,
@@ -28,30 +29,29 @@ export default function Subjects() {
       <p style={{ margin: '4px 0 16px', fontSize: 14, color: 'var(--text2)' }}>Pick a subject to start practising</p>
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-        {/* English — the main subject, about a third of the screen */}
-        <Link to="/topics" style={{
+        {/* English — main subject; opens Papers */}
+        <Link to="/papers" style={{
           ...card,
-          minHeight: '33vh',
-          padding: 22,
-          display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 16,
+          padding: 20,
+          display: 'flex', alignItems: 'center', gap: 16,
           borderColor: 'var(--accent)',
-          background: 'linear-gradient(160deg, color-mix(in oklab, var(--accent) 28%, var(--card)) 0%, var(--card) 70%)',
+          background: 'linear-gradient(160deg, color-mix(in oklab, var(--accent) 26%, var(--card)) 0%, var(--card) 75%)',
         }}>
-          <span style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 8 }}>
-            <span style={{ fontSize: 54, fontWeight: 800, color: 'var(--accent)', lineHeight: 1 }}>Aa</span>
-            <span style={{ fontSize: 12, fontWeight: 600, padding: '5px 10px', borderRadius: 999, background: 'var(--accent-soft)', color: 'var(--text)' }}>
-              PSC English
+          <span style={{ flex: 1, minWidth: 0 }}>
+            <span style={{ display: 'block', fontSize: 24, fontWeight: 700 }}>English</span>
+            <span style={{ display: 'block', fontSize: 13, color: 'var(--text2)', marginTop: 4, lineHeight: 1.45 }}>
+              {papers.length} solved PSC papers, topic-wise practice, quizzes and mock tests. Every answer explained in Malayalam.
+            </span>
+            <span style={{ display: 'inline-block', marginTop: 10, fontSize: 14, fontWeight: 600, color: 'var(--accent)' }}>
+              Start practising →
             </span>
           </span>
-          <span>
-            <span style={{ display: 'block', fontSize: 28, fontWeight: 700 }}>English</span>
-            <span style={{ display: 'block', fontSize: 14, color: 'var(--text2)', marginTop: 4 }}>
-              PYQs · Topics · Quiz · Mock tests — with Malayalam explanations
-            </span>
-            <span style={{ display: 'inline-block', marginTop: 14, fontSize: 14, fontWeight: 600, color: 'var(--accent)' }}>
-              Open English →
-            </span>
-          </span>
+          <span aria-hidden="true" style={{
+            width: 76, height: 76, flexShrink: 0, borderRadius: 20,
+            background: 'var(--accent-soft)', border: '1px solid var(--accent)',
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+            fontSize: 34, fontWeight: 800, color: 'var(--accent)', fontFamily: 'Georgia, serif',
+          }}>Aa</span>
         </Link>
 
         {/* Malayalam — shown, not yet tappable */}

@@ -14,17 +14,21 @@ export default function SubjectBar() {
   return (
     <div className="sm:hidden" style={{
       display: 'flex', alignItems: 'center', gap: 4,
-      padding: '4px 8px 8px',
+      padding: '4px 12px 10px',
       borderBottom: '1px solid var(--divider)',
       marginBottom: 8,
     }}>
       <Link to="/subjects" aria-label="Back to Subjects" style={{
-        width: 44, height: 44, display: 'flex', alignItems: 'center', justifyContent: 'center',
-        color: 'var(--text)', textDecoration: 'none',
+        display: 'inline-flex', alignItems: 'center', gap: 4,
+        height: 40, padding: '0 14px 0 8px', marginRight: 8,
+        borderRadius: 999, background: 'var(--accent-soft)',
+        border: '1px solid var(--accent)', color: 'var(--accent)',
+        fontSize: 14, fontWeight: 600, textDecoration: 'none',
       }}>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M15 18l-6-6 6-6"/>
         </svg>
+        Subjects
       </Link>
       <div style={{ lineHeight: 1.2 }}>
         <div style={{ fontSize: 18, fontWeight: 700 }}>English</div>
