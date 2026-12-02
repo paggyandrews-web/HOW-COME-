@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { useState, useEffect, useRef, Suspense, lazy } from 'react'
 import { ThemeProvider } from './contexts/ThemeContext'
 import { AuthProvider } from './contexts/AuthContext'
@@ -64,6 +64,10 @@ const Store = lazy(() => import('./pages/Store'))
 const Purchases = lazy(() => import('./pages/Purchases'))
 const Faq = lazy(() => import('./pages/Faq'))
 const Subjects = lazy(() => import('./pages/Subjects'))
+const MalayalamPapers = lazy(() => import('./pages/MalayalamPapers'))
+const MalayalamPaper = lazy(() => import('./pages/MalayalamPaper'))
+const MalayalamTopics = lazy(() => import('./pages/MalayalamTopics'))
+const MalayalamTopic = lazy(() => import('./pages/MalayalamTopic'))
 
 /* Lightweight fallback shown while a lazy page chunk downloads */
 function PageLoading() {
@@ -217,6 +221,11 @@ function AnimatedRoutes() {
           <Route path="/purchases" element={<Purchases />} />
           <Route path="/faq" element={<Faq />} />
           <Route path="/subjects" element={<Subjects />} />
+          <Route path="/malayalam" element={<Navigate to="/malayalam/papers" replace />} />
+          <Route path="/malayalam/papers" element={<MalayalamPapers />} />
+          <Route path="/malayalam/papers/:paperId" element={<MalayalamPaper />} />
+          <Route path="/malayalam/topics" element={<MalayalamTopics />} />
+          <Route path="/malayalam/topics/:topicId" element={<MalayalamTopic />} />
         </Routes>
       </Suspense>
     </div>

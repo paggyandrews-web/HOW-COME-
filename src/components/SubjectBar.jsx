@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom'
-import { isEnglishPath } from './BottomNav'
+import { isEnglishPath, isMalayalamPath } from './BottomNav'
 
 const SECTION_NAMES = { '/papers': 'Papers', '/topics': 'Topics', '/quiz': 'Quiz', '/mock': 'Mock' }
 
@@ -8,8 +8,13 @@ const SECTION_NAMES = { '/papers': 'Papers', '/topics': 'Topics', '/quiz': 'Quiz
  * the bottom bar switches to the subject's own buttons there. */
 export default function SubjectBar() {
   const { pathname } = useLocation()
-  if (!isEnglishPath(pathname)) return null
-  const section = SECTION_NAMES['/' + pathname.split('/')[1]] || ''
+  const english = isEnglishPath(pathname)
+  const malayalam = isMalayalamPath(pathname)
+  if (!english && !malayalam) return null
+  const section = english
+    ? SECTION_NAMES['/' + pathname.split('/')[1]] || ''
+    : SECTION_NAMES['/' + (pathname.split('/')[2] || '')] || ''
+  const subject = english ? 'English' : 'മലയാളം'
 
   return (
     <div className="sm:hidden" style={{
@@ -31,7 +36,7 @@ export default function SubjectBar() {
         Subjects
       </Link>
       <div style={{ lineHeight: 1.2 }}>
-        <div style={{ fontSize: 18, fontWeight: 700 }}>English</div>
+        <div style={{ fontSize: 18, fontWeight: 700 }}>{subject}</div>
         {section && <div style={{ fontSize: 12, color: 'var(--text2)' }}>{section}</div>}
       </div>
     </div>

@@ -113,7 +113,38 @@ const englishItems = [
   },
 ]
 
+// Shown instead while the student is inside the Malayalam subject
+const malayalamItems = [
+  {
+    to: '/malayalam/papers',
+    label: 'Papers',
+    icon: (
+
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="4" y="2" width="12" height="18" rx="2"/>
+        <path d="M8 6h6M8 10h6M8 14h4"/>
+        <path d="M14 2v4h4l2 2v14a2 2 0 0 1-2 2H6"/>
+      </svg>
+    ),
+  },
+  {
+    to: '/malayalam/topics',
+    label: 'Topics',
+    icon: (
+
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+        <line x1="7" y1="7" x2="7.01" y2="7"/>
+      </svg>
+    ),
+  },
+]
+
 export const ENGLISH_PATHS = ['/papers', '/topics', '/quiz', '/mock']
+export function isMalayalamPath(pathname) {
+  return pathname === '/malayalam' || pathname.startsWith('/malayalam/')
+}
+
 export function isEnglishPath(pathname) {
   return ENGLISH_PATHS.some(p => pathname === p || pathname.startsWith(p + '/'))
 }
@@ -123,7 +154,8 @@ export default function BottomNav() {
   const { user } = useAuth()
 
   const inEnglish = isEnglishPath(location.pathname)
-  const items = (inEnglish ? englishItems : mainItems).map(item =>
+  const inMalayalam = isMalayalamPath(location.pathname)
+  const items = (inEnglish ? englishItems : inMalayalam ? malayalamItems : mainItems).map(item =>
     item.to === '/profile' && !user ? { ...item, to: '/login' } : item
   )
 
@@ -136,7 +168,7 @@ export default function BottomNav() {
 
   return (
     <nav
-      aria-label={inEnglish ? 'English' : 'Main'}
+      aria-label={inEnglish ? 'English' : inMalayalam ? 'Malayalam' : 'Main'}
       className="sm:hidden fixed z-50 dock"
       style={{
         left: 10,

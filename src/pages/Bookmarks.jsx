@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { useBookmarks } from '../hooks/useBookmarks'
 import questions from '../data/questions.json'
 import modelQuestions from '../data/modelQuestions.json'
+import mlQuestions from '../data/mlQuestions.json'
 import SignupGate from '../components/SignupGate'
 import { useAuth } from '../contexts/AuthContext'
 
@@ -11,7 +12,7 @@ function QuestionsTab() {
   // Bookmarks can point at either a regular PSC paper question or a
   // mock-test (model paper) question — the bookmark itself is just an id,
   // so both banks are searched, same as the /quiz?questionId= deep link.
-  const saved = [...questions, ...modelQuestions].filter(q => bookmarks.includes(q.id))
+  const saved = [...questions, ...modelQuestions, ...mlQuestions].filter(q => bookmarks.includes(q.id))
 
   if (saved.length === 0) {
     return (

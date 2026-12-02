@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import papers from '../data/papers.json'
+import mlQuestions from '../data/mlQuestions.json'
 
 const card = {
   borderRadius: 20,
@@ -54,25 +55,24 @@ export default function Subjects() {
           }}>Aa</span>
         </Link>
 
-        {/* Malayalam — shown, not yet tappable */}
-        <div aria-disabled="true" style={{ ...card, padding: 20, display: 'flex', alignItems: 'center', gap: 16 }}>
-          <span style={{
-            width: 60, height: 60, borderRadius: 16, flexShrink: 0,
-            background: 'var(--surface)', border: '1px solid var(--border)',
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            fontSize: 30, fontWeight: 700, color: '#f59e0b',
-          }}>അ</span>
+        {/* Malayalam */}
+        <Link to="/malayalam/papers" style={{ ...card, padding: 20, display: 'flex', alignItems: 'center', gap: 16 }}>
           <span style={{ flex: 1, minWidth: 0 }}>
-            <span style={{ display: 'block', fontSize: 20, fontWeight: 700 }}>മലയാളം</span>
-            <span style={{ display: 'block', fontSize: 13, color: 'var(--text2)', marginTop: 3 }}>
-              Malayalam section PYQs with verified explanations
+            <span style={{ display: 'block', fontSize: 22, fontWeight: 700 }}>മലയാളം</span>
+            <span style={{ display: 'block', fontSize: 13, color: 'var(--text2)', marginTop: 4, lineHeight: 1.45 }}>
+              Malayalam section PYQs — every answer checked against the PSC final key, explained in Malayalam.
+            </span>
+            <span style={{ display: 'inline-block', marginTop: 10, fontSize: 14, fontWeight: 600, color: '#f59e0b' }}>
+              {mlQuestions.length} questions · Start →
             </span>
           </span>
-          <span style={{
-            fontSize: 11, fontWeight: 600, padding: '5px 9px', borderRadius: 999,
-            border: '1px solid #f59e0b', color: '#f59e0b', whiteSpace: 'nowrap',
-          }}>Coming soon</span>
-        </div>
+          <span aria-hidden="true" style={{
+            width: 76, height: 76, borderRadius: 20, flexShrink: 0,
+            background: 'rgba(245,158,11,0.12)', border: '1px solid #f59e0b',
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+            fontSize: 36, fontWeight: 700, color: '#f59e0b',
+          }}>അ</span>
+        </Link>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 12 }}>
           <SmallCard to="/full100" title="Full 100 Papers" sub="All subjects" icon={
