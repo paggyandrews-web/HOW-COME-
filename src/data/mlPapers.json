@@ -9,5 +9,17 @@
     "categoryCode": "454/2025",
     "alphacode": "A",
     "mlRange": "91-100"
+  },
+  {
+    "id": "174-2026-M",
+    "paperCode": "174/2026/OL",
+    "post": "Receptionist",
+    "dept": "Kerala State Industrial Enterprises",
+    "date": "05-Nov-2026",
+    "medium": "M",
+    "year": "2026",
+    "categoryCode": "745/2025",
+    "alphacode": "OL",
+    "mlRange": "71-80"
   }
 ]
