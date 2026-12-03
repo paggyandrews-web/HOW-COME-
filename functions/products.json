@@ -325,11 +325,30 @@
         "group": "en",
         "pages": 30,
         "bytes": 2161389
+      },
+      {
+        "id": "b41",
+        "file": "General English Question Papers - 2020-2026- Combined.pdf",
+        "title": "General English Question Papers 2020-2026 (paper-wise)",
+        "group": "sub",
+        "pages": 416,
+        "bytes": 16139971,
+        "master": "en-set-2026/General English Question Papers - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b42",
+        "file": "Malayalam Question Papers - 2020-2026- Combined.pdf",
+        "title": "Malayalam (Regional Language) Question Papers 2020-2026 (paper-wise)",
+        "group": "sub",
+        "pages": 397,
+        "bytes": 17059125,
+        "master": "ml-set-2026/Malayalam Question Papers - 2020-2026- Combined.pdf"
       }
     ],
     "folder": "FULL PAPERS- 699",
     "labels": {
       "full": "Full question papers",
+      "sub": "Subject-wise question papers",
       "ml": "Topic-wise · Malayalam medium",
       "en": "Topic-wise · English medium"
     },

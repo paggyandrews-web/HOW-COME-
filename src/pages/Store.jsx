@@ -9,6 +9,7 @@ import products from '../../functions/products.json'
 const P = products[PRODUCT_ID]
 const ML = P.books.filter(b => b.group === 'ml').map(b => b.title)
 const EN = P.books.filter(b => b.group === 'en').map(b => b.title)
+const SUB = P.books.filter(b => b.group === 'sub')   // English-only / Malayalam-only paper-wise books (2026-12-03)
 const PAGES = P.books.reduce((n, b) => n + b.pages, 0)
 // "upgrade_to" is one product id or a list (₹199 sets upgrade to the ₹299 set or the ₹699 pack)
 export const upgradeTargets = p => [].concat(p?.upgrade_to || []).filter(id => products[id])
@@ -104,6 +105,11 @@ function Inside({ prod }) {
         <div className="rounded-lg p-3 mb-3 text-sm" style={box}>
           <b>Full Question Papers 2020–2026</b> – every paper in exam order, answer key marked.
         </div>
+        {SUB.length > 0 && (
+          <div className="rounded-lg p-3 mb-3 text-sm" style={box}>
+            <b>Subject-wise question papers</b> – {SUB.map(x => x.title.replace(/ Question Papers.*$/, '')).join(' and ')} sections pulled out of every paper, by test date.
+          </div>
+        )}
         <div className="grid grid-cols-2 gap-3 text-xs" style={{ color: 'var(--text2)' }}>
           <div>
             <div className="font-semibold mb-1" style={{ color: 'var(--text)' }}>Topic-wise · Malayalam medium ({ML.length})</div>

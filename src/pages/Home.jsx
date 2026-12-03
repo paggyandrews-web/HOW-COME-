@@ -8,6 +8,9 @@ import { useStreak } from '../hooks/useStreak'
 import { formatExamMode } from '../utils/examMode'
 import { policyLinks } from '../utils/policyLinks'
 import { listPurchases, isAndroidApp, STORE_OPEN } from '../utils/shop'
+import products from '../../functions/products.json'
+
+const FULL_BOOKS = products['pyq-pack-2026'].books.length   // shop card count follows the pack (2026-12-03)
 
 const MAX_PINS = 5
 
@@ -375,8 +378,8 @@ function ShopCard({ user }) {
         <div className="font-semibold text-[15px]">{owned ? 'Your PYQ books are ready' : 'Kerala PSC PYQ Books 2020–2026'}</div>
         <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>
           {owned ? 'Open My Purchases to download your personal books.'
-            : STORE_OPEN ? 'Full pack (40 books) ₹699 · English & Malayalam ₹299 · English or Malayalam only ₹199 · final answer keys marked.'
-            : 'Coming soon: full pack (40 books) and an English & Malayalam set, with final answer keys.'}
+            : STORE_OPEN ? `Full pack (${FULL_BOOKS} books) ₹699 · English & Malayalam ₹299 · English or Malayalam only ₹199 · final answer keys marked.`
+            : `Coming soon: full pack (${FULL_BOOKS} books) and an English & Malayalam set, with final answer keys.`}
         </div>
       </div>
       {to ? <span className="text-sm font-semibold shrink-0" style={{ color: 'var(--accent)' }}>{owned ? 'My Purchases →' : 'View →'}</span>
@@ -407,7 +410,17 @@ export default function Home() {
 
   function handleUnpin(id) { unpinExam(id); setRemoveTarget(null) }
 
-  const pinnedExams = exams.filter(e => pinnedIds.includes(e.id)).slice(0, 5)
+  // Saved exams: upcoming ones first (soonest on top), finished ones after them (2026-12-03)
+  const todayStart = new Date(new Date().toDateString())
+  const pinnedExams = exams.filter(e => pinnedIds.includes(e.id))
+    .map(e => ({ e, t: new Date(e.date).getTime() || 0 }))
+    .sort((a, b) => {
+      const pa = a.t < todayStart.getTime(), pb = b.t < todayStart.getTime()
+      if (pa !== pb) return pa ? 1 : -1
+      return pa ? b.t - a.t : a.t - b.t
+    })
+    .map(x => x.e)
+    .slice(0, 5)
   const removeExamData = removeTarget ? exams.find(e => e.id === removeTarget) : null
 
   return (

@@ -246,9 +246,9 @@ export default function App() {
             <div
               style={{
                 paddingTop: 'calc(72px + env(safe-area-inset-top))',
-                paddingBottom: 'calc(88px + env(safe-area-inset-bottom))',
+                // room below the page footer so the floating scroll button never covers its links (2026-12-03)
+                paddingBottom: 'calc(132px + env(safe-area-inset-bottom))',
               }}
-              className="sm:pb-0"
             >
               <SubjectBar />
               <AnimatedRoutes />

@@ -143,6 +143,7 @@ def letter(b, prod, out_path):
     full = [x["title"] for x in books if x["group"] == "full"]
     ml = [x["title"] for x in books if x["group"] == "ml"]
     en = [x["title"] for x in books if x["group"] == "en"]
+    sub = [x["title"] for x in books if x["group"] == "sub"]   # subject-wise paper books in the full pack (2026-12-03)
     pages_total = sum(x.get("pages", 0) for x in books)
     W, H = pymupdf.paper_size("a4")
     p = doc.new_page(width=W, height=H)
@@ -222,7 +223,7 @@ arranged paper-wise and topic-wise, with the final answer keys marked.</p>
     def col(items):
         return "".join(f"<tr><td><span class='tick'>&#10003;</span>&#160; {esc(x)}</td></tr>" for x in items)
     if ml or en:
-        inside = (f"""<div class="box"><b>{esc(full[0]) if full else 'Full Question Papers'}</b> – every paper in exam order, with the final answer key marked.</div>
+        inside = (f"""<div class="box"><b>{esc(full[0]) if full else 'Full Question Papers'}</b> – every paper in exam order, with the final answer key marked.</div>{''.join(f'<div class="box" style="margin-top:6pt"><b>{esc(t)}</b></div>' for t in sub)}
 <table style="margin-top:8pt"><tr>
 <td style="width:50%;padding-right:8pt"><div class="k" style="margin-bottom:3pt">TOPIC-WISE BOOKS · MALAYALAM MEDIUM ({len(ml)})</div><table class="list">{col(ml)}</table></td>
 <td style="width:50%;padding-left:8pt"><div class="k" style="margin-bottom:3pt">TOPIC-WISE BOOKS · ENGLISH MEDIUM ({len(en)})</div><table class="list">{col(en)}</table></td>
