@@ -16,7 +16,7 @@ export const SET_ID = 'en-ml-set-2026'   // ₹299 English & Malayalam set (2026
 
 // Store on the Home page: false = "coming soon" for everyone without a purchase (members with a gift
 // or paid order still see "My Purchases"). Flip to true once Razorpay live keys are in (2026-12-01).
-export const STORE_OPEN = false
+export const STORE_OPEN = true
 
 // Inside the Android (Play Store) app we don't sell anything: Google Play requires its own
 // billing for digital goods. Detection lives in platform.js.
