@@ -13,13 +13,18 @@ const SUB = P.books.filter(b => b.group === 'sub')   // English-only / Malayalam
 const PAGES = P.books.reduce((n, b) => n + b.pages, 0)
 // "upgrade_to" is one product id or a list (₹199 sets upgrade to the ₹299 set or the ₹699 pack)
 export const upgradeTargets = p => [].concat(p?.upgrade_to || []).filter(id => products[id])
+// ₹349 Full Papers product: the buyer picks 1 topic-wise book from the full pack (products.json 'pick', 2026-12-04)
+export const pickOptions = p => p?.pick ? products[p.pick.from].books.filter(b => p.pick.groups.includes(b.group)) : []
+export const bookCount = p => p.books.length + (p.pick?.count || 0)
 const TABS = [
   [PRODUCT_ID, 'Full PYQ Pack', 'all subjects'],
+  ['papers-plus1-2026', 'Full Papers + 1', 'pick 1 topic book'],
   [SET_ID, 'English & Malayalam', '2 subjects'],
   ['en-set-2026', 'English only', 'General English'],
   ['ml-set-2026', 'Malayalam only', 'Regional Language'],
 ].filter(([id]) => products[id])
 const BLURB = {
+  'papers-plus1-2026': 'Every Kerala PSC question paper from 2020 to 2026 (all subjects, in exam order, final answer keys marked) – plus one topic-wise PYQ book of your choice, free.',
   [SET_ID]: 'Every General English and Malayalam (Regional Language) question PSC asked from 2020 to 2026 – paper-wise and topic-wise, with the final answer keys marked.',
   'en-set-2026': 'Every General English question PSC asked from 2020 to 2026 – paper-wise (by test date) and topic-wise (27 syllabus topics), with the final answer keys marked.',
   'ml-set-2026': 'Every Malayalam (Regional Language) question PSC asked from 2020 to 2026 – paper-wise (by test date) and topic-wise (syllabus topics), with the final answer keys marked.',
@@ -97,7 +102,46 @@ export function VerifyEmail({ user, next = '/store' }) {
   )
 }
 
-function Inside({ prod }) {
+function PickBook({ prod, pick, setPick }) {
+  const opts = pickOptions(prod)
+  const chosen = opts.find(b => b.id === pick)
+  return (
+    <div className="rounded-lg p-3 text-sm" style={{ ...box, borderColor: chosen ? 'var(--accent)' : 'var(--border)' }}>
+      <b>+ 1 topic-wise book FREE</b> – choose any one:
+      <select value={pick} onChange={e => setPick(e.target.value)}
+        className="w-full rounded-lg px-3 py-2.5 text-sm mt-2" style={input}>
+        <option value="">Choose your free topic-wise book…</option>
+        {Object.entries(prod.pick.mediums || {}).map(([g, label]) => (
+          <optgroup key={g} label={`Topic-wise · ${label}`}>
+            {opts.filter(b => b.group === g).map(b => (
+              <option key={b.id} value={b.id}>{b.title} · {b.pages} pages</option>
+            ))}
+          </optgroup>
+        ))}
+      </select>
+      {chosen && (
+        <div className="text-xs mt-2" style={{ color: 'var(--accent)' }}>
+          ✓ {chosen.title} ({prod.pick.mediums?.[chosen.group]}) · {chosen.pages} pages
+        </div>
+      )}
+    </div>
+  )
+}
+
+function Inside({ prod, pick, setPick }) {
+  if (prod.pick) {
+    return (
+      <>
+        {prod.books.map(b => (
+          <div key={b.id} className="rounded-lg p-3 mb-3 text-sm" style={box}>
+            <b>{b.title.replace(/ \(all subjects\)$/, '')}</b> – every paper of all subjects, in exam order, answer key marked
+            <span className="text-xs" style={{ color: 'var(--text2)' }}> · {b.pages.toLocaleString('en-IN')} pages</span>
+          </div>
+        ))}
+        <PickBook prod={prod} pick={pick} setPick={setPick} />
+      </>
+    )
+  }
   const groups = [...new Set(prod.books.map(b => b.group))]
   if (prod === P) {
     return (
@@ -146,6 +190,7 @@ export default function Store() {
   const [owned, setOwned] = useState(false)
   const [busy, setBusy] = useState(false)
   const [mine, setMine] = useState([])   // productIds this user already owns
+  const [pick, setPick] = useState('')   // chosen free topic-wise book (₹349 product)
   const shownName = name || profile?.name || user?.displayName || ''
 
   useEffect(() => {
@@ -161,10 +206,15 @@ export default function Store() {
   const price = upgradeFrom ? prod.price - upgradeFrom[1].price : prod.price
   const ownsThis = mine.includes(pid)
   const coveredBy = Object.entries(products).find(([id, p]) => (p.includes || []).includes(pid) && mine.includes(id))
-  const pages = prod.books.reduce((n, b) => n + b.pages, 0)
-  const priceNote = prod.update_price != null
+  const picked = pickOptions(prod).find(b => b.id === pick)
+  const pages = prod.books.reduce((n, b) => n + b.pages, 0) + (picked?.pages || 0)
+  // Only the ₹699 pack gets the next update free; the others pay a member price per new edition (2026-12-04)
+  const priceNote = prod.free_next_update
     ? `one-time · next update FREE, then ₹${prod.update_price} per update`
-    : upgradeTargets(prod).length ? `one-time · upgrade later by paying only the difference (${upgradeTargets(prod).map(t => `₹${products[t].price - prod.price} for the ${products[t].books.length}-book ${t === PRODUCT_ID ? 'full pack' : 'English & Malayalam set'}`).join(', ')})` : 'one-time'
+    : ['one-time',
+      prod.update_price && `new editions ₹${prod.update_price} per update`,
+      upgradeTargets(prod).length && `upgrade later by paying only the difference (${upgradeTargets(prod).map(t => `₹${products[t].price - prod.price} for the ${bookCount(products[t])}-book ${t === PRODUCT_ID ? 'full pack' : 'English & Malayalam set'}`).join(', ')})`,
+    ].filter(Boolean).join(' · ')
 
   if (isAndroidApp()) {
     return (
@@ -183,11 +233,12 @@ export default function Store() {
     setError(''); setOwned(false)
     const nm = shownName.trim()
     if (nm.length < 2) { setError('Please type your full name. It is printed on your copy.'); return }
+    if (prod.pick && !picked) { setError('Please choose your free topic-wise book (in "What\'s inside" above).'); return }
     setBusy(true)
     try {
       const ok = await loadRazorpay()
       if (!ok) throw new Error('Could not open the payment window. Check your internet and try again.')
-      const o = await createOrder({ productId: pid, name: nm })
+      const o = await createOrder({ productId: pid, name: nm, ...(prod.pick ? { pickBookId: pick } : {}) })
       const rzp = new window.Razorpay({
         key: o.keyId,
         amount: o.amount,
@@ -219,7 +270,7 @@ export default function Store() {
   return (
     <div className="max-w-xl mx-auto px-4 py-6">
       <div className="grid grid-cols-2 gap-2 mb-4">
-        {TABS.map(([id, t, sub]) => [id, t, `${products[id].books.length} books · ${sub}`]).map(([id, t, s]) => (
+        {TABS.map(([id, t, sub]) => [id, t, `${bookCount(products[id])} books · ${sub}`]).map(([id, t, s]) => (
           <button key={id} onClick={() => setParams(id === PRODUCT_ID ? {} : { p: id })}
             className="rounded-xl p-3 text-left"
             style={{ ...box, borderColor: id === pid ? 'var(--accent)' : 'var(--border)', borderWidth: id === pid ? 2 : 1 }}>
@@ -237,7 +288,7 @@ export default function Store() {
           {pid === PRODUCT_ID
             ? 'Real Kerala PSC questions from 2020 to 2026, paper-wise and topic-wise, with the final answer keys marked.'
             : BLURB[pid] || BLURB[SET_ID]}
-          {` ${prod.books.length} PDF books · ${pages.toLocaleString('en-IN')} pages.`}
+          {` ${bookCount(prod)} PDF books · ${pages.toLocaleString('en-IN')}${prod.pick && !picked ? '+' : ''} pages.`}
         </p>
         <div className="flex items-end gap-2 mt-4">
           {upgradeFrom && <div className="text-lg font-bold line-through mb-0.5" style={{ color: 'var(--text2)' }}>₹{prod.price}</div>}
@@ -250,7 +301,7 @@ export default function Store() {
 
       <div className="card rounded-2xl p-5 mb-4">
         <h2 className="font-semibold mb-2">What's inside</h2>
-        <Inside prod={prod} />
+        <Inside prod={prod} pick={pick} setPick={setPick} />
       </div>
 
       <div className="card rounded-2xl p-5 mb-4">
@@ -300,6 +351,11 @@ export default function Store() {
               style={{ background: 'var(--accent)', color: 'var(--accent-text)', opacity: busy ? 0.7 : 1 }}>
               {busy ? 'Opening payment…' : `${upgradeFrom ? 'Upgrade for' : 'Pay'} ₹${price}`}
             </button>
+            {prod.pick && (
+              <p className="text-xs text-center mt-2" style={{ color: picked ? 'var(--text2)' : '#d97706' }}>
+                {picked ? `Your free book: ${picked.title} (${prod.pick.mediums?.[picked.group]})` : 'Choose your free topic-wise book above before paying.'}
+              </p>
+            )}
             <p className="text-xs text-center mt-2" style={{ color: 'var(--text2)' }}>
               By paying you agree to our <a href="/terms-and-conditions.html" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>Terms</a> and <a href="/refund-policy.html" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>Refund Policy</a>.
             </p>

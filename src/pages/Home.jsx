@@ -378,7 +378,7 @@ function ShopCard({ user }) {
         <div className="font-semibold text-[15px]">{owned ? 'Your PYQ books are ready' : 'Kerala PSC PYQ Books 2020–2026'}</div>
         <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>
           {owned ? 'Open My Purchases to download your personal books.'
-            : STORE_OPEN ? `Full pack (${FULL_BOOKS} books) ₹699 · English & Malayalam ₹299 · English or Malayalam only ₹199 · final answer keys marked.`
+            : STORE_OPEN ? `Full pack (${FULL_BOOKS} books) ₹699 · Full papers + 1 topic book ₹349 · English & Malayalam ₹299 · English or Malayalam only ₹199 · final answer keys marked.`
             : `Coming soon: full pack (${FULL_BOOKS} books) and an English & Malayalam set, with final answer keys.`}
         </div>
       </div>

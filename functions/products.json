@@ -355,14 +355,52 @@
     "includes": [
       "en-ml-set-2026",
       "en-set-2026",
-      "ml-set-2026"
-    ]
+      "ml-set-2026",
+      "papers-plus1-2026"
+    ],
+    "free_next_update": true
+  },
+  "papers-plus1-2026": {
+    "name": "Kerala PSC Full Question Papers + 1 Topic-wise Book",
+    "short": "Full Papers + 1 Topic-wise Book 2020-2026",
+    "price": 349,
+    "update_price": 69,
+    "upgrade_to": "pyq-pack-2026",
+    "telegram": "t.me/howcomepsc",
+    "labels": {
+      "full": "Full question papers",
+      "tw": "Your topic-wise book"
+    },
+    "books": [
+      {
+        "id": "p01",
+        "group": "full",
+        "title": "Full Question Papers 2020-2026 (all subjects)",
+        "file": "Full Papers - Combined.pdf",
+        "pages": 4433,
+        "bytes": 51874867,
+        "master": "pyq-pack-2026/Full Papers - Combined.pdf"
+      }
+    ],
+    "pick": {
+      "from": "pyq-pack-2026",
+      "groups": [
+        "ml",
+        "en"
+      ],
+      "count": 1,
+      "group": "tw",
+      "mediums": {
+        "ml": "Malayalam medium",
+        "en": "English medium"
+      }
+    }
   },
   "en-ml-set-2026": {
     "name": "Kerala PSC English & Malayalam PYQ Set",
     "short": "English & Malayalam PYQ Set 2020-2026",
     "price": 299,
-    "update_price": null,
+    "update_price": 69,
     "upgrade_to": "pyq-pack-2026",
     "telegram": "t.me/howcomepsc",
     "folder": "EN-ML SET- 299",
@@ -407,7 +445,7 @@
     "name": "Kerala PSC General English PYQ Set",
     "short": "General English PYQ Set 2020-2026",
     "price": 199,
-    "update_price": null,
+    "update_price": 49,
     "upgrade_to": [
       "en-ml-set-2026",
       "pyq-pack-2026"
@@ -442,7 +480,7 @@
     "name": "Kerala PSC Malayalam PYQ Set",
     "short": "Malayalam PYQ Set 2020-2026",
     "price": 199,
-    "update_price": null,
+    "update_price": 49,
     "upgrade_to": [
       "en-ml-set-2026",
       "pyq-pack-2026"

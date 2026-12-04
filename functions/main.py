@@ -96,6 +96,36 @@ def upgrade_from(owned, pid):
     return best
 
 
+def pick_options(prod):
+    """Books a buyer may choose as the free extra (₹349 Full Papers + any 1 topic-wise book, 2026-12-04)."""
+    pk = prod.get("pick")
+    if not pk:
+        return []
+    return [b for b in PRODUCTS[pk["from"]]["books"] if b["group"] in pk["groups"]]
+
+
+def picked_book(prod, book_id):
+    pk = prod.get("pick") or {}
+    b = next((x for x in pick_options(prod) if x["id"] == book_id), None)
+    if not b:
+        return None
+    medium = (pk.get("mediums") or {}).get(b["group"])
+    title = f"{b['title']} – Topic-wise PYQ Book" + (f" ({medium})" if medium and b["title"] not in ("English", "Malayalam") else "")
+    # the buyer's copy is stamped from the full pack's master (no second upload)
+    return dict(b, group=pk.get("group", "tw"), title=title, master=b.get("master") or f"{pk['from']}/{b['file']}")
+
+
+def order_books(o):
+    """Books of an order: the product's fixed books plus the one the buyer picked (if the product has a pick)."""
+    prod = PRODUCTS.get(o.get("productId"), {})
+    books = list(prod.get("books", []))
+    if prod.get("pick") and o.get("pickBookId"):
+        pb = picked_book(prod, o["pickBookId"])
+        if pb:
+            books.append(pb)
+    return books
+
+
 def wa_link(code, key):
     return f"https://wa.me/{WA_NUMBER.value}?text=" + quote(f"HOW COME order {code} #{key}")
 
@@ -128,7 +158,7 @@ def public_order(o):
         out["waLink"] = wa_link(o["code"], o.get("waKey", ""))
         out["waText"] = f"HOW COME order {o['code']} #{o.get('waKey', '')}"
         out["books"] = [dict(id=b["id"], title=b["title"], group=b["group"], pages=b["pages"], mb=round(b["bytes"] / 2**20, 1))
-                        for b in prod.get("books", [])]
+                        for b in order_books(o)]
         ups = [dict(to=t, price=int(PRODUCTS[t]["price"]) - int(prod["price"])) for t in upgrade_targets(prod)]
         if ups:
             out["upgrades"] = ups
@@ -145,6 +175,11 @@ def create_order(req: https_fn.CallableRequest):
     prod = PRODUCTS.get(pid)
     if not prod:
         raise err("NOT_FOUND", "This product is not available.")
+    pick_id = None
+    if prod.get("pick"):
+        pick_id = str(data.get("pickBookId", ""))
+        if not any(b["id"] == pick_id for b in pick_options(prod)):
+            raise err("INVALID_ARGUMENT", "Please choose your free topic-wise book.")
     name = re.sub(r"\s+", " ", str(data.get("name", ""))).strip()
     if not (2 <= len(name) <= 60) or not re.fullmatch(r"[A-Za-zഀ-ൿ .'-]+", name):
         raise err("INVALID_ARGUMENT", "Please type your full name (letters only). It is printed on your copy.")
@@ -175,7 +210,7 @@ def create_order(req: https_fn.CallableRequest):
                                        "notes": {"orderCode": code, "uid": uid, "product": pid}})
     ref.create({"code": code, "uid": uid, "productId": pid, "amount": amount, "currency": "INR", "status": "created",
                 "name": name, "email": email, "phone": None, "waId": None, "rzpOrderId": ro["id"],
-                "rzpPaymentId": None, "createdAt": now(), "upgradeFrom": up["code"] if up else None,
+                "rzpPaymentId": None, "createdAt": now(), "upgradeFrom": up["code"] if up else None, "pickBookId": pick_id,
                 "waKey": "".join(secrets.choice(KEY_CHARS) for _ in range(5))})
     return {"orderCode": code, "rzpOrderId": ro["id"], "amount": amount, "currency": "INR", "keyId": RZP_KEY_ID.value,
             "name": name, "email": email, "productName": prod["name"]}
@@ -320,15 +355,18 @@ def reply_for(state, o, code):
     first = (o.get("name") or "").split(" ")[0]
     head = f"✅ Verified! Hi {first}," if state == "verified" else f"Hi {first},"
     prod = PRODUCTS.get(o.get("productId"), {})
-    if prod.get("update_price") is None:
+    up = prod.get("update_price")
+    if not prod.get("free_next_update"):   # only the ₹699 pack gets a free next update (2026-12-04)
         tg = upgrade_targets(prod)
-        extra = ("⬆️ Want more? From My Purchases you can upgrade by paying only the difference: "
-                 + " or ".join(f"{PRODUCTS[t]['short']} for ₹{int(PRODUCTS[t]['price']) - int(prod['price'])}" for t in tg) + ".\n\n"
-                 if tg else "")
+        extra = ((f"🔄 When a new edition comes out, you can update your copy for just ₹{up}.\n" if up else "")
+                 + ("⬆️ Want more? From My Purchases you can upgrade by paying only the difference: "
+                    + " or ".join(f"{PRODUCTS[t]['short']} for ₹{int(PRODUCTS[t]['price']) - int(prod['price'])}" for t in tg) + ".\n"
+                    if tg else "") + "\n")
+        extra = "" if extra == "\n" else extra
     elif not o.get("amount"):
-        extra = "🎁 This edition is our free gift to you. Every new update is just ₹99.\n\n"
+        extra = f"🎁 This edition is our free gift to you. Every new update is just ₹{up}.\n\n"
     else:
-        extra = "🎁 Your next update is FREE, then just ₹99 per update.\n\n"
+        extra = f"🎁 Your next update is FREE, then just ₹{up} per update.\n\n"
     return (f"{head} your HOW COME {prod.get('short', 'PSC PYQ Pack')} (order {code}) is ready.\n\n"
             f"📥 Download your personal books here:\n{site}/purchases\n"
             f"(sign in with {o.get('email')})\n\n"
@@ -415,7 +453,7 @@ def get_download_link(req: https_fn.CallableRequest):
         fname = f"00 Thank You Letter - {code}.pdf"
         book = None
     else:
-        book = next((b for b in prod["books"] if b["id"] == book_id), None)
+        book = next((b for b in order_books(o) if b["id"] == book_id), None)
         if not book:
             raise err("NOT_FOUND", "Book not found.")
         fname = book["file"]
@@ -438,7 +476,7 @@ def get_download_link(req: https_fn.CallableRequest):
             b.update(paid_on=paid.astimezone(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).strftime("%d %b %Y"),
                      amount=o["amount"] // 100, payment_id=o.get("rzpPaymentId") or o.get("paymentRef"), upgrade_from=o.get("upgradeFrom"),
                      method=o.get("method"))   # direct UPI sales (2026-12-01)
-            stamping.letter(b, prod, out)
+            stamping.letter(b, dict(prod, books=order_books(o)), out)
         else:
             src = os.path.join(tmp, "src.pdf")
             # a book shared with another product points at that product's master copy (no second upload)
