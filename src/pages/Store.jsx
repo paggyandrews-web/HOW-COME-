@@ -38,6 +38,46 @@ const BLURB = {
 const box = { background: 'var(--surface)', border: '1px solid var(--border)' }
 const input = { background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--text)' }
 
+// Free sample PDFs in public/samples (real pages of each book + a "get the full book" page), 2026-12-04
+const SAMPLE = {
+  full: ['Full Question Papers', '1 complete paper', '/samples/full-papers-sample.pdf'],
+  gep: ['General English papers', 'first 4 papers', '/samples/general-english-papers-sample.pdf'],
+  mlp: ['Malayalam papers', 'first 4 papers', '/samples/malayalam-papers-sample.pdf'],
+  ent: ['English topic-wise book', '2 chapters', '/samples/english-topic-wise-sample.pdf'],
+  mlt: ['Malayalam topic-wise book', '3 chapters', '/samples/malayalam-topic-wise-sample.pdf'],
+  khs: ['Kerala History topic-wise book', '2 sections', '/samples/kerala-history-sample.pdf'],
+  bio: ['Biology & Public Health topic-wise book', '2 sections', '/samples/biology-sample.pdf'],
+  cmp: ['Computer topic-wise book', '2 sections', '/samples/computer-sample.pdf'],
+}
+const SAMPLES_FOR = {
+  [PRODUCT_ID]: ['full', 'gep', 'mlp', 'ent', 'mlt', 'khs', 'bio', 'cmp'],
+  'papers-plus1-2026': ['full', 'ent', 'mlt', 'khs', 'bio', 'cmp'],
+  [SET_ID]: ['gep', 'mlp', 'ent', 'mlt'],
+  'en-set-2026': ['gep', 'ent'],
+  'ml-set-2026': ['mlp', 'mlt'],
+}
+
+function Samples({ pid }) {
+  const list = (SAMPLES_FOR[pid] || []).map(k => SAMPLE[k])
+  if (!list.length) return null
+  return (
+    <div className="card rounded-2xl p-5 mb-4">
+      <h2 className="font-semibold mb-1">See before you buy</h2>
+      <p className="text-xs mb-3" style={{ color: 'var(--text2)' }}>Real pages from the books, with the full contents. Free parts open; the rest is locked. No sign-in needed.</p>
+      <div className="flex flex-col gap-2">
+        {list.map(([t, what, href]) => (
+          <a key={href} href={href} target="_blank" rel="noopener noreferrer"
+            className="rounded-lg p-3 text-sm flex items-center gap-3" style={box}>
+            <span className="text-lg">📄</span>
+            <span className="flex-1 min-w-0"><b>{t}</b><span className="text-xs" style={{ color: 'var(--text2)' }}> · {what}</span></span>
+            <span className="shrink-0 text-xs font-semibold" style={{ color: 'var(--accent)' }}>View sample →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  )
+}
+
 function Step({ n, title, children }) {
   return (
     <div className="flex gap-3 mb-3">
@@ -325,6 +365,8 @@ export default function Store() {
         <h2 className="font-semibold mb-2">What's inside</h2>
         <Inside prod={prod} pick={pick} setPick={setPick} />
       </div>
+
+      <Samples pid={pid} />
 
       <div className="card rounded-2xl p-5 mb-4">
         <h2 className="font-semibold mb-3">How you get it</h2>
