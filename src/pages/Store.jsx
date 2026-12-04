@@ -16,15 +16,20 @@ export const upgradeTargets = p => [].concat(p?.upgrade_to || []).filter(id => p
 // ₹349 Full Papers product: the buyer picks 1 topic-wise book from the full pack (products.json 'pick', 2026-12-04)
 export const pickOptions = p => p?.pick ? products[p.pick.from].books.filter(b => p.pick.groups.includes(b.group)) : []
 export const bookCount = p => p.books.length + (p.pick?.count || 0)
+const Free = () => <b style={{ color: '#dc2626' }}>FREE</b>
+// One line per product about new editions (2026-12-04): only the ₹699 pack gets the next update free
+export const updateText = p => p.free_next_update
+  ? <><b style={{ color: '#16a34a' }}>Next update FREE</b>, then ₹{p.update_price} per update</>
+  : p.update_price ? <>Next update: ₹{p.update_price}</> : null
 const TABS = [
   [PRODUCT_ID, 'Full PYQ Pack', 'all subjects'],
-  ['papers-plus1-2026', 'Full Papers + 1', 'pick 1 topic book'],
+  ['papers-plus1-2026', 'Full Papers + 1', <>+ 1 topic-wise book <Free /></>],
   [SET_ID, 'English & Malayalam', '2 subjects'],
   ['en-set-2026', 'English only', 'General English'],
   ['ml-set-2026', 'Malayalam only', 'Regional Language'],
 ].filter(([id]) => products[id])
 const BLURB = {
-  'papers-plus1-2026': 'Every Kerala PSC question paper from 2020 to 2026 (all subjects, in exam order, final answer keys marked) – plus one topic-wise PYQ book of your choice, free.',
+  'papers-plus1-2026': <>Every Kerala PSC question paper from 2020 to 2026 (all subjects, in exam order, final answer keys marked) – plus one topic-wise PYQ book of your choice, <Free />.</>,
   [SET_ID]: 'Every General English and Malayalam (Regional Language) question PSC asked from 2020 to 2026 – paper-wise and topic-wise, with the final answer keys marked.',
   'en-set-2026': 'Every General English question PSC asked from 2020 to 2026 – paper-wise (by test date) and topic-wise (27 syllabus topics), with the final answer keys marked.',
   'ml-set-2026': 'Every Malayalam (Regional Language) question PSC asked from 2020 to 2026 – paper-wise (by test date) and topic-wise (syllabus topics), with the final answer keys marked.',
@@ -107,7 +112,7 @@ function PickBook({ prod, pick, setPick }) {
   const chosen = opts.find(b => b.id === pick)
   return (
     <div className="rounded-lg p-3 text-sm" style={{ ...box, borderColor: chosen ? 'var(--accent)' : 'var(--border)' }}>
-      <b>+ 1 topic-wise book FREE</b> – choose any one:
+      <b>+ 1 topic-wise book <Free /></b> – choose any one:
       <select value={pick} onChange={e => setPick(e.target.value)}
         className="w-full rounded-lg px-3 py-2.5 text-sm mt-2" style={input}>
         <option value="">Choose your free topic-wise book…</option>
@@ -210,9 +215,8 @@ export default function Store() {
   const pages = prod.books.reduce((n, b) => n + b.pages, 0) + (picked?.pages || 0)
   // Only the ₹699 pack gets the next update free; the others pay a member price per new edition (2026-12-04)
   const priceNote = prod.free_next_update
-    ? `one-time · next update FREE, then ₹${prod.update_price} per update`
-    : ['one-time',
-      prod.update_price && `new editions ₹${prod.update_price} per update`,
+    ? 'one-time payment'
+    : ['one-time payment',
       upgradeTargets(prod).length && `upgrade later by paying only the difference (${upgradeTargets(prod).map(t => `₹${products[t].price - prod.price} for the ${bookCount(products[t])}-book ${t === PRODUCT_ID ? 'full pack' : 'English & Malayalam set'}`).join(', ')})`,
     ].filter(Boolean).join(' · ')
 
@@ -269,21 +273,32 @@ export default function Store() {
 
   return (
     <div className="max-w-xl mx-auto px-4 py-6">
-      <div className="grid grid-cols-2 gap-2 mb-4">
-        {TABS.map(([id, t, sub]) => [id, t, `${bookCount(products[id])} books · ${sub}`]).map(([id, t, s]) => (
-          <button key={id} onClick={() => setParams(id === PRODUCT_ID ? {} : { p: id })}
-            className="rounded-xl p-3 text-left"
-            style={{ ...box, borderColor: id === pid ? 'var(--accent)' : 'var(--border)', borderWidth: id === pid ? 2 : 1 }}>
-            <div className="text-sm font-semibold">{t}</div>
-            <div className="text-xs" style={{ color: 'var(--text2)' }}>{s}</div>
-            <div className="text-lg font-extrabold mt-1">₹{products[id].price}</div>
-          </button>
-        ))}
+      <h1 className="font-bold text-lg mb-3">Choose your pack</h1>
+      <div className="flex flex-col gap-2 mb-4">
+        {TABS.map(([id, t, sub]) => {
+          const p = products[id], sel = id === pid
+          return (
+            <button key={id} onClick={() => setParams(id === PRODUCT_ID ? {} : { p: id })}
+              className="rounded-xl p-3 text-left flex items-center gap-3"
+              style={{ ...box, borderColor: sel ? 'var(--accent)' : 'var(--border)', borderWidth: sel ? 2 : 1 }}>
+              <div className="shrink-0 w-5 h-5 rounded-full flex items-center justify-center"
+                style={{ border: `2px solid ${sel ? 'var(--accent)' : 'var(--border)'}` }}>
+                {sel && <div className="w-2.5 h-2.5 rounded-full" style={{ background: 'var(--accent)' }} />}
+              </div>
+              <div className="flex-1 min-w-0">
+                <div className="text-sm font-semibold">{t}</div>
+                <div className="text-xs" style={{ color: 'var(--text2)' }}>{bookCount(p)} books · {sub}</div>
+                {updateText(p) && <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>🔄 {updateText(p)}</div>}
+              </div>
+              <div className="shrink-0 text-xl font-extrabold">₹{p.price}</div>
+            </button>
+          )
+        })}
       </div>
 
       <div className="card rounded-2xl p-5 mb-4">
         <div className="text-xs font-semibold tracking-wide mb-1" style={{ color: 'var(--accent)' }}>HOW COME? STUDY {pid === PRODUCT_ID ? 'PACK' : 'SET'}</div>
-        <h1 className="font-bold text-xl leading-snug">{prod.name}</h1>
+        <h2 className="font-bold text-xl leading-snug">{prod.name}</h2>
         <p className="text-sm mt-2" style={{ color: 'var(--text2)' }}>
           {pid === PRODUCT_ID
             ? 'Real Kerala PSC questions from 2020 to 2026, paper-wise and topic-wise, with the final answer keys marked.'
@@ -297,6 +312,13 @@ export default function Store() {
             {upgradeFrom ? `upgrade price – you already own the ${upgradeFrom[1].short}` : priceNote}
           </div>
         </div>
+        {updateText(prod) && (
+          <div className="mt-3 p-3 rounded-lg text-sm" style={box}>
+            🔄 <b>New edition updates:</b> {prod.free_next_update
+              ? <>your <b style={{ color: '#16a34a' }}>next update is FREE</b>, then ₹{prod.update_price} per update.</>
+              : <>when a new edition comes out, you can get it for just ₹{prod.update_price}.</>}
+          </div>
+        )}
       </div>
 
       <div className="card rounded-2xl p-5 mb-4">
