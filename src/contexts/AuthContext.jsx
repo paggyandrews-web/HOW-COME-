@@ -19,6 +19,8 @@ import { logError } from '../utils/errorLogger'
 const LOCAL_KEYS_TO_CLEAR = ['cs-pinned', 'cs-quiz-results', 'cs-bookmarks', 'cs-streak']
 
 const MAX_PINS = 5
+// Set right after signup so the confirm-email screen knows the first email already went out.
+export const JUST_SENT_KEY = 'hc-verify-sent'
 const AuthContext = createContext()
 
 export function AuthProvider({ children }) {
@@ -107,13 +109,17 @@ export function AuthProvider({ children }) {
     })
   }
 
-  async function signup(email, password, name, district) {
+  async function signup(email, password, name, district, mobile = '', gender = '') {
     const cred = await createUserWithEmailAndPassword(auth, email, password)
     await updateProfile(cred.user, { displayName: name })
-    // Needed before buying anything: the email is printed on purchased copies.
-    sendEmailVerification(cred.user, { url: window.location.origin + '/store' }).catch(() => {})
+    // Every account must confirm its email before using the app (EmailVerifyGate).
+    try {
+      await sendEmailVerification(cred.user, { url: window.location.origin + '/' })
+      sessionStorage.setItem(JUST_SENT_KEY, cred.user.uid)
+    } catch {}
     // isPaid: flip to true in Firestore after payment to grant full access.
-    const profileData = { name, district, email, createdAt: new Date().toISOString(), pinnedExams: [], isPaid: false }
+    // mobile is as typed (not yet confirmed) — the phone is proven over WhatsApp at purchase time.
+    const profileData = { name, district, email, mobile: (mobile || '').trim(), gender, createdAt: new Date().toISOString(), pinnedExams: [], isPaid: false }
     await setDoc(doc(db, 'users', cred.user.uid), profileData)
     setProfile(profileData)
     return cred

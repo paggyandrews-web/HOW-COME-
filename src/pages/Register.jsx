@@ -98,7 +98,7 @@ export default function Register() {
     setError('')
     setLoading(true)
     try {
-      await signup(form.email, form.password, form.name, form.district, form.mobile)
+      await signup(form.email.trim(), form.password, form.name.trim(), form.district, form.mobile, form.gender)
       setTheme('black')
       navigate(from, { replace: true })
     } catch (err) {

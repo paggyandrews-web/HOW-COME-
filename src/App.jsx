@@ -6,6 +6,7 @@ import Navbar from './components/Navbar'
 import BottomNav from './components/BottomNav'
 import SubjectBar from './components/SubjectBar'
 import UpdateBanner from './components/UpdateBanner'
+import EmailVerifyGate from './components/EmailVerifyGate'
 import { tap } from './utils/haptics'
 import { listenForForegroundMessages } from './utils/notifications'
 
@@ -200,6 +201,7 @@ function AnimatedRoutes() {
   return (
     <div key={location.pathname} className="page-enter">
       <Suspense fallback={<PageLoading />}>
+        <EmailVerifyGate>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/papers" element={<Papers />} />
@@ -227,6 +229,7 @@ function AnimatedRoutes() {
           <Route path="/malayalam/topics" element={<MalayalamTopics />} />
           <Route path="/malayalam/topics/:topicId" element={<MalayalamTopic />} />
         </Routes>
+        </EmailVerifyGate>
       </Suspense>
     </div>
   )
