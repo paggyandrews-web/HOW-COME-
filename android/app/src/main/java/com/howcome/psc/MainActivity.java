@@ -30,6 +30,13 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
+        // howcome.in/store links (shared on Telegram) open in Chrome, not in the app:
+        // the Store is web-only (Google Play Payments policy). 2026-12-04, app 3.0
+        if (savedInstanceState == null && openStoreInBrowser(getIntent())) {
+            finish();
+            return;
+        }
+
         getWindow().getDecorView().setBackgroundColor(Color.parseColor("#000000"));
 
         webView = new WebView(this);
@@ -95,7 +102,7 @@ public class MainActivity extends Activity {
         // Tell the website it is running inside the Play Store app, so it hides
         // the shop and prices here (Google Play Payments policy). The site checks
         // for "HowComeApp/" — see src/utils/platform.js.
-        settings.setUserAgentString(settings.getUserAgentString() + " HowComeApp/2.9");
+        settings.setUserAgentString(settings.getUserAgentString() + " HowComeApp/3.0");
 
         CookieManager.getInstance().setAcceptCookie(true);
         CookieManager.getInstance().setAcceptThirdPartyCookies(webView, true);
@@ -146,10 +153,28 @@ public class MainActivity extends Activity {
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         setIntent(intent);
+        if (openStoreInBrowser(intent)) return;
         String deepLink = getDeepLink(intent);
         if (deepLink != null && webView != null) {
             webView.loadUrl(deepLink);
         }
+    }
+
+    // A tapped howcome.in/store link: hand it to Chrome (or the default browser)
+    // and return true. Sent to the browser explicitly, so it can't loop back here.
+    private boolean openStoreInBrowser(Intent intent) {
+        if (intent == null || !Intent.ACTION_VIEW.equals(intent.getAction())) return false;
+        String url = toAppUrl(intent.getData());
+        if (url == null) return false;
+        Uri uri = Uri.parse(url);
+        String path = uri.getPath() == null ? "" : uri.getPath();
+        if (!path.equals("/store") && !path.startsWith("/store/")) return false;
+        Intent chrome = new Intent(Intent.ACTION_VIEW, uri).setPackage("com.android.chrome")
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        try { startActivity(chrome); return true; } catch (ActivityNotFoundException e) { /* no Chrome */ }
+        Intent browser = new Intent(Intent.ACTION_VIEW, uri).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        browser.setSelector(Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_BROWSER));
+        try { startActivity(browser); return true; } catch (ActivityNotFoundException e) { return false; }
     }
 
     // Returns the URL to open for a tapped link, or null for a normal launch.
