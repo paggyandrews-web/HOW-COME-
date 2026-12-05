@@ -37,6 +37,7 @@ const prices = [
   price('papers-plus1-2026') && `Full papers + 1 topic book ${price('papers-plus1-2026')}`,
   price('en-ml-set-2026') && `English & Malayalam ${price('en-ml-set-2026')}`,
   price('en-set-2026') && `English or Malayalam only ${price('en-set-2026')}`,
+  price('ldtypist-gk-2026') && `LD Typist GK ${price('ldtypist-gk-2026')}`,
 ].filter(Boolean).join(' · ')
 
 page('/store', {

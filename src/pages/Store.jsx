@@ -27,11 +27,13 @@ const TABS = [
   [SET_ID, 'English & Malayalam', '2 subjects'],
   ['en-set-2026', 'English only', 'General English'],
   ['ml-set-2026', 'Malayalam only', 'Regional Language'],
+  ['ldtypist-gk-2026', 'LD Typist GK', <>GK + Current Affairs <Free /></>],
 ].filter(([id]) => products[id])
 const BLURB = {
   'papers-plus1-2026': <>Every Kerala PSC question paper from 2020 to 2026 (all subjects, in exam order, final answer keys marked) – plus one topic-wise PYQ book of your choice, <Free />.</>,
   [SET_ID]: 'Every General English and Malayalam (Regional Language) question PSC asked from 2020 to 2026 – paper-wise and topic-wise, with the final answer keys marked.',
   'en-set-2026': 'Every General English question PSC asked from 2020 to 2026 – paper-wise (by test date) and topic-wise (27 syllabus topics), with the final answer keys marked.',
+  'ldtypist-gk-2026': <>Every General Knowledge question of the LD Typist (Typewriter) syllabus that PSC asked from 2020 to 2026 – Facts about India, Facts about Kerala and the Kerala Renaissance, topic-wise in syllabus order, final answer keys marked. Plus the Current Affairs topic-wise book (2024–2026), <Free />.</>,
   'ml-set-2026': 'Every Malayalam (Regional Language) question PSC asked from 2020 to 2026 – paper-wise (by test date) and topic-wise (syllabus topics), with the final answer keys marked.',
 }
 
@@ -214,7 +216,7 @@ function Inside({ prod, pick, setPick }) {
   }
   return groups.map(g => (
     <div key={g} className="mb-3">
-      <div className="text-xs font-semibold mb-1" style={{ color: 'var(--text)' }}>{(prod.labels || {})[g] || g}</div>
+      <div className="text-xs font-semibold mb-1" style={{ color: 'var(--text)' }}>{(prod.labels || {})[g] || g}{g === 'bonus' && <> · <Free /></>}</div>
       {prod.books.filter(b => b.group === g).map(b => (
         <div key={b.id} className="rounded-lg p-3 mb-2 text-sm" style={box}>
           <b>{b.title}</b> <span className="text-xs" style={{ color: 'var(--text2)' }}>· {b.pages.toLocaleString('en-IN')} pages</span>

@@ -510,5 +510,35 @@
         "master": "pyq-pack-2026/Malayalam Topic-wise PYQ Book - 2020-2026- Combined.pdf"
       }
     ]
+  },
+  "ldtypist-gk-2026": {
+    "name": "LD Typist GK Topic-wise PYQ Book + Current Affairs",
+    "short": "LD Typist GK 2020-2026",
+    "price": 249,
+    "telegram": "t.me/howcomepsc",
+    "folder": "LD TYPIST GK- 249",
+    "labels": {
+      "tw": "Topic-wise book",
+      "bonus": "Bonus book"
+    },
+    "books": [
+      {
+        "id": "t01",
+        "file": "LD Typist - General Knowledge Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "LD Typist GK Topic-wise PYQ Book",
+        "group": "tw",
+        "pages": 524,
+        "bytes": 21852817
+      },
+      {
+        "id": "t02",
+        "file": "Current Affairs Topic-wise PYQ Book - 2024-2026- Combined.pdf",
+        "title": "Current Affairs Topic-wise PYQ Book (2024-2026)",
+        "group": "bonus",
+        "pages": 141,
+        "bytes": 11231612,
+        "master": "pyq-pack-2026/Current Affairs Topic-wise PYQ Book - 2024-2026- Combined.pdf"
+      }
+    ]
   }
 }
