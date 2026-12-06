@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "651167370939",
+    "project_id": "how-come-80e31",
+    "storage_bucket": "how-come-80e31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651167370939:android:34d771044247cd21a5639e",
+        "android_client_info": {
+          "package_name": "com.howcome.psc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "651167370939-a9b7r68vra0cotj85gobt1ue9j3tbtfe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIxZKHsC6rMvTDbpgZrr_XohEAz3G-Pbc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "651167370939-a9b7r68vra0cotj85gobt1ue9j3tbtfe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

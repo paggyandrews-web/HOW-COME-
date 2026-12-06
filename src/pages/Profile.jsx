@@ -6,7 +6,7 @@ import { useResults } from '../hooks/useResults'
 import { useTheme, themes } from '../contexts/ThemeContext'
 import { isVibrationEnabled, setVibrationEnabled, tap } from '../utils/haptics'
 import { isSoundEnabled, setSoundEnabled, playChime } from '../utils/sound'
-import { enablePushNotifications, getNotificationPermission, isPushSupported } from '../utils/notifications'
+import { enablePushNotifications, getNotificationPermission, isPushSupported, isAndroidPush } from '../utils/notifications'
 import { FULL100_LANG_OPTIONS, getFull100LangPref, setFull100LangPref } from '../utils/full100Lang'
 import { CELEBRATION_OPTIONS, getCelebrationPref, setCelebrationPref } from '../utils/celebration'
 import Confetti from '../components/Confetti'
@@ -356,7 +356,9 @@ export default function Profile() {
                 {pushPermission === 'granted'
                   ? 'Notifications are on — you’ll get pinged for new papers and daily practice.'
                   : pushPermission === 'denied'
-                  ? 'Blocked in your browser settings. Enable notifications for this site to turn it back on.'
+                  ? (isAndroidPush()
+                    ? 'Turned off for this app. Phone Settings → Apps → HOW COME? → Notifications to turn it back on.'
+                    : 'Blocked in your browser settings. Enable notifications for this site to turn it back on.')
                   : 'Get a nudge for new papers and daily practice, even when the app is closed.'}
               </div>
             </div>

@@ -19,9 +19,11 @@ firebase.initializeApp({
 const messaging = firebase.messaging();
 
 messaging.onBackgroundMessage((payload) => {
-  const title = payload.notification?.title || 'HOW COME?';
+  // Daily mock reminders are sent as data-only messages (title/body inside data) so they are shown once, here.
+  const title = payload.notification?.title || payload.data?.title || 'HOW COME?';
   const options = {
-    body: payload.notification?.body || '',
+    body: payload.notification?.body || payload.data?.body || '',
+    tag: payload.data?.url || undefined,
     icon: '/icon-192.png',
     badge: '/icon-192.png',
     data: payload.data || {},

@@ -17,6 +17,7 @@ import { STATUS_META, DUE_COLOR, DUE_BG, daysAgo, matchesRevisionBucket, revisio
 import { getRevisionGapsPref, isRevisionScheduleEnabled, activeRevisionStages } from '../utils/revisionSchedule'
 import { unlockAudio, playChime } from '../utils/sound'
 import { tap } from '../utils/haptics'
+import { enablePushNotifications, getNotificationPermission, isPushSupported } from '../utils/notifications'
 
 const NEGATIVE_MARK = 1 / 3
 
@@ -643,6 +644,55 @@ function ExamScreen({ paper, questions, onSubmit, practice = false }) {
   )
 }
 
+/* ── "Remind me daily" — asked right after a test, when people are most likely to say yes ── */
+function RemindMeCard() {
+  const { user } = useAuth()
+  const [perm, setPerm] = useState('unsupported')   // unsupported | default | granted | denied
+  const [justOn, setJustOn] = useState(false)
+  const [busy, setBusy] = useState(false)
+  useEffect(() => {
+    isPushSupported().then(ok => setPerm(ok ? getNotificationPermission() : 'unsupported'))
+  }, [])
+
+  if (!user || (perm !== 'default' && !justOn)) return null
+
+  async function turnOn() {
+    setBusy(true)
+    const token = await enablePushNotifications(user.uid)
+    setPerm(getNotificationPermission())
+    if (token) { setJustOn(true); tap(15) }
+    setBusy(false)
+  }
+
+  return (
+    <div className="rounded-xl p-4 mb-4" style={{ background: 'var(--card)', border: '1px solid var(--accent)' }}>
+      {justOn ? (
+        <div className="text-sm font-semibold" style={{ color: 'var(--accent)' }}>
+          ✓ Done! We’ll remind you every day at 7 PM when the new mock test goes live.
+        </div>
+      ) : (
+        <>
+          <div className="flex items-start gap-3">
+            <div style={{ fontSize: 26, lineHeight: 1 }} aria-hidden="true">🔔</div>
+            <div style={{ flex: 1, minWidth: 0 }}>
+              <div className="font-semibold text-sm">Never miss a daily mock test</div>
+              <div className="text-xs mt-1 leading-relaxed" style={{ color: 'var(--text2)' }}>
+                A new free mock goes live every day at 7 PM. Get a reminder on this device.
+                <br />ദിവസവും 7 മണിക്ക് ഒരു reminder കിട്ടും.
+              </div>
+            </div>
+          </div>
+          <button onClick={turnOn} disabled={busy}
+            className="w-full mt-3 py-2 rounded-xl text-sm font-bold cursor-pointer"
+            style={{ background: 'var(--accent)', color: 'var(--accent-text)', opacity: busy ? 0.6 : 1 }}>
+            {busy ? 'Turning on…' : '🔔 Remind me daily'}
+          </button>
+        </>
+      )}
+    </div>
+  )
+}
+
 /* ── Results screen ─────────────────────────────────────────────────── */
 function TelegramCTA({ paper, score, total }) {
   const [shared, setShared] = useState(false)
@@ -773,6 +823,7 @@ function ResultScreen({ paper, questions, answers, timeTaken, onRetake, onExit, 
         </div>
       </div>
 
+      <RemindMeCard />
       <TelegramCTA paper={paper} score={stats.score} total={questions.length} />
 
       {/* Topic-wise breakdown */}

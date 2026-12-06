@@ -12,12 +12,40 @@ import { messagingPromise, db } from '../firebase/config'
 // Firebase Console → Project Settings → Cloud Messaging → Web Push certificates
 const VAPID_KEY = 'BIltAx5T1pUJ5gGr-OGYbpMRNCYXQz1XBuXgSMwTS2ANXoBtMQGCa_RX2jeR_HKeYigoFQemW3goDbYmHVwFi68'
 
-/** Current browser permission state: 'default' | 'granted' | 'denied' | 'unsupported'. */
+/** The Play Store app (3.1+) has native notifications, reached through window.HowComeAndroid. */
+function androidBridge() {
+  const b = typeof window !== 'undefined' ? window.HowComeAndroid : null
+  return b && typeof b.requestPush === 'function' ? b : null
+}
+
+/** True inside the Play Store app with native notifications. */
+export function isAndroidPush() {
+  return !!androidBridge()
+}
+
+/** Asks the app for permission + this phone's push token. Resolves with the token or null. */
+function androidRequestToken(bridge) {
+  return new Promise(resolve => {
+    const timer = setTimeout(() => resolve(null), 60000)
+    window.__howcomePush = (status, token) => {
+      clearTimeout(timer)
+      resolve(status === 'granted' && token ? token : null)
+    }
+    try { bridge.requestPush() } catch { clearTimeout(timer); resolve(null) }
+  })
+}
+
+/** Current permission state: 'default' | 'granted' | 'denied' | 'unsupported'. */
 export function getNotificationPermission() {
+  const bridge = androidBridge()
+  if (bridge) {
+    try { return bridge.pushStatus() } catch { return 'unsupported' }
+  }
   return typeof Notification !== 'undefined' ? Notification.permission : 'unsupported'
 }
 
 export async function isPushSupported() {
+  if (androidBridge()) return true
   if (typeof Notification === 'undefined') return false
   const messaging = await messagingPromise
   return !!messaging
@@ -32,14 +60,20 @@ export async function isPushSupported() {
  * specific users instead of broadcasting to everyone.
  */
 export async function enablePushNotifications(uid) {
-  if (typeof Notification === 'undefined') return null
-  const messaging = await messagingPromise
-  if (!messaging) return null
+  let token
+  const bridge = androidBridge()
+  if (bridge) {
+    token = await androidRequestToken(bridge)
+  } else {
+    if (typeof Notification === 'undefined') return null
+    const messaging = await messagingPromise
+    if (!messaging) return null
 
-  const permission = await Notification.requestPermission()
-  if (permission !== 'granted') return null
+    const permission = await Notification.requestPermission()
+    if (permission !== 'granted') return null
 
-  const token = await getToken(messaging, { vapidKey: VAPID_KEY })
+    token = await getToken(messaging, { vapidKey: VAPID_KEY })
+  }
   if (token && uid) {
     try {
       await setDoc(doc(db, 'users', uid), { fcmTokens: arrayUnion(token) }, { merge: true })
@@ -61,4 +95,15 @@ export function listenForForegroundMessages(onNotification) {
     if (!messaging) return
     onMessage(messaging, payload => onNotification?.(payload))
   })
+}
+
+/**
+ * Silent re-registration for devices that already allowed notifications
+ * (never shows a permission prompt). Keeps the saved token fresh.
+ */
+export async function refreshPushToken(uid) {
+  try {
+    if (!uid || getNotificationPermission() !== 'granted') return
+    await enablePushNotifications(uid)
+  } catch { /* push not available here — ignore */ }
 }

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/page-meta.mjs",
+    "build": "vite build && node scripts/page-meta.mjs && node scripts/mock-schedule.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

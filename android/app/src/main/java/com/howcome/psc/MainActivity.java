@@ -1,7 +1,12 @@
 package com.howcome.psc;
 
+import android.Manifest;
 import android.annotation.SuppressLint;
 import android.app.Activity;
+import android.app.NotificationManager;
+import android.content.Context;
+import android.content.SharedPreferences;
+import android.content.pm.PackageManager;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.graphics.Color;
@@ -12,6 +17,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.view.WindowInsets;
 import android.webkit.CookieManager;
+import android.webkit.JavascriptInterface;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
@@ -20,10 +26,16 @@ import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 import android.view.ViewGroup;
 
+import com.google.firebase.FirebaseApp;
+import com.google.firebase.messaging.FirebaseMessaging;
+
+import org.json.JSONObject;
+
 public class MainActivity extends Activity {
 
     private WebView webView;
     private static final String URL = "https://howcome.in/";
+    private static final int REQ_PUSH = 7;
 
     @SuppressLint("SetJavaScriptEnabled")
     @Override
@@ -102,7 +114,7 @@ public class MainActivity extends Activity {
         // Tell the website it is running inside the Play Store app, so it hides
         // the shop and prices here (Google Play Payments policy). The site checks
         // for "HowComeApp/" — see src/utils/platform.js.
-        settings.setUserAgentString(settings.getUserAgentString() + " HowComeApp/3.0");
+        settings.setUserAgentString(settings.getUserAgentString() + " HowComeApp/3.1");
 
         CookieManager.getInstance().setAcceptCookie(true);
         CookieManager.getInstance().setAcceptThirdPartyCookies(webView, true);
@@ -136,6 +148,14 @@ public class MainActivity extends Activity {
         });
 
         webView.setWebChromeClient(new WebChromeClient());
+
+        // Daily mock test reminders (app 3.1): the website calls window.HowComeAndroid
+        // to ask for notification permission and get this phone's push token.
+        // Only added when Firebase is set up (google-services.json was in the build).
+        if (!FirebaseApp.getApps(this).isEmpty()) {
+            PushService.ensureChannel(this);
+            webView.addJavascriptInterface(new PushBridge(), "HowComeAndroid");
+        }
 
         String deepLink = getDeepLink(getIntent());
         if (deepLink != null) {
@@ -198,6 +218,86 @@ public class MainActivity extends Activity {
             return null;
         }
         return data.buildUpon().authority("howcome.in").build().toString();
+    }
+
+    // ── Push notifications bridge (app 3.1) ─────────────────────────────
+    private class PushBridge {
+        /** "granted" | "default" (can still ask) | "denied" (turned off in phone settings). */
+        @JavascriptInterface
+        public String pushStatus() { return pushPermission(); }
+
+        /** Asks for permission if needed, then replies via window.__howcomePush(status, token). */
+        @JavascriptInterface
+        public void requestPush() {
+            runOnUiThread(new Runnable() {
+                @Override public void run() { startPushRequest(); }
+            });
+        }
+    }
+
+    private SharedPreferences prefs() {
+        return getSharedPreferences("push", Context.MODE_PRIVATE);
+    }
+
+    private String pushPermission() {
+        NotificationManager nm = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
+        boolean on = nm == null || nm.areNotificationsEnabled();
+        if (Build.VERSION.SDK_INT >= 33) {
+            if (checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED) {
+                return on ? "granted" : "denied";
+            }
+            boolean asked = prefs().getBoolean("asked", false);
+            // After a second "Don't allow" Android stops showing the dialog.
+            if (asked && !shouldShowRequestPermissionRationale(Manifest.permission.POST_NOTIFICATIONS)) {
+                return "denied";
+            }
+            return "default";
+        }
+        return on ? "granted" : "denied";
+    }
+
+    private void startPushRequest() {
+        String status = pushPermission();
+        if ("granted".equals(status)) {
+            sendTokenToPage();
+        } else if ("default".equals(status) && Build.VERSION.SDK_INT >= 33) {
+            prefs().edit().putBoolean("asked", true).apply();
+            requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, REQ_PUSH);
+        } else {
+            replyToPage(status, "");
+        }
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] grantResults) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults);
+        if (requestCode != REQ_PUSH) return;
+        if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
+            sendTokenToPage();
+        } else {
+            replyToPage(pushPermission(), "");
+        }
+    }
+
+    private void sendTokenToPage() {
+        try {
+            FirebaseMessaging.getInstance().getToken().addOnCompleteListener(task -> {
+                String token = task.isSuccessful() && task.getResult() != null ? task.getResult() : "";
+                replyToPage("granted", token);
+            });
+        } catch (Exception e) {
+            replyToPage("granted", "");
+        }
+    }
+
+    private void replyToPage(final String status, final String token) {
+        runOnUiThread(new Runnable() {
+            @Override public void run() {
+                if (webView == null) return;
+                webView.evaluateJavascript("window.__howcomePush && window.__howcomePush("
+                        + JSONObject.quote(status) + "," + JSONObject.quote(token) + ")", null);
+            }
+        });
     }
 
     @Override

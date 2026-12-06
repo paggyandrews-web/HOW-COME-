@@ -16,7 +16,7 @@ import base64, datetime, hashlib, hmac, json, os, re, secrets, tempfile, time, t
 from urllib.parse import quote
 
 import requests
-from firebase_admin import firestore, initialize_app, storage
+from firebase_admin import firestore, initialize_app, messaging, storage
 from firebase_functions import https_fn, options, params, scheduler_fn
 
 import stamping
@@ -506,3 +506,91 @@ def cleanup_stamped(event: scheduler_fn.ScheduledEvent) -> None:
             blob.delete()
             n += 1
     print("deleted stamped copies:", n)
+
+
+# ------------------------------------------------------------------ daily mock reminder (2026-12-06)
+IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+DEAD_TOKEN_CODES = ("UNREGISTERED", "SENDER_ID_MISMATCH", "registration-token-not-registered",
+                    "invalid-registration-token", "invalid-argument")
+
+
+def todays_mock():
+    """Today's daily mock from <site>/mock-schedule.json (written at build time from modelPapers.json)."""
+    today = datetime.datetime.now(IST).date().isoformat()
+    try:
+        r = requests.get(f"{SITE.value}/mock-schedule.json", timeout=20)
+        r.raise_for_status()
+        mocks = r.json()
+    except Exception as e:
+        print("mock-schedule.json not readable:", e)
+        return None
+    for m in mocks:
+        if str(m.get("publishedAt", ""))[:10] == today:
+            return m
+    return None
+
+
+def reminder_text(m):
+    topics = m.get("topics") or []
+    if len(topics) >= 3:
+        about = f"{topics[0]}, {topics[1]} & more"
+    elif topics:
+        about = " & ".join(topics)
+    else:
+        about = "PSC English"
+    title = f"📝 Free Mock Test #{m['mockNumber']} is live!"
+    body = (f"Today: {about} · {m.get('questions', 10)} questions, {m.get('minutes', 15)} min.\n"
+            "ഇന്നത്തെ mock test ഇപ്പോൾ തന്നെ എഴുതൂ!")
+    return title, body
+
+
+@scheduler_fn.on_schedule(schedule="every day 19:00", timezone=scheduler_fn.Timezone("Asia/Kolkata"),
+                          timeout_sec=540, memory=options.MemoryOption.MB_512)
+def daily_mock_reminder(event: scheduler_fn.ScheduledEvent) -> None:
+    m = todays_mock()
+    if not m:
+        print("No daily mock for today - nothing sent.")
+        return
+    # Once per mock, even if the job runs twice.
+    log = db().collection("pushLog").document(m["id"])
+    try:
+        log.create({"startedAt": now(), "mockId": m["id"]})
+    except Exception:
+        print("Already sent for", m["id"])
+        return
+
+    owners = {}   # token -> [uid, ...]
+    for snap in db().collection("users").select(["fcmTokens"]).stream():
+        for t in (snap.to_dict() or {}).get("fcmTokens") or []:
+            if t:
+                owners.setdefault(t, []).append(snap.id)
+    tokens = list(owners)
+    title, body = reminder_text(m)
+    url = f"/mock?paper={m['id']}"
+    # Data-only message: shown by the website's service worker (firebase-messaging-sw.js) or, in the
+    # Play Store app 3.1+, by PushService.java - so it never appears twice.
+    data = {"title": title, "body": body, "url": url}
+
+    sent = failed = removed = 0
+    for i in range(0, len(tokens), 500):
+        batch = tokens[i:i + 500]
+        msg = messaging.MulticastMessage(
+            tokens=batch, data=data,
+            android=messaging.AndroidConfig(priority="high", ttl=datetime.timedelta(hours=5)),
+            webpush=messaging.WebpushConfig(headers={"Urgency": "high", "TTL": str(5 * 3600)},
+                                            fcm_options=messaging.WebpushFCMOptions(link=f"{SITE.value}{url}")),
+        )
+        res = messaging.send_each_for_multicast(msg)
+        for tok, r in zip(batch, res.responses):
+            if r.success:
+                sent += 1
+                continue
+            failed += 1
+            code = getattr(r.exception, "code", "") or ""
+            if any(c.lower() in str(code).lower() for c in DEAD_TOKEN_CODES):
+                for uid in owners[tok]:
+                    db().collection("users").document(uid).update({"fcmTokens": firestore.ArrayRemove([tok])})
+                removed += 1
+    log.set({"title": title, "body": body, "devices": len(tokens), "sent": sent, "failed": failed,
+             "removedDeadDevices": removed, "finishedAt": now()}, merge=True)
+    print(f"{m['id']}: {sent} sent, {failed} failed, {removed} dead devices removed (of {len(tokens)})")

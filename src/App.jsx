@@ -1,14 +1,14 @@
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { useState, useEffect, useRef, Suspense, lazy } from 'react'
 import { ThemeProvider } from './contexts/ThemeContext'
-import { AuthProvider } from './contexts/AuthContext'
+import { AuthProvider, useAuth } from './contexts/AuthContext'
 import Navbar from './components/Navbar'
 import BottomNav from './components/BottomNav'
 import SubjectBar from './components/SubjectBar'
 import UpdateBanner from './components/UpdateBanner'
 import EmailVerifyGate from './components/EmailVerifyGate'
 import { tap } from './utils/haptics'
-import { listenForForegroundMessages } from './utils/notifications'
+import { listenForForegroundMessages, refreshPushToken } from './utils/notifications'
 
 /**
  * Finds the nearest "interactive" ancestor of a touched element — a button,
@@ -149,6 +149,14 @@ function ScrollButton() {
 /* Shows a lightweight banner for push notifications that arrive while the
  * app is already open (foreground messages don't trigger a system
  * notification on their own). */
+/** Devices that already allowed notifications re-register on every visit, so the
+ * daily 7 PM mock reminder keeps reaching them (FCM tokens change over time). */
+function PushTokenSync() {
+  const { user } = useAuth()
+  useEffect(() => { if (user?.uid) refreshPushToken(user.uid) }, [user?.uid])
+  return null
+}
+
 function PushToast() {
   const [toast, setToast] = useState(null)
   const timer = useRef(null)
@@ -156,8 +164,8 @@ function PushToast() {
   useEffect(() => {
     listenForForegroundMessages(payload => {
       setToast({
-        title: payload.notification?.title || 'HOW COME?',
-        body: payload.notification?.body || '',
+        title: payload.notification?.title || payload.data?.title || 'HOW COME?',
+        body: payload.notification?.body || payload.data?.body || '',
       })
       clearTimeout(timer.current)
       timer.current = setTimeout(() => setToast(null), 6000)
@@ -243,6 +251,7 @@ export default function App() {
           <div style={{ minHeight: '100vh', background: 'var(--bg)', color: 'var(--text)' }}>
             <HapticFeedback />
             <PushToast />
+            <PushTokenSync />
             <UpdateBanner />
             <ScrollToTop />
             <Navbar />

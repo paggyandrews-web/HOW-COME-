@@ -2,6 +2,13 @@ plugins {
     id 'com.android.application'
 }
 
+// Push notifications need android/app/google-services.json (Firebase Console →
+// Project settings → Your apps → Android app com.howcome.psc). Without it the app
+// still builds and runs; it just has no notifications.
+if (file('google-services.json').exists()) {
+    apply plugin: 'com.google.gms.google-services'
+}
+
 android {
     // Google Play requires target API 36 (Android 16) for app updates
     // submitted from 31 August 2026.
@@ -12,8 +19,8 @@ android {
         applicationId "com.howcome.psc"
         minSdkVersion 24
         targetSdkVersion 36
-        versionCode 12
-        versionName "3.0"
+        versionCode 13
+        versionName "3.1"
     }
 
     signingConfigs {
@@ -49,5 +56,7 @@ android {
 }
 
 dependencies {
-    // No external dependencies — WebView is built into Android
+    // Daily mock test reminders (Firebase Cloud Messaging). 2026-12-06, app 3.1
+    implementation platform('com.google.firebase:firebase-bom:33.7.0')
+    implementation 'com.google.firebase:firebase-messaging'
 }
