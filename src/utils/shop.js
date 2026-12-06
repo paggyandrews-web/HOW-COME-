@@ -6,6 +6,7 @@ import { functions } from '../firebase/config'
 const call = (name, timeout = 70000) => httpsCallable(functions, name, { timeout })
 
 export const createOrder = data => call('create_order')(data).then(r => r.data)
+export const checkCoupon = data => call('check_coupon')(data).then(r => r.data)
 export const confirmPayment = data => call('confirm_payment')(data).then(r => r.data)
 export const listPurchases = () => call('list_purchases')({}).then(r => r.data.orders)
 export const getDownloadLink = (orderCode, bookId) =>

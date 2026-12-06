@@ -3,7 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { sendEmailVerification } from 'firebase/auth'
 import { useAuth } from '../contexts/AuthContext'
 import { auth } from '../firebase/config'
-import { createOrder, confirmPayment, loadRazorpay, errorText, isAndroidApp, listPurchases, PRODUCT_ID, SET_ID, policyLinks } from '../utils/shop'
+import { createOrder, checkCoupon, confirmPayment, loadRazorpay, errorText, isAndroidApp, listPurchases, PRODUCT_ID, SET_ID, policyLinks } from '../utils/shop'
 import products from '../../functions/products.json'
 
 const P = products[PRODUCT_ID]
@@ -50,6 +50,7 @@ const SAMPLE = {
   khs: ['Kerala History topic-wise book', '2 sections', '/samples/kerala-history-sample.pdf'],
   bio: ['Biology & Public Health topic-wise book', '2 sections', '/samples/biology-sample.pdf'],
   cmp: ['Computer topic-wise book', '2 sections', '/samples/computer-sample.pdf'],
+  ltg: ['LD Typist GK topic-wise book', '3 sections', '/samples/ld-typist-gk-sample.pdf'],
 }
 const SAMPLES_FOR = {
   [PRODUCT_ID]: ['full', 'gep', 'mlp', 'ent', 'mlt', 'khs', 'bio', 'cmp'],
@@ -57,6 +58,7 @@ const SAMPLES_FOR = {
   [SET_ID]: ['gep', 'mlp', 'ent', 'mlt'],
   'en-set-2026': ['gep', 'ent'],
   'ml-set-2026': ['mlp', 'mlt'],
+  'ldtypist-gk-2026': ['ltg'],
 }
 
 function Samples({ pid }) {
@@ -238,6 +240,10 @@ export default function Store() {
   const [busy, setBusy] = useState(false)
   const [mine, setMine] = useState([])   // productIds this user already owns
   const [pick, setPick] = useState('')   // chosen free topic-wise book (₹349 product)
+  const [couponText, setCouponText] = useState('')   // one-time coupon codes (2026-12-06)
+  const [coupon, setCoupon] = useState(null)
+  const [couponMsg, setCouponMsg] = useState('')
+  const [couponBusy, setCouponBusy] = useState(false)
   const shownName = name || profile?.name || user?.displayName || ''
 
   useEffect(() => {
@@ -245,12 +251,24 @@ export default function Store() {
     if (user) listPurchases().then(o => { if (live) setMine(o.filter(x => x.status === 'paid' || x.status === 'verified').map(x => x.productId)) }).catch(() => {})
     return () => { live = false }
   }, [user])
-  useEffect(() => { setError(''); setOwned(false) }, [pid])
+  useEffect(() => { setError(''); setOwned(false); setCoupon(null); setCouponMsg('') }, [pid])
 
   // Set owners pay only the difference (the owned product with the biggest credit counts); bigger products already include smaller ones.
   const upgradeFrom = Object.entries(products).filter(([id, p]) => upgradeTargets(p).includes(pid) && mine.includes(id))
     .sort((a, b) => b[1].price - a[1].price)[0]
-  const price = upgradeFrom ? prod.price - upgradeFrom[1].price : prod.price
+  const basePrice = upgradeFrom ? prod.price - upgradeFrom[1].price : prod.price
+  const price = coupon ? Math.max(1, basePrice - coupon.amountOff) : basePrice
+
+  async function applyCoupon() {
+    const code = couponText.trim()
+    if (!code) return
+    setCouponBusy(true); setCouponMsg('')
+    try {
+      const c = await checkCoupon({ code, productId: pid })
+      setCoupon(c); setCouponMsg(`Coupon ${c.code} applied: ₹${c.amountOff} off`)
+    } catch (e) { setCoupon(null); setCouponMsg(errorText(e)) }
+    setCouponBusy(false)
+  }
   const ownsThis = mine.includes(pid)
   const coveredBy = Object.entries(products).find(([id, p]) => (p.includes || []).includes(pid) && mine.includes(id))
   const picked = pickOptions(prod).find(b => b.id === pick)
@@ -284,7 +302,7 @@ export default function Store() {
     try {
       const ok = await loadRazorpay()
       if (!ok) throw new Error('Could not open the payment window. Check your internet and try again.')
-      const o = await createOrder({ productId: pid, name: nm, ...(prod.pick ? { pickBookId: pick } : {}) })
+      const o = await createOrder({ productId: pid, name: nm, ...(prod.pick ? { pickBookId: pick } : {}), ...(coupon ? { couponCode: coupon.code } : {}) })
       const rzp = new window.Razorpay({
         key: o.keyId,
         amount: o.amount,
@@ -348,7 +366,7 @@ export default function Store() {
           {` ${bookCount(prod)} PDF books · ${pages.toLocaleString('en-IN')}${prod.pick && !picked ? '+' : ''} pages.`}
         </p>
         <div className="flex items-end gap-2 mt-4">
-          {upgradeFrom && <div className="text-lg font-bold line-through mb-0.5" style={{ color: 'var(--text2)' }}>₹{prod.price}</div>}
+          {(upgradeFrom || coupon) && <div className="text-lg font-bold line-through mb-0.5" style={{ color: 'var(--text2)' }}>₹{prod.price}</div>}
           <div className="text-3xl font-extrabold">₹{price}</div>
           <div className="text-xs mb-1.5" style={{ color: 'var(--text2)' }}>
             {upgradeFrom ? `upgrade price – you already own the ${upgradeFrom[1].short}` : priceNote}
@@ -408,6 +426,17 @@ export default function Store() {
             <input value={shownName} onChange={e => setName(e.target.value)} maxLength={60}
               className="w-full rounded-lg px-3 py-2 text-sm mb-1" style={input} />
             <p className="text-xs mb-3" style={{ color: 'var(--text2)' }}>Email on your copy: {user.email}</p>
+            <label className="block text-sm font-medium mb-1">Coupon code (optional)</label>
+            <div className="flex gap-2 mb-1">
+              <input value={couponText} onChange={e => { setCouponText(e.target.value.toUpperCase()); setCoupon(null); setCouponMsg('') }}
+                maxLength={30} className="flex-1 min-w-0 rounded-lg px-3 py-2 text-sm" style={input} />
+              <button onClick={applyCoupon} disabled={couponBusy || !couponText.trim()} className="px-4 py-2 rounded-lg text-sm font-semibold"
+                style={{ border: '1px solid var(--border)', opacity: couponBusy || !couponText.trim() ? 0.6 : 1 }}>
+                {couponBusy ? '…' : 'Apply'}
+              </button>
+            </div>
+            {couponMsg && <p className="text-xs mb-1" style={{ color: coupon ? '#16a34a' : '#dc2626' }}>{couponMsg}</p>}
+            <div className="mb-3" />
             {error && (
               <div className="mb-3 p-3 rounded-lg text-sm" style={{ background: '#fef2f2', color: '#dc2626' }}>
                 {error} {owned && <Link to="/purchases" style={{ color: '#dc2626', textDecoration: 'underline' }}>My Purchases</Link>}

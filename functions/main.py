@@ -166,6 +166,36 @@ def public_order(o):
     return out
 
 
+# ------------------------------------------------------------------ coupons (2026-12-06)
+# Firestore coupons/{CODE}: amountOff (₹), productIds (list, empty = any), email (optional, only that buyer),
+# used (bool). A coupon is single-use: it is marked used when an order with it is paid.
+def find_coupon(raw, pid, email):
+    code = re.sub(r"\s+", "", str(raw or "")).upper()
+    if not code:
+        return None, None
+    snap = db().collection("coupons").document(code).get()
+    c = snap.to_dict() if snap.exists else None
+    if not c or c.get("disabled"):
+        raise err("NOT_FOUND", "This coupon code is not valid.")
+    if c.get("used"):
+        raise err("FAILED_PRECONDITION", "This coupon code has already been used.")
+    if c.get("productIds") and pid not in c["productIds"]:
+        raise err("FAILED_PRECONDITION", "This coupon code is not valid for this book.")
+    if c.get("email") and c["email"].lower() != (email or "").lower():
+        raise err("PERMISSION_DENIED", "This coupon code is linked to a different account.")
+    return code, int(c.get("amountOff") or 0)
+
+
+@https_fn.on_call(cors=CORS)
+def check_coupon(req: https_fn.CallableRequest):
+    uid, tok = need_user(req)
+    d = req.data or {}
+    code, off = find_coupon(d.get("code"), d.get("productId"), tok.get("email"))
+    if not code:
+        raise err("INVALID_ARGUMENT", "Please type a coupon code.")
+    return {"code": code, "amountOff": off}
+
+
 # ------------------------------------------------------------------ 1. create order
 @https_fn.on_call(cors=CORS, secrets=[RZP_KEY_SECRET])
 def create_order(req: https_fn.CallableRequest):
@@ -198,7 +228,8 @@ def create_order(req: https_fn.CallableRequest):
 
     up = upgrade_from(owned, pid)   # ₹199 / ₹299 set owners pay only the difference
     base = int(prod["price"]) - int(PRODUCTS[up["productId"]]["price"]) if up else None
-    amount = price_rupees(prod, base) * 100
+    coupon, off = find_coupon(data.get("couponCode"), pid, email)
+    amount = max(1, price_rupees(prod, base) - off) * 100
     for _ in range(20):
         code = f"HC-{secrets.randbelow(90000) + 10000}"
         ref = db().collection("orders").document(code)
@@ -211,6 +242,7 @@ def create_order(req: https_fn.CallableRequest):
     ref.create({"code": code, "uid": uid, "productId": pid, "amount": amount, "currency": "INR", "status": "created",
                 "name": name, "email": email, "phone": None, "waId": None, "rzpOrderId": ro["id"],
                 "rzpPaymentId": None, "createdAt": now(), "upgradeFrom": up["code"] if up else None, "pickBookId": pick_id,
+                "couponCode": coupon, "couponOff": off if coupon else None,
                 "waKey": "".join(secrets.choice(KEY_CHARS) for _ in range(5))})
     return {"orderCode": code, "rzpOrderId": ro["id"], "amount": amount, "currency": "INR", "keyId": RZP_KEY_ID.value,
             "name": name, "email": email, "productName": prod["name"]}
@@ -225,12 +257,16 @@ def mark_paid(code, payment):
         if not snap.exists:
             return None
         o = snap.to_dict()
+        cref = db().collection("coupons").document(o["couponCode"]) if o.get("couponCode") else None
+        csnap = cref.get(transaction=t) if cref else None   # transactions need every read before the first write
         if o["status"] == "created":
             if payment.get("amount") is not None and int(payment["amount"]) != int(o["amount"]):
                 print("amount mismatch", code, payment.get("amount"), o["amount"])
                 return o
             upd = {"status": "paid", "paidAt": now(), "rzpPaymentId": payment.get("id"), "method": payment.get("method")}
             t.update(ref, upd)
+            if csnap is not None and csnap.exists:
+                t.update(cref, {"used": True, "usedOrder": code, "usedAt": now()})
             o.update(upd)
         return o
     return tx(db().transaction())
