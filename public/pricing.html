@@ -146,8 +146,9 @@
    hide links to pricing/purchase pages, and send the app back home if it lands on one. Same rule as src/utils/platform.js. */
 (function(){var ua=navigator.userAgent||'';var app=/HowComeApp\//.test(ua)||(/; wv\)/.test(ua)&&!/Instagram|FBAN|FBAV|FB_IAB|FBIOS|LinkedInApp|Line\/|Snapchat|Twitter|musical_ly|Pinterest/i.test(ua));if(!app)return;
 var web=['/terms-and-conditions.html','/refund-policy.html','/shipping-policy.html','/pricing.html'];
+if(location.pathname==='/terms-and-conditions.html'){location.replace('/app-terms.html');return;}
 if(web.indexOf(location.pathname)>=0){location.replace('/');return;}
-document.querySelectorAll('a[href]').forEach(function(a){if(web.indexOf(a.getAttribute('href'))>=0)a.style.display='none';});})();
+document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(h==='/terms-and-conditions.html'){a.setAttribute('href','/app-terms.html');return;}if(web.indexOf(h)>=0)a.style.display='none';});})();
 </script>
 </body>
 </html>

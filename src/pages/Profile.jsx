@@ -585,7 +585,7 @@ export default function Profile() {
       {user && (
         <Link to="/purchases"
           className="flex items-center justify-between card rounded-2xl p-4 mb-3">
-          <span className="text-sm font-semibold">📥 My Purchases</span>
+          <span className="text-sm font-semibold">📥 My PDF</span>
           <span style={{ color: 'var(--text2)' }}>→</span>
         </Link>
       )}

@@ -1,4 +1,4 @@
-// Helpers for the PDF shop (Store + My Purchases).
+// Helpers for the PDF shop (Store + My PDF).
 import { httpsCallable } from 'firebase/functions'
 import { functions } from '../firebase/config'
 
@@ -16,7 +16,7 @@ export const PRODUCT_ID = 'pyq-pack-2026'
 export const SET_ID = 'en-ml-set-2026'   // ₹299 English & Malayalam set (2026-12-01)
 
 // Store on the Home page: false = "coming soon" for everyone without a purchase (members with a gift
-// or paid order still see "My Purchases"). Flip to true once Razorpay live keys are in (2026-12-01).
+// or paid order still see "My PDF"). Flip to true once Razorpay live keys are in (2026-12-01).
 export const STORE_OPEN = true
 
 // Inside the Android (Play Store) app we don't sell anything: Google Play requires its own

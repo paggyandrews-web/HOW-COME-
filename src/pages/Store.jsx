@@ -285,9 +285,9 @@ export default function Store() {
       <div className="max-w-md mx-auto px-4 py-10">
         <div className="card rounded-2xl p-6 text-center">
           <h1 className="font-bold text-lg mb-2">Study materials</h1>
-          <p className="text-sm mb-4" style={{ color: 'var(--text2)' }}>Already bought something? Your books are in My Purchases.</p>
+          <p className="text-sm mb-4" style={{ color: 'var(--text2)' }}>Already bought something? Your books are in My PDF.</p>
           <Link to="/purchases" className="inline-block px-5 py-2.5 rounded-xl text-sm font-semibold"
-            style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>My Purchases</Link>
+            style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>My PDF</Link>
         </div>
       </div>
     )
@@ -392,7 +392,7 @@ export default function Store() {
         <h2 className="font-semibold mb-3">How you get it</h2>
         <Step n="1" title="Pay securely">UPI, card, net banking or wallet through Razorpay.</Step>
         <Step n="2" title="Tap “Get your PDF on WhatsApp”">Send the ready-made message from your own WhatsApp. This confirms your number.</Step>
-        <Step n="3" title="Download your personal copy">From My Purchases, any time. Usually ready within minutes.</Step>
+        <Step n="3" title="Download your personal copy">From My PDF, any time. Usually ready within minutes.</Step>
         <p className="text-xs mt-2 p-3 rounded-lg" style={{ ...box, color: 'var(--text2)' }}>
           🔒 Your name, email and phone number are printed on every page of your copy. Please don't share it – shared copies are traced back to the buyer.
         </p>
@@ -416,7 +416,7 @@ export default function Store() {
               {ownsThis ? 'You already own this.' : `Your ${coveredBy[1].short} already includes these books.`}
             </p>
             <Link to="/purchases" className="inline-block px-5 py-2.5 rounded-xl text-sm font-semibold"
-              style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Open My Purchases</Link>
+              style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Open My PDF</Link>
           </div>
         ) : !user.emailVerified ? (
           <VerifyEmail user={user} />
@@ -439,7 +439,7 @@ export default function Store() {
             <div className="mb-3" />
             {error && (
               <div className="mb-3 p-3 rounded-lg text-sm" style={{ background: '#fef2f2', color: '#dc2626' }}>
-                {error} {owned && <Link to="/purchases" style={{ color: '#dc2626', textDecoration: 'underline' }}>My Purchases</Link>}
+                {error} {owned && <Link to="/purchases" style={{ color: '#dc2626', textDecoration: 'underline' }}>My PDF</Link>}
               </div>
             )}
             <button onClick={buy} disabled={busy} className="w-full py-3 rounded-xl font-semibold"

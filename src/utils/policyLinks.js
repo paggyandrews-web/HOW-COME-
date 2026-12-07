@@ -15,5 +15,7 @@ export const POLICY_LINKS = [
 const WEB_ONLY = ['/terms-and-conditions.html', '/refund-policy.html', '/shipping-policy.html', '/pricing.html']
 
 export function policyLinks() {
-  return isAndroidApp() ? POLICY_LINKS.filter(([, h]) => !WEB_ONLY.includes(h)) : POLICY_LINKS
+  if (!isAndroidApp()) return POLICY_LINKS
+  // In the app, Terms opens a price-free version (no payment section) so users still see the content rules.
+  return [['Terms', '/app-terms.html'], ...POLICY_LINKS.filter(([, h]) => !WEB_ONLY.includes(h))]
 }

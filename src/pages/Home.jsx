@@ -357,7 +357,7 @@ function TelegramBanner() {
   )
 }
 
-/* PSC PYQ Pack card: owners see "My Purchases"; everyone else sees the Store (or "coming soon" until it opens).
+/* PSC PYQ Pack card: owners see "My PDF"; everyone else sees the Store (or "coming soon" until it opens).
    Inside the Android app nothing is sold (Google Play billing rules), so non-owners see no card there. */
 function ShopCard({ user }) {
   const [owned, setOwned] = useState(false)
@@ -377,12 +377,12 @@ function ShopCard({ user }) {
       <div className="flex-1 min-w-0">
         <div className="font-semibold text-[15px]">{owned ? 'Your PYQ books are ready' : 'Kerala PSC PYQ Books 2020–2026'}</div>
         <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>
-          {owned ? 'Open My Purchases to download your personal books.'
+          {owned ? 'Open My PDF to download your personal books.'
             : STORE_OPEN ? `Full pack (${FULL_BOOKS} books) ₹699 · Full papers + 1 topic book ₹349 · English & Malayalam ₹299 · English or Malayalam only ₹199 · final answer keys marked.`
             : `Coming soon: full pack (${FULL_BOOKS} books) and an English & Malayalam set, with final answer keys.`}
         </div>
       </div>
-      {to ? <span className="text-sm font-semibold shrink-0" style={{ color: 'var(--accent)' }}>{owned ? 'My Purchases →' : 'View →'}</span>
+      {to ? <span className="text-sm font-semibold shrink-0" style={{ color: 'var(--accent)' }}>{owned ? 'My PDF →' : 'View →'}</span>
           : <span className="text-xs px-2 py-1 rounded-full font-semibold shrink-0" style={{ background: 'var(--accent-soft)', color: 'var(--accent)' }}>Soon</span>}
     </div>
   )

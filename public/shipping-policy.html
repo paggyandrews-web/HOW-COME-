@@ -113,16 +113,16 @@
 
     <h2>1. How you receive your purchase</h2>
     <ul>
-      <li>After a successful payment on <a href="https://howcome.in">howcome.in</a>, your order appears in <strong>My Purchases</strong> in your HOW COME? account.</li>
+      <li>After a successful payment on <a href="https://howcome.in">howcome.in</a>, your order appears in <strong>My PDF</strong> in your HOW COME? account.</li>
       <li>To unlock the files, send your order code from your own WhatsApp number to our official HOW COME number (+91 70126 09326). The button on the payment success screen does this for you. This confirms the phone number that is printed on your copy.</li>
-      <li>We then prepare your personal copy and you can download it from <strong>My Purchases</strong>. We also reply on WhatsApp with the link.</li>
+      <li>We then prepare your personal copy and you can download it from <strong>My PDF</strong>. We also reply on WhatsApp with the link.</li>
     </ul>
 
     <h2>2. Delivery time</h2>
     <p>Delivery is usually immediate: a book is ready to download within a few minutes of your WhatsApp confirmation. Large books can take up to 5 minutes to prepare. In rare cases (for example a technical fault), delivery can take up to 24 hours.</p>
 
     <h2>3. Downloading again</h2>
-    <p>Download links are valid for a limited time for security. You can always get a fresh link from <strong>My Purchases</strong> while you are signed in to the same account.</p>
+    <p>Download links are valid for a limited time for security. You can always get a fresh link from <strong>My PDF</strong> while you are signed in to the same account.</p>
 
     <h2>4. Personalised copies</h2>
     <p>Every copy carries the buyer's name, email address, phone number and order ID. This is how we protect our work from piracy. Please do not share your copy.</p>
@@ -142,8 +142,9 @@
    hide links to pricing/purchase pages, and send the app back home if it lands on one. Same rule as src/utils/platform.js. */
 (function(){var ua=navigator.userAgent||'';var app=/HowComeApp\//.test(ua)||(/; wv\)/.test(ua)&&!/Instagram|FBAN|FBAV|FB_IAB|FBIOS|LinkedInApp|Line\/|Snapchat|Twitter|musical_ly|Pinterest/i.test(ua));if(!app)return;
 var web=['/terms-and-conditions.html','/refund-policy.html','/shipping-policy.html','/pricing.html'];
+if(location.pathname==='/terms-and-conditions.html'){location.replace('/app-terms.html');return;}
 if(web.indexOf(location.pathname)>=0){location.replace('/');return;}
-document.querySelectorAll('a[href]').forEach(function(a){if(web.indexOf(a.getAttribute('href'))>=0)a.style.display='none';});})();
+document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(h==='/terms-and-conditions.html'){a.setAttribute('href','/app-terms.html');return;}if(web.indexOf(h)>=0)a.style.display='none';});})();
 </script>
 </body>
 </html>

@@ -139,7 +139,7 @@
     <p>The HOW COME? app is currently free to use with an account. We also sell digital study materials (PDF books) on our website <a href="https://howcome.in">howcome.in</a>. Prices are shown on our <a href="/pricing.html">Pricing</a> page and before you pay.</p>
     <ul>
       <li><strong>Payments</strong> are processed by Razorpay (UPI, cards, net banking, wallets). We never see or store your card or bank details.</li>
-      <li><strong>Delivery</strong> is digital, through <strong>My Purchases</strong> in your account, after you confirm your phone number on WhatsApp. See our <a href="/shipping-policy.html">Delivery Policy</a>.</li>
+      <li><strong>Delivery</strong> is digital, through <strong>My PDF</strong> in your account, after you confirm your phone number on WhatsApp. See our <a href="/shipping-policy.html">Delivery Policy</a>.</li>
       <li><strong>Refunds and cancellations</strong> follow our <a href="/refund-policy.html">Refund &amp; Cancellation Policy</a>.</li>
       <li><strong>Personal licence.</strong> Each copy is licensed to one buyer for personal study only. Your name, email address, phone number and order ID are printed on every page, and each copy carries a hidden identifier. You may print, highlight and make notes for your own use. You may not share, forward, upload, sell or give away the files or printed copies.</li>
       <li><strong>Leaked copies.</strong> If a copy licensed to you is found shared, we may close your access to future updates and downloads without a refund, and take further action to protect our work.</li>
@@ -176,8 +176,9 @@
    hide links to pricing/purchase pages, and send the app back home if it lands on one. Same rule as src/utils/platform.js. */
 (function(){var ua=navigator.userAgent||'';var app=/HowComeApp\//.test(ua)||(/; wv\)/.test(ua)&&!/Instagram|FBAN|FBAV|FB_IAB|FBIOS|LinkedInApp|Line\/|Snapchat|Twitter|musical_ly|Pinterest/i.test(ua));if(!app)return;
 var web=['/terms-and-conditions.html','/refund-policy.html','/shipping-policy.html','/pricing.html'];
+if(location.pathname==='/terms-and-conditions.html'){location.replace('/app-terms.html');return;}
 if(web.indexOf(location.pathname)>=0){location.replace('/');return;}
-document.querySelectorAll('a[href]').forEach(function(a){if(web.indexOf(a.getAttribute('href'))>=0)a.style.display='none';});})();
+document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(h==='/terms-and-conditions.html'){a.setAttribute('href','/app-terms.html');return;}if(web.indexOf(h)>=0)a.style.display='none';});})();
 </script>
 </body>
 </html>

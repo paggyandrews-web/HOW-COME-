@@ -120,7 +120,7 @@ export default function Purchases() {
     return (
       <div className="max-w-md mx-auto px-4 py-10">
         <div className="card rounded-2xl p-6 text-center">
-          <h1 className="font-bold text-lg mb-2">My Purchases</h1>
+          <h1 className="font-bold text-lg mb-2">My PDF</h1>
           <p className="text-sm mb-4" style={{ color: 'var(--text2)' }}>Sign in with the account you used to buy.</p>
           <Link to="/login" state={{ from: '/purchases' }} className="inline-block px-5 py-2.5 rounded-xl text-sm font-semibold"
             style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Sign in</Link>
@@ -131,7 +131,7 @@ export default function Purchases() {
 
   return (
     <div className="max-w-xl mx-auto px-4 py-6">
-      <h1 className="font-bold text-xl mb-4">My Purchases</h1>
+      <h1 className="font-bold text-xl mb-4">My PDF</h1>
       {error && <div className="mb-3 p-3 rounded-lg text-sm" style={{ background: '#fef2f2', color: '#dc2626' }}>{error}</div>}
       {orders === null && !error && <p className="text-sm" style={{ color: 'var(--text2)' }}>Loading…</p>}
       {orders && newCode && !orders.some(o => o.code === newCode) && (

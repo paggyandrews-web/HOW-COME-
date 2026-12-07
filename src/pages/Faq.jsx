@@ -85,9 +85,9 @@ const SECTIONS = [
       },
       {
         q: 'Can I upgrade to a bigger set later?',
-        a: <>Yes, you pay only the difference. ₹349 Full Papers + 1 owners upgrade to the full pack for <b>₹350</b>. ₹299 set owners upgrade to the full pack for <b>₹400</b>. ₹199 set owners upgrade to the English &amp; Malayalam set for <b>₹100</b> or to the full pack for <b>₹500</b>. The Upgrade button is in the Store and in My Purchases.</>,
+        a: <>Yes, you pay only the difference. ₹349 Full Papers + 1 owners upgrade to the full pack for <b>₹350</b>. ₹299 set owners upgrade to the full pack for <b>₹400</b>. ₹199 set owners upgrade to the English &amp; Malayalam set for <b>₹100</b> or to the full pack for <b>₹500</b>. The Upgrade button is in the Store and in My PDF.</>,
         qm: 'പിന്നീട് വലിയ set-ലേക്ക് upgrade ചെയ്യാമോ?',
-        am: <>ചെയ്യാം, വ്യത്യാസത്തുക മാത്രം നൽകിയാൽ മതി. ₹349 Full Papers + 1-ൽ നിന്ന് full pack-ലേക്ക് <b>₹350</b>. ₹299 set-ൽ നിന്ന് full pack-ലേക്ക് <b>₹400</b>. ₹199 set-ൽ നിന്ന് English &amp; Malayalam set-ലേക്ക് <b>₹100</b>, full pack-ലേക്ക് <b>₹500</b>. Upgrade ബട്ടൺ Store-ലും My Purchases-ലും കാണാം.</>,
+        am: <>ചെയ്യാം, വ്യത്യാസത്തുക മാത്രം നൽകിയാൽ മതി. ₹349 Full Papers + 1-ൽ നിന്ന് full pack-ലേക്ക് <b>₹350</b>. ₹299 set-ൽ നിന്ന് full pack-ലേക്ക് <b>₹400</b>. ₹199 set-ൽ നിന്ന് English &amp; Malayalam set-ലേക്ക് <b>₹100</b>, full pack-ലേക്ക് <b>₹500</b>. Upgrade ബട്ടൺ Store-ലും My PDF-ലും കാണാം.</>,
       },
       {
         q: 'Are the answers marked correctly?',
@@ -109,9 +109,9 @@ const SECTIONS = [
       },
       {
         q: 'How do I get my PDFs after paying?',
-        a: <>Go to <b>My Purchases</b> (from the Home page). Tap <b>"Get your PDF on WhatsApp"</b> and press Send – this confirms your phone number. Your books unlock in seconds and you can download them any time, on any device, by signing in again.</>,
+        a: <>Go to <b>My PDF</b> (from the Home page). Tap <b>"Get your PDF on WhatsApp"</b> and press Send – this confirms your phone number. Your books unlock in seconds and you can download them any time, on any device, by signing in again.</>,
         qm: 'പണം അടച്ച ശേഷം PDF എങ്ങനെ കിട്ടും?',
-        am: <>Home page-ൽ നിന്ന് <b>My Purchases</b> തുറക്കുക. <b>"Get your PDF on WhatsApp"</b> ടാപ്പ് ചെയ്ത് Send അമർത്തുക – ഇത് നിങ്ങളുടെ ഫോൺ നമ്പർ confirm ചെയ്യും. നിമിഷങ്ങൾക്കുള്ളിൽ books unlock ആകും. പിന്നീട് ഏത് device-ലും login ചെയ്ത് എപ്പോൾ വേണമെങ്കിലും download ചെയ്യാം.</>,
+        am: <>Home page-ൽ നിന്ന് <b>My PDF</b> തുറക്കുക. <b>"Get your PDF on WhatsApp"</b> ടാപ്പ് ചെയ്ത് Send അമർത്തുക – ഇത് നിങ്ങളുടെ ഫോൺ നമ്പർ confirm ചെയ്യും. നിമിഷങ്ങൾക്കുള്ളിൽ books unlock ആകും. പിന്നീട് ഏത് device-ലും login ചെയ്ത് എപ്പോൾ വേണമെങ്കിലും download ചെയ്യാം.</>,
       },
       {
         q: 'Why are my name, email and phone number printed on the books?',
@@ -132,9 +132,9 @@ const SECTIONS = [
         am: <><b>Full PYQ Pack (₹699)</b>-ന് മാത്രമാണ് അടുത്ത updated edition free – പിന്നീട് ഓരോ update-നും ₹99. മറ്റുള്ളവയ്ക്ക് അടുത്ത update free അല്ല: <b>Full Papers + 1 (₹349)</b>, <b>English &amp; Malayalam Set (₹299)</b> – ഓരോ പുതിയ edition-നും <b>₹69</b>; <b>English only / Malayalam only sets (₹199)</b> – ഓരോ പുതിയ edition-നും <b>₹49</b>. വ്യത്യാസത്തുക മാത്രം നൽകി എപ്പോൾ വേണമെങ്കിലും full pack-ലേക്ക് upgrade ചെയ്യാം.</>,
       },
       {
-        q: "Money was debited but nothing shows in My Purchases.",
+        q: "Money was debited but nothing shows in My PDF.",
         a: <>Wait a few minutes and refresh – payments are confirmed automatically. If it still doesn't appear, email <a href="mailto:howcomepsc@hotmail.com">howcomepsc@hotmail.com</a> with your order code (like HC-12345). If we can't fix it within 72 hours, you get a full refund.</>,
-        qm: 'പണം പോയി, പക്ഷേ My Purchases-ൽ ഒന്നും കാണുന്നില്ല.',
+        qm: 'പണം പോയി, പക്ഷേ My PDF-ൽ ഒന്നും കാണുന്നില്ല.',
         am: <>കുറച്ച് മിനിറ്റ് കാത്തിരുന്ന് refresh ചെയ്യുക – payment സ്വയം confirm ആകും. എന്നിട്ടും കാണുന്നില്ലെങ്കിൽ order code (ഉദാ: HC-12345) സഹിതം <a href="mailto:howcomepsc@hotmail.com">howcomepsc@hotmail.com</a>-ലേക്ക് ഇമെയിൽ ചെയ്യുക. 72 മണിക്കൂറിനുള്ളിൽ പരിഹരിക്കാൻ കഴിഞ്ഞില്ലെങ്കിൽ മുഴുവൻ തുകയും തിരികെ നൽകും.</>,
       },
       {
