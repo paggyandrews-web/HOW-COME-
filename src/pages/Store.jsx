@@ -14,7 +14,7 @@ const PAGES = P.books.reduce((n, b) => n + b.pages, 0)
 // "upgrade_to" is one product id or a list (₹199 sets upgrade to the ₹299 set or the ₹699 pack)
 export const upgradeTargets = p => [].concat(p?.upgrade_to || []).filter(id => products[id])
 // ₹349 Full Papers product: the buyer picks 1 topic-wise book from the full pack (products.json 'pick', 2026-12-04)
-export const pickOptions = p => p?.pick ? products[p.pick.from].books.filter(b => p.pick.groups.includes(b.group)) : []
+export const pickOptions = p => p?.pick ? products[p.pick.from].books.filter(b => p.pick.groups.includes(b.group) && !(p.pick.exclude || []).includes(b.id)) : []
 export const bookCount = p => p.books.length + (p.pick?.count || 0)
 const Free = () => <b style={{ color: '#dc2626' }}>FREE</b>
 // One line per product about new editions (2026-12-04): only the ₹699 pack gets the next update free

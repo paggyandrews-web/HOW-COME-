@@ -61,9 +61,9 @@ const SECTIONS = [
       },
       {
         q: 'What is in Full Papers + 1 Topic-wise Book (₹349)?',
-        a: <>The <b>Full Question Papers 2020–2026</b> (all subjects, every paper in exam order, about 4,400 pages, final answer keys marked) plus <b>one topic-wise PYQ book of your choice</b> – any subject, Malayalam or English medium. You choose the book in the Store before paying, and it can't be changed later.</>,
+        a: <>The <b>Full Question Papers 2020–2026</b> (all subjects, every paper in exam order, about 4,400 pages, final answer keys marked) plus <b>one topic-wise PYQ book of your choice</b> – any subject except English and Malayalam (those come as the ₹199 sets), Malayalam or English medium. You choose the book in the Store before paying, and it can't be changed later.</>,
         qm: 'Full Papers + 1 Topic-wise Book (₹349)-ൽ എന്തൊക്കെയുണ്ട്?',
-        am: <><b>Full Question Papers 2020–2026</b> (എല്ലാ വിഷയങ്ങളും, പരീക്ഷാക്രമത്തിൽ, ഏകദേശം 4,400 പേജ്, final answer key mark ചെയ്തത്), കൂടാതെ <b>നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ഒരു topic-wise PYQ book</b> – ഏത് വിഷയവും, Malayalam അല്ലെങ്കിൽ English medium. Pay ചെയ്യുന്നതിന് മുൻപ് Store-ൽ book തിരഞ്ഞെടുക്കണം; പിന്നീട് മാറ്റാൻ കഴിയില്ല.</>,
+        am: <><b>Full Question Papers 2020–2026</b> (എല്ലാ വിഷയങ്ങളും, പരീക്ഷാക്രമത്തിൽ, ഏകദേശം 4,400 പേജ്, final answer key mark ചെയ്തത്), കൂടാതെ <b>നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ഒരു topic-wise PYQ book</b> – English, Malayalam ഒഴികെ ഏത് വിഷയവും (അവ ₹199 set-ആയി ലഭ്യമാണ്), Malayalam അല്ലെങ്കിൽ English medium. Pay ചെയ്യുന്നതിന് മുൻപ് Store-ൽ book തിരഞ്ഞെടുക്കണം; പിന്നീട് മാറ്റാൻ കഴിയില്ല.</>,
       },
       {
         q: 'What is in the English & Malayalam Set (₹299)?',
