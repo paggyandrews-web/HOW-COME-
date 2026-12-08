@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { sendEmailVerification } from 'firebase/auth'
 import { useAuth } from '../contexts/AuthContext'
@@ -292,6 +292,12 @@ export default function Store() {
     return () => { live = false }
   }, [user])
   useEffect(() => { setError(''); setOwned(false); setCoupon(null); setCouponMsg('') }, [pid])
+  const firstPid = useRef(pid)
+  useEffect(() => {
+    if (pid === firstPid.current) return
+    firstPid.current = null
+    requestAnimationFrame(() => document.getElementById(`pack-${pid}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }))
+  }, [pid])
 
   // Set owners pay only the difference (the owned product with the biggest credit counts); bigger products already include smaller ones.
   const upgradeFrom = Object.entries(products).filter(([id, p]) => upgradeTargets(p).includes(pid) && mine.includes(id))
@@ -390,144 +396,149 @@ export default function Store() {
         {TABS.filter(([id]) => offerLive(products[id]) || id === pid).map(([id, t, sub]) => {
           const p = products[id], sel = id === pid
           return (
-            <button key={id} onClick={() => setParams(id === PRODUCT_ID ? {} : { p: id })}
-              className="rounded-xl p-3 text-left flex items-center gap-3"
-              style={{ ...box, borderColor: sel ? 'var(--accent)' : 'var(--border)', borderWidth: sel ? 2 : 1 }}>
-              <div className="shrink-0 w-5 h-5 rounded-full flex items-center justify-center"
-                style={{ border: `2px solid ${sel ? 'var(--accent)' : 'var(--border)'}` }}>
-                {sel && <div className="w-2.5 h-2.5 rounded-full" style={{ background: 'var(--accent)' }} />}
+            <div key={id} id={`pack-${id}`} style={{ scrollMarginTop: 12 }}>
+              <button onClick={() => setParams(id === PRODUCT_ID ? {} : { p: id })}
+                className="w-full rounded-xl p-3 text-left flex items-center gap-3"
+                style={{ ...box, borderColor: sel ? 'var(--accent)' : 'var(--border)', borderWidth: sel ? 2 : 1 }}>
+                <div className="shrink-0 w-5 h-5 rounded-full flex items-center justify-center"
+                  style={{ border: `2px solid ${sel ? 'var(--accent)' : 'var(--border)'}` }}>
+                  {sel && <div className="w-2.5 h-2.5 rounded-full" style={{ background: 'var(--accent)' }} />}
+                </div>
+                <div className="flex-1 min-w-0">
+                  <div className="text-sm font-semibold">{t}</div>
+                  <div className="text-xs" style={{ color: 'var(--text2)' }}>{books(bookCount(p))} · {sub}</div>
+                  {updateText(p) && <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>🔄 {updateText(p)}</div>}
+                </div>
+                <div className="shrink-0 text-xl font-extrabold">₹{p.price}</div>
+              </button>
+              {sel && (
+                <div className="mt-2 pl-2 border-l-2" style={{ borderColor: 'var(--accent)' }}>
+                  <div className="card rounded-2xl p-5 mb-4">
+                    <div className="text-xs font-semibold tracking-wide mb-1" style={{ color: prod.offer ? '#dc2626' : 'var(--accent)' }}>{prod.offer ? '🔥 LIMITED ₹9 OFFER' : `HOW COME? STUDY ${pid === PRODUCT_ID ? 'PACK' : 'SET'}`}</div>
+                    <h2 className="font-bold text-xl leading-snug">{prod.name}</h2>
+                    <p className="text-sm mt-2" style={{ color: 'var(--text2)' }}>
+                      {pid === PRODUCT_ID
+                        ? 'Real Kerala PSC questions from 2020 to 2026, paper-wise and topic-wise, with the final answer keys marked.'
+                        : BLURB[pid] || BLURB[SET_ID]}
+                      {` ${bookCount(prod)} PDF ${books(bookCount(prod)).split(' ')[1]} · ${pages.toLocaleString('en-IN')}${prod.pick && !picked ? '+' : ''} pages.`}
+                    </p>
+                    {prod.offer && (
+                      <div className="mt-4 p-3 rounded-xl" style={{ background: '#fef2f2', border: '1px solid #fecaca' }}>
+                        <div className="text-xs font-bold mb-2" style={{ color: '#b91c1c' }}>{ended ? 'THIS OFFER HAS ENDED' : `OFFER ENDS IN · ${END_TEXT}`}</div>
+                        {!ended && <Countdown end={offerEnd(prod)} />}
+                </div>
+              )}
+              <div className="flex items-end gap-2 mt-4">
+                {(upgradeFrom || coupon) && <div className="text-lg font-bold line-through mb-0.5" style={{ color: 'var(--text2)' }}>₹{prod.price}</div>}
+                <div className="text-3xl font-extrabold">₹{price}</div>
+                <div className="text-xs mb-1.5" style={{ color: 'var(--text2)' }}>
+                  {upgradeFrom ? `upgrade price – you already own the ${upgradeFrom[1].short}` : priceNote}
+                </div>
               </div>
-              <div className="flex-1 min-w-0">
-                <div className="text-sm font-semibold">{t}</div>
-                <div className="text-xs" style={{ color: 'var(--text2)' }}>{books(bookCount(p))} · {sub}</div>
-                {updateText(p) && <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>🔄 {updateText(p)}</div>}
-              </div>
-              <div className="shrink-0 text-xl font-extrabold">₹{p.price}</div>
-            </button>
+              {updateText(prod) && (
+                <div className="mt-3 p-3 rounded-lg text-sm" style={box}>
+                  🔄 <b>New edition updates:</b> {prod.free_next_update
+                    ? <>your <b style={{ color: '#16a34a' }}>next update is FREE</b>, then ₹{prod.update_price} per update.</>
+                    : <>when a new edition comes out, you can get it for just ₹{prod.update_price}.</>}
+                </div>
+              )}
+            </div>
+
+            <div className="card rounded-2xl p-5 mb-4">
+              <h2 className="font-semibold mb-2">What's inside</h2>
+              <Inside prod={prod} pick={pick} setPick={setPick} />
+            </div>
+
+            <Samples pid={pid} />
+
+            <div className="card rounded-2xl p-5 mb-4">
+              <h2 className="font-semibold mb-3">How you get it</h2>
+              <Step n="1" title="Pay securely">UPI, card, net banking or wallet through Razorpay.</Step>
+              <Step n="2" title="Tap “Get your PDF on WhatsApp”">Send the ready-made message from your own WhatsApp. This confirms your number.</Step>
+              <Step n="3" title="Download your personal copy">From My PDF, any time. Usually ready within minutes.</Step>
+              <p className="text-xs mt-2 p-3 rounded-lg" style={{ ...box, color: 'var(--text2)' }}>
+                🔒 Your name, email and phone number are printed on every page of your copy. Please don't share it – shared copies are traced back to the buyer.
+              </p>
+              <p className="text-xs mt-2" style={{ color: 'var(--text2)' }}>Questions? Read the <Link to="/faq" style={{ color: 'var(--accent)' }}>FAQ</Link>.</p>
+            </div>
+
+            <div className="card rounded-2xl p-5 mb-2">
+              {!user ? (
+                <div className="text-center">
+                  <p className="text-sm mb-3" style={{ color: 'var(--text2)' }}>Sign in or create a free account to buy.</p>
+                  <div className="flex gap-2 justify-center">
+                    <Link to="/login" state={{ from: '/store' }} className="px-5 py-2.5 rounded-xl text-sm font-semibold"
+                      style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Sign in</Link>
+                    <Link to="/register" state={{ from: '/store' }} className="px-5 py-2.5 rounded-xl text-sm font-semibold"
+                      style={{ border: '1px solid var(--border)' }}>Create account</Link>
+                  </div>
+                </div>
+              ) : ownsThis || coveredBy ? (
+                <div className="text-center">
+                  <p className="text-sm mb-3" style={{ color: 'var(--text2)' }}>
+                    {ownsThis ? 'You already own this.' : `Your ${coveredBy[1].short} already includes these books.`}
+                  </p>
+                  <Link to="/purchases" className="inline-block px-5 py-2.5 rounded-xl text-sm font-semibold"
+                    style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Open My PDF</Link>
+                </div>
+              ) : ended ? (
+                <div className="text-center">
+                  <p className="text-sm mb-3" style={{ color: 'var(--text2)' }}>The ₹9 offer has ended. You can still get a topic-wise book with the Full Papers + 1 pack.</p>
+                  <button onClick={() => setParams({ p: 'papers-plus1-2026' })} className="px-5 py-2.5 rounded-xl text-sm font-semibold"
+                    style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>See Full Papers + 1</button>
+                </div>
+              ) : notFirst ? (
+                <div className="text-center">
+                  <p className="text-sm mb-3" style={{ color: 'var(--text2)' }}>This ₹9 offer is for first-time buyers only, and your account already has a purchase. You can upgrade from My PDF by paying only the difference.</p>
+                  <Link to="/purchases" className="inline-block px-5 py-2.5 rounded-xl text-sm font-semibold"
+                    style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Open My PDF</Link>
+                </div>
+              ) : !user.emailVerified ? (
+                <VerifyEmail user={user} />
+              ) : (
+                <div>
+                  <label className="block text-sm font-medium mb-1">Your full name (printed on your copy)</label>
+                  <input value={shownName} onChange={e => setName(e.target.value)} maxLength={60}
+                    className="w-full rounded-lg px-3 py-2 text-sm mb-1" style={input} />
+                  <p className="text-xs mb-3" style={{ color: 'var(--text2)' }}>Email on your copy: {user.email}</p>
+                  {!prod.offer && <>
+                  <label className="block text-sm font-medium mb-1">Coupon code (optional)</label>
+                  <div className="flex gap-2 mb-1">
+                    <input value={couponText} onChange={e => { setCouponText(e.target.value.toUpperCase()); setCoupon(null); setCouponMsg('') }}
+                      maxLength={30} className="flex-1 min-w-0 rounded-lg px-3 py-2 text-sm" style={input} />
+                    <button onClick={applyCoupon} disabled={couponBusy || !couponText.trim()} className="px-4 py-2 rounded-lg text-sm font-semibold"
+                      style={{ border: '1px solid var(--border)', opacity: couponBusy || !couponText.trim() ? 0.6 : 1 }}>
+                      {couponBusy ? '…' : 'Apply'}
+                    </button>
+                  </div>
+                  {couponMsg && <p className="text-xs mb-1" style={{ color: coupon ? '#16a34a' : '#dc2626' }}>{couponMsg}</p>}
+                  </>}
+                  <div className="mb-3" />
+                  {error && (
+                    <div className="mb-3 p-3 rounded-lg text-sm" style={{ background: '#fef2f2', color: '#dc2626' }}>
+                      {error} {owned && <Link to="/purchases" style={{ color: '#dc2626', textDecoration: 'underline' }}>My PDF</Link>}
+                    </div>
+                  )}
+                  <button onClick={buy} disabled={busy} className="w-full py-3 rounded-xl font-semibold"
+                    style={{ background: 'var(--accent)', color: 'var(--accent-text)', opacity: busy ? 0.7 : 1 }}>
+                    {busy ? 'Opening payment…' : `${upgradeFrom ? 'Upgrade for' : 'Pay'} ₹${price}`}
+                  </button>
+                  {prod.pick && (
+                    <p className="text-xs text-center mt-2" style={{ color: picked ? 'var(--text2)' : '#d97706' }}>
+                      {picked ? `Your ${freeWord}book: ${picked.title} (${prod.pick.mediums?.[picked.group]})` : `Choose your ${freeWord}topic-wise book above before paying.`}
+                    </p>
+                  )}
+                  <p className="text-xs text-center mt-2" style={{ color: 'var(--text2)' }}>
+                    By paying you agree to our <a href="/terms-and-conditions.html" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>Terms</a> and <a href="/refund-policy.html" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>Refund Policy</a>.
+                  </p>
+                </div>
+              )}
+            </div>
+                </div>
+              )}
+            </div>
           )
         })}
-      </div>
-
-      <div className="card rounded-2xl p-5 mb-4">
-        <div className="text-xs font-semibold tracking-wide mb-1" style={{ color: prod.offer ? '#dc2626' : 'var(--accent)' }}>{prod.offer ? '🔥 LIMITED ₹9 OFFER' : `HOW COME? STUDY ${pid === PRODUCT_ID ? 'PACK' : 'SET'}`}</div>
-        <h2 className="font-bold text-xl leading-snug">{prod.name}</h2>
-        <p className="text-sm mt-2" style={{ color: 'var(--text2)' }}>
-          {pid === PRODUCT_ID
-            ? 'Real Kerala PSC questions from 2020 to 2026, paper-wise and topic-wise, with the final answer keys marked.'
-            : BLURB[pid] || BLURB[SET_ID]}
-          {` ${bookCount(prod)} PDF ${books(bookCount(prod)).split(' ')[1]} · ${pages.toLocaleString('en-IN')}${prod.pick && !picked ? '+' : ''} pages.`}
-        </p>
-        {prod.offer && (
-          <div className="mt-4 p-3 rounded-xl" style={{ background: '#fef2f2', border: '1px solid #fecaca' }}>
-            <div className="text-xs font-bold mb-2" style={{ color: '#b91c1c' }}>{ended ? 'THIS OFFER HAS ENDED' : `OFFER ENDS IN · ${END_TEXT}`}</div>
-            {!ended && <Countdown end={offerEnd(prod)} />}
-          </div>
-        )}
-        <div className="flex items-end gap-2 mt-4">
-          {(upgradeFrom || coupon) && <div className="text-lg font-bold line-through mb-0.5" style={{ color: 'var(--text2)' }}>₹{prod.price}</div>}
-          <div className="text-3xl font-extrabold">₹{price}</div>
-          <div className="text-xs mb-1.5" style={{ color: 'var(--text2)' }}>
-            {upgradeFrom ? `upgrade price – you already own the ${upgradeFrom[1].short}` : priceNote}
-          </div>
-        </div>
-        {updateText(prod) && (
-          <div className="mt-3 p-3 rounded-lg text-sm" style={box}>
-            🔄 <b>New edition updates:</b> {prod.free_next_update
-              ? <>your <b style={{ color: '#16a34a' }}>next update is FREE</b>, then ₹{prod.update_price} per update.</>
-              : <>when a new edition comes out, you can get it for just ₹{prod.update_price}.</>}
-          </div>
-        )}
-      </div>
-
-      <div className="card rounded-2xl p-5 mb-4">
-        <h2 className="font-semibold mb-2">What's inside</h2>
-        <Inside prod={prod} pick={pick} setPick={setPick} />
-      </div>
-
-      <Samples pid={pid} />
-
-      <div className="card rounded-2xl p-5 mb-4">
-        <h2 className="font-semibold mb-3">How you get it</h2>
-        <Step n="1" title="Pay securely">UPI, card, net banking or wallet through Razorpay.</Step>
-        <Step n="2" title="Tap “Get your PDF on WhatsApp”">Send the ready-made message from your own WhatsApp. This confirms your number.</Step>
-        <Step n="3" title="Download your personal copy">From My PDF, any time. Usually ready within minutes.</Step>
-        <p className="text-xs mt-2 p-3 rounded-lg" style={{ ...box, color: 'var(--text2)' }}>
-          🔒 Your name, email and phone number are printed on every page of your copy. Please don't share it – shared copies are traced back to the buyer.
-        </p>
-        <p className="text-xs mt-2" style={{ color: 'var(--text2)' }}>Questions? Read the <Link to="/faq" style={{ color: 'var(--accent)' }}>FAQ</Link>.</p>
-      </div>
-
-      <div className="card rounded-2xl p-5">
-        {!user ? (
-          <div className="text-center">
-            <p className="text-sm mb-3" style={{ color: 'var(--text2)' }}>Sign in or create a free account to buy.</p>
-            <div className="flex gap-2 justify-center">
-              <Link to="/login" state={{ from: '/store' }} className="px-5 py-2.5 rounded-xl text-sm font-semibold"
-                style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Sign in</Link>
-              <Link to="/register" state={{ from: '/store' }} className="px-5 py-2.5 rounded-xl text-sm font-semibold"
-                style={{ border: '1px solid var(--border)' }}>Create account</Link>
-            </div>
-          </div>
-        ) : ownsThis || coveredBy ? (
-          <div className="text-center">
-            <p className="text-sm mb-3" style={{ color: 'var(--text2)' }}>
-              {ownsThis ? 'You already own this.' : `Your ${coveredBy[1].short} already includes these books.`}
-            </p>
-            <Link to="/purchases" className="inline-block px-5 py-2.5 rounded-xl text-sm font-semibold"
-              style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Open My PDF</Link>
-          </div>
-        ) : ended ? (
-          <div className="text-center">
-            <p className="text-sm mb-3" style={{ color: 'var(--text2)' }}>The ₹9 offer has ended. You can still get a topic-wise book with the Full Papers + 1 pack.</p>
-            <button onClick={() => setParams({ p: 'papers-plus1-2026' })} className="px-5 py-2.5 rounded-xl text-sm font-semibold"
-              style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>See Full Papers + 1</button>
-          </div>
-        ) : notFirst ? (
-          <div className="text-center">
-            <p className="text-sm mb-3" style={{ color: 'var(--text2)' }}>This ₹9 offer is for first-time buyers only, and your account already has a purchase. You can upgrade from My PDF by paying only the difference.</p>
-            <Link to="/purchases" className="inline-block px-5 py-2.5 rounded-xl text-sm font-semibold"
-              style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Open My PDF</Link>
-          </div>
-        ) : !user.emailVerified ? (
-          <VerifyEmail user={user} />
-        ) : (
-          <div>
-            <label className="block text-sm font-medium mb-1">Your full name (printed on your copy)</label>
-            <input value={shownName} onChange={e => setName(e.target.value)} maxLength={60}
-              className="w-full rounded-lg px-3 py-2 text-sm mb-1" style={input} />
-            <p className="text-xs mb-3" style={{ color: 'var(--text2)' }}>Email on your copy: {user.email}</p>
-            {!prod.offer && <>
-            <label className="block text-sm font-medium mb-1">Coupon code (optional)</label>
-            <div className="flex gap-2 mb-1">
-              <input value={couponText} onChange={e => { setCouponText(e.target.value.toUpperCase()); setCoupon(null); setCouponMsg('') }}
-                maxLength={30} className="flex-1 min-w-0 rounded-lg px-3 py-2 text-sm" style={input} />
-              <button onClick={applyCoupon} disabled={couponBusy || !couponText.trim()} className="px-4 py-2 rounded-lg text-sm font-semibold"
-                style={{ border: '1px solid var(--border)', opacity: couponBusy || !couponText.trim() ? 0.6 : 1 }}>
-                {couponBusy ? '…' : 'Apply'}
-              </button>
-            </div>
-            {couponMsg && <p className="text-xs mb-1" style={{ color: coupon ? '#16a34a' : '#dc2626' }}>{couponMsg}</p>}
-            </>}
-            <div className="mb-3" />
-            {error && (
-              <div className="mb-3 p-3 rounded-lg text-sm" style={{ background: '#fef2f2', color: '#dc2626' }}>
-                {error} {owned && <Link to="/purchases" style={{ color: '#dc2626', textDecoration: 'underline' }}>My PDF</Link>}
-              </div>
-            )}
-            <button onClick={buy} disabled={busy} className="w-full py-3 rounded-xl font-semibold"
-              style={{ background: 'var(--accent)', color: 'var(--accent-text)', opacity: busy ? 0.7 : 1 }}>
-              {busy ? 'Opening payment…' : `${upgradeFrom ? 'Upgrade for' : 'Pay'} ₹${price}`}
-            </button>
-            {prod.pick && (
-              <p className="text-xs text-center mt-2" style={{ color: picked ? 'var(--text2)' : '#d97706' }}>
-                {picked ? `Your ${freeWord}book: ${picked.title} (${prod.pick.mediums?.[picked.group]})` : `Choose your ${freeWord}topic-wise book above before paying.`}
-              </p>
-            )}
-            <p className="text-xs text-center mt-2" style={{ color: 'var(--text2)' }}>
-              By paying you agree to our <a href="/terms-and-conditions.html" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>Terms</a> and <a href="/refund-policy.html" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>Refund Policy</a>.
-            </p>
-          </div>
-        )}
       </div>
       <PolicyLinks />
     </div>
