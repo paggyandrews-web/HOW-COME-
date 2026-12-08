@@ -388,6 +388,10 @@
         "ml",
         "en"
       ],
+      "exclude": [
+        "b09",
+        "b17"
+      ],
       "count": 1,
       "group": "tw",
       "mediums": {
@@ -540,5 +544,41 @@
         "master": "pyq-pack-2026/Current Affairs Topic-wise PYQ Book - 2024-2026- Combined.pdf"
       }
     ]
+  },
+  "topic9-offer-2026": {
+    "name": "Any 1 Topic-wise PYQ Book – ₹9 Offer",
+    "short": "₹9 Topic-wise Book 2020-2026",
+    "price": 9,
+    "upgrade_to": [
+      "papers-plus1-2026",
+      "pyq-pack-2026"
+    ],
+    "telegram": "t.me/howcomepsc",
+    "labels": {
+      "tw": "Your topic-wise book"
+    },
+    "pick": {
+      "from": "pyq-pack-2026",
+      "groups": [
+        "ml",
+        "en"
+      ],
+      "exclude": [
+        "b09",
+        "b17"
+      ],
+      "count": 1,
+      "group": "tw",
+      "mediums": {
+        "ml": "Malayalam medium",
+        "en": "English medium"
+      }
+    },
+    "offer": {
+      "ends": "2026-12-13T23:59:59+05:30",
+      "first_purchase_only": true,
+      "one_per_phone": true
+    },
+    "books": []
   }
 }

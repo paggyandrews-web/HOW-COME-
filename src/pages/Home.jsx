@@ -11,6 +11,9 @@ import { listPurchases, isAndroidApp, STORE_OPEN } from '../utils/shop'
 import products from '../../functions/products.json'
 
 const FULL_BOOKS = products['pyq-pack-2026'].books.length   // shop card count follows the pack (2026-12-03)
+// ₹9 any-1-topic-wise-book offer, shown on the shop card until it ends (2026-12-08)
+const OFFER = products['topic9-offer-2026']
+const offerOn = () => !!OFFER?.offer?.ends && Date.now() < new Date(OFFER.offer.ends).getTime()
 
 const MAX_PINS = 5
 
@@ -369,7 +372,8 @@ function ShopCard({ user }) {
   }, [user])
   const android = isAndroidApp()
   if (!owned && android) return null
-  const to = owned ? '/purchases' : (STORE_OPEN ? '/store' : null)
+  const promo = !owned && STORE_OPEN && offerOn()
+  const to = owned ? '/purchases' : (STORE_OPEN ? (promo ? '/store?p=topic9-offer-2026' : '/store') : null)
   const inner = (
     <div className="card rounded-2xl p-4 flex items-center gap-3"
       style={{ background: 'radial-gradient(110% 120% at 0% 50%, var(--accent-soft) 0%, transparent 60%), var(--card)' }}>
@@ -381,6 +385,7 @@ function ShopCard({ user }) {
             : STORE_OPEN ? `Full pack (${FULL_BOOKS} books) ₹699 · Full papers + 1 topic book ₹349 · English & Malayalam ₹299 · English or Malayalam only ₹199 · final answer keys marked.`
             : `Coming soon: full pack (${FULL_BOOKS} books) and an English & Malayalam set, with final answer keys.`}
         </div>
+        {promo && <div className="text-xs font-bold mt-1" style={{ color: '#dc2626' }}>🔥 This week only: any 1 topic-wise book for ₹9 – till Sunday midnight</div>}
       </div>
       {to ? <span className="text-sm font-semibold shrink-0" style={{ color: 'var(--accent)' }}>{owned ? 'My PDF →' : 'View →'}</span>
           : <span className="text-xs px-2 py-1 rounded-full font-semibold shrink-0" style={{ background: 'var(--accent-soft)', color: 'var(--accent)' }}>Soon</span>}

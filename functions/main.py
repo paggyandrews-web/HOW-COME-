@@ -101,7 +101,9 @@ def pick_options(prod):
     pk = prod.get("pick")
     if not pk:
         return []
-    return [b for b in PRODUCTS[pk["from"]]["books"] if b["group"] in pk["groups"]]
+    # English & Malayalam books are excluded (sold separately at ₹199) — 2026-12-07
+    return [b for b in PRODUCTS[pk["from"]]["books"]
+            if b["group"] in pk["groups"] and b["id"] not in pk.get("exclude", [])]
 
 
 def picked_book(prod, book_id):
@@ -209,7 +211,7 @@ def create_order(req: https_fn.CallableRequest):
     if prod.get("pick"):
         pick_id = str(data.get("pickBookId", ""))
         if not any(b["id"] == pick_id for b in pick_options(prod)):
-            raise err("INVALID_ARGUMENT", "Please choose your free topic-wise book.")
+            raise err("INVALID_ARGUMENT", "Please choose your topic-wise book.")
     name = re.sub(r"\s+", " ", str(data.get("name", ""))).strip()
     if not (2 <= len(name) <= 60) or not re.fullmatch(r"[A-Za-zഀ-ൿ .'-]+", name):
         raise err("INVALID_ARGUMENT", "Please type your full name (letters only). It is printed on your copy.")
@@ -225,6 +227,12 @@ def create_order(req: https_fn.CallableRequest):
     bigger = [o for o in owned if pid in PRODUCTS.get(o.get("productId"), {}).get("includes", [])]
     if bigger:
         raise err("ALREADY_EXISTS", f"Your {PRODUCTS[bigger[0]['productId']]['short']} (order {bigger[0]['code']}) already includes these books. Open My Purchases.")
+    # ₹9 any-1-topic-wise-book offer (2026-12-08): ends Sun 13 Dec 2026 23:59:59 IST, first purchase only
+    offer = prod.get("offer") or {}
+    if offer.get("ends") and now() > datetime.datetime.fromisoformat(offer["ends"]):
+        raise err("FAILED_PRECONDITION", "Sorry, this offer has ended.")
+    if offer.get("first_purchase_only") and owned:
+        raise err("FAILED_PRECONDITION", "This ₹9 offer is for first-time buyers only, and your account already has a purchase. Open My PDF.")
 
     up = upgrade_from(owned, pid)   # ₹199 / ₹299 set owners pay only the difference
     base = int(prod["price"]) - int(PRODUCTS[up["productId"]]["price"]) if up else None
@@ -372,6 +380,37 @@ def handle_code(wa_id, code, key):
     return tx(db().transaction())
 
 
+def offer_phone_taken(wa_id, code):
+    """₹9 offer (2026-12-08): one per WhatsApp number. Returns (order, code of the offer order this number
+    already unlocked) when this paid offer order must not be unlocked, else (None, None)."""
+    snap = db().collection("orders").document(code).get()
+    o = snap.to_dict() if snap.exists else None
+    if not o or o.get("status") != "paid" or o.get("waId"):
+        return None, None
+    if not (PRODUCTS.get(o.get("productId"), {}).get("offer") or {}).get("one_per_phone"):
+        return None, None
+    for d in db().collection("orders").where("waId", "==", wa_id).stream():
+        x = d.to_dict() or {}
+        if d.id != code and x.get("productId") == o["productId"] and x.get("status") == "verified":
+            return o, d.id
+    return None, None
+
+
+def refund_duplicate_offer(o, code, dup):
+    """Refund a second ₹9 offer order from the same WhatsApp number, automatically."""
+    ref = db().collection("orders").document(code)
+    try:
+        rzp("POST", f"/payments/{o['rzpPaymentId']}/refund", json={"notes": {"reason": f"offer already claimed ({dup})"}})
+        ref.update({"status": "refunded", "refundedAt": now(), "refundReason": f"offer already claimed by this number ({dup})"})
+        money = "Your ₹9 is being refunded to the same account (it usually shows within 5–7 days)."
+    except Exception:
+        traceback.print_exc()
+        ref.update({"offerDuplicateOf": dup})
+        money = "We'll refund your ₹9 within a few days."
+    return (f"This WhatsApp number has already claimed the ₹9 offer (order {dup}). The offer is one per person, "
+            f"so order {code} can't be unlocked. {money}\n— HOW COME")
+
+
 def reply_for(state, o, code):
     site = SITE.value
     if state == "missing":
@@ -411,7 +450,7 @@ def reply_for(state, o, code):
             "ഡൗൺലോഡ് ചെയ്യാൻ മുകളിലെ ലിങ്ക് തുറക്കുക. എല്ലാ ആശംസകളും! 💪\n— HOW COME")
 
 
-@https_fn.on_request(secrets=[WA_TOKEN, WA_APP_SECRET], memory=options.MemoryOption.MB_512)
+@https_fn.on_request(secrets=[WA_TOKEN, WA_APP_SECRET, RZP_KEY_SECRET], memory=options.MemoryOption.MB_512)
 def whatsapp_webhook(req: https_fn.Request) -> https_fn.Response:
     if req.method == "GET":
         if req.args.get("hub.mode") == "subscribe" and req.args.get("hub.verify_token") == WA_VERIFY_TOKEN.value:
@@ -442,6 +481,10 @@ def whatsapp_webhook(req: https_fn.Request) -> https_fn.Response:
                     if mm:
                         code = f"HC-{mm.group(1)}"
                         km = KEY_RE.search(text)
+                        dup_o, dup = offer_phone_taken(wa_id, code)
+                        if dup:
+                            wa_send(wa_id, refund_duplicate_offer(dup_o, code, dup))
+                            continue
                         state, o = handle_code(wa_id, code, km.group(1) if km else "")
                         wa_send(wa_id, reply_for(state, o, code))
                         continue

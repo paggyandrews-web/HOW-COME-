@@ -16,12 +16,43 @@ export const upgradeTargets = p => [].concat(p?.upgrade_to || []).filter(id => p
 // ₹349 Full Papers product: the buyer picks 1 topic-wise book from the full pack (products.json 'pick', 2026-12-04)
 export const pickOptions = p => p?.pick ? products[p.pick.from].books.filter(b => p.pick.groups.includes(b.group) && !(p.pick.exclude || []).includes(b.id)) : []
 export const bookCount = p => p.books.length + (p.pick?.count || 0)
+const books = n => `${n} book${n === 1 ? '' : 's'}`
+// ₹9 any-1-topic-wise-book offer (products.json 'offer', 2026-12-08): shown with a countdown until offer.ends
+export const OFFER_ID = 'topic9-offer-2026'
+export const offerEnd = p => p?.offer?.ends ? new Date(p.offer.ends).getTime() : null
+export const offerLive = p => !p?.offer?.ends || Date.now() < offerEnd(p)
+function useNow() {
+  const [t, setT] = useState(Date.now())
+  useEffect(() => { const id = setInterval(() => setT(Date.now()), 1000); return () => clearInterval(id) }, [])
+  return t
+}
+export function Countdown({ end, small = false }) {
+  const t = useNow()
+  const left = Math.max(0, end - t)
+  if (!left) return <span className="text-sm font-semibold" style={{ color: '#dc2626' }}>Offer ended</span>
+  const parts = [[Math.floor(left / 86400000), 'days'], [Math.floor(left / 3600000) % 24, 'hrs'],
+    [Math.floor(left / 60000) % 60, 'min'], [Math.floor(left / 1000) % 60, 'sec']]
+  const urgent = left < 86400000
+  return (
+    <div className="flex gap-1.5" aria-label="Time left in the offer">
+      {parts.map(([v, l]) => (
+        <div key={l} className="flex flex-col items-center">
+          <div className={`${small ? 'w-9 h-9 text-base' : 'w-12 h-12 text-xl'} rounded-lg flex items-center justify-center font-extrabold tabular-nums`}
+            style={{ background: urgent ? '#7f1d1d' : '#1e293b', color: '#fff' }}>{String(v).padStart(2, '0')}</div>
+          <div className="text-[10px] font-semibold uppercase mt-0.5 tracking-wide" style={{ color: urgent ? '#dc2626' : 'var(--text2)' }}>{l}</div>
+        </div>
+      ))}
+    </div>
+  )
+}
+const END_TEXT = 'Sunday 13 Dec, 11:59 PM'
 const Free = () => <b style={{ color: '#dc2626' }}>FREE</b>
 // One line per product about new editions (2026-12-04): only the ₹699 pack gets the next update free
 export const updateText = p => p.free_next_update
   ? <><b style={{ color: '#16a34a' }}>Next update FREE</b>, then ₹{p.update_price} per update</>
   : p.update_price ? <>Next update: ₹{p.update_price}</> : null
 const TABS = [
+  [OFFER_ID, 'Any 1 topic-wise book', <b style={{ color: '#dc2626' }}>₹9 offer · till {END_TEXT}</b>],
   [PRODUCT_ID, 'Full PYQ Pack', 'all subjects'],
   ['papers-plus1-2026', 'Full Papers + 1', <>+ 1 topic-wise book <Free /></>],
   [SET_ID, 'English & Malayalam', '2 subjects'],
@@ -30,6 +61,7 @@ const TABS = [
   ['ldtypist-gk-2026', 'LD Typist GK', <>GK + Current Affairs <Free /></>],
 ].filter(([id]) => products[id])
 const BLURB = {
+  [OFFER_ID]: <>Try a HOW COME topic-wise PYQ book for just ₹9. Pick any one subject, in Malayalam or English medium – every question PSC asked on it from 2020 to 2026, topic-wise, with the final answer keys marked. (The English and Malayalam subject books are not part of this offer.) <b>One per person, for first-time buyers only. Offer ends {END_TEXT}.</b></>,
   'papers-plus1-2026': <>Every Kerala PSC question paper from 2020 to 2026 (all subjects, in exam order, final answer keys marked) – plus one topic-wise PYQ book of your choice, <Free />.</>,
   [SET_ID]: 'Every General English and Malayalam (Regional Language) question PSC asked from 2020 to 2026 – paper-wise and topic-wise, with the final answer keys marked.',
   'en-set-2026': 'Every General English question PSC asked from 2020 to 2026 – paper-wise (by test date) and topic-wise (27 syllabus topics), with the final answer keys marked.',
@@ -59,6 +91,7 @@ const SAMPLES_FOR = {
   'en-set-2026': ['gep', 'ent'],
   'ml-set-2026': ['mlp', 'mlt'],
   'ldtypist-gk-2026': ['ltg'],
+  [OFFER_ID]: ['khs', 'bio', 'cmp'],
 }
 
 function Samples({ pid }) {
@@ -154,12 +187,13 @@ export function VerifyEmail({ user, next = '/store' }) {
 function PickBook({ prod, pick, setPick }) {
   const opts = pickOptions(prod)
   const chosen = opts.find(b => b.id === pick)
+  const only = !prod.books.length   // ₹9 offer: the picked book is the whole product
   return (
     <div className="rounded-lg p-3 text-sm" style={{ ...box, borderColor: chosen ? 'var(--accent)' : 'var(--border)' }}>
-      <b>+ 1 topic-wise book <Free /></b> – choose any one:
+      {only ? <><b>1 topic-wise book</b> – choose any one:</> : <><b>+ 1 topic-wise book <Free /></b> – choose any one:</>}
       <select value={pick} onChange={e => setPick(e.target.value)}
         className="w-full rounded-lg px-3 py-2.5 text-sm mt-2" style={input}>
-        <option value="">Choose your free topic-wise book…</option>
+        <option value="">Choose your {only ? '' : 'free '}topic-wise book…</option>
         {Object.entries(prod.pick.mediums || {}).map(([g, label]) => (
           <optgroup key={g} label={`Topic-wise · ${label}`}>
             {opts.filter(b => b.group === g).map(b => (
@@ -245,6 +279,12 @@ export default function Store() {
   const [couponMsg, setCouponMsg] = useState('')
   const [couponBusy, setCouponBusy] = useState(false)
   const shownName = name || profile?.name || user?.displayName || ''
+  const tick = useNow()   // re-render every second so the offer disappears at the deadline
+  const offerP = products[OFFER_ID]
+  const offerOn = !!offerP && offerLive(offerP)
+  const ended = !!prod.offer && !offerLive(prod)
+  const notFirst = !!prod.offer?.first_purchase_only && mine.length > 0
+  const freeWord = prod.books.length ? 'free ' : ''
 
   useEffect(() => {
     let live = true
@@ -277,7 +317,7 @@ export default function Store() {
   const priceNote = prod.free_next_update
     ? 'one-time payment'
     : ['one-time payment',
-      upgradeTargets(prod).length && `upgrade later by paying only the difference (${upgradeTargets(prod).map(t => `₹${products[t].price - prod.price} for the ${bookCount(products[t])}-book ${t === PRODUCT_ID ? 'full pack' : 'English & Malayalam set'}`).join(', ')})`,
+      upgradeTargets(prod).length && `upgrade later by paying only the difference (${upgradeTargets(prod).map(t => `₹${products[t].price - prod.price} for the ${t === PRODUCT_ID ? `${bookCount(products[t])}-book full pack` : t === SET_ID ? `${bookCount(products[t])}-book English & Malayalam set` : products[t].short.replace(/ 20\d\d-20\d\d$/, '')}`).join(', ')})`,
     ].filter(Boolean).join(' · ')
 
   if (isAndroidApp()) {
@@ -297,7 +337,7 @@ export default function Store() {
     setError(''); setOwned(false)
     const nm = shownName.trim()
     if (nm.length < 2) { setError('Please type your full name. It is printed on your copy.'); return }
-    if (prod.pick && !picked) { setError('Please choose your free topic-wise book (in "What\'s inside" above).'); return }
+    if (prod.pick && !picked) { setError(`Please choose your ${freeWord}topic-wise book (in "What's inside" above).`); return }
     setBusy(true)
     try {
       const ok = await loadRazorpay()
@@ -333,9 +373,21 @@ export default function Store() {
 
   return (
     <div className="max-w-xl mx-auto px-4 py-6">
+      {offerOn && pid !== OFFER_ID && (
+        <button onClick={() => setParams({ p: OFFER_ID })} className="w-full rounded-2xl p-4 mb-4 text-left"
+          style={{ background: 'linear-gradient(135deg, #fef3c7 0%, #fee2e2 100%)', color: '#1f2937', border: '2px solid #f59e0b' }}>
+          <div className="text-xs font-bold tracking-wide" style={{ color: '#b91c1c' }}>🔥 LIMITED OFFER · ENDS {END_TEXT.toUpperCase()}</div>
+          <div className="font-extrabold text-lg leading-snug mt-1">Any 1 topic-wise PYQ book for just ₹9</div>
+          <div className="text-xs mt-0.5 mb-3" style={{ color: '#4b5563' }}>Malayalam or English medium · one per person · first purchase only</div>
+          <div className="flex items-end justify-between gap-3 flex-wrap">
+            <Countdown end={offerEnd(offerP)} small />
+            <span className="text-sm font-bold px-3 py-2 rounded-xl" style={{ background: '#b91c1c', color: '#fff' }}>Choose your book →</span>
+          </div>
+        </button>
+      )}
       <h1 className="font-bold text-lg mb-3">Choose your pack</h1>
       <div className="flex flex-col gap-2 mb-4">
-        {TABS.map(([id, t, sub]) => {
+        {TABS.filter(([id]) => offerLive(products[id]) || id === pid).map(([id, t, sub]) => {
           const p = products[id], sel = id === pid
           return (
             <button key={id} onClick={() => setParams(id === PRODUCT_ID ? {} : { p: id })}
@@ -347,7 +399,7 @@ export default function Store() {
               </div>
               <div className="flex-1 min-w-0">
                 <div className="text-sm font-semibold">{t}</div>
-                <div className="text-xs" style={{ color: 'var(--text2)' }}>{bookCount(p)} books · {sub}</div>
+                <div className="text-xs" style={{ color: 'var(--text2)' }}>{books(bookCount(p))} · {sub}</div>
                 {updateText(p) && <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>🔄 {updateText(p)}</div>}
               </div>
               <div className="shrink-0 text-xl font-extrabold">₹{p.price}</div>
@@ -357,14 +409,20 @@ export default function Store() {
       </div>
 
       <div className="card rounded-2xl p-5 mb-4">
-        <div className="text-xs font-semibold tracking-wide mb-1" style={{ color: 'var(--accent)' }}>HOW COME? STUDY {pid === PRODUCT_ID ? 'PACK' : 'SET'}</div>
+        <div className="text-xs font-semibold tracking-wide mb-1" style={{ color: prod.offer ? '#dc2626' : 'var(--accent)' }}>{prod.offer ? '🔥 LIMITED ₹9 OFFER' : `HOW COME? STUDY ${pid === PRODUCT_ID ? 'PACK' : 'SET'}`}</div>
         <h2 className="font-bold text-xl leading-snug">{prod.name}</h2>
         <p className="text-sm mt-2" style={{ color: 'var(--text2)' }}>
           {pid === PRODUCT_ID
             ? 'Real Kerala PSC questions from 2020 to 2026, paper-wise and topic-wise, with the final answer keys marked.'
             : BLURB[pid] || BLURB[SET_ID]}
-          {` ${bookCount(prod)} PDF books · ${pages.toLocaleString('en-IN')}${prod.pick && !picked ? '+' : ''} pages.`}
+          {` ${bookCount(prod)} PDF ${books(bookCount(prod)).split(' ')[1]} · ${pages.toLocaleString('en-IN')}${prod.pick && !picked ? '+' : ''} pages.`}
         </p>
+        {prod.offer && (
+          <div className="mt-4 p-3 rounded-xl" style={{ background: '#fef2f2', border: '1px solid #fecaca' }}>
+            <div className="text-xs font-bold mb-2" style={{ color: '#b91c1c' }}>{ended ? 'THIS OFFER HAS ENDED' : `OFFER ENDS IN · ${END_TEXT}`}</div>
+            {!ended && <Countdown end={offerEnd(prod)} />}
+          </div>
+        )}
         <div className="flex items-end gap-2 mt-4">
           {(upgradeFrom || coupon) && <div className="text-lg font-bold line-through mb-0.5" style={{ color: 'var(--text2)' }}>₹{prod.price}</div>}
           <div className="text-3xl font-extrabold">₹{price}</div>
@@ -418,6 +476,18 @@ export default function Store() {
             <Link to="/purchases" className="inline-block px-5 py-2.5 rounded-xl text-sm font-semibold"
               style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Open My PDF</Link>
           </div>
+        ) : ended ? (
+          <div className="text-center">
+            <p className="text-sm mb-3" style={{ color: 'var(--text2)' }}>The ₹9 offer has ended. You can still get a topic-wise book with the Full Papers + 1 pack.</p>
+            <button onClick={() => setParams({ p: 'papers-plus1-2026' })} className="px-5 py-2.5 rounded-xl text-sm font-semibold"
+              style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>See Full Papers + 1</button>
+          </div>
+        ) : notFirst ? (
+          <div className="text-center">
+            <p className="text-sm mb-3" style={{ color: 'var(--text2)' }}>This ₹9 offer is for first-time buyers only, and your account already has a purchase. You can upgrade from My PDF by paying only the difference.</p>
+            <Link to="/purchases" className="inline-block px-5 py-2.5 rounded-xl text-sm font-semibold"
+              style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>Open My PDF</Link>
+          </div>
         ) : !user.emailVerified ? (
           <VerifyEmail user={user} />
         ) : (
@@ -426,6 +496,7 @@ export default function Store() {
             <input value={shownName} onChange={e => setName(e.target.value)} maxLength={60}
               className="w-full rounded-lg px-3 py-2 text-sm mb-1" style={input} />
             <p className="text-xs mb-3" style={{ color: 'var(--text2)' }}>Email on your copy: {user.email}</p>
+            {!prod.offer && <>
             <label className="block text-sm font-medium mb-1">Coupon code (optional)</label>
             <div className="flex gap-2 mb-1">
               <input value={couponText} onChange={e => { setCouponText(e.target.value.toUpperCase()); setCoupon(null); setCouponMsg('') }}
@@ -436,6 +507,7 @@ export default function Store() {
               </button>
             </div>
             {couponMsg && <p className="text-xs mb-1" style={{ color: coupon ? '#16a34a' : '#dc2626' }}>{couponMsg}</p>}
+            </>}
             <div className="mb-3" />
             {error && (
               <div className="mb-3 p-3 rounded-lg text-sm" style={{ background: '#fef2f2', color: '#dc2626' }}>
@@ -448,7 +520,7 @@ export default function Store() {
             </button>
             {prod.pick && (
               <p className="text-xs text-center mt-2" style={{ color: picked ? 'var(--text2)' : '#d97706' }}>
-                {picked ? `Your free book: ${picked.title} (${prod.pick.mediums?.[picked.group]})` : 'Choose your free topic-wise book above before paying.'}
+                {picked ? `Your ${freeWord}book: ${picked.title} (${prod.pick.mediums?.[picked.group]})` : `Choose your ${freeWord}topic-wise book above before paying.`}
               </p>
             )}
             <p className="text-xs text-center mt-2" style={{ color: 'var(--text2)' }}>
