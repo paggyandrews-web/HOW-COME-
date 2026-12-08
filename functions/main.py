@@ -237,6 +237,7 @@ def create_order(req: https_fn.CallableRequest):
     up = upgrade_from(owned, pid)   # ₹199 / ₹299 set owners pay only the difference
     base = int(prod["price"]) - int(PRODUCTS[up["productId"]]["price"]) if up else None
     coupon, off = find_coupon(data.get("couponCode"), pid, email)
+    off = off or 0   # no coupon -> find_coupon returns (None, None); 2026-12-08 fix for "Something went wrong" on every order
     amount = max(1, price_rupees(prod, base) - off) * 100
     for _ in range(20):
         code = f"HC-{secrets.randbelow(90000) + 10000}"
