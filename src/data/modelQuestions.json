@@ -24978,5 +24978,195 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) National Cadet Council\n• ശരിയായ 'Corps'-നു പകരം 'Council' ആക്കി — അടുത്ത് തോന്നുന്ന, പക്ഷേ തെറ്റായ expansion.\n• 🪤 PSC Trap: രണ്ട് വാക്കുകൾ ശരിയാക്കി ഒന്ന് മാറ്റുന്ന ക്ലാസിക് കെണി.\n\n(C) National Children's Corps\n• 'Cadet' മാറ്റി 'Children's' ആക്കി — നിലവിലില്ലാത്ത സംഘടന.\n• 🪤 PSC Trap: വിദ്യാർഥികൾക്കുള്ള സംഘടന എന്ന അറിവ് മുതലെടുക്കുന്നു.\n\n(D) National Civil Corps\n• 'Civil' — സൈനിക പരിശീലന സംഘടനയ്ക്ക് ചേരാത്ത വാക്ക്; തെറ്റായ expansion.\n• 🪤 PSC Trap: 'C' എന്ന അക്ഷരം കൊണ്ട് തുടങ്ങുന്ന ഏത് വാക്കും ശരിയാണെന്ന് ഊഹിപ്പിക്കാൻ.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Cadet-കളുടെ Corps' 🎖️ — പരിശീലിക്കുന്ന യുവാക്കളുടെ (Cadets) സംഘം (Corps)!\n• Abbreviation family: NCC (National Cadet Corps), NSS (National Service Scheme), NDA (National Defence Academy), CRPF (Central Reserve Police Force).\n• PSC exam strategy: abbreviation options-ൽ ഒരു വാക്ക് മാത്രം വ്യത്യാസപ്പെടുമ്പോൾ ആ ഒരു വാക്കിൽ മാത്രം ശ്രദ്ധിക്കുക."
     }
+  },
+  {
+    "id": "HC-DAILY-2026-12-16-Q1",
+    "paperId": "HC-DAILY-2026-12-16",
+    "questionNumber": 1,
+    "topic": "Correction of Sentences",
+    "difficulty": "medium",
+    "questionText": "Spot the error in the section in italics and choose the correct option.\n__The tired farmer laid down__ under the coconut tree for a short rest.",
+    "optionA": "The tired farmer lay down",
+    "optionB": "The tired farmer lied down",
+    "optionC": "The tired farmer layed down",
+    "optionD": "The tired farmer lain down",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) The tired farmer lay down\n\n• ഇവിടെ അർഥം \"ക്ഷീണിച്ച കർഷകൻ തെങ്ങിന്റെ ചുവട്ടിൽ അൽപ്പനേരം വിശ്രമിക്കാൻ കിടന്നു\" എന്നാണ്.\n• 'കിടക്കുക' എന്ന അർഥത്തിലുള്ള verb 'lie' ആണ് — ഇതിന്റെ past tense 'lay' ആണ്.\n• 'laid' എന്നത് 'lay' (എന്തെങ്കിലും വെക്കുക) എന്ന മറ്റൊരു verb-ന്റെ past tense ആണ് — അതിന് ഒരു object നിർബന്ധം (laid the book on the table).\n• ഈ വാക്യത്തിൽ കർഷകൻ ഒന്നും 'വെക്കുന്നില്ല', സ്വയം കിടക്കുകയാണ് — object ഇല്ല. അതുകൊണ്ട് 'lay down' ആണ് ശരി.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: lie (കിടക്കുക) → lay → lain | lay (വെക്കുക) → laid → laid | lie (കള്ളം പറയുക) → lied → lied\n• 'lie' (കിടക്കുക) intransitive ആണ് — object വരില്ല.\n• 'lay' (വെക്കുക) transitive ആണ് — object വേണം: lay the plates, laid the foundation.\n• കുഴപ്പം ഇവിടെയാണ്: 'lie'-ന്റെ past form-ഉം 'lay' തന്നെ! അതുകൊണ്ട് 'lay' കണ്ടാൽ tense-ഉം object-ഉം നോക്കി ഏത് verb ആണെന്ന് തീരുമാനിക്കണം (object ഉണ്ടെങ്കിൽ 'വെക്കുക'; object ഇല്ലാതെ past ആണെങ്കിൽ 'കിടന്നു').\n• ⭐ PSC ആവർത്തനം: lie / lay / laid / lied — ഈ ചോദ്യം PSC പല തവണ ചോദിച്ചിട്ടുണ്ട് (ഉദാ: 'John ___ down on the bed for a short time after lunch' — 101/2022).\n• ഉദാഹരണ sentences:\n  1. Grandmother lay down after lunch. (lie-ന്റെ past — കിടന്നു)\n  2. The hen laid three eggs this morning. (lay-ന്റെ past — object: eggs)\n  3. The old letters had lain in the drawer for years. (lie-ന്റെ V3)\n  4. He lied to the teacher about his homework. (കള്ളം പറഞ്ഞു)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) The tired farmer lied down\n• 'lied' എന്നാൽ 'കള്ളം പറഞ്ഞു' എന്നാണ് — കിടക്കുക എന്ന അർഥമല്ല.\n• 🪤 PSC Trap: 'lie'-ന് regular -ed ചേർത്താൽ മതിയെന്ന് തോന്നിപ്പിക്കൽ — പക്ഷേ ആ form കള്ളം പറയുന്ന 'lie'-ന്റേതാണ്.\n\n(C) The tired farmer layed down\n• 'layed' എന്നൊരു വാക്ക് ഇംഗ്ലീഷിൽ ഇല്ല — spelling തെറ്റ്. 'lay'-ന്റെ past 'laid' ആണ്.\n• 🪤 PSC Trap: played, stayed പോലെ 'layed' ശരിയാണെന്ന് തോന്നും — pattern കൊണ്ടുള്ള കെണി.\n\n(D) The tired farmer lain down\n• 'lain' past participle (V3) ആണ് — ഒറ്റയ്ക്ക് verb ആയി നിൽക്കില്ല; 'had lain' / 'has lain' എന്ന് helping verb വേണം.\n• 🪤 PSC Trap: lie-ന്റെ ശരിയായ form കണ്ടതിന്റെ ആശ്വാസത്തിൽ auxiliary ഇല്ലാത്തത് ശ്രദ്ധിക്കാതെ പോകും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"കോഴി മുട്ട LAY ചെയ്യും (വെക്കും) — കോഴിക്ക് മുട്ട എന്ന object ഉണ്ട്. ക്ഷീണിച്ച ആൾ LIE ചെയ്യും (കിടക്കും) — ഒന്നും വെക്കുന്നില്ല!\"\n• Verb family ഒന്നിച്ച് പഠിക്കൂ: lie–lay–lain (കിടക്കുക), lay–laid–laid (വെക്കുക), lie–lied–lied (കള്ളം പറയുക). സമാനമായ ജോഡി: rise (സ്വയം ഉയരുക) / raise (ഉയർത്തുക — object വേണം).\n• PSC exam strategy: verb-ന് ശേഷം object ഉണ്ടോ എന്ന് ആദ്യം നോക്കൂ. Object ഇല്ലെങ്കിൽ lie family; object ഉണ്ടെങ്കിൽ lay family — ഈ ഒരു check കൊണ്ട് guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-16-Q2",
+    "paperId": "HC-DAILY-2026-12-16",
+    "questionNumber": 2,
+    "topic": "Degrees of Comparison",
+    "difficulty": "medium",
+    "questionText": "Change the following sentence into the Positive degree:\nJupiter is the largest planet in the solar system.",
+    "optionA": "No other planet in the solar system is larger than Jupiter.",
+    "optionB": "No other planet in the solar system is as large as Jupiter.",
+    "optionC": "No planet in the solar system is as large as Jupiter.",
+    "optionD": "Very few planets in the solar system are as large as Jupiter.",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) No other planet in the solar system is as large as Jupiter.\n\n• തന്നിരിക്കുന്ന വാക്യം Superlative degree-ൽ ആണ് (the largest).\n• Positive degree-ലേക്ക് മാറ്റുമ്പോൾ: No other + noun + is as + positive adjective + as + subject.\n• അർഥം അതേപടി നിലനിൽക്കുന്നു: \"സൗരയൂഥത്തിലെ മറ്റൊരു ഗ്രഹവും വ്യാഴത്തോളം വലുതല്ല\" = വ്യാഴമാണ് ഏറ്റവും വലുത്.\n• 'large' എന്ന positive form ഉപയോഗിച്ചതിനാൽ ഇത് തന്നെയാണ് Positive degree.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula:\n  Superlative: X is the largest ___.\n  Comparative: X is larger than any other ___.\n  Positive: No other ___ is as large as X.\n• മൂന്ന് degree-കളിലും അർഥം ഒന്ന് തന്നെ — മാറുന്നത് adjective-ന്റെ form മാത്രം (large / larger / largest).\n• 'other' നിർബന്ധം (subject താരതമ്യം ചെയ്യുന്ന കൂട്ടത്തിൽ തന്നെ പെടുമ്പോൾ): Jupiter-ഉം ഒരു planet ആണ്. 'No planet' എന്ന് പറഞ്ഞാൽ Jupiter-നെ Jupiter-നോട് തന്നെ താരതമ്യം ചെയ്യുന്ന യുക്തിരഹിതമായ വാക്യമാകും.\n• 'one of the + superlative' ആണെങ്കിൽ മാത്രം 'Very few ___ are as ___ as' എന്ന pattern.\n• ⭐ PSC ആവർത്തനം: Degree transformation PSC-യിൽ സ്ഥിരം; 'other' ഒഴിവാക്കിയ option ഒരു സ്ഥിരം കെണിയാണ്.\n• ഉദാഹരണ sentences:\n  1. Mount Everest is the highest peak in the world. → No other peak in the world is as high as Mount Everest.\n  2. Gold is more precious than any other metal here. → No other metal here is as precious as gold.\n  3. Kochi is one of the busiest ports in India. → Very few ports in India are as busy as Kochi.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) No other planet in the solar system is larger than Jupiter.\n• അർഥം ശരിയാണ്, പക്ഷേ 'larger than' — ഇത് Comparative degree ആണ്, Positive അല്ല.\n• 🪤 PSC Trap: 'No other' കണ്ടയുടൻ Positive എന്ന് ഉറപ്പിക്കുന്നവരെ പിടിക്കാൻ — adjective-ന്റെ form നോക്കണം.\n\n(C) No planet in the solar system is as large as Jupiter.\n• 'other' ഇല്ല — Jupiter-ഉം ഒരു planet ആയതിനാൽ \"ഒരു ഗ്രഹവും (Jupiter ഉൾപ്പെടെ) Jupiter-നോളം വലുതല്ല\" എന്ന വിചിത്ര അർഥം വരും.\n• 🪤 PSC Trap: ഒറ്റ വാക്കിന്റെ വ്യത്യാസം മാത്രം — ശ്രദ്ധയില്ലാതെ വായിച്ചാൽ ശരിയെന്ന് തോന്നും.\n\n(D) Very few planets in the solar system are as large as Jupiter.\n• ഈ pattern 'one of the largest' എന്നതിനുള്ളതാണ്. അർഥം മാറുന്നു — Jupiter ഏറ്റവും വലുത് എന്നതിന് പകരം 'വലിയവയിൽ ഒന്ന്' എന്നാകും.\n• 🪤 PSC Trap: Positive form (as large as) ഉള്ളതിനാൽ degree ശരിയെന്ന് തോന്നും — അർഥം മാറിയത് ശ്രദ്ധിക്കില്ല.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"വ്യാഴം (Jupiter) ഒരു ഗ്രഹമാണ് — അതുകൊണ്ട് മറ്റുള്ളവരെ പറയുമ്പോൾ 'OTHER' ചേർക്കണം. OTHER ഇല്ലെങ്കിൽ വ്യാഴം സ്വയം തോൽക്കും!\"\n• Subject ആ കൂട്ടത്തിൽ പെടാത്തതാണെങ്കിൽ 'other' വേണ്ട: No river in Kerala is as long as the Ganga. (ഗംഗ കേരളത്തിലെ നദിയല്ല.) അതുകൊണ്ട് എപ്പോഴും 'subject ആ കൂട്ടത്തിലാണോ?' എന്ന് ചോദിക്കുക.\n• Rule family: the + -est (Superlative) ↔ -er than any other (Comparative) ↔ No other … as … as (Positive) ↔ one of the + -est ↔ Very few … as … as.\n• PSC exam strategy: രണ്ട് ഘട്ടമായി check ചെയ്യൂ — (1) ചോദിച്ച degree-യുടെ adjective form ഉണ്ടോ? (2) അർഥവും 'other'-ഉം ശരിയാണോ? രണ്ടും ശരിയായ option മാത്രം തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-16-Q3",
+    "paperId": "HC-DAILY-2026-12-16",
+    "questionNumber": 3,
+    "topic": "Types of Sentences",
+    "difficulty": "easy",
+    "questionText": "Change the following sentence into an Exclamatory sentence:\nThe Athirappilly waterfall is a very grand sight.",
+    "optionA": "How a grand sight the Athirappilly waterfall is!",
+    "optionB": "The Athirappilly waterfall is what a grand sight!",
+    "optionC": "What a grand sight the Athirappilly waterfall is!",
+    "optionD": "What grand sight the Athirappilly waterfall is!",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) What a grand sight the Athirappilly waterfall is!\n\n• 'a very grand sight' — ഇവിടെ adjective (grand) ഒരു singular countable noun-നൊപ്പമാണ് (sight).\n• ഇത്തരം വാക്യം Exclamatory ആക്കുമ്പോൾ: What + a/an + adjective + noun + subject + verb + !\n• 'very' ഒഴിവാക്കുന്നു — ആശ്ചര്യത്തിന്റെ ശക്തി 'What' തന്നെ നൽകുന്നു.\n• Subject (the Athirappilly waterfall) verb-ന് (is) മുൻപ് വരുന്നു — Exclamatory-യിൽ statement word order ആണ്, question order അല്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula:\n  very + adjective + noun → What + (a/an) + adjective + noun + S + V!\n  very + adjective (noun ഇല്ല) → How + adjective + S + V!\n• Singular countable noun ആണെങ്കിൽ 'a/an' നിർബന്ധം (What a grand sight).\n• Plural / uncountable noun ആണെങ്കിൽ article ഇല്ല (What lovely flowers they are! / What fine weather it is!).\n• ⭐ PSC ആവർത്തനം: Assertive ↔ Exclamatory മാറ്റം PSC-യിൽ ഇടയ്ക്കിടെ വരുന്നു; What / How തിരഞ്ഞെടുപ്പാണ് പ്രധാന കെണി.\n• ഉദാഹരണ sentences:\n  1. It is a very old temple. → What an old temple it is!\n  2. The sea is very calm today. → How calm the sea is today!\n  3. These are very sweet mangoes. → What sweet mangoes these are!",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) How a grand sight the Athirappilly waterfall is!\n• 'How'-ന് തൊട്ടുപിന്നാലെ adjective വരണം — 'How a ...' എന്ന് article നേരിട്ട് വരില്ല. ('How grand a sight the waterfall is!' എന്ന literary രൂപം ശരിയാണ്, പക്ഷേ ഈ option അതല്ല.)\n• 🪤 PSC Trap: How / What രണ്ടും exclamation-ന് ഉപയോഗിക്കുന്നതുകൊണ്ട് ഏതും മതിയെന്ന് തോന്നിപ്പിക്കൽ.\n\n(B) The Athirappilly waterfall is what a grand sight!\n• Exclamatory word ('What') വാക്യത്തിന്റെ തുടക്കത്തിൽ വരണം — ഇവിടെ നടുവിലാണ്, word order തെറ്റ്.\n• 🪤 PSC Trap: യഥാർഥ വാക്യത്തിന്റെ order അതേപടി നിലനിർത്തിയതിനാൽ സുരക്ഷിതമെന്ന് തോന്നും.\n\n(D) What grand sight the Athirappilly waterfall is!\n• 'sight' singular countable noun — 'a' ഇല്ലാതെ പറ്റില്ല.\n• 🪤 PSC Trap: Formula ശരിയായി തോന്നും; ഒരു article മാത്രം കാണാതാക്കിയ കെണി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"WHAT കൂട്ടുകൂടുന്നത് NOUN-നോട്, HOW കൂട്ടുകൂടുന്നത് ADJECTIVE / ADVERB-നോട്\" — What a sight! / How grand! / How beautifully she sings! 'How'-ന് ശേഷം നേരെ adjective/adverb; 'How a…' ഒരിക്കലും ഇല്ല.\n• Rule family: What a/an + adj + singular noun | What + adj + plural/uncountable noun | How + adj/adverb — ഇവ മൂന്നും ഒരുമിച്ച് പഠിക്കൂ.\n• PSC exam strategy: (1) 'very'-ക്ക് ശേഷം noun ഉണ്ടോ എന്ന് നോക്കി What/How തീരുമാനിക്കുക, (2) article ഉണ്ടോ എന്ന് നോക്കുക, (3) subject verb-ന് മുൻപാണോ എന്ന് ഉറപ്പാക്കുക — ഒരിക്കലും miss ആകില്ല."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-16-Q4",
+    "paperId": "HC-DAILY-2026-12-16",
+    "questionNumber": 4,
+    "topic": "Parts of Speech",
+    "difficulty": "medium",
+    "questionText": "Identify the part of speech of the word in italics.\nThe angry workers __downed__ their tools and walked out of the factory.",
+    "optionA": "Verb",
+    "optionB": "Adverb",
+    "optionC": "Preposition",
+    "optionD": "Noun",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) Verb\n\n• 'downed their tools' — 'their tools' എന്ന object-നെയാണ് 'downed' നിയന്ത്രിക്കുന്നത്.\n• 'their tools' എന്ന object എടുക്കുന്നു, 'and walked out' എന്ന മറ്റൊരു verb-മായി 'and' കൊണ്ട് ചേർത്തിരിക്കുന്നു — അതുകൊണ്ട് ഇവിടെ ഇത് verb (past tense) ആയി പ്രവർത്തിക്കുന്നു.\n• 'down tools' എന്നാൽ \"പണി നിർത്തി സമരം തുടങ്ങുക\" — പണിയായുധങ്ങൾ താഴെ വെക്കുക എന്ന ചിത്രത്തിൽ നിന്ന്.\n• അർഥം: \"ദേഷ്യം പിടിച്ച തൊഴിലാളികൾ പണി നിർത്തി ഫാക്ടറിയിൽ നിന്ന് ഇറങ്ങിപ്പോയി.\"",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Part of speech = വാക്ക് വാക്യത്തിൽ ചെയ്യുന്ന ജോലി — വാക്കിന്റെ രൂപം മാത്രം നോക്കി തീരുമാനിക്കരുത്.\n• 'down' എന്ന ഒരേ വാക്ക് പല part of speech ആയി വരും:\n  – Adverb: He sat down.\n  – Preposition: She walked down the road.\n  – Adjective: I am feeling down today.\n  – Noun: life's ups and downs.\n  – Verb: The workers downed tools.\n• Verb ആണെന്ന് തിരിച്ചറിയാൻ: വാക്യത്തിലെ ജോലി നോക്കുക — subject-ന് ശേഷം വന്ന് action കാണിക്കുന്നുണ്ടോ, object എടുക്കുന്നുണ്ടോ. -ed/-ing ending മാത്രം നോക്കരുത്: 'the tired farmer', 'the broken window' എന്നിവയിൽ -ed വാക്കുകൾ adjective ആണ്.\n• ⭐ PSC ആവർത്തനം: ഒരേ വാക്ക് പല part of speech ആയി വരുന്ന ചോദ്യങ്ങൾ (fast, round, down, before) PSC-യുടെ പ്രിയപ്പെട്ട വിഷയം.\n• ഉദാഹരണ sentences:\n  1. He downed a glass of water in one gulp. (Verb)\n  2. The cat jumped down from the wall. (Adverb)\n  3. Water flowed down the hill. (Preposition)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) Adverb\n• 'down' സാധാരണ adverb ആയി വരാറുണ്ട് (sit down), പക്ഷേ adverb-ന് -ed ചേരില്ല; object-ഉം എടുക്കില്ല.\n• 🪤 PSC Trap: 'down' എന്ന് കേൾക്കുമ്പോൾ ആദ്യം മനസ്സിൽ വരുന്നത് adverb — ആ ശീലത്തെയാണ് ഈ option ലക്ഷ്യമിടുന്നത്.\n\n(C) Preposition\n• Preposition ആണെങ്കിൽ 'down the stairs' പോലെ ഒരു noun-ന് മുൻപ് വന്ന് സ്ഥാനം/ദിശ കാണിക്കും; tense ending ഉണ്ടാകില്ല.\n• 🪤 PSC Trap: തൊട്ടുപിന്നാലെ noun ('their tools') ഉള്ളതുകൊണ്ട് preposition ആണെന്ന് തോന്നിപ്പിക്കൽ.\n\n(D) Noun\n• Noun ആയിരുന്നെങ്കിൽ 'the ups and downs' പോലെ article/plural form-ൽ വരും; ഇവിടെ അത് action ആണ്, ഒരു വസ്തുവോ ആശയമോ അല്ല.\n• 🪤 PSC Trap: 'downs' എന്ന noun form ഓർമ്മയുള്ളവരെ കുഴപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"വാക്ക് ഒരു OBJECT-നെ പിടിച്ചുകൊണ്ട് ACTION ചെയ്യുന്നുണ്ടോ? എങ്കിൽ VERB!\" — 'downed their tools'-ൽ downed, tools-നെ പിടിച്ചിരിക്കുന്നു. (-ed കണ്ടതുകൊണ്ട് മാത്രം verb ആകില്ല: the tired farmer — adjective.)\n• Word family: down, up, round, fast, light, before — ഇവ ഓരോന്നും 3–4 part of speech ആയി വരും; ഓരോന്നിനും ഓരോ ഉദാഹരണ വാക്യം കുറിച്ചുവെക്കൂ.\n• PSC exam strategy: വാക്കിനെ ഒറ്റയ്ക്ക് നോക്കരുത് — അതിന് മുൻപും പിൻപുമുള്ള വാക്കുകൾ നോക്കൂ. Subject → [വാക്ക്] → object എന്ന ക്രമം കണ്ടാൽ അത് verb തന്നെ."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-16-Q5",
+    "paperId": "HC-DAILY-2026-12-16",
+    "questionNumber": 5,
+    "topic": "Infinitive and Gerunds",
+    "difficulty": "medium",
+    "questionText": "Choose the correct option to complete the sentence.\nOwing to the traffic restrictions, the committee is considering __________ the venue of the meeting to Kozhikode.",
+    "optionA": "to shift",
+    "optionB": "of shifting",
+    "optionC": "shifting",
+    "optionD": "for shifting",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) shifting\n\n• 'consider' (ആലോചിക്കുക, പരിഗണിക്കുക) എന്ന verb-ന് ശേഷം gerund (V-ing) ആണ് വരേണ്ടത്.\n• 'is considering shifting the venue' = \"വേദി മാറ്റുന്ന കാര്യം ആലോചിക്കുന്നു\".\n• Gerund-ന് മുൻപ് preposition ഒന്നും വേണ്ട — consider നേരിട്ട് gerund-നെ object ആയി എടുക്കുന്നു.\n• അർഥം: \"ഗതാഗത നിയന്ത്രണങ്ങൾ കാരണം, മീറ്റിങ്ങിന്റെ വേദി കോഴിക്കോട്ടേക്ക് മാറ്റുന്നത് കമ്മിറ്റി പരിഗണിക്കുന്നു.\"",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: consider + V-ing (✗ consider to + V1)\n• Gerund മാത്രം എടുക്കുന്ന verbs: consider, avoid, enjoy, finish, mind, suggest, deny, admit, risk, postpone, practise, keep, miss.\n• ശ്രദ്ധിക്കുക: 'He is considered to be honest' എന്ന passive രൂപത്തിലും, 'consider + object + to be' (I consider him to be honest) എന്ന രൂപത്തിലും, 'consider what/whether to do' പോലെ wh-word-നൊപ്പവും ആണ് to-infinitive വരുന്നത്. ഈ വാക്യത്തിൽ ഇവയൊന്നും ബാധകമല്ല.\n• 'think of + V-ing' ശരിയാണ് (thinking of shifting) — പക്ഷേ 'consider of' ഇല്ല.\n• ⭐ PSC ആവർത്തനം: Gerund vs Infinitive ചോദ്യങ്ങൾ PSC-യിൽ സ്ഥിരം; 'consider to' ഇന്ത്യൻ ഇംഗ്ലീഷിലെ സാധാരണ തെറ്റാണ്.\n• ഉദാഹരണ sentences:\n  1. We are considering buying a new car.\n  2. Have you considered joining the evening batch?\n  3. She considered applying for the post but changed her mind.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) to shift\n• 'consider'-ന് ശേഷം to-infinitive വരില്ല (passive, object + to be, 'consider what/whether to…' എന്നീ രൂപങ്ങൾ ഒഴികെ).\n• 🪤 PSC Trap: 'plan to shift', 'decide to shift' എന്നിവ ശരിയായതുകൊണ്ട് consider-നും അതേ pattern ആകുമെന്ന് തോന്നിപ്പിക്കൽ.\n\n(B) of shifting\n• 'think of shifting' ശരിയാണ്, പക്ഷേ consider-ന് 'of' വേണ്ട — consider നേരിട്ട് object എടുക്കുന്ന verb ആണ്.\n• 🪤 PSC Trap: think of / consider എന്നിവയുടെ അർഥം ഒന്നായതുകൊണ്ട് preposition-ഉം ഒന്നാകുമെന്ന് തോന്നും.\n\n(D) for shifting\n• 'for' ചേർക്കാൻ ഒരു കാരണവുമില്ല; 'consider for' ഒരു വ്യക്തിയെ ഒരു പദവിക്ക് പരിഗണിക്കുമ്പോഴാണ് (considered him for the post).\n• 🪤 PSC Trap: 'considered for' എന്ന മറ്റൊരു ഉപയോഗം ഓർമ്മയുള്ളവരെ കുഴപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"CONSIDER ചെയ്യുന്നത് മനസ്സിലാണ് — മനസ്സിൽ നടക്കുന്ന കാര്യം -ING ആയി ഒഴുകുന്നു: considering shifting, considering buying.\"\n• Rule family (gerund മാത്രം): Mind, Avoid, Consider, Enjoy, Finish, Suggest, Deny, Postpone, Risk, Practise — ഇവ ഒരു ലിസ്റ്റായി മനഃപാഠമാക്കൂ.\n• PSC exam strategy: blank-ന് തൊട്ടുമുൻപുള്ള verb നോക്കൂ. അത് gerund-verb ലിസ്റ്റിലുണ്ടെങ്കിൽ preposition ഇല്ലാത്ത plain V-ing option നേരെ തിരഞ്ഞെടുക്കുക — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-16-Q6",
+    "paperId": "HC-DAILY-2026-12-16",
+    "questionNumber": 6,
+    "topic": "Foreign Words and Phrases",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the foreign phrase in italics.\nThe High Court observed that the transfer order had been issued __mala fide__.",
+    "optionA": "in good faith",
+    "optionB": "without the required authority",
+    "optionC": "after a proper enquiry",
+    "optionD": "with dishonest intention",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) with dishonest intention\n\n• 'mala fide' ഒരു Latin phrase ആണ് — അക്ഷരാർഥം \"in bad faith\" (ദുരുദ്ദേശ്യത്തോടെ).\n• 'mala' = bad (ചീത്ത), 'fide' = faith (വിശ്വാസം/ഉദ്ദേശ്യം).\n• അർഥം: \"ട്രാൻസ്ഫർ ഉത്തരവ് ദുരുദ്ദേശ്യത്തോടെയാണ് ഇറക്കിയതെന്ന് ഹൈക്കോടതി നിരീക്ഷിച്ചു.\"\n• Indian court വിധികളിലും government orders-ലും സ്ഥിരം കാണുന്ന പ്രയോഗം — 'mala fide transfer' എന്ന് വാർത്തകളിൽ കേട്ടിട്ടുണ്ടാകും.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: bona fide = good faith (സദുദ്ദേശ്യത്തോടെ, യഥാർഥം) ↔ mala fide = bad faith (ദുരുദ്ദേശ്യത്തോടെ)\n• ഈ ജോഡി ഒരുമിച്ച് പഠിക്കണം — PSC ഒന്ന് ചോദിച്ചാൽ മറ്റേത് option-ൽ കാണും.\n• Etymology: Latin 'bonus' (നല്ലത്), 'malus' (ചീത്ത), 'fides' (വിശ്വാസം) — malpractice, malnutrition എന്നിവയിലെ 'mal-' തന്നെ.\n• ബന്ധപ്പെട്ട legal Latin phrases: ultra vires (അധികാരപരിധിക്ക് പുറത്ത്), sub judice (കോടതിയുടെ പരിഗണനയിൽ), prima facie (ഒറ്റനോട്ടത്തിൽ).\n• ⭐ PSC ആവർത്തനം: bona fide PSC-യിൽ പല തവണ വന്നിട്ടുണ്ട് — അതിന്റെ വിപരീതമായ mala fide-ഉം അറിഞ്ഞിരിക്കണം.\n• ഉദാഹരണ sentences:\n  1. The petitioner argued that the suspension was mala fide.\n  2. He is a bona fide resident of Thrissur.\n  3. The court found no mala fide intention on the part of the officer.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) in good faith\n• ഇത് 'bona fide'-ന്റെ അർഥമാണ് — mala fide-ന്റെ നേർ വിപരീതം.\n• 🪤 PSC Trap: Antonym-നെ option ആക്കുന്ന സ്ഥിരം കെണി — bona/mala ഏതാണ് നല്ലത് എന്ന് ഓർമ്മയില്ലാത്തവരെ പിടിക്കാൻ.\n\n(B) without the required authority\n• ഇത് 'ultra vires' (അധികാരപരിധിക്ക് പുറത്ത്) എന്ന മറ്റൊരു legal phrase-ന്റെ അർഥമാണ്. ഒരു ഉത്തരവ് അധികാരത്തോടെയാണെങ്കിലും ദുരുദ്ദേശ്യത്തോടെ ആകാം — രണ്ടും വ്യത്യസ്ത ആശയങ്ങൾ.\n• 🪤 PSC Trap: കോടതി context-ൽ ഇതും വിശ്വസനീയമായി തോന്നും.\n\n(C) after a proper enquiry\n• ഇതിന് mala fide-മായി ബന്ധമില്ല — ശരിയായ നടപടിക്രമം പാലിച്ചു എന്നാണ് ഈ option പറയുന്നത്.\n• 🪤 PSC Trap: ഔദ്യോഗിക ഭാഷ പോലെ തോന്നുന്നതുകൊണ്ട് ഊഹിച്ചെടുക്കാൻ പ്രേരിപ്പിക്കും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"MALA = MAL = ചീത്ത (malpractice, malnutrition). BONA = BONUS = നല്ലത്!\"\n• Phrase family: bona fide, mala fide, ultra vires, sub judice, prima facie, de facto, de jure — ഇവയെല്ലാം കോടതി/ഭരണ ഭാഷയിലെ Latin phrases; ഒരു ലിസ്റ്റായി പഠിക്കൂ.\n• PSC exam strategy: Latin phrase കണ്ടാൽ ആദ്യം root (mal-, bon-, sub-, ultra-) നോക്കൂ. Options-ൽ antonym-ഉം (bona fide meaning) മറ്റൊരു legal phrase-ന്റെ meaning-ഉം കെണിയായി ഉണ്ടാകും — root വെച്ച് അവ വെട്ടുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-16-Q7",
+    "paperId": "HC-DAILY-2026-12-16",
+    "questionNumber": 7,
+    "topic": "Singular and Plural",
+    "difficulty": "medium",
+    "questionText": "Which of the following compound nouns forms its plural by adding '-s' to the last word?",
+    "optionA": "commander-in-chief",
+    "optionB": "man-of-war",
+    "optionC": "looker-on",
+    "optionD": "grown-up",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) grown-up\n\n• 'grown-up'-ന്റെ plural 'grown-ups' ആണ് — '-s' അവസാനത്തെ വാക്കിലാണ് ചേർക്കുന്നത്.\n• കാരണം: 'grown-up'-ൽ ഒരു main noun ഇല്ല; ഇത് 'grown' (verb form) + 'up' (adverb) ചേർന്ന് ഉണ്ടായ noun ആണ്. അതുകൊണ്ട് മുഴുവൻ വാക്കിനും ഒടുവിൽ -s ചേർക്കുന്നു.\n• മറ്റ് മൂന്നിലും ഒരു main noun ഉണ്ട് (commander, man, looker) — plural ആക്കുമ്പോൾ ആ noun ആണ് മാറുന്നത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Compound noun-ൽ MAIN NOUN-ന് ആണ് plural. Main noun ഇല്ലെങ്കിൽ അവസാനം -s.\n• Main noun ആദ്യം വരുന്നവ (ആദ്യത്തെ വാക്ക് മാറുന്നു):\n  commander-in-chief → commanders-in-chief\n  man-of-war → men-of-war\n  looker-on → lookers-on\n  passer-by → passers-by\n  mother-in-law → mothers-in-law\n• Main noun ഇല്ലാത്തവ (അവസാനം -s): grown-up → grown-ups, take-off → take-offs, drop-out → drop-outs, forget-me-not → forget-me-nots.\n• ⭐ PSC ആവർത്തനം: commander-in-chief, mother-in-law, passer-by എന്നിവയുടെ plural PSC പല തവണ ചോദിച്ചിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The grown-ups sat on the verandah while the children played.\n  2. Several lookers-on gathered near the accident spot.\n  3. Both the mothers-in-law attended the wedding.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) commander-in-chief\n• Main noun 'commander' ആണ് — plural: commanders-in-chief. -s അവസാനം അല്ല, ആദ്യ വാക്കിൽ.\n• 🪤 PSC Trap: അവസാനത്തെ വാക്ക് 'chief' ഒരു noun ആയതുകൊണ്ട് chiefs എന്നാകുമെന്ന് തോന്നിപ്പിക്കൽ.\n\n(B) man-of-war\n• Main noun 'man' — plural men-of-war (പഴയകാല യുദ്ധക്കപ്പൽ). ആദ്യ വാക്ക് irregular plural ആയി മാറുന്നു.\n• 🪤 PSC Trap: man → men എന്ന irregular മാറ്റം കൂടി ഉള്ളതുകൊണ്ട് ആശയക്കുഴപ്പം ഇരട്ടിക്കും.\n\n(C) looker-on\n• Main noun 'looker' (നോക്കിനിൽക്കുന്നയാൾ) — plural lookers-on. 'on' ഒരു adverb മാത്രം, അതിന് plural ഇല്ല.\n• 🪤 PSC Trap: grown-up പോലെ 'വാക്ക് + adverb' എന്ന ഘടന ആയതുകൊണ്ട് അതേ നിയമം ബാധകമാകുമെന്ന് തോന്നും — പക്ഷേ ഇവിടെ 'looker' ഒരു noun ആണ്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"HEAD NOUN-നെ കണ്ടുപിടിക്കൂ — അവനാണ് plural!\" — commander, man, looker, passer ഇവയാണ് head nouns; അവയ്ക്ക് -s / plural. 'grown-up'-ൽ grown (verb form) + up (adverb) മാത്രം — head noun ഇല്ല, അതുകൊണ്ട് അവസാനം -s.\n• Word family: passers-by, lookers-on, sons-in-law, commanders-in-chief, men-of-war ↔ grown-ups, take-offs, drop-outs.\n• PSC exam strategy: compound noun-നെ ഭാഗങ്ങളായി പിരിച്ച് 'ഏതാണ് യഥാർഥ noun?' എന്ന് ചോദിക്കൂ. Noun-ഉം adverb/preposition-ഉം ആണെങ്കിൽ noun-ന് -s; verb + adverb മാത്രമാണെങ്കിൽ അവസാനം -s."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-16-Q8",
+    "paperId": "HC-DAILY-2026-12-16",
+    "questionNumber": 8,
+    "topic": "Synonyms",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of the word in italics.\nLittle Anu __cajoled__ her grandfather into buying her a kite at the beach.",
+    "optionA": "coaxed",
+    "optionB": "forced",
+    "optionC": "scolded",
+    "optionD": "thanked",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) coaxed\n\n• 'cajole' എന്നാൽ സ്നേഹത്തോടെ, മധുരമായി സംസാരിച്ച്, മുഖസ്തുതി പറഞ്ഞ് ഒരാളെക്കൊണ്ട് കാര്യം സമ്മതിപ്പിക്കുക — \"സോപ്പിട്ട് സമ്മതിപ്പിക്കുക\".\n• 'coax' എന്നതിനും അതേ അർഥം — മെല്ലെ, സൗമ്യമായി പ്രേരിപ്പിക്കുക.\n• അർഥം: \"കുഞ്ഞ് അനു അപ്പൂപ്പനെ സോപ്പിട്ട് ബീച്ചിൽ വെച്ച് ഒരു പട്ടം വാങ്ങിപ്പിച്ചു.\"\n• 'cajole someone into doing something' എന്ന pattern-ഉം 'coax someone into doing something' എന്ന pattern-ഉം ഒന്ന് തന്നെ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: cajole = coax = wheedle = sweet-talk (മധുരം പറഞ്ഞ് സമ്മതിപ്പിക്കൽ) ≠ force / compel (നിർബന്ധിക്കൽ)\n• Pattern: cajole / coax + someone + into + V-ing.\n• Etymology hint: French 'cajoler' എന്നതിൽ നിന്ന് — 'പക്ഷിയെപ്പോലെ ചിലയ്ക്കുക' എന്ന വാക്കുമായി ബന്ധമുണ്ടാകാം എന്ന് കരുതപ്പെടുന്നു.\n• ⭐ PSC ആവർത്തനം: Synonym ചോദ്യങ്ങളിൽ 'persuade' കുടുംബത്തിലെ വാക്കുകൾ (coax, cajole, induce, prevail upon) ഇടയ്ക്കിടെ വരുന്നു; antonym-ഉം 'force'-ഉം കെണിയായി വെക്കും.\n• ഉദാഹരണ sentences:\n  1. She cajoled her brother into lending her his bike.\n  2. The nurse coaxed the frightened child to take the medicine.\n  3. He tried to cajole the officer, but the officer would not bend the rules.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) forced\n• 'forced' = നിർബന്ധിച്ചു, ബലം പ്രയോഗിച്ചു. cajole-ൽ ബലമില്ല, സ്നേഹം മാത്രം — അർഥം വിപരീത ദിശയിൽ.\n• 🪤 PSC Trap: രണ്ടിലും ഫലം ഒന്നാണ് (അപ്പൂപ്പൻ പട്ടം വാങ്ങി) — രീതിയിലെ വ്യത്യാസം ശ്രദ്ധിക്കാത്തവരെ പിടിക്കാൻ.\n\n(C) scolded\n• 'scolded' = ശകാരിച്ചു. ഒരു കുട്ടി അപ്പൂപ്പനെ ശകാരിച്ച് സമ്മതിപ്പിക്കുന്ന അർഥം cajole-ന് ഇല്ല; 'into buying' എന്ന pattern-ഉം scold-ന് ചേരില്ല.\n• 🪤 PSC Trap: അപരിചിത വാക്ക് കണ്ടാൽ ഊഹിച്ച് നെഗറ്റീവ് അർഥം കൊടുക്കുന്ന ശീലത്തെ ലക്ഷ്യമിടുന്നു.\n\n(D) thanked\n• 'thanked' = നന്ദി പറഞ്ഞു — വാങ്ങിയതിന് ശേഷമുള്ള പ്രവൃത്തി; സമ്മതിപ്പിക്കൽ അല്ല.\n• 🪤 PSC Trap: കുട്ടിയും അപ്പൂപ്പനും ഉള്ള സ്നേഹമുള്ള context-ൽ ഇതും ഇണങ്ങുമെന്ന് തോന്നിപ്പിക്കൽ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"CAJOLE = CAKE + JOLLY — കേക്ക് കൊടുത്ത്, ചിരിപ്പിച്ച്, സോപ്പിട്ട് കാര്യം സാധിക്കൽ!\"\n• Word family (persuade group): coax, cajole, wheedle, induce, prevail upon, talk into ↔ opposite pressure group: force, compel, coerce, oblige.\n• PSC exam strategy: synonym ചോദ്യത്തിൽ 'ഫലം' അല്ല 'രീതി' നോക്കൂ. സൗമ്യമായ രീതിയാണോ ബലപ്രയോഗമാണോ എന്ന് തീരുമാനിച്ചാൽ ബാക്കി options എളുപ്പം വെട്ടാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-16-Q9",
+    "paperId": "HC-DAILY-2026-12-16",
+    "questionNumber": 9,
+    "topic": "Phrasal Verbs",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the phrasal verb in italics.\nThe organisers __roped in__ a popular film actor to inaugurate the book fair.",
+    "optionA": "refused to invite",
+    "optionB": "persuaded to take part",
+    "optionC": "tied up and held",
+    "optionD": "criticised publicly",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) persuaded to take part\n\n• 'rope in' (someone) എന്നാൽ ഒരാളെ ഒരു പരിപാടിയിലോ പ്രവർത്തനത്തിലോ പങ്കെടുക്കാൻ സമ്മതിപ്പിക്കുക / ചേർക്കുക.\n• അർഥം: \"പുസ്തകമേള ഉദ്ഘാടനം ചെയ്യാൻ സംഘാടകർ ഒരു പ്രശസ്ത സിനിമാ താരത്തെ കൊണ്ടുവന്നു (സമ്മതിപ്പിച്ചു).\"\n• പത്രവാർത്തകളിൽ സ്ഥിരം: \"Brand X ropes in film star as ambassador\" — ഒരാളെ ഒപ്പം ചേർക്കുക എന്ന അർഥത്തിൽ.\n• ചിത്രം: കയറെറിഞ്ഞ് (rope) ഒരാളെ നമ്മുടെ വട്ടത്തിലേക്ക് (in) വലിച്ചെടുക്കുന്നത് പോലെ — പക്ഷേ ഇവിടെ അർഥം figurative ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: rope in = persuade someone to join / help (പങ്കെടുക്കാൻ സമ്മതിപ്പിക്കുക)\n• Phrasal verb-ന്റെ അർഥം വാക്കുകളുടെ അക്ഷരാർഥമല്ല — idiomatic meaning ആണ് പ്രധാനം.\n• Pattern: rope someone in / rope in someone (+ to do something / + for something).\n• അതേ അർഥമുള്ള മറ്റ് പ്രയോഗങ്ങൾ: bring in, enlist, get someone on board, talk someone into.\n• ⭐ PSC ആവർത്തനം: Phrasal verbs PSC English-ലെ ഏറ്റവും സ്ഥിരമായ topics-ൽ ഒന്നാണ്; അക്ഷരാർഥമുള്ള option എപ്പോഴും കെണിയായി ഉണ്ടാകും.\n• ഉദാഹരണ sentences:\n  1. The school roped in a few parents to help with the annual day.\n  2. I got roped in to sell tickets for the drama.\n  3. The company has roped in a cricketer as its brand ambassador.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) refused to invite\n• ഇത് rope in-ന്റെ വിപരീത അർഥമാണ് — ഒഴിവാക്കുക (leave out).\n• 🪤 PSC Trap: Antonym-നെ option ആക്കുന്ന സ്ഥിരം രീതി.\n\n(C) tied up and held\n• 'rope' എന്ന വാക്കിന്റെ അക്ഷരാർഥം (കയറുകൊണ്ട് കെട്ടുക). ഒരു സിനിമാ താരത്തെ ഉദ്ഘാടനത്തിന് കെട്ടിയിടില്ലല്ലോ — context-ന് ചേരില്ല.\n• 🪤 PSC Trap: Phrasal verb-ന്റെ literal meaning-ൽ വീഴ്ത്താനുള്ള ക്ലാസിക് കെണി.\n\n(D) criticised publicly\n• പൊതുവേദിയിൽ വിമർശിക്കുക — 'rope in'-മായി ഒരു ബന്ധവുമില്ല; ഉദ്ഘാടനം ചെയ്യാൻ വിളിക്കുന്ന context-നും ചേരില്ല.\n• 🪤 PSC Trap: അർഥം അറിയാത്തവർ ഊഹത്തിൽ തിരഞ്ഞെടുക്കാൻ സാധ്യതയുള്ള വിശ്വസനീയ option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"കൗബോയ് കയർ (ROPE) എറിഞ്ഞ് കുതിരയെ വട്ടത്തിനകത്തേക്ക് (IN) കൊണ്ടുവരുന്നത് പോലെ — സംഘാടകർ താരത്തെ പരിപാടിക്കകത്തേക്ക് കൊണ്ടുവരുന്നു!\"\n• Phrase family: rope in (ചേർക്കുക), bring in (കൊണ്ടുവരിക), leave out (ഒഴിവാക്കുക), opt out (സ്വയം പിന്മാറുക).\n• PSC exam strategy: phrasal verb ചോദ്യത്തിൽ ആദ്യം literal meaning ഉള്ള option വെട്ടുക; പിന്നെ വാക്യത്തിന്റെ context-ൽ ഏത് അർഥം ഇണങ്ങുമെന്ന് നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-16-Q10",
+    "paperId": "HC-DAILY-2026-12-16",
+    "questionNumber": 10,
+    "topic": "One Word Substitutes",
+    "difficulty": "medium",
+    "questionText": "Choose the most suitable one-word substitute for the phrase in italics.\nThe Board made it clear that its decision to close the old branch was __final and could not be taken back__.",
+    "optionA": "irreparable",
+    "optionB": "irrevocable",
+    "optionC": "inevitable",
+    "optionD": "irresistible",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) irrevocable\n\n• 'irrevocable' = അന്തിമമായ, തിരിച്ചെടുക്കാനോ റദ്ദാക്കാനോ കഴിയാത്ത.\n• 'final and could not be taken back' എന്ന phrase-ന് കൃത്യമായ ഒറ്റവാക്ക് ഇതാണ്.\n• Etymology: ir- (not) + re- (back) + voc (call — വിളിക്കുക) + -able → \"തിരിച്ചുവിളിക്കാൻ കഴിയാത്ത\".\n• അർഥം: \"പഴയ ശാഖ അടയ്ക്കാനുള്ള തീരുമാനം അന്തിമമാണെന്ന് ബോർഡ് വ്യക്തമാക്കി.\"",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: revoke = തിരിച്ചെടുക്കുക/റദ്ദാക്കുക → irrevocable = റദ്ദാക്കാൻ കഴിയാത്തത്\n• 'ir-' എന്ന negative prefix 'r'-ൽ തുടങ്ങുന്ന വാക്കുകൾക്ക് മുൻപ്: irregular, irresponsible, irreparable, irrevocable.\n• Root 'voc/vok' (Latin vocare = വിളിക്കുക): vocal, vocation, invoke, revoke, provoke.\n• ⭐ PSC ആവർത്തനം: 'in-/ir-/im-/il-' prefix ഉള്ള one-word substitutes (illegible, inaudible, invincible, irreparable) PSC-യിൽ വളരെ സ്ഥിരം.\n• ഉദാഹരണ sentences:\n  1. Once signed, the agreement is irrevocable.\n  2. The judge's order caused irreparable damage to his reputation.\n  3. Ageing is inevitable; regret is optional.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) irreparable\n• 'irreparable' = നന്നാക്കാൻ (repair) കഴിയാത്ത — നഷ്ടം, കേട് എന്നിവയെക്കുറിച്ച്. തീരുമാനത്തെ 'തിരിച്ചെടുക്കാൻ' കഴിയാത്തത് എന്നല്ല.\n• 🪤 PSC Trap: അതേ 'ir- ... -able' രൂപവും 'മാറ്റാൻ പറ്റാത്ത' എന്ന ഏകദേശ അർഥവും — ഏറ്റവും അടുത്ത കെണി.\n\n(C) inevitable\n• 'inevitable' = ഒഴിവാക്കാൻ കഴിയാത്ത, എന്തായാലും സംഭവിക്കുന്ന. തീരുമാനം ഇതിനകം എടുത്തുകഴിഞ്ഞു — ഇനി 'സംഭവിക്കാൻ' പോകുന്നതല്ല.\n• 🪤 PSC Trap: 'final' എന്ന വാക്ക് 'ഉറപ്പായും സംഭവിക്കും' എന്ന് തെറ്റിദ്ധരിപ്പിക്കും.\n\n(D) irresistible\n• 'irresistible' = ചെറുക്കാൻ കഴിയാത്ത, വളരെ ആകർഷകമായ (an irresistible offer). Phrase-ന്റെ അർഥവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: ir-, -ible എന്ന രൂപസാദൃശ്യം കൊണ്ട് മാത്രം വെച്ച option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"RE-VOC = തിരികെ വിളിക്കുക. IR-RE-VOC-ABLE = തിരികെ വിളിക്കാൻ പറ്റാത്തത് — പറഞ്ഞ വാക്കും എടുത്ത തീരുമാനവും പിന്നെ തിരിച്ചുവിളിക്കാനാവില്ല!\" (voc = വിളി, vocal പോലെ)\n• Word family ഒന്നിച്ച്: irrevocable (റദ്ദാക്കാൻ പറ്റാത്ത), irreparable (നന്നാക്കാൻ പറ്റാത്ത), irreversible (പഴയപടി ആക്കാൻ പറ്റാത്ത), inevitable (ഒഴിവാക്കാൻ പറ്റാത്ത), irresistible (ചെറുക്കാൻ പറ്റാത്ത).\n• PSC exam strategy: 'ir-/in-' option-കൾ കുറേ ഉണ്ടെങ്കിൽ prefix മാറ്റി root-ലേക്ക് പോകൂ — revoke / repair / evitare (Latin: ഒഴിവാക്കുക) / resist. Phrase-ലെ ക്രിയ (taken back = revoke) ഏത് root-മായി ചേരുന്നു എന്ന് നോക്കിയാൽ guaranteed mark!"
+    }
   }
 ]
