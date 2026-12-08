@@ -154,5 +154,16 @@
     "categoryCode": "431/2025,432/2025,433/2025,434/2025,435/2025,856/2025,857/2025,858/2025,859/2025",
     "alphacode": "A",
     "mlRange": "71-80"
+  },
+  {
+    "id": "43-2026-M",
+    "paperCode": "043/2026 M",
+    "post": "Special Branch Asst, Excise Inspector, SI of Police, Assistant, Junior",
+    "date": "02-May-2026",
+    "medium": "M",
+    "year": "2026",
+    "categoryCode": "017/2025,187/2025,188/2025,221/2025,269/2025,382/2025,383/2025,446/2025",
+    "alphacode": "A",
+    "mlRange": "91-100"
   }
 ]
