@@ -43,5 +43,17 @@
     "categoryCode": "571/2025",
     "alphacode": "A",
     "mlRange": "91-100"
+  },
+  {
+    "id": "152-2026-M",
+    "paperCode": "152/2026/OL",
+    "post": "Clerk (Kannada and Malayalam Knowing)",
+    "dept": "Various",
+    "date": "10-Sep-2026",
+    "medium": "M",
+    "year": "2026",
+    "categoryCode": "672/2025",
+    "alphacode": "OL",
+    "mlRange": "61-80"
   }
 ]
