@@ -25358,5 +25358,1525 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) solidity\n• solidity = ഉറപ്പ്, ദൃഢത — noun ('-ity' noun suffix).\n• ചോദ്യം verb form ആണ് ചോദിക്കുന്നത്.\n• 🪤 PSC Trap: '-ify'-യും '-ity'-യും ഒറ്റനോട്ടത്തിൽ ഒരുപോലെ — ഒരക്ഷരത്തിന്റെ വ്യത്യാസം മാത്രം!\n\n(B) solidly\n• solidly = ഉറപ്പോടെ — adverb ('-ly').\n• Verb അല്ല.\n• 🪤 PSC Trap: verb-നെ വിശേഷിപ്പിക്കുന്ന വാക്കായതിനാൽ 'verb-മായി ബന്ധമുണ്ട്' എന്ന് തോന്നിപ്പിക്കും.\n\n(C) solidarity\n• solidarity = ഐക്യദാർഢ്യം, ഒരുമ — noun; അർഥവും വ്യത്യസ്തം.\n• Verb അല്ല.\n• 🪤 PSC Trap: solid-ൽ തുടങ്ങുന്ന പരിചിതമായ നീണ്ട വാക്ക് — 'ഇതായിരിക്കും derived form' എന്ന് തോന്നിക്കും.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"-IFY = ആക്കുക\" — solidify (ഖരമാക്കുക), purify (ശുദ്ധമാക്കുക), simplify (ലളിതമാക്കുക).\n• Word family: solid (adj) → solidify (v) → solidity / solidification (n) → solidly (adv).\n• PSC exam strategy: form ചോദ്യത്തിൽ ആദ്യം suffix നോക്കുക (-ify/-ise പോലുള്ളവ verb സൂചന; -ity/-ness/-tion noun സൂചന), പിന്നെ ആ വാക്ക് 'to ___' എന്ന് ചേർത്ത് verb ആയി sentence-ൽ ഉപയോഗിക്കാമോ എന്ന് പരിശോധിക്കുക (to solidify ✓, to solidity ✗) — guaranteed mark!"
     }
+  },
+  {
+    "id": "HC-DAILY-2026-12-18-Q1",
+    "paperId": "HC-DAILY-2026-12-18",
+    "questionNumber": 1,
+    "topic": "Conditionals",
+    "difficulty": "medium",
+    "questionText": "Choose the correct option to complete the sentence.\nHad the umpire checked the replay, the batsman ____________ out.",
+    "optionA": "would not be given",
+    "optionB": "would not have been given",
+    "optionC": "will not be given",
+    "optionD": "had not been given",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) would not have been given\n\n• 'Had the umpire checked the replay' എന്നത് 'If the umpire had checked the replay' എന്നതിന്റെ inverted രൂപമാണ് — 'If' ഒഴിവാക്കി 'Had' വാക്യത്തിന്റെ തുടക്കത്തിലേക്ക് വന്നിരിക്കുന്നു.\n• If + had + V3 വന്നാൽ അത് Third Conditional ആണ് — കഴിഞ്ഞുപോയ ഒരു കാര്യം 'അങ്ങനെ സംഭവിച്ചിരുന്നെങ്കിൽ' എന്ന് സങ്കൽപ്പിക്കുന്നു.\n• Third Conditional-ന്റെ result clause-ൽ would have + V3 വേണം. ഇവിടെ passive ആയതിനാൽ would (not) have been + V3 → 'would not have been given'.\n• അർഥം: അമ്പയർ replay നോക്കിയിരുന്നെങ്കിൽ batsman-നെ out വിധിക്കില്ലായിരുന്നു — പക്ഷേ നോക്കിയില്ല, അതുകൊണ്ട് out ആയി.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: If + had + V3 → would have + V3 (Third Conditional)\n• Inversion: 'If' മാറ്റി 'Had + subject + V3' എന്ന് വാക്യം തുടങ്ങാം — അർഥം മാറില്ല, ഔപചാരികത കൂടും.\n• Passive result വേണമെങ്കിൽ: would have been + V3.\n• Conditional family: First → If + V1, will + V1 | Second → If + V2, would + V1 | Third → If + had + V3, would have + V3.\n• ⭐ PSC ആവർത്തനം: Conditionals ഏതാണ്ട് എല്ലാ paper-ലും വരുന്നു; 'Had' കൊണ്ട് തുടങ്ങുന്ന inverted രൂപം PSC-യുടെ പ്രിയപ്പെട്ട trap ആണ്.\n• ഉദാഹരണ sentences:\n  1. Had she left earlier, she would have caught the train.\n  2. Had we known about the strike, we would have stayed at home.\n  3. Had the bridge been repaired, the accident would not have happened.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) would not be given\n• would + V1 (passive: would be + V3) Second Conditional-ന്റെ result ആണ്.\n• If-clause 'had + V3' ആയതിനാൽ result-ഉം past-ലേക്ക് പോകണം — ഇവിടെ ചേരില്ല.\n• 🪤 PSC Trap: 'would' കണ്ടാൽ ശരിയെന്ന് തോന്നും — പക്ഷേ 'have been' ഇല്ല.\n\n(C) will not be given\n• will First Conditional-ലാണ് — സാധ്യതയുള്ള ഭാവി കാര്യങ്ങൾക്ക്.\n• കഴിഞ്ഞുപോയ സംഭവത്തെക്കുറിച്ചുള്ള സങ്കൽപ്പത്തിൽ will വരില്ല.\n• 🪤 PSC Trap: ലളിതമായ future form കാണിച്ച് ആശയക്കുഴപ്പമുണ്ടാക്കുന്നു.\n\n(D) had not been given\n• had + V3 if-clause-ന്റെ രൂപമാണ്, result clause-ന്റേതല്ല.\n• രണ്ട് clause-ലും 'had' വന്നാൽ വാക്യം തെറ്റാകും.\n• 🪤 PSC Trap: 'Had' കൊണ്ട് തുടങ്ങിയ വാക്യത്തിൽ വീണ്ടും 'had' ഇടാൻ പ്രലോഭിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'HAD തുടക്കത്തിൽ, WOULD HAVE ഒടുക്കത്തിൽ' — Had-ൽ തുടങ്ങുന്ന വാക്യം കണ്ടാൽ ഉത്തരത്തിൽ 'would have' തിരയുക.\n• Rule family: Should you need help… (First), Were I you… (Second), Had I known… (Third) — മൂന്ന് inversion-ഉം ഒരുമിച്ച് പഠിക്കുക.\n• PSC exam strategy: ആദ്യം if-clause-ന്റെ verb form നോക്കി ഏത് conditional ആണെന്ന് തീരുമാനിക്കുക, എന്നിട്ട് മാത്രം options നോക്കുക — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-18-Q2",
+    "paperId": "HC-DAILY-2026-12-18",
+    "questionNumber": 2,
+    "topic": "Direct and Indirect Speech",
+    "difficulty": "easy",
+    "questionText": "Change the following sentence into Indirect Speech:\nThe coach said to the players, \"Don't waste your energy in the first half.\"",
+    "optionA": "The coach told the players that don't waste their energy in the first half.",
+    "optionB": "The coach asked the players if they did not waste their energy in the first half.",
+    "optionC": "The coach told the players not to waste their energy in the first half.",
+    "optionD": "The coach said the players not to waste your energy in the first half.",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) The coach told the players not to waste their energy in the first half.\n\n• Direct speech ഒരു നിർദേശം/ആജ്ഞ ആണ് — 'Don't waste…' (Imperative sentence).\n• Negative imperative indirect-ലേക്ക് മാറ്റുമ്പോൾ 'Don't + V1' എന്നത് 'not to + V1' ആകും.\n• Reporting verb 'said to' → 'told' (അല്ലെങ്കിൽ ordered/advised) ആകും; 'that' ചേർക്കില്ല.\n• Pronoun 'your' → reporter-ന്റെ കാഴ്ചപ്പാടിൽ 'their' (players-ന്റെ energy).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: said to + \"Do…\" → told + to + V1 | said to + \"Don't…\" → told + not to + V1\n• Imperative sentence-ന്റെ indirect speech-ൽ 'that' ഉപയോഗിക്കില്ല — to-infinitive ആണ് ബന്ധിപ്പിക്കുന്നത്.\n• Reporting verb വാക്യത്തിന്റെ സ്വരം അനുസരിച്ച്: command → ordered, request → requested, advice → advised, പൊതുവായി → told.\n• Pronoun മാറ്റം: you/your → കേൾക്കുന്നയാൾക്ക് അനുസരിച്ച് him/her/them/their.\n• ⭐ PSC ആവർത്തനം: Imperative → Indirect മാറ്റം PSC-യിൽ സ്ഥിരം വരുന്ന type ആണ്.\n• ഉദാഹരണ sentences:\n  1. Mother said to me, \"Don't touch the hot pan.\" → Mother told me not to touch the hot pan.\n  2. The doctor said to him, \"Take rest for a week.\" → The doctor advised him to take rest for a week.\n  3. The officer said to the guard, \"Close the gate.\" → The officer ordered the guard to close the gate.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) …told the players that don't waste…\n• Imperative-ന് 'that' ചേർത്ത്, direct speech-ലെ 'don't' മാറ്റാതെ വെച്ചിരിക്കുന്നു.\n• Indirect-ൽ 'don't' നിലനിൽക്കില്ല; 'not to' ആകണം.\n• 🪤 PSC Trap: Statement-ന്റെ നിയമം ('that') command-ലേക്ക് കൊണ്ടുവരാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(B) …asked the players if they did not waste…\n• 'asked … if' Yes/No question-ന്റെ indirect രൂപമാണ്.\n• Direct speech ഒരു ചോദ്യമല്ല, നിർദേശമാണ് — അർഥം തന്നെ മാറിപ്പോകുന്നു.\n• 🪤 PSC Trap: request ആണെങ്കിൽ പോലും 'asked them not to…' ആണ് വരേണ്ടത്, 'if' അല്ല.\n\n(D) …said the players not to waste your energy…\n• 'said' ന് ശേഷം നേരിട്ട് object (the players) വരില്ല — 'told the players' വേണം.\n• 'your' മാറ്റാതെ വെച്ചതും തെറ്റാണ്.\n• 🪤 PSC Trap: 'not to' ശരിയായതിനാൽ മുഴുവൻ ശരിയെന്ന് തോന്നും — രണ്ട് ചെറിയ തെറ്റുകൾ ഒളിപ്പിച്ചിരിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'DON'T → NOT TO, DO → TO' — ആജ്ഞ കണ്ടാൽ 'that' മറക്കുക, 'to' ഓർക്കുക.\n• Rule family: say/tell വ്യത്യാസം — say to + person, tell + person (നേരിട്ട്). 'said him' എപ്പോഴും തെറ്റ്.\n• PSC exam strategy: imperative ആണെങ്കിൽ 'that' ഉള്ളതും 'if' ഉള്ളതുമായ options ആദ്യം വെട്ടുക, പിന്നെ pronoun ശരിയാണോ എന്ന് നോക്കുക — ഒരിക്കലും miss ആകില്ല!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-18-Q3",
+    "paperId": "HC-DAILY-2026-12-18",
+    "questionNumber": 3,
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "medium",
+    "questionText": "Choose the correct verb to complete the sentence.\nThe police ____________ cordoned off the area after the landslide.",
+    "optionA": "have",
+    "optionB": "has",
+    "optionC": "is",
+    "optionD": "was",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) have\n\n• 'Police' എന്ന noun-ന് അവസാനം 's' ഇല്ലെങ്കിലും ഇത് എപ്പോഴും plural ആയിട്ടാണ് ഉപയോഗിക്കുന്നത്.\n• Plural subject-ന് plural verb → 'have cordoned off'.\n• 'cordoned off' (വളഞ്ഞു തടഞ്ഞു) past participle ആയതിനാൽ present perfect-ന് have/has വേണം — is/was ഇവിടെ ചേരില്ല.\n• ഒരു പോലീസുകാരനെ പറയണമെങ്കിൽ 'a policeman / a police officer' — 'a police' എന്ന് പറയില്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Police / Cattle / People / Clergy / Gentry + plural verb (are/have/were)\n• ഈ nouns-ന് singular രൂപമില്ല; അർഥം എപ്പോഴും 'ഒരു കൂട്ടം ആളുകൾ/മൃഗങ്ങൾ' ആണ്.\n• Committee, team, family പോലുള്ള collective nouns singular-ഉം plural-ഉം ആകാം; police എപ്പോഴും plural.\n• ⭐ PSC ആവർത്തനം: Police, cattle, people എന്നിവ Subject-Verb Agreement-ലും Singular-Plural-ലും പലതവണ വന്നിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The police are investigating the robbery.\n  2. The cattle were grazing near the river.\n  3. The people of the village have built a new school.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) has\n• Singular verb — police singular ആണെന്ന് കരുതിയാൽ മാത്രം ചേരും.\n• Police എപ്പോഴും plural ആയതിനാൽ has തെറ്റാണ്.\n• 🪤 PSC Trap: 's' ഇല്ലാത്ത noun singular ആണെന്ന ധാരണ മുതലെടുക്കുന്നു.\n\n(C) is\n• Singular ആണ്; കൂടാതെ 'is cordoned off the area' എന്ന് passive ആക്കിയാൽ പിന്നാലെ object വരുന്നതിനാൽ വാക്യഘടന തകരും.\n• 🪤 PSC Trap: ചെറിയ, പരിചിതമായ verb ആയതിനാൽ വേഗത്തിൽ തിരഞ്ഞെടുക്കാൻ തോന്നും.\n\n(D) was\n• Singular past; 'was cordoned off the area' ഘടനയും തെറ്റ്.\n• 🪤 PSC Trap: 'after the landslide' എന്ന past സൂചന കണ്ട് past tense വേണമെന്ന് തോന്നിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'പോലീസ് ഒരിക്കലും ഒറ്റയ്ക്ക് വരില്ല' — എപ്പോഴും സംഘമായി, അതുകൊണ്ട് plural verb!\n• Word family: police, cattle, people, clergy, gentry, poultry — എല്ലാം plural verb എടുക്കും.\n• PSC exam strategy: subject 's' ഇല്ലാത്ത ഒരു group noun ആണെങ്കിൽ ഈ list ഓർക്കുക; ശേഷം verb-ന് പിന്നിലെ ഭാഗം (V3 + object) നോക്കി has/have ആണോ is/was ആണോ എന്ന് ഉറപ്പിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-18-Q4",
+    "paperId": "HC-DAILY-2026-12-18",
+    "questionNumber": 4,
+    "topic": "Correlatives",
+    "difficulty": "medium",
+    "questionText": "Complete the sentence with the correct option.\nKeep the certificates in a safe place lest they ____________ misplaced.",
+    "optionA": "would be",
+    "optionB": "should be",
+    "optionC": "will be",
+    "optionD": "might not be",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) should be\n\n• 'Lest' എന്നാൽ 'അങ്ങനെ സംഭവിക്കാതിരിക്കാൻ / ഭയന്ന്' എന്നർഥം — for fear that, in case.\n• Lest-ന് ശേഷം 'should' ആണ് correlative ആയി വരുന്നത് (subjunctive base form-ഉം ശരിയാണ്: lest they be misplaced — പക്ഷേ അത് option-ൽ ഇല്ല).\n• ഇവിടെ passive ആയതിനാൽ should be + V3 → 'should be misplaced'.\n• അർഥം: സർട്ടിഫിക്കറ്റുകൾ നഷ്ടപ്പെടാതിരിക്കാൻ സുരക്ഷിതമായ സ്ഥലത്ത് വെക്കുക.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: lest + subject + should + V1 (passive: should be + V3)\n• Lest-ൽ തന്നെ negative അർഥമുണ്ട് — അതിനാൽ പിന്നാലെ 'not' ചേർക്കരുത്.\n• Correlative pairs: either…or, neither…nor, no sooner…than, hardly…when, lest…should — ജോഡി മാറ്റിക്കൂടാ.\n• ⭐ PSC ആവർത്തനം: lest…should Correlatives-ലും Correction of Sentences-ലും ഇടയ്ക്കിടെ വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Walk slowly lest you should slip on the wet floor.\n  2. He wrote down the number lest he should forget it.\n  3. Cover the food lest it should be spoiled by flies.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) would be\n• would conditional-നും reported future-നും ഉള്ളതാണ്; lest-ന്റെ ജോഡി അല്ല.\n• 🪤 PSC Trap: should-ന്റെ 'സഹോദരൻ' ആയ would കൊടുത്ത് ആശയക്കുഴപ്പം.\n\n(C) will be\n• Lest-ന് ശേഷം will ഉപയോഗിക്കില്ല — മുൻകരുതൽ പ്രകടിപ്പിക്കാൻ should വേണം.\n• 🪤 PSC Trap: സാധാരണ future ആയി തോന്നുന്നതിനാൽ സ്വാഭാവികമായി തോന്നും.\n\n(D) might not be\n• Lest-ൽ തന്നെ 'not' അർഥം ഉള്ളതിനാൽ വീണ്ടും 'not' ചേർത്താൽ double negative ആയി അർഥം തിരിയും — 'നഷ്ടപ്പെടാൻ വേണ്ടി' എന്നാകും!\n• 🪤 PSC Trap: മലയാളത്തിൽ 'നഷ്ടപ്പെടാതിരിക്കാൻ' എന്ന് ചിന്തിക്കുമ്പോൾ 'not' ചേർക്കാൻ തോന്നും — അതാണ് കെണി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'LEST-ന്റെ BEST friend SHOULD' — lest കണ്ടാൽ should, not ഇല്ല!\n• Rule family: lest…should, no sooner…than, hardly/scarcely…when, though…yet, such…as — ഒരു card-ൽ എഴുതി ദിവസവും നോക്കുക.\n• PSC exam strategy: 'lest' ഉള്ള വാക്യത്തിൽ 'not' ഉള്ള option ഉടനെ വെട്ടുക; ബാക്കിയിൽ should തിരഞ്ഞെടുക്കുക — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-18-Q5",
+    "paperId": "HC-DAILY-2026-12-18",
+    "questionNumber": 5,
+    "topic": "Correction of Sentences",
+    "difficulty": "easy",
+    "questionText": "Choose the correct version of the section in italics.\n__The bus reached to Kottayam__ only after midnight.",
+    "optionA": "The bus reached to Kottayam",
+    "optionB": "The bus reached at Kottayam",
+    "optionC": "The bus was reached to Kottayam",
+    "optionD": "The bus reached Kottayam",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) The bus reached Kottayam\n\n• 'Reach' (എത്തിച്ചേരുക) ഒരു transitive verb ആണ് — അതിന് നേരിട്ട് object (സ്ഥലം) വരും, ഇടയിൽ preposition വേണ്ട.\n• അതിനാൽ 'reached to Kottayam' / 'reached at Kottayam' തെറ്റ്; 'reached Kottayam' ശരി.\n• 'Arrive' ആണെങ്കിൽ preposition വേണം: arrived at/in Kottayam — ഈ വ്യത്യാസമാണ് ചോദ്യം പരീക്ഷിക്കുന്നത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: reach + place (preposition ഇല്ല) | arrive + at (ചെറിയ സ്ഥലം) / in (നഗരം, രാജ്യം)\n• Preposition ആവശ്യമില്ലാത്ത മറ്റ് verbs: discuss, enter (ഒരു സ്ഥലത്തേക്ക്), resemble, attack, marry, approach, accompany.\n• ⭐ PSC ആവർത്തനം: അനാവശ്യ preposition ('discuss about', 'enter into the room') Correction of Sentences-ലെ സ്ഥിരം ചോദ്യമാണ്.\n• ഉദാഹരണ sentences:\n  1. We reached the airport two hours early.\n  2. The train arrived at Shoranur late in the evening.\n  3. The team discussed the plan before the match.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) The bus reached to Kottayam\n• ഇതാണ് ചോദ്യത്തിലെ തെറ്റ് — reach-ന് ശേഷം 'to' വേണ്ട.\n• 🪤 PSC Trap: 'go to', 'come to' പോലെ 'reach to' എന്നും തോന്നും — അതേ മാതൃക പ്രയോഗിക്കാൻ പ്രലോഭനം.\n\n(B) The bus reached at Kottayam\n• 'at' arrive-നൊപ്പമാണ്, reach-നൊപ്പമല്ല.\n• 🪤 PSC Trap: 'arrived at' എന്നതിന്റെ ഓർമ്മ reach-ലേക്ക് മാറ്റാൻ ശ്രമിക്കുന്നു.\n\n(C) The bus was reached to Kottayam\n• Passive രൂപം — ബസ് എത്തിച്ചേർന്നു എന്ന active അർഥം നഷ്ടപ്പെടുന്നു; 'to' എന്ന തെറ്റും അതുപോലെ തന്നെ.\n• 🪤 PSC Trap: രണ്ട് തെറ്റുകൾ ഒരുമിച്ച് — നീളമുള്ള option കൂടുതൽ 'formal' ആയി തോന്നിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'REACH നേരിട്ട് REACH ചെയ്യും' — ഇടയിൽ ആരും (preposition) വേണ്ട!\n• Word family: reach, enter, discuss, resemble, marry, attack, approach — ഈ verbs-ന് നേരിട്ട് object.\n• PSC exam strategy: Spot-the-error-ൽ verb-ന് ശേഷം ഒരു preposition കണ്ടാൽ, ആ verb-ന് ശരിക്കും preposition വേണോ എന്ന് ആദ്യം ചോദിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-18-Q6",
+    "paperId": "HC-DAILY-2026-12-18",
+    "questionNumber": 6,
+    "topic": "One Word Substitutes",
+    "difficulty": "medium",
+    "questionText": "Choose the one-word substitute for the phrase given below.\nA person who is indifferent or hostile to art and culture",
+    "optionA": "connoisseur",
+    "optionB": "aesthete",
+    "optionC": "philistine",
+    "optionD": "bohemian",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) philistine\n\n• Philistine = കല, സാഹിത്യം, സംസ്കാരം എന്നിവയോട് താൽപ്പര്യമില്ലാത്ത, അവയെ വിലകുറച്ചു കാണുന്ന ആൾ.\n• ചോദ്യത്തിലെ 'indifferent or hostile to art and culture' (കലയോട് ഉദാസീനത/വിരോധം) എന്നതിന് ഇത് കൃത്യമായി ചേരുന്നു.\n• Etymology hint: ബൈബിളിലെ Philistines എന്ന ജനതയുടെ പേരിൽ നിന്ന്; ജർമ്മൻ സർവകലാശാല വിദ്യാർഥികൾ പഠിപ്പില്ലാത്ത നാട്ടുകാരെ 'Philister' എന്ന് വിളിച്ചതിലൂടെയും, Matthew Arnold-ന്റെ എഴുത്തിലൂടെയുമാണ് ഇന്നത്തെ അർഥം English-ൽ ഉറച്ചത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Philistine = കലയെ അവഗണിക്കുന്നവൻ | Connoisseur / Aesthete = കലയെ ആസ്വദിക്കുന്നവൻ\n• കലയുമായി ബന്ധപ്പെട്ട one-word substitutes ഒരു കുടുംബമായി പഠിക്കുക.\n• ⭐ PSC ആവർത്തനം: One Word Substitutes എല്ലാ PSC English section-ലും ഉണ്ട്; വ്യക്തികളെ വിവരിക്കുന്ന വാക്കുകളാണ് കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. Only a philistine would call this temple mural a waste of paint.\n  2. He is a connoisseur of Carnatic music.\n  3. The young poet lived a bohemian life in the city.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) connoisseur\n• ഒരു വിഷയത്തിൽ (കല, ഭക്ഷണം, സംഗീതം) ആഴത്തിലുള്ള അറിവും നല്ല അഭിരുചിയുമുള്ള വിദഗ്ധൻ.\n• ചോദ്യത്തിലെ അർഥത്തിന് നേർവിപരീതം.\n• 🪤 PSC Trap: 'art' എന്ന വാക്ക് കണ്ട് art-മായി ബന്ധമുള്ള ഏത് വാക്കും ശരിയെന്ന് തോന്നിപ്പിക്കുന്നു.\n\n(B) aesthete\n• സൗന്ദര്യവും കലയും ആഴത്തിൽ ആസ്വദിക്കുന്ന വ്യക്തി.\n• ഇതും വിപരീത അർഥം — കലയോട് സ്നേഹമുള്ളയാൾ.\n• 🪤 PSC Trap: അപരിചിതമായ spelling ഉള്ളതിനാൽ 'കഠിനമായ വാക്ക് = ശരി' എന്ന ധാരണ ഉപയോഗിക്കുന്നു.\n\n(D) bohemian\n• സാമൂഹിക നിയമങ്ങൾ വകവെക്കാതെ സ്വതന്ത്രമായി ജീവിക്കുന്ന കലാകാരൻ/എഴുത്തുകാരൻ.\n• കലയോട് വിരോധമില്ല — ജീവിതശൈലിയാണ് വ്യത്യസ്തം.\n• 🪤 PSC Trap: 'സാധാരണക്കാരിൽ നിന്ന് വ്യത്യസ്തൻ' എന്ന ആശയം കൊണ്ട് ആശയക്കുഴപ്പം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'PHILISTINE-ന് FILL ചെയ്യാൻ ART ഇല്ല' — മനസ്സിൽ കലയ്ക്ക് ഇടമില്ലാത്തവൻ!\n• Word family: philistine (കലാവിരോധി), connoisseur (വിദഗ്ധ ആസ്വാദകൻ), aesthete (സൗന്ദര്യാസ്വാദകൻ), dilettante (ഉപരിപ്ലവമായി കല ആസ്വദിക്കുന്നവൻ), bohemian (സ്വതന്ത്ര കലാജീവിതം).\n• PSC exam strategy: definition-ന്റെ tone (positive/negative) ആദ്യം നോക്കുക — ഇവിടെ negative ആയതിനാൽ positive വാക്കുകൾ (connoisseur, aesthete) ഉടനെ ഒഴിവാക്കാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-18-Q7",
+    "paperId": "HC-DAILY-2026-12-18",
+    "questionNumber": 7,
+    "topic": "Phrasal Verbs",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the phrasal verb in italics.\nThe investigators finally __zeroed in on__ the real cause of the fire.",
+    "optionA": "ignored completely",
+    "optionB": "focused attention on",
+    "optionC": "accidentally found",
+    "optionD": "reported publicly",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) focused attention on\n\n• 'Zero in on' = ഒരു പ്രത്യേക കാര്യത്തിലേക്ക് ശ്രദ്ധ മുഴുവൻ കേന്ദ്രീകരിക്കുക, ലക്ഷ്യം കൃത്യമായി കണ്ടെത്തുക.\n• വാക്യത്തിൽ: അന്വേഷകർ ഒടുവിൽ തീപിടുത്തത്തിന്റെ യഥാർഥ കാരണത്തിലേക്ക് ശ്രദ്ധ കേന്ദ്രീകരിച്ചു.\n• Origin hint: തോക്കിന്റെ കാഴ്ചയന്ത്രം (sight) 'zero' ചെയ്ത് ലക്ഷ്യത്തിലേക്ക് കൃത്യമായി ഉന്നം പിടിക്കുന്നതിൽ നിന്നാണ് ഈ പ്രയോഗം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: zero in on = focus on = home in on = concentrate on\n• Phrasal verb-ന്റെ അർഥം ഓരോ വാക്കിന്റെയും അർഥം കൂട്ടിയാൽ കിട്ടില്ല — 'zero' (പൂജ്യം) എന്നതുമായി ഇവിടെ ബന്ധമില്ല.\n• Three-part phrasal verb: verb + adverb + preposition (zero + in + on) — 'on'-ന് ശേഷം object വരും.\n• ⭐ PSC ആവർത്തനം: Phrasal Verbs ഓരോ paper-ലും 1–2 ചോദ്യം; meaning-in-italics type ആണ് കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. The doctors zeroed in on the infection that was causing the fever.\n  2. The photographer zeroed in on the bird's nest.\n  3. Let's zero in on the main problem instead of discussing everything.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) ignored completely\n• പൂർണമായും അവഗണിച്ചു — zero in on-ന്റെ നേർവിപരീതം.\n• 🪤 PSC Trap: 'zero' എന്ന വാക്ക് കണ്ട് 'ഒന്നുമില്ല / പരിഗണിച്ചില്ല' എന്ന literal അർഥം എടുക്കാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(C) accidentally found\n• യാദൃച്ഛികമായി കണ്ടെത്തി — ഇത് come across / stumble upon-ന്റെ അർഥമാണ്.\n• Zero in on ബോധപൂർവമായ, ലക്ഷ്യമിട്ടുള്ള ശ്രദ്ധയാണ്.\n• 🪤 PSC Trap: 'finally … the real cause' എന്നത് ഒരു കണ്ടെത്തലായി തോന്നിക്കുന്നു.\n\n(D) reported publicly\n• പരസ്യമായി അറിയിച്ചു — announce / make public-ന്റെ അർഥം.\n• അന്വേഷണ സന്ദർഭത്തിൽ ചേരുമെന്ന് തോന്നുമെങ്കിലും phrasal verb-ന്റെ അർഥമല്ല.\n• 🪤 PSC Trap: സന്ദർഭത്തിന് യോജിക്കുന്ന ഒരു പ്രവൃത്തി കൊടുത്ത് യഥാർഥ അർഥത്തിൽ നിന്ന് ശ്രദ്ധ മാറ്റുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ZERO IN = ZOOM IN' — ക്യാമറ zoom ചെയ്യുന്നതുപോലെ ഒരു ബിന്ദുവിലേക്ക് ശ്രദ്ധ!\n• Word family: zero in on, home in on, focus on, concentrate on — എല്ലാം 'ശ്രദ്ധ കേന്ദ്രീകരിക്കുക'.\n• PSC exam strategy: Phrasal verb-ലെ ആദ്യ വാക്കിന്റെ literal അർഥത്തിൽ നിന്ന് വരുന്ന option (ഇവിടെ 'ignored') മിക്കപ്പോഴും trap ആണ്; വാക്യത്തിന്റെ മൊത്തം അർഥം നോക്കി തീരുമാനിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-18-Q8",
+    "paperId": "HC-DAILY-2026-12-18",
+    "questionNumber": 8,
+    "topic": "Compound Words",
+    "difficulty": "easy",
+    "questionText": "Which one of the following words is formed by joining two independent words?",
+    "optionA": "watchful",
+    "optionB": "unwatched",
+    "optionC": "watching",
+    "optionD": "wristwatch",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) wristwatch\n\n• Wristwatch = wrist (കൈത്തണ്ട) + watch (വാച്ച്) — രണ്ട് സ്വതന്ത്ര വാക്കുകൾ ചേർന്ന ഒരു പുതിയ വാക്ക്.\n• രണ്ടോ അതിലധികമോ സ്വതന്ത്ര വാക്കുകൾ ചേർന്നുണ്ടാകുന്ന വാക്കാണ് compound word.\n• ബാക്കി മൂന്നും 'watch' എന്ന ഒറ്റ വാക്കിനൊപ്പം prefix/suffix ചേർത്തതാണ് — അവ derived words ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Word + Word = Compound | Prefix/Suffix + Word = Derived word\n• Compound words മൂന്ന് രൂപത്തിൽ: closed (wristwatch, toothpick), hyphenated (mother-in-law, well-known), open (post office, bus stop).\n• -ful, -ing, -ness, -ly, un-, re- എന്നിവ സ്വതന്ത്രമായി നിൽക്കുന്ന വാക്കുകളല്ല — affixes ആണ്.\n• ⭐ PSC ആവർത്തനം: 'Which is a compound word?' type PSC-യിൽ ഇടയ്ക്കിടെ; distractors മിക്കപ്പോഴും suffix ചേർന്ന വാക്കുകൾ.\n• ഉദാഹരണ sentences:\n  1. Grandpa still winds his old wristwatch every morning.\n  2. The toothpick fell under the table.\n  3. We waited near the bus stop for an hour.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) watchful\n• watch + suffix '-ful' (ശ്രദ്ധയുള്ള) — adjective ഉണ്ടാക്കുന്ന suffix.\n• '-ful' 'full' എന്ന വാക്കിൽ നിന്ന് വന്നതാണെങ്കിലും ഇവിടെ suffix ആയാണ് പ്രവർത്തിക്കുന്നത്; അതിനാൽ derived word.\n• 🪤 PSC Trap: 'full' എന്ന വാക്കുമായുള്ള സാമ്യം കൊണ്ട് compound ആണെന്ന് തോന്നിപ്പിക്കുന്നു.\n\n(B) unwatched\n• prefix 'un-' + watch + suffix '-ed' — ആരും ശ്രദ്ധിക്കാത്ത.\n• രണ്ട് affixes ഉണ്ട്, രണ്ടാമതൊരു സ്വതന്ത്ര വാക്കില്ല.\n• 🪤 PSC Trap: നീളം കൂടിയ വാക്ക് 'രണ്ട് ഭാഗം' ഉള്ളതായി തോന്നിക്കും.\n\n(C) watching\n• watch + '-ing' — verb-ന്റെ present participle/gerund രൂപം.\n• 🪤 PSC Trap: പരിചിതമായ രൂപമായതിനാൽ ശ്രദ്ധിക്കാതെ തിരഞ്ഞെടുക്കാൻ സാധ്യത.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'രണ്ടായി മുറിച്ചു നോക്കുക' — രണ്ട് കഷണവും dictionary-യിൽ സ്വന്തമായുള്ള വാക്കാണോ? എങ്കിൽ compound! (wrist ✔ + watch ✔)\n• Word family: wristwatch, toothpick, footpath, sunrise, bookshelf — closed compounds.\n• PSC exam strategy: options-ൽ ഒരേ root ആവർത്തിക്കുമ്പോൾ (watch, watchful, watching…) root മാറ്റി ബാക്കി ഭാഗം ഒരു സ്വതന്ത്ര വാക്കാണോ എന്ന് നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-18-Q9",
+    "paperId": "HC-DAILY-2026-12-18",
+    "questionNumber": 9,
+    "topic": "Synonyms",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of the word in italics.\nThe __inquisitive__ child kept asking the guide about every painting in the museum.",
+    "optionA": "indifferent",
+    "optionB": "obedient",
+    "optionC": "curious",
+    "optionD": "impatient",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) curious\n\n• Inquisitive = എല്ലാം അറിയാൻ ആകാംക്ഷയുള്ള, ചോദ്യങ്ങൾ ചോദിച്ചുകൊണ്ടേയിരിക്കുന്ന.\n• വാക്യത്തിൽ: കുട്ടി ഓരോ ചിത്രത്തെക്കുറിച്ചും guide-നോട് ചോദിച്ചുകൊണ്ടിരുന്നു — ഇതാണ് 'curious' സ്വഭാവം.\n• Etymology hint: Latin 'inquirere' (അന്വേഷിക്കുക) — inquire, inquiry എന്നിവയുടെ അതേ കുടുംബം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: inquisitive = curious = eager to know | Antonym: indifferent / uninterested\n• Synonym ചോദ്യത്തിൽ വാക്യത്തിലെ context clue ആണ് ഏറ്റവും വലിയ സഹായം — ഇവിടെ 'kept asking'.\n• 'Inquisitive' ചിലപ്പോൾ 'മറ്റുള്ളവരുടെ കാര്യം അമിതമായി അന്വേഷിക്കുന്ന' (nosy) എന്ന negative അർഥത്തിലും വരാം; അടിസ്ഥാന അർഥം curious തന്നെ.\n• ⭐ PSC ആവർത്തനം: Synonyms-ൽ antonym-നെ distractor ആക്കുന്നത് PSC-യുടെ സ്ഥിരം രീതി.\n• ഉദാഹരണ sentences:\n  1. Inquisitive students make a classroom lively.\n  2. The curious kitten sniffed every corner of the new house.\n  3. My neighbour is too inquisitive about our family matters.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) indifferent\n• ഉദാസീനമായ, താൽപ്പര്യമില്ലാത്ത — inquisitive-ന്റെ നേർ antonym.\n• 🪤 PSC Trap: Antonym-നെ synonym-ന്റെ സ്ഥാനത്ത് കൊടുക്കുന്ന പതിവ് കെണി.\n\n(B) obedient\n• അനുസരണയുള്ള — പറഞ്ഞത് ചെയ്യുന്ന സ്വഭാവം; അറിയാനുള്ള ആഗ്രഹവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: 'child' എന്ന വാക്കുമായി സാധാരണ ചേരുന്ന ഒരു നല്ല ഗുണം കൊടുത്ത് ആശയക്കുഴപ്പം.\n\n(D) impatient\n• ക്ഷമയില്ലാത്ത — കാത്തിരിക്കാൻ കഴിയാത്ത അവസ്ഥ.\n• തുടർച്ചയായി ചോദിക്കുന്നത് അക്ഷമയായി തോന്നാമെങ്കിലും വാക്കിന്റെ അർഥം അതല്ല.\n• 🪤 PSC Trap: 'kept asking' എന്നതിനെ അക്ഷമയായി വ്യാഖ്യാനിക്കാൻ പ്രലോഭിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'INQUISITIVE-ൽ ഒരു INQUIRY ഒളിച്ചിരിപ്പുണ്ട്' — എപ്പോഴും inquire ചെയ്യുന്നവൻ = curious!\n• Word family: inquire, inquiry, inquisitive; synonyms: curious, questioning, prying, nosy (അവസാന രണ്ടും negative).\n• PSC exam strategy: ആദ്യം antonym കണ്ടെത്തി ഒഴിവാക്കുക, പിന്നെ വാക്യത്തിലെ context clue-മായി ചേരുന്നത് തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-18-Q10",
+    "paperId": "HC-DAILY-2026-12-18",
+    "questionNumber": 10,
+    "topic": "Abbreviations",
+    "difficulty": "easy",
+    "questionText": "In banking, 'NPA' stands for",
+    "optionA": "National Pension Account",
+    "optionB": "Non-Performing Asset",
+    "optionC": "Net Profit Allocation",
+    "optionD": "Non-Payable Advance",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) Non-Performing Asset\n\n• NPA = Non-Performing Asset (കിട്ടാക്കടം) — ബാങ്ക് കൊടുത്ത വായ്പയുടെ മുതലോ പലിശയോ 90 ദിവസത്തിലധികം തിരിച്ചടയ്ക്കാതിരുന്നാൽ ആ വായ്പ NPA ആയി കണക്കാക്കും.\n• ബാങ്കിന് വരുമാനം നൽകാത്ത ('perform' ചെയ്യാത്ത) asset ആയതിനാലാണ് ഈ പേര്.\n• ബാങ്കിങ്ങ്, സാമ്പത്തിക വാർത്തകളിൽ സ്ഥിരം കാണുന്ന abbreviation.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: N-P-A → Non-Performing Asset (കിട്ടാക്കടം)\n• Abbreviation ചോദ്യങ്ങളിൽ ഓരോ അക്ഷരവും ഏത് വാക്കാണ് എന്നതിനൊപ്പം ആ term ഏത് മേഖലയിലേതാണ് (banking, science, govt) എന്നും ഓർക്കുക.\n• Banking abbreviations ഒരുമിച്ച് പഠിക്കാം: NPA, EMI, NEFT, RTGS, IFSC, KYC, CRR, SLR.\n• ⭐ PSC ആവർത്തനം: Banking/Economics abbreviations PSC English-ലും GK-യിലും വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Rising NPAs have weakened the balance sheets of several banks.\n  2. The bank classified the unpaid loan as an NPA.\n  3. Strict recovery measures helped the bank reduce its NPAs.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) National Pension Account\n• NPA-യുടെ ബാങ്കിങ്ങ് അർഥമല്ല; ദേശീയ പെൻഷൻ പദ്ധതിയുടെ ചുരുക്കം NPS (National Pension System) ആണ്.\n• 🪤 PSC Trap: NPS എന്ന യഥാർഥ abbreviation-ന്റെ ഓർമ്മ ഉപയോഗിച്ച് ആശയക്കുഴപ്പം.\n\n(C) Net Profit Allocation\n• ലാഭവിഹിതവുമായി ബന്ധപ്പെട്ടതുപോലെ തോന്നിക്കുന്ന കൃത്രിമ വിപുലീകരണം.\n• 🪤 PSC Trap: 'Net', 'Profit' എന്നിവ ബാങ്കിങ്ങ് വാക്കുകളായതിനാൽ വിശ്വസനീയമായി തോന്നും.\n\n(D) Non-Payable Advance\n• 'Non-' കൊണ്ട് തുടങ്ങുന്നതിനാൽ ശരിയുമായി സാമ്യമുണ്ട്, പക്ഷേ ഇങ്ങനെ ഒരു ബാങ്കിങ്ങ് term ഇല്ല.\n• 🪤 PSC Trap: ആദ്യ വാക്ക് മാത്രം ഓർമ്മയുള്ളവരെ കുടുക്കാൻ — 'Non-' ശരി, ബാക്കി തെറ്റ്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Not Paying Anything' — തിരിച്ച് ഒന്നും അടയ്ക്കാത്ത വായ്പ = NPA!\n• Word family: NPA (കിട്ടാക്കടം), EMI (Equated Monthly Instalment), KYC (Know Your Customer), NEFT (National Electronic Funds Transfer).\n• PSC exam strategy: ശരിയായ ഒരു ഭാഗം ('Non-') രണ്ട് options-ൽ വന്നാൽ, മുഴുവൻ phrase-ഉം ഒരു യഥാർഥ term ആണോ എന്ന് ചിന്തിക്കുക — കൃത്രിമമായി തോന്നുന്നത് ഒഴിവാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-19-Q1",
+    "paperId": "HC-DAILY-2026-12-19",
+    "questionNumber": 1,
+    "topic": "Auxiliary Verbs",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank with the most suitable auxiliary.\nAll the lights in the house are off; the family ____________ be asleep.",
+    "optionA": "ought",
+    "optionB": "must",
+    "optionC": "need",
+    "optionD": "dare",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) must\n\n• വീട്ടിലെ എല്ലാ ലൈറ്റുകളും off ആണ് — ഈ തെളിവ് വെച്ച് 'കുടുംബം ഉറങ്ങുകയായിരിക്കും' എന്ന് ഉറപ്പോടെ ഊഹിക്കുന്നു.\n• ഇങ്ങനെ തെളിവിന്റെ അടിസ്ഥാനത്തിലുള്ള ഉറച്ച നിഗമനത്തിന് (logical deduction) 'must + V1' ഉപയോഗിക്കുന്നു.\n• must be asleep = 'ഉറങ്ങുകയായിരിക്കണം, സംശയമില്ല'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: തെളിവ് + ഉറച്ച ഊഹം → must + V1 | ഉറപ്പായും അല്ല → can't + V1\n• Must-ന് രണ്ട് അർഥം: (1) നിർബന്ധം — You must wear a helmet. (2) ഉറച്ച നിഗമനം — He must be tired.\n• Ought-ന് ശേഷം എപ്പോഴും 'to' വേണം (ought to); need, dare എന്നിവ modal ആയി വരുന്നത് പ്രധാനമായും negative/question വാക്യങ്ങളിലാണ്.\n• ⭐ PSC ആവർത്തനം: Modals-ന്റെ അർഥവ്യത്യാസം (deduction, permission, obligation) Auxiliary Verbs ചോദ്യങ്ങളിൽ സ്ഥിരം.\n• ഉദാഹരണ sentences:\n  1. She has been working since morning; she must be hungry.\n  2. The road is wet; it must have rained last night.\n  3. He has just eaten a full meal; he can't be hungry now.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) ought\n• Ought എപ്പോഴും 'ought to + V1' ആയിട്ടാണ് വരുന്നത്; 'ought be' തെറ്റാണ്.\n• അർഥവും ചേരില്ല — ought to കടമ/ഉപദേശം കാണിക്കുന്നു.\n• 🪤 PSC Trap: should-ന്റെ അർഥമുള്ള modal ആയതിനാൽ സ്വാഭാവികമായി തോന്നും, പക്ഷേ 'to' ഇല്ല.\n\n(C) need\n• Modal 'need' പ്രധാനമായും negative/question-ൽ (You need not come) — positive statement-ൽ ഇങ്ങനെ വരില്ല.\n• 'ആവശ്യം' എന്ന അർഥം ഇവിടെ ചേരില്ല.\n• 🪤 PSC Trap: 'need be' എന്ന ശബ്ദം പരിചിതമായി തോന്നിക്കുന്നു.\n\n(D) dare\n• Dare = 'ധൈര്യപ്പെടുക' — ഉറങ്ങാൻ ധൈര്യം വേണ്ട!\n• Modal dare-ഉം negative/question-ലാണ് സാധാരണ (How dare you…?).\n• 🪤 PSC Trap: അപൂർവമായ modal കൊടുത്ത് വിദ്യാർഥിയെ സംശയത്തിലാക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Detective MUST' — ഡിറ്റക്ടീവിനെപ്പോലെ തെളിവ് കണ്ട് ഉറപ്പോടെ പറയുമ്പോൾ must!\n• Rule family: must be (ഉറപ്പായും ആണ്), may/might be (ആകാം), can't be (ഉറപ്പായും അല്ല), must have been (കഴിഞ്ഞ കാര്യത്തിൽ ഉറപ്പ്).\n• PSC exam strategy: വാക്യത്തിൽ ഒരു തെളിവ് (lights off, road wet) കണ്ടാൽ deduction ആണെന്ന് ഉറപ്പിക്കുക; ആദ്യം 'to' വേണ്ട modal (ought) വെട്ടുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-19-Q2",
+    "paperId": "HC-DAILY-2026-12-19",
+    "questionNumber": 2,
+    "topic": "Infinitive and Gerunds",
+    "difficulty": "easy",
+    "questionText": "Choose the correct option to complete the sentence.\nYou paid for lunch yesterday, so please let me ____________ the bill today.",
+    "optionA": "to pay",
+    "optionB": "paying",
+    "optionC": "pay",
+    "optionD": "paid",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) pay\n\n• 'Let' എന്ന verb-ന് ശേഷം 'to' ഇല്ലാത്ത bare infinitive (V1) ആണ് വരേണ്ടത്.\n• let + object (me) + V1 (pay) → 'let me pay the bill'.\n• അർഥം: ഇന്നലെ നീ പണം കൊടുത്തു, അതുകൊണ്ട് ഇന്ന് ഞാൻ ബില്ല് കൊടുക്കട്ടെ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: let / make / see / hear / watch + object + V1 (to ഇല്ല)\n• ഈ verbs active voice-ൽ bare infinitive എടുക്കും. Make, see, hear എന്നിവ passive ആകുമ്പോൾ 'to' തിരികെ വരും: He was made to wait.\n• Allow / permit എന്നിവയ്ക്ക് 'to' വേണം: allow me to pay — let-മായി ഇതാണ് വ്യത്യാസം.\n• ⭐ PSC ആവർത്തനം: let/make + bare infinitive PSC-യിൽ Infinitive ചോദ്യങ്ങളിലും Correction ചോദ്യങ്ങളിലും വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The guard let us enter the hall.\n  2. The teacher made the students read the poem twice.\n  3. I heard her sing at the school festival.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) to pay\n• 'let me to pay' തെറ്റാണ് — let-ന് ശേഷം 'to' വരില്ല.\n• 🪤 PSC Trap: 'allow me to pay' ശരിയായതിനാൽ അതേ മാതൃക let-ലും പ്രയോഗിക്കാൻ തോന്നും.\n\n(B) paying\n• Gerund (V-ing) — let-ന് ശേഷം gerund വരില്ല.\n• 🪤 PSC Trap: 'enjoy paying', 'mind paying' പോലുള്ള രൂപങ്ങളുടെ ഓർമ്മ ഉപയോഗിക്കുന്നു.\n\n(D) paid\n• Past participle — 'let me paid' വ്യാകരണപരമായി തെറ്റ്.\n• 🪤 PSC Trap: 'yesterday' എന്ന വാക്ക് കണ്ട് past form വേണമെന്ന് തോന്നിപ്പിക്കുന്നു; പക്ഷേ ബില്ല് കൊടുക്കുന്നത് 'today' ആണ്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'LET-ന് TO-വിനെ ഇഷ്ടമല്ല' — Let me go, Let him speak, Let us play!\n• Rule family: let, make, have (causative), see, hear, watch, feel → bare infinitive; allow, permit, want, ask → to + V1.\n• PSC exam strategy: blank-ന് തൊട്ടുമുമ്പ് let/make + object കണ്ടാൽ, 'to' ഇല്ലാത്ത V1 option നേരെ തിരഞ്ഞെടുക്കുക — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-19-Q3",
+    "paperId": "HC-DAILY-2026-12-19",
+    "questionNumber": 3,
+    "topic": "Degrees of Comparison",
+    "difficulty": "easy",
+    "questionText": "Choose the correct option to complete the sentence.\nThis new suitcase is twice as heavy ____________ my old one.",
+    "optionA": "than",
+    "optionB": "as",
+    "optionC": "so",
+    "optionD": "like",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) as\n\n• 'twice as heavy as' — ഇരട്ടി ഭാരം എന്ന് താരതമ്യം ചെയ്യുമ്പോൾ as + adjective + as എന്ന ഘടന തന്നെ വേണം.\n• ആദ്യത്തെ 'as' വാക്യത്തിൽ ഉണ്ട്; രണ്ടാമത്തേതും 'as' ആയിരിക്കണം.\n• അർഥം: പുതിയ suitcase-ന് പഴയതിന്റെ ഇരട്ടി ഭാരമുണ്ട്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: twice / three times / half + as + adjective + as\n• Positive degree-ൽ തുല്യത/ഗുണിതം പറയാൻ 'as … as'; നിഷേധത്തിൽ 'not so/as … as'.\n• Comparative degree ആണെങ്കിൽ മാത്രം 'than': heavier than.\n• ⭐ PSC ആവർത്തനം: as…as, so…as, than എന്നിവ കലർത്തിയ options Degrees of Comparison-ൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. Our new hall is three times as large as the old one.\n  2. This mango is half as sweet as the one we bought last week.\n  3. Kochi is not as cold as Munnar in December.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) than\n• 'than' comparative degree-നോടൊപ്പമാണ് (heavier than). 'as heavy than' ഘടന തെറ്റാണ്.\n• 🪤 PSC Trap: 'twice' എന്ന വാക്ക് 'കൂടുതൽ' എന്ന് തോന്നിപ്പിക്കുന്നതിനാൽ than ഇടാൻ പ്രലോഭനം.\n\n(C) so\n• 'so … as' negative വാക്യങ്ങളിൽ മാത്രം (not so heavy as) — ഇവിടെ positive ആണ്, കൂടാതെ ആദ്യ 'as'-ന് ശേഷം 'so' വരില്ല.\n• 🪤 PSC Trap: so…as എന്ന correlative ഓർമ്മയിൽ ഉള്ളവരെ കുടുക്കാൻ.\n\n(D) like\n• 'like' ഒരു preposition ആണ് — സാദൃശ്യം (similar to) കാണിക്കുന്നു, as…as ഘടനയിൽ വരില്ല.\n• 🪤 PSC Trap: സംസാരഭാഷയിൽ 'like' ധാരാളം കേൾക്കുന്നതിനാൽ സ്വാഭാവികമായി തോന്നും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'AS വന്നാൽ AS തന്നെ പോകും' — as…as ഒരു ജോഡിയാണ്, ഒന്ന് കണ്ടാൽ മറ്റേത് തിരയുക.\n• Rule family: as…as (തുല്യം), not so/as…as (കുറവ്), -er/more…than (കൂടുതൽ), the -est/most (ഏറ്റവും).\n• PSC exam strategy: blank-ന് മുമ്പുള്ള adjective-ന്റെ രൂപം നോക്കുക — positive (heavy) ആണെങ്കിൽ as; comparative (heavier) ആണെങ്കിൽ മാത്രം than."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-19-Q4",
+    "paperId": "HC-DAILY-2026-12-19",
+    "questionNumber": 4,
+    "topic": "Types of Sentences",
+    "difficulty": "medium",
+    "questionText": "Identify the type of the following sentence.\nThe power came back, and the children ran out to play.",
+    "optionA": "Simple",
+    "optionB": "Complex",
+    "optionC": "Compound",
+    "optionD": "Compound-Complex",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Compound\n\n• വാക്യത്തിൽ രണ്ട് independent clauses ഉണ്ട്: (1) The power came back (2) the children ran out to play.\n• രണ്ടും സ്വന്തമായി അർഥപൂർണമായ വാക്യങ്ങളാണ്; അവയെ coordinating conjunction 'and' ചേർത്തിരിക്കുന്നു.\n• ഇങ്ങനെ രണ്ടോ അതിലധികമോ main clauses ചേർന്നതാണ് Compound sentence.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Simple = 1 main clause | Compound = 2+ main clauses (and, but, or, so, yet) | Complex = 1 main + 1+ subordinate (because, when, although, if, who…) | Compound-Complex = 2+ main + 1+ subordinate\n• Coordinating conjunctions (FANBOYS: for, and, nor, but, or, yet, so) തുല്യ പ്രാധാന്യമുള്ള clauses-നെ ചേർക്കുന്നു.\n• 'to play' ഒരു infinitive phrase ആണ് — അത് പ്രത്യേക clause അല്ല.\n• ⭐ PSC ആവർത്തനം: Simple/Compound/Complex തിരിച്ചറിയലും പരിവർത്തനവും PSC-യിൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. Simple: The children ran out to play after the rain.\n  2. Compound: It was late, but the shop was still open.\n  3. Complex: When the power came back, the children ran out to play.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Simple\n• Simple sentence-ൽ ഒരു finite verb ഉള്ള ഒരു clause മാത്രം. ഇവിടെ രണ്ട് finite verbs (came, ran) രണ്ട് subjects-നൊപ്പം ഉണ്ട്.\n• 🪤 PSC Trap: വാക്യം ചെറുതായതിനാൽ simple ആണെന്ന് തോന്നിപ്പിക്കുന്നു.\n\n(B) Complex\n• Complex-ൽ subordinate clause വേണം (when, because, although പോലുള്ളവ ചേർന്ന്). 'and' subordinating conjunction അല്ല.\n• 🪤 PSC Trap: 'came back' കഴിഞ്ഞ് 'ran out' എന്ന് കാലക്രമം ഉള്ളതിനാൽ 'when' ഉള്ളതുപോലെ തോന്നും.\n\n(D) Compound-Complex\n• ഇതിന് രണ്ട് main clauses-നൊപ്പം കുറഞ്ഞത് ഒരു subordinate clause കൂടി വേണം. ഇവിടെ subordinate clause ഇല്ല.\n• 🪤 PSC Trap: 'to play' എന്ന infinitive-നെ ഒരു clause ആയി എണ്ണാൻ പ്രലോഭിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'FANBOYS = Compound-ന്റെ കൂട്ടുകാർ' — for, and, nor, but, or, yet, so കണ്ടാൽ രണ്ട് വശത്തും പൂർണ വാക്യമുണ്ടോ എന്ന് നോക്കുക.\n• Rule family: and/but/or → Compound; when/because/if/although/who → Complex; രണ്ടും ചേർന്നാൽ → Compound-Complex.\n• PSC exam strategy: ആദ്യം finite verbs (tense ഉള്ള verbs) എണ്ണുക, പിന്നെ അവയെ ചേർക്കുന്ന conjunction ഏത് തരം എന്ന് നോക്കുക — ഒരിക്കലും miss ആകില്ല!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-19-Q5",
+    "paperId": "HC-DAILY-2026-12-19",
+    "questionNumber": 5,
+    "topic": "Parts of Speech",
+    "difficulty": "medium",
+    "questionText": "Identify the part of speech of the word in italics.\nThe children waited __inside__ until the rain stopped.",
+    "optionA": "Adverb",
+    "optionB": "Preposition",
+    "optionC": "Noun",
+    "optionD": "Adjective",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) Adverb\n\n• 'inside' ഇവിടെ 'waited' എന്ന verb-നെ വിശേഷിപ്പിക്കുന്നു — കുട്ടികൾ എവിടെ കാത്തിരുന്നു? → അകത്ത്.\n• 'inside'-ന് ശേഷം ഒരു noun/object ഇല്ല (inside the hall എന്നല്ല), അതുകൊണ്ട് ഇത് preposition അല്ല, adverb of place ആണ്.\n• 'until the rain stopped' ഒരു പ്രത്യേക clause ആണ് — അത് inside-ന്റെ object അല്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Word + noun/pronoun (object) → Preposition | Word + object ഇല്ല → Adverb\n• inside, outside, above, below, before, after, near, round എന്നിവ സന്ദർഭം അനുസരിച്ച് preposition-ഉം adverb-ഉം ആകും.\n• ഒരു വാക്കിന്റെ part of speech അത് വാക്യത്തിൽ ചെയ്യുന്ന ജോലി (function) അനുസരിച്ചാണ് — വാക്കിന്റെ രൂപം അനുസരിച്ചല്ല.\n• ⭐ PSC ആവർത്തനം: ഒരേ വാക്ക് പല parts of speech ആയി വരുന്ന ചോദ്യങ്ങൾ PSC-യുടെ പ്രിയപ്പെട്ടവയാണ്.\n• ഉദാഹരണ sentences:\n  1. Adverb: Please come inside.\n  2. Preposition: The keys are inside the drawer.\n  3. Noun: The inside of the box was painted red.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) Preposition\n• Preposition-ന് ശേഷം ഒരു object വേണം (inside the room). ഇവിടെ object ഇല്ല.\n• 🪤 PSC Trap: 'inside' സാധാരണ preposition ആയി കാണുന്നതിനാൽ ഉടനെ അത് തിരഞ്ഞെടുക്കാൻ തോന്നും — ഇതാണ് പ്രധാന കെണി.\n\n(C) Noun\n• 'the inside of the house' എന്നപോലെ article-ഓടൊപ്പം വരുമ്പോഴാണ് noun. ഇവിടെ അങ്ങനെയല്ല.\n• 🪤 PSC Trap: സ്ഥലത്തെ സൂചിപ്പിക്കുന്നതിനാൽ noun ആണെന്ന് തോന്നിക്കും.\n\n(D) Adjective\n• Adjective ഒരു noun-നെ വിശേഷിപ്പിക്കും (the inside pocket). ഇവിടെ inside ഒരു noun-നെയും വിശേഷിപ്പിക്കുന്നില്ല.\n• 🪤 PSC Trap: 'inside pocket', 'inside information' പോലുള്ള പ്രയോഗങ്ങളുടെ ഓർമ്മ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'OBJECT ഉണ്ടെങ്കിൽ PREPOSITION, ഒറ്റയ്ക്കാണെങ്കിൽ ADVERB' — inside the room (prep) vs come inside (adv).\n• Word family: inside, outside, above, below, behind, near, before, after — എല്ലാം ഈ രണ്ട് വേഷവും കെട്ടും.\n• PSC exam strategy: italics-ലുള്ള വാക്കിന് തൊട്ടുപിന്നാലെ എന്താണ് എന്ന് നോക്കുക — noun ആണോ, അതോ പുതിയ clause/വാക്യാവസാനമാണോ?"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-19-Q6",
+    "paperId": "HC-DAILY-2026-12-19",
+    "questionNumber": 6,
+    "topic": "Foreign Words and Phrases",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the foreign phrase in italics.\nEven at eighty, my grandmother is full of __joie de vivre__.",
+    "optionA": "a feeling of having experienced something before",
+    "optionB": "a cheerful enjoyment of life",
+    "optionC": "a social blunder",
+    "optionD": "a state of boredom",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) a cheerful enjoyment of life\n\n• Joie de vivre (ഷ്വാ ദ് വീവ്ര്) ഒരു French phrase ആണ് — അക്ഷരാർഥം 'joy of living' (ജീവിക്കുന്നതിന്റെ ആനന്ദം).\n• ജീവിതത്തോടുള്ള ഉന്മേഷവും സന്തോഷവും നിറഞ്ഞ മനോഭാവത്തെയാണ് ഇത് സൂചിപ്പിക്കുന്നത്.\n• വാക്യത്തിൽ: എൺപതാം വയസ്സിലും മുത്തശ്ശി ജീവിതോന്മേഷം നിറഞ്ഞവളാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: joie (joy) + de (of) + vivre (to live) = joy of living\n• French phrases English-ൽ: joie de vivre (ജീവിതാനന്ദം), déjà vu (മുമ്പ് അനുഭവിച്ചതുപോലെ തോന്നൽ), faux pas (സാമൂഹിക അബദ്ധം), ennui (മടുപ്പ്), raison d'être (നിലനിൽപ്പിന്റെ കാരണം).\n• ⭐ PSC ആവർത്തനം: Foreign Words and Phrases മിക്ക paper-ലും ഒരു ചോദ്യം — French, Latin phrases ആണ് കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. The children's joie de vivre filled the whole house with laughter.\n  2. I had a strange feeling of déjà vu when I entered the old school.\n  3. Calling the chief guest by the wrong name was a terrible faux pas.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) a feeling of having experienced something before\n• ഇത് 'déjà vu' എന്ന French phrase-ന്റെ അർഥമാണ്.\n• 🪤 PSC Trap: രണ്ടും French ആയതിനാലും 'de/dé' ശബ്ദം ഉള്ളതിനാലും ആശയക്കുഴപ്പം.\n\n(C) a social blunder\n• ഇത് 'faux pas' (ഫോ പാ)-യുടെ അർഥം.\n• 🪤 PSC Trap: PSC-യിൽ സ്ഥിരം വരുന്ന മറ്റൊരു French phrase-ന്റെ അർഥം distractor ആക്കിയിരിക്കുന്നു.\n\n(D) a state of boredom\n• ഇത് 'ennui' (ഓൺവീ) എന്ന French വാക്കിന്റെ അർഥം — joie de vivre-ന്റെ ഏതാണ്ട് വിപരീതം.\n• 🪤 PSC Trap: വിപരീതാർഥം കൊടുത്ത് ശ്രദ്ധയില്ലാതെ വായിക്കുന്നവരെ കുടുക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'JOIE = JOY, VIVRE = VIVID LIFE' — joy നിറഞ്ഞ vivid ജീവിതം = joie de vivre!\n• Word family: joie de vivre, bon vivant (ജീവിതം ആസ്വദിക്കുന്നയാൾ), ennui (മടുപ്പ്), déjà vu, faux pas — ഒരുമിച്ച് പഠിക്കുക.\n• PSC exam strategy: Foreign phrase-ലെ ഒരു വാക്കെങ്കിലും English-ലെ ഏതെങ്കിലും വാക്കുമായി സാമ്യമുണ്ടോ (joie → joy) എന്ന് നോക്കുക — അതാണ് ഏറ്റവും വലിയ സൂചന."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-19-Q7",
+    "paperId": "HC-DAILY-2026-12-19",
+    "questionNumber": 7,
+    "topic": "Singular and Plural",
+    "difficulty": "medium",
+    "questionText": "Pick out the noun that is used only in the plural form.",
+    "optionA": "village",
+    "optionB": "suburb",
+    "optionC": "boundary",
+    "optionD": "outskirts",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) outskirts\n\n• Outskirts = ഒരു നഗരത്തിന്റെയോ പട്ടണത്തിന്റെയോ പുറംഭാഗങ്ങൾ, അതിർത്തിപ്രദേശങ്ങൾ.\n• ഈ noun എപ്പോഴും plural രൂപത്തിലാണ് ഉപയോഗിക്കുന്നത്: on the outskirts of Thrissur. 'an outskirt' എന്ന് പറയാറില്ല.\n• ബാക്കി മൂന്ന് nouns-നും സാധാരണ singular-ഉം plural-ഉം (village/villages, suburb/suburbs, boundary/boundaries) ഉണ്ട്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: എപ്പോഴും plural ആയ nouns → plural verb: The outskirts are…\n• ഈ കുടുംബത്തിലെ മറ്റ് nouns: belongings, surroundings, premises (കെട്ടിടവും പരിസരവും എന്ന അർഥത്തിൽ), proceeds (വരുമാനം), alms, thanks, congratulations.\n• ജോടിയായ വസ്തുക്കൾ (scissors, trousers, spectacles) — ഇവയും plural form-ൽ മാത്രം.\n• ⭐ PSC ആവർത്തനം: 'always plural' nouns Singular-Plural-ലും Subject-Verb Agreement-ലും വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. They built a new house on the outskirts of Kottayam.\n  2. Please keep your belongings with you during the journey.\n  3. Smoking is not allowed on the premises.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) village\n• സാധാരണ countable noun — one village, two villages.\n• 🪤 PSC Trap: outskirts-നോട് അർഥബന്ധമുള്ള (ഗ്രാമപ്രദേശം) വാക്കായതിനാൽ ആശയക്കുഴപ്പം.\n\n(B) suburb\n• നഗരത്തിനടുത്തുള്ള ജനവാസ പ്രദേശം — singular (a suburb), plural (suburbs) രണ്ടും ഉണ്ട്.\n• 🪤 PSC Trap: അർഥത്തിൽ outskirts-നോട് ഏറ്റവും അടുത്ത വാക്ക് — 'suburbs' എന്ന plural രൂപം ധാരാളം കേൾക്കുന്നതിനാൽ എപ്പോഴും plural ആണെന്ന് തോന്നും.\n\n(C) boundary\n• അതിർത്തി — a boundary, boundaries. സാധാരണ countable noun.\n• 🪤 PSC Trap: 'അതിർത്തി' എന്ന അർഥം outskirts-ന്റെ അർഥവുമായി ചേർന്നുപോകുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'OUTSKIRTS-ൽ S എപ്പോഴും പുറത്ത് നിൽക്കും' — s ഒഴിവാക്കാൻ പറ്റാത്ത വാക്ക്!\n• Word family: outskirts, belongings, surroundings, premises, proceeds, alms, thanks, congratulations.\n• PSC exam strategy: ഓരോ option-ന്റെയും singular രൂപം മനസ്സിൽ പറഞ്ഞു നോക്കുക — 'a village' ✔, 'a suburb' ✔, 'a boundary' ✔, 'an outskirt' ✘ — ചേരാത്തതാണ് ഉത്തരം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-19-Q8",
+    "paperId": "HC-DAILY-2026-12-19",
+    "questionNumber": 8,
+    "topic": "Idioms",
+    "difficulty": "easy",
+    "questionText": "Choose the correct meaning of the idiom in italics.\nLife as a first-year medical student is not __a bed of roses__.",
+    "optionA": "a difficult struggle",
+    "optionB": "a beautiful garden",
+    "optionC": "an easy and comfortable situation",
+    "optionD": "a romantic relationship",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) an easy and comfortable situation\n\n• 'A bed of roses' = സുഖകരവും എളുപ്പമുള്ളതുമായ അവസ്ഥ / ജീവിതം.\n• മിക്കപ്പോഴും negative രൂപത്തിലാണ് വരുന്നത്: 'not a bed of roses' = എളുപ്പമല്ല, കഷ്ടപ്പാടുണ്ട്.\n• വാക്യത്തിൽ: ഒന്നാം വർഷ മെഡിക്കൽ വിദ്യാർഥിയുടെ ജീവിതം അത്ര സുഖകരമല്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: a bed of roses = an easy, comfortable life | not a bed of roses = not easy\n• Idiom-ന്റെ അർഥം ചോദിക്കുമ്പോൾ italics-ലുള്ള ഭാഗത്തിന്റെ മാത്രം അർഥം നൽകണം — 'not' വാക്യത്തിന്റെ ഭാഗമാണ്, idiom-ന്റേതല്ല.\n• സമാന idioms: a bed of thorns (കഷ്ടപ്പാട് നിറഞ്ഞ അവസ്ഥ), a piece of cake (വളരെ എളുപ്പം), plain sailing (തടസ്സമില്ലാത്ത മുന്നേറ്റം).\n• ⭐ PSC ആവർത്തനം: Idioms എല്ലാ paper-ലും; ഇത്തരം 'not + idiom' വാക്യങ്ങളിൽ PSC മിക്കപ്പോഴും വിപരീത option-ഉം കൊടുക്കും.\n• ഉദാഹരണ sentences:\n  1. Running a small business is not a bed of roses.\n  2. After years of struggle, life became a bed of roses for the family.\n  3. Being a farmer in this drought is a bed of thorns.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) a difficult struggle\n• ഇത് 'not a bed of roses' എന്ന മുഴുവൻ phrase-ന്റെ അർഥമാണ് — idiom-ന്റെ (a bed of roses) അർഥമല്ല.\n• 🪤 PSC Trap: വാക്യത്തിലെ 'not' കൂടി ചേർത്ത് അർഥം എടുക്കാൻ പ്രലോഭിപ്പിക്കുന്നു — ഏറ്റവും അപകടകരമായ കെണി.\n\n(B) a beautiful garden\n• Literal അർഥം — റോസാപ്പൂക്കളുടെ തോട്ടം. Idiom-ന് ആലങ്കാരിക അർഥമാണ്.\n• 🪤 PSC Trap: 'roses' കണ്ട് പൂന്തോട്ടം എന്ന് ചിന്തിക്കുന്നവരെ കുടുക്കുന്നു.\n\n(D) a romantic relationship\n• റോസാപ്പൂവ് പ്രണയവുമായി ബന്ധപ്പെട്ടതാണെന്ന ധാരണ — പക്ഷേ ഈ idiom-ന് അങ്ങനെ അർഥമില്ല.\n• 🪤 PSC Trap: റോസ് = പ്രണയം എന്ന പൊതു ബിംബം ഉപയോഗിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: റോസാപ്പൂ ഇതളുകൾ വിരിച്ച മൃദുവായ ഒരു കിടക്ക സങ്കൽപ്പിക്കുക — അതിൽ കിടക്കുന്നത്ര സുഖം = a bed of roses!\n• Word family: a bed of roses / a bed of thorns, a piece of cake, plain sailing, uphill task.\n• PSC exam strategy: underline ചെയ്ത ഭാഗത്തിന്റെ മാത്രം അർഥം നോക്കുക; വാക്യത്തിലെ 'not' idiom-ൽ ഉൾപ്പെടുന്നില്ലെങ്കിൽ അതിനെ മാറ്റി നിർത്തുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-19-Q9",
+    "paperId": "HC-DAILY-2026-12-19",
+    "questionNumber": 9,
+    "topic": "Words Often Confused",
+    "difficulty": "hard",
+    "questionText": "Choose the correct word to complete the sentence.\nAfter winning three matches in a row, the team grew ____________ and lost to a much weaker side.",
+    "optionA": "complacent",
+    "optionB": "complaisant",
+    "optionC": "compliant",
+    "optionD": "complimentary",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) complacent\n\n• Complacent = സ്വന്തം നേട്ടത്തിൽ അമിതമായി തൃപ്തിപ്പെട്ട്, ജാഗ്രത കുറഞ്ഞ (smugly self-satisfied).\n• തുടർച്ചയായി മൂന്ന് മത്സരം ജയിച്ചതിന്റെ അഹങ്കാരത്തിൽ ടീം ശ്രദ്ധ കുറച്ചു — അതുകൊണ്ട് ദുർബലരായ എതിരാളികളോട് തോറ്റു.\n• വാക്യത്തിന്റെ കാരണം-ഫലം (cause-effect) ബന്ധം complacent-ന് മാത്രമേ ചേരൂ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: complaCENT = self-CENTred satisfaction (അമിത ആത്മസംതൃപ്തി) | complaiSANT = eager to please (മറ്റുള്ളവരെ പ്രീതിപ്പെടുത്താൻ ഉത്സാഹമുള്ള)\n• Compliant = നിയമങ്ങൾ/ആജ്ഞകൾ അനുസരിക്കുന്ന. Complimentary = പ്രശംസിക്കുന്ന / സൗജന്യമായ.\n• ശബ്ദസാമ്യമുള്ള വാക്കുകളിൽ ശരിയായത് കണ്ടെത്താൻ വാക്യത്തിന്റെ അർഥപരമായ സൂചന (ഇവിടെ 'lost to a much weaker side') ഉപയോഗിക്കുക.\n• ⭐ PSC ആവർത്തനം: Words Often Confused-ൽ ഒരേ തുടക്കമുള്ള (compl-) വാക്കുകളുടെ കൂട്ടം PSC-ക്ക് പ്രിയപ്പെട്ടതാണ്.\n• ഉദാഹരണ sentences:\n  1. Don't become complacent just because you topped the mock test.\n  2. The complaisant host agreed to every request of his guests.\n  3. All new buildings must be compliant with the fire safety rules.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) complaisant\n• മറ്റുള്ളവരെ സന്തോഷിപ്പിക്കാൻ ഉത്സാഹമുള്ള, വഴങ്ങുന്ന സ്വഭാവം.\n• വിജയത്തിന് ശേഷമുള്ള അലസതയും തോൽവിയും ഈ അർഥവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: complacent-ഉമായി ഒരേ ഉച്ചാരണം പോലെ തോന്നുന്നതിനാൽ ഏറ്റവും വലിയ കെണി.\n\n(C) compliant\n• നിയമങ്ങൾ അനുസരിക്കുന്ന — rule-compliant.\n• അനുസരണ തോൽവിക്ക് കാരണമാകുന്നില്ല; വാക്യത്തിന്റെ യുക്തിക്ക് ചേരില്ല.\n• 🪤 PSC Trap: 'compl-' എന്ന അതേ തുടക്കം കൊണ്ട് ആശയക്കുഴപ്പം.\n\n(D) complimentary\n• പ്രശംസിക്കുന്ന (complimentary remarks) അല്ലെങ്കിൽ സൗജന്യം (complimentary tickets).\n• ടീമിന്റെ മാനസികാവസ്ഥയെ വിവരിക്കാൻ ചേരില്ല.\n• 🪤 PSC Trap: complement/compliment കുടുംബത്തിലെ ഒരു വാക്ക് കൂടി ചേർത്ത് കുഴപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'CompLACENT → LAZY after winning' (ജയിച്ച ശേഷം അലസത) | 'CompLAISANT → PLEASANT to everyone' (എല്ലാവരോടും വഴങ്ങൽ).\n• Word family: complacent / complaisant / compliant / complimentary / complementary — compl- കുടുംബം ഒരു table ആക്കി പഠിക്കുക.\n• PSC exam strategy: വാക്യത്തിൽ 'success → carelessness → failure' എന്ന pattern കണ്ടാൽ complacent തന്നെ — ഒരിക്കലും miss ആകില്ല!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-19-Q10",
+    "paperId": "HC-DAILY-2026-12-19",
+    "questionNumber": 10,
+    "topic": "Antonyms",
+    "difficulty": "medium",
+    "questionText": "Choose the antonym of the word in italics.\nRaju is an __ardent__ supporter of the village cleanliness drive.",
+    "optionA": "passionate",
+    "optionB": "apathetic",
+    "optionC": "eager",
+    "optionD": "loyal",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) apathetic\n\n• Ardent = തീവ്രമായ ആവേശവും താൽപ്പര്യവുമുള്ള (passionate, enthusiastic).\n• Apathetic = ഒരു താൽപ്പര്യമോ ഉത്സാഹമോ ഇല്ലാത്ത, നിസ്സംഗനായ — ardent-ന്റെ നേർവിപരീതം.\n• Etymology hint: ardent — Latin 'ardere' (കത്തുക), ഉള്ളിൽ തീ പോലെ ആവേശം; apathetic — Greek 'a-' (ഇല്ലാത്ത) + 'pathos' (വികാരം).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: ardent ↔ apathetic (ആവേശം ↔ നിസ്സംഗത)\n• Antonym ചോദ്യത്തിൽ options-ൽ പലപ്പോഴും synonyms-ഉം ഉണ്ടാകും — അവ ആദ്യം വെട്ടുക.\n• 'a-' prefix (Greek) = ഇല്ലാത്ത: apathy (വികാരമില്ലായ്മ), atheist (ദൈവവിശ്വാസമില്ലാത്തവൻ), amoral (ധാർമ്മികബോധമില്ലാത്ത).\n• ⭐ PSC ആവർത്തനം: Antonyms-ൽ synonym-നെ trap ആക്കുന്നത് PSC-യുടെ സ്ഥിരം രീതി.\n• ഉദാഹരണ sentences:\n  1. She is an ardent reader of Malayalam novels.\n  2. Many voters remained apathetic during the local election.\n  3. The ardent fans waited outside the stadium all night.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) passionate\n• ആവേശമുള്ള — ardent-ന്റെ synonym ആണ്, antonym അല്ല.\n• 🪤 PSC Trap: Antonym ചോദിക്കുമ്പോൾ synonym കൊടുത്ത് വേഗത്തിൽ വായിക്കുന്നവരെ കുടുക്കുന്നു.\n\n(C) eager\n• ഉത്സുകനായ, ആഗ്രഹമുള്ള — ഇതും ardent-നോട് അടുത്ത അർഥം (synonym).\n• 🪤 PSC Trap: രണ്ടാമതൊരു synonym കൂടി — 'ഏതാണ് കൂടുതൽ ശരി' എന്ന സംശയം ഉണ്ടാക്കാൻ.\n\n(D) loyal\n• വിശ്വസ്തനായ — ആവേശവുമായി നേരിട്ട് ബന്ധമില്ല; ardent-ന്റെ വിപരീതവും അല്ല.\n• 🪤 PSC Trap: 'supporter' എന്ന വാക്കുമായി ചേരുന്ന ഒരു ഗുണം കൊടുത്ത് ആശയക്കുഴപ്പം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ARDENT = ARDOR = BURNING fire' 🔥 | 'APATHETIC = A + PATHOS = no feeling' 🧊 — തീയും ഐസും!\n• Word family: ardent, ardour, fervent, zealous (ആവേശം) ↔ apathetic, indifferent, lukewarm (നിസ്സംഗത).\n• PSC exam strategy: ആദ്യം synonyms (passionate, eager) വെട്ടുക; ബാക്കിയുള്ളവയിൽ നേർവിപരീത അർഥമുള്ളത് മാത്രം തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-20-Q1",
+    "paperId": "HC-DAILY-2026-12-20",
+    "questionNumber": 1,
+    "topic": "Tenses",
+    "difficulty": "easy",
+    "questionText": "Choose the correct option to complete the sentence.\nSreya ____________ her nursing degree three years ago and now works in Dubai.",
+    "optionA": "completed",
+    "optionB": "has completed",
+    "optionC": "had completed",
+    "optionD": "has been completing",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) completed\n\n• വാക്യത്തിലെ 'three years ago' എന്നത് കഴിഞ്ഞുപോയ ഒരു നിശ്ചിത സമയത്തെ സൂചിപ്പിക്കുന്നു.\n• 'ago' വന്നാൽ simple past (V2) തന്നെ വേണം → 'completed'.\n• ഇപ്പോഴത്തെ അവസ്ഥ 'now works in Dubai' എന്ന് വേറെ clause-ൽ simple present ആയി പറഞ്ഞിരിക്കുന്നു — അതുകൊണ്ട് ആദ്യ ഭാഗം present perfect ആക്കേണ്ടതില്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: ago / yesterday / last week / in 2019 → Simple Past (V2) | Present Perfect (has/have + V3) ഇവയോടൊപ്പം വരില്ല\n• Present perfect-ന് സമയം പ്രത്യേകമായി പറയാത്ത, ഇപ്പോഴും ബന്ധമുള്ള കാര്യങ്ങളാണ്: just, already, yet, ever, since, for.\n• Past perfect (had + V3) കഴിഞ്ഞകാലത്ത് മറ്റൊരു സംഭവത്തിന് മുമ്പ് നടന്നത് കാണിക്കാൻ മാത്രം.\n• ⭐ PSC ആവർത്തനം: signal words (ago, since, for, already) അടിസ്ഥാനമാക്കിയ Tense ചോദ്യങ്ങൾ എല്ലാ paper-ലും ഉണ്ട്.\n• ഉദാഹരണ sentences:\n  1. We moved to Thrissur five years ago.\n  2. She has already finished her homework.\n  3. The train had left before we reached the station.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) has completed\n• Present perfect — 'ago' പോലുള്ള കൃത്യമായ past time marker-ഓടൊപ്പം വരില്ല.\n• 🪤 PSC Trap: 'now works' കണ്ട് ഇപ്പോഴുമായി ബന്ധമുണ്ടെന്ന് കരുതി present perfect ഇടാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(C) had completed\n• Past perfect-ന് ഒരു രണ്ടാം past event (reference point) വേണം. ഇവിടെ അങ്ങനെ ഒന്നില്ല.\n• 🪤 PSC Trap: 'ago' കണ്ട് 'കൂടുതൽ പഴയത് = had' എന്ന് തെറ്റായി ചിന്തിപ്പിക്കുന്നു.\n\n(D) has been completing\n• Present perfect continuous — ഇപ്പോഴും തുടരുന്ന പ്രവൃത്തിക്ക്. ബിരുദം പൂർത്തിയായിക്കഴിഞ്ഞു, തുടരുന്നില്ല; 'ago'-യും ചേരില്ല.\n• 🪤 PSC Trap: നീളമുള്ള tense form കൂടുതൽ 'advanced' ആണെന്ന് തോന്നിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'AGO വന്നാൽ HAVE പോകും' — ago ഉള്ള വാക്യത്തിൽ has/have ഒരിക്കലും ഇല്ല!\n• Rule family: ago, yesterday, last, in + past year, when (past) → V2 | since, for, just, already, yet, ever → has/have + V3.\n• PSC exam strategy: ആദ്യം വാക്യത്തിലെ time marker കണ്ടെത്തി അടിവരയിടുക; അത് tense-നെ മിക്കവാറും തീരുമാനിക്കും — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-20-Q2",
+    "paperId": "HC-DAILY-2026-12-20",
+    "questionNumber": 2,
+    "topic": "Prepositions",
+    "difficulty": "medium",
+    "questionText": "Choose the correct preposition to fill in the blank.\nThe soil in this region is deficient ____________ nitrogen.",
+    "optionA": "of",
+    "optionB": "in",
+    "optionC": "from",
+    "optionD": "with",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) in\n\n• 'Deficient' (കുറവുള്ള, അപര്യാപ്തമായ) എന്ന adjective-ന് ശേഷം സ്ഥിരമായി വരുന്ന preposition 'in' ആണ് → deficient in.\n• അർഥം: ഈ പ്രദേശത്തെ മണ്ണിൽ നൈട്രജൻ കുറവാണ്.\n• ഇതൊരു fixed collocation ആണ് — യുക്തികൊണ്ട് കണ്ടെത്താനാവില്ല, ഓർത്തുവെക്കണം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: deficient IN | rich IN | lacking IN | short OF | devoid OF | free FROM\n• Deficiency (noun) ആണെങ്കിലും 'of' ആണ് സാധാരണ: a deficiency of iron — adjective-ൽ 'in', noun-ൽ 'of' എന്ന വ്യത്യാസം ശ്രദ്ധിക്കുക.\n• ⭐ PSC ആവർത്തനം: adjective + preposition collocations Prepositions-ലും Correction of Sentences-ലും സ്ഥിരം വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Her diet is deficient in vitamin D.\n  2. Kerala is rich in natural resources.\n  3. The report was devoid of any useful data.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) of\n• 'short of', 'devoid of', 'a deficiency of' എന്നിവയിലാണ് 'of'. Adjective 'deficient'-ന് ശേഷം 'of' സാധാരണ ഉപയോഗമല്ല.\n• 🪤 PSC Trap: noun രൂപത്തിലെ (deficiency of) preposition adjective-ലേക്ക് മാറ്റാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(C) from\n• 'free from', 'suffer from' എന്നിവയിൽ — ഇല്ലായ്മ/ബുദ്ധിമുട്ട് എന്ന അർഥത്തിൽ. Deficient-നൊപ്പം വരില്ല.\n• 🪤 PSC Trap: 'suffer from deficiency' എന്ന ഓർമ്മ ഉപയോഗിക്കുന്നു.\n\n(D) with\n• 'with' ഒപ്പം ഉള്ളതിനെ സൂചിപ്പിക്കുന്നു (filled with); ഇല്ലായ്മയുടെ അർഥത്തിന് വിപരീതം.\n• 🪤 PSC Trap: 'soil with nitrogen' എന്ന ചെറിയ phrase സ്വാഭാവികമായി തോന്നും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'DEFICIENT IN = കുറവ് ഉള്ളിൽ (IN-side)' — ഉള്ളിൽ എന്തിന്റെ കുറവ് എന്ന് പറയാൻ in!\n• Word family: deficient in, rich in, lacking in, weak in, proficient in — ഗുണം/ഗുണക്കുറവ് പറയുന്ന adjectives-ന് പലപ്പോഴും 'in'.\n• PSC exam strategy: Preposition ചോദ്യത്തിൽ blank-ന് തൊട്ടുമുമ്പുള്ള വാക്ക് (ഇവിടെ deficient) നോക്കി അതിന്റെ collocation ഓർക്കുക; വാക്യത്തിന്റെ ബാക്കി ഭാഗം സഹായിക്കില്ല."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-20-Q3",
+    "paperId": "HC-DAILY-2026-12-20",
+    "questionNumber": 3,
+    "topic": "Active and Passive Voice",
+    "difficulty": "medium",
+    "questionText": "Choose the correct passive form of the sentence:\nSwitch off the lights before you leave the hall.",
+    "optionA": "The lights are switched off before you leave the hall.",
+    "optionB": "Let the lights are switched off before you leave the hall.",
+    "optionC": "Let the lights be switched off before you leave the hall.",
+    "optionD": "Let the lights to be switched off before you leave the hall.",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Let the lights be switched off before you leave the hall.\n\n• ചോദ്യത്തിലെ വാക്യം ഒരു imperative (ആജ്ഞ/നിർദേശം) ആണ്.\n• Imperative-ന്റെ passive: Let + object + be + V3 → 'Let the lights be switched off'.\n• 'before you leave the hall' എന്ന ഭാഗം മാറ്റമില്ലാതെ തുടരും.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: V1 + object (Imperative) → Let + object + be + V3\n• Negative imperative: Don't + V1 + object → Let not + object + be + V3 (Don't touch the wire → Let not the wire be touched).\n• Request ആണെങ്കിൽ 'You are requested to…' എന്ന രൂപവും ഉപയോഗിക്കാം (Please help me → You are requested to help me).\n• ⭐ PSC ആവർത്തനം: Imperative → Passive PSC-യുടെ Active-Passive ചോദ്യങ്ങളിൽ ഇടയ്ക്കിടെ വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Open the door. → Let the door be opened.\n  2. Water the plants daily. → Let the plants be watered daily.\n  3. Don't waste food. → Let not food be wasted.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) The lights are switched off before you leave the hall.\n• ഇത് ഒരു സാധാരണ പ്രസ്താവന (assertive) ആയി മാറി — ആജ്ഞയുടെ അർഥം നഷ്ടപ്പെട്ടു.\n• 🪤 PSC Trap: be + V3 ഉള്ളതിനാൽ passive ആണെന്ന് തോന്നും, പക്ഷേ sentence type മാറിപ്പോയി.\n\n(B) Let the lights are switched off…\n• 'Let'-ന് ശേഷം bare infinitive (be) വേണം; 'are' (finite verb) വരില്ല.\n• 🪤 PSC Trap: plural subject 'lights' കണ്ട് 'are' ഇടാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(D) Let the lights to be switched off…\n• 'Let'-ന് ശേഷം 'to' വരില്ല — let + object + bare infinitive.\n• 🪤 PSC Trap: 'allow the lights to be' എന്ന മാതൃക let-ലേക്ക് കൊണ്ടുവരുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'LET + BE + V3' — 'ലെറ്റ് ബീ' എന്ന ഒറ്റ ശബ്ദമായി ഓർക്കുക: Let it be done!\n• Rule family: Imperative passive (Let … be + V3), Modal passive (must be + V3), Continuous passive (is being + V3).\n• PSC exam strategy: Active വാക്യം verb-ൽ (V1) തുടങ്ങുന്നുണ്ടെങ്കിൽ ഉടനെ 'Let' കൊണ്ട് തുടങ്ങുന്ന options നോക്കുക; അതിൽ 'be' (to ഇല്ലാതെ) ഉള്ളത് തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-20-Q4",
+    "paperId": "HC-DAILY-2026-12-20",
+    "questionNumber": 4,
+    "topic": "Question Tags",
+    "difficulty": "medium",
+    "questionText": "Choose the correct Question Tag to complete the sentence.\nI hope the exam results will be published tomorrow, ____________",
+    "optionA": "don't I?",
+    "optionB": "will they?",
+    "optionC": "isn't it?",
+    "optionD": "won't they?",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) won't they?\n\n• 'I hope', 'I think', 'I believe' എന്നിവയോടെ തുടങ്ങുന്ന വാക്യങ്ങളിൽ question tag main clause-ൽ നിന്നല്ല, പിന്നാലെ വരുന്ന clause-ൽ നിന്നാണ് ഉണ്ടാക്കുന്നത്.\n• ഇവിടെ ആ clause: 'the exam results will be published' — subject 'results' (plural → they), auxiliary 'will'.\n• Positive statement → negative tag: will → won't → 'won't they?'",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: I hope/think/believe + clause → tag clause-ൽ നിന്ന് | Positive → Negative tag\n• Tag-ൽ noun subject-നെ pronoun ആക്കും: the results → they, the bus → it, Meera → she.\n• Auxiliary അതേപടി എടുക്കും (will → won't, is → isn't, can → can't).\n• ⭐ PSC ആവർത്തനം: 'I hope/I think' tags PSC-യിൽ പലതവണ വന്നിട്ടുണ്ട് — ഉദാ: I hope he calls soon, won't he?\n• ഉദാഹരണ sentences:\n  1. I think she is from Kannur, isn't she?\n  2. I hope the bus will be on time, won't it?\n  3. I believe they have finished the work, haven't they?",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) don't I?\n• 'I hope' എന്ന main clause-ൽ നിന്ന് tag ഉണ്ടാക്കിയിരിക്കുന്നു — ഇത്തരം വാക്യങ്ങളിൽ അത് ശരിയല്ല.\n• 🪤 PSC Trap: 'Positive → negative, subject I' എന്ന സാധാരണ നിയമം യാന്ത്രികമായി പ്രയോഗിക്കുന്നവരെ കുടുക്കുന്നു.\n\n(B) will they?\n• Subject ശരി, auxiliary ശരി — പക്ഷേ positive statement-ന് positive tag തെറ്റാണ്.\n• 🪤 PSC Trap: പകുതി ശരിയായ option — polarity നിയമം മറന്നാൽ വീഴും.\n\n(C) isn't it?\n• Subject 'results' plural ആണ്, auxiliary 'will' ആണ് — 'isn't it' രണ്ടിലും ചേരില്ല.\n• 🪤 PSC Trap: സംസാരഭാഷയിലെ 'isn't it?' എല്ലാത്തിനും ഉപയോഗിക്കുന്ന ശീലം (Indian English) മുതലെടുക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'I HOPE ഒരു വാതിൽ മാത്രം' — വാതിൽ കടന്ന് അകത്തുള്ള clause-ൽ നിന്ന് tag എടുക്കുക!\n• Rule family: I think/hope/believe/suppose + clause → clause-ൽ നിന്ന് tag; എന്നാൽ 'I am' → aren't I?\n• PSC exam strategy: മൂന്ന് ചോദ്യം ചോദിക്കുക — (1) ഏത് clause? (2) subject-ന്റെ pronoun? (3) positive ആണോ negative ആണോ? — ഒരിക്കലും miss ആകില്ല!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-20-Q5",
+    "paperId": "HC-DAILY-2026-12-20",
+    "questionNumber": 5,
+    "topic": "Articles",
+    "difficulty": "easy",
+    "questionText": "Choose the correct article to fill in the blank.\nOur grandmother always told us that ____________ honesty is more precious than gold.",
+    "optionA": "a",
+    "optionB": "no article is needed",
+    "optionC": "the",
+    "optionD": "an",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) no article is needed\n\n• 'Honesty' ഒരു abstract noun ആണ് (സത്യസന്ധത എന്ന ഗുണം).\n• പൊതുവായ അർഥത്തിൽ (in a general sense) abstract nouns-ന് മുമ്പ് article വേണ്ട → 'honesty is more precious than gold'.\n• ഒരു പ്രത്യേക വ്യക്തിയുടെ സത്യസന്ധതയെക്കുറിച്ചായിരുന്നെങ്കിൽ മാത്രം 'the' വരും: the honesty of the shopkeeper.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Abstract noun (general) → no article | Abstract noun + of-phrase/specific → the\n• Honesty, kindness, beauty, wisdom, courage തുടങ്ങിയവ പൊതുവായി പറയുമ്പോൾ article ഇല്ലാതെ.\n• Uncountable nouns-ന് 'a/an' ഒരിക്കലും വരില്ല.\n• ⭐ PSC ആവർത്തനം: Articles-ൽ 'zero article' (article ഒഴിവാക്കേണ്ട സന്ദർഭങ്ങൾ) PSC പലപ്പോഴും പരീക്ഷിക്കുന്നു.\n• ഉദാഹരണ sentences:\n  1. Kindness costs nothing.\n  2. Wisdom comes with experience.\n  3. We admired the courage of the young firefighter.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) a\n• Honesty uncountable ആണ് — 'a honesty' എന്ന് പറയില്ല; കൂടാതെ 'h' silent ആയതിനാൽ ശബ്ദം vowel ആണ്.\n• 🪤 PSC Trap: വാക്കിന്റെ ആദ്യ അക്ഷരം consonant (h) ആയതിനാൽ 'a' ഇടാൻ തോന്നും.\n\n(C) the\n• 'the' ഒരു പ്രത്യേക/നിർദ്ദിഷ്ട കാര്യത്തിന് — ഇവിടെ പൊതു തത്ത്വമാണ് പറയുന്നത്.\n• 🪤 PSC Trap: മലയാളിയുടെ 'എല്ലാ noun-നും the' എന്ന ശീലം മുതലെടുക്കുന്നു.\n\n(D) an\n• Silent 'h' കാരണം 'an honest man' ശരിയാണ് — പക്ഷേ ഇവിടെ honesty ഒരു uncountable abstract noun ആയതിനാൽ 'an' വരില്ല.\n• 🪤 PSC Trap: 'an honest' എന്ന പരിചിതമായ phrase-ന്റെ ഓർമ്മ ഉപയോഗിക്കുന്ന ഏറ്റവും വലിയ കെണി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ഗുണങ്ങൾക്ക് തൊപ്പി വേണ്ട' — honesty, kindness, patience പൊതുവായി പറയുമ്പോൾ article എന്ന തൊപ്പി ഇല്ല!\n• Rule family: an honest man (adjective, countable noun) vs honesty (uncountable abstract noun) — ഒരുമിച്ച് പഠിക്കുക.\n• PSC exam strategy: blank-ന് ശേഷമുള്ള noun countable ആണോ uncountable ആണോ, പൊതുവായാണോ പ്രത്യേകമായാണോ എന്ന് ആദ്യം തീരുമാനിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-20-Q6",
+    "paperId": "HC-DAILY-2026-12-20",
+    "questionNumber": 6,
+    "topic": "Spelling",
+    "difficulty": "easy",
+    "questionText": "Which of the following words is spelt correctly?",
+    "optionA": "Parliment",
+    "optionB": "Parlaiment",
+    "optionC": "Parliament",
+    "optionD": "Parlimant",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Parliament\n\n• ശരിയായ spelling: P-A-R-L-I-A-M-E-N-T — 'parli' + 'a' + 'ment'.\n• ഉച്ചാരണത്തിൽ (പാർലമെന്റ്) കേൾക്കാത്ത 'ia' ആണ് മിക്കവരും വിട്ടുപോകുന്നത്.\n• Etymology hint: French 'parler' (സംസാരിക്കുക) → 'parlement' (ചർച്ച) — സംസാരിച്ച് തീരുമാനിക്കുന്ന സഭ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: PARLI + A + MENT (l-ന് ശേഷം 'i', പിന്നെ 'a')\n• ഉച്ചരിക്കാത്ത അക്ഷരങ്ങളുള്ള വാക്കുകളാണ് Spelling ചോദ്യങ്ങളിലെ പ്രധാന ലക്ഷ്യം: parliament, Wednesday, February, government.\n• ⭐ PSC ആവർത്തനം: Spelling എല്ലാ paper-ലും ഉള്ള topic ആണ്; ഭരണസംവിധാനവുമായി ബന്ധപ്പെട്ട വാക്കുകൾ (government, parliament, bureaucracy) പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. The bill was passed by Parliament last week.\n  2. Our MP raised the issue in Parliament.\n  3. Members of Parliament are elected every five years.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Parliment\n• 'a' വിട്ടുപോയി — കേൾക്കുന്നതുപോലെ എഴുതിയ ഏറ്റവും സാധാരണ തെറ്റ്.\n• 🪤 PSC Trap: ഉച്ചാരണം അനുസരിച്ച് ശരിയെന്ന് തോന്നുന്നതിനാൽ ഏറ്റവും അപകടകരമായ option.\n\n(B) Parlaiment\n• 'i', 'a' എന്നിവയുടെ ക്രമം തിരിഞ്ഞുപോയി (ai ആയി).\n• 🪤 PSC Trap: രണ്ട് അക്ഷരവും ഉള്ളതിനാൽ ഒറ്റനോട്ടത്തിൽ ശരിയെന്ന് തോന്നും.\n\n(D) Parlimant\n• 'a' വിട്ടുപോയതും '-ment' എന്നത് '-mant' ആയതും — രണ്ട് തെറ്റുകൾ.\n• 🪤 PSC Trap: '-ment/-mant' suffix ആശയക്കുഴപ്പം ചേർത്തിരിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'I AM in PARLIAMENT' — PARL + I + A + MENT; വാക്കിനുള്ളിൽ 'I AM' ഒളിച്ചിരിക്കുന്നു (parl-IA-ment)!\n• Word family: parliament, parliamentary, parliamentarian.\n• PSC exam strategy: Spelling options-ൽ ഒരേ വാക്കിന്റെ ചെറിയ വ്യത്യാസങ്ങൾ കാണുമ്പോൾ, വാക്ക് അക്ഷരം അക്ഷരമായി ഭാഗിച്ച് (syllables) ഓരോന്നും താരതമ്യം ചെയ്യുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-20-Q7",
+    "paperId": "HC-DAILY-2026-12-20",
+    "questionNumber": 7,
+    "topic": "One Word Substitutes",
+    "difficulty": "easy",
+    "questionText": "Choose the one-word substitute for the phrase given below.\nThat which cannot be explained",
+    "optionA": "inexplicable",
+    "optionB": "inevitable",
+    "optionC": "indelible",
+    "optionD": "inaudible",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) inexplicable\n\n• Inexplicable = വിശദീകരിക്കാൻ കഴിയാത്ത (that cannot be explained).\n• Word parts: in- (അല്ലാത്ത) + explic (Latin 'explicare' — വിശദീകരിക്കുക) + -able (കഴിയുന്ന).\n• ഉദാ: an inexplicable delay — കാരണം പറയാനാവാത്ത താമസം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: in- + root + -able/-ible = 'cannot be + V3'\n• ഈ കുടുംബം: inexplicable (വിശദീകരിക്കാനാവാത്ത), inevitable (ഒഴിവാക്കാനാവാത്ത), indelible (മായ്ക്കാനാവാത്ത), inaudible (കേൾക്കാനാവാത്ത), illegible (വായിക്കാനാവാത്ത), invincible (തോൽപ്പിക്കാനാവാത്ത).\n• ⭐ PSC ആവർത്തനം: 'That which cannot be…' type one-word substitutes PSC-യിൽ ഏറ്റവും കൂടുതൽ വരുന്നവയാണ്.\n• ഉദാഹരണ sentences:\n  1. For some inexplicable reason, the alarm did not ring.\n  2. Death is inevitable for every living being.\n  3. The election ink leaves an indelible mark on the finger.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) inevitable\n• ഒഴിവാക്കാൻ കഴിയാത്ത (that cannot be avoided).\n• 🪤 PSC Trap: അതേ 'in-…-able' ഘടനയുള്ള, PSC-യിൽ ഏറ്റവും പരിചിതമായ വാക്ക്.\n\n(C) indelible\n• മായ്ക്കാൻ കഴിയാത്ത (that cannot be erased) — ഉദാ: indelible ink.\n• 🪤 PSC Trap: '-ible' ending ഉള്ള മറ്റൊരു 'cannot be' വാക്ക്.\n\n(D) inaudible\n• കേൾക്കാൻ കഴിയാത്തത്ര ശബ്ദം കുറഞ്ഞ (that cannot be heard).\n• 🪤 PSC Trap: വിശദീകരണം കേൾക്കാനാവാത്തത് എന്ന് ചിന്തിച്ച് ആശയക്കുഴപ്പത്തിലാക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'EXPLAIN-ന്റെ കസിൻ EXPLIC' — in-EXPLIC-able = explain ചെയ്യാനാവാത്തത്!\n• Word family: explicable / inexplicable, evitable / inevitable, audible / inaudible, legible / illegible.\n• PSC exam strategy: എല്ലാ options-നും ഒരേ prefix/suffix ആണെങ്കിൽ നടുവിലെ root മാത്രം നോക്കുക — explic (explain), evit (avoid), del (delete), aud (hear)."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-20-Q8",
+    "paperId": "HC-DAILY-2026-12-20",
+    "questionNumber": 8,
+    "topic": "Phrasal Verbs",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the phrasal verb in italics.\nAfter the shop closed down, the family __got by__ on their small savings.",
+    "optionA": "wasted money",
+    "optionB": "managed to survive",
+    "optionC": "borrowed money",
+    "optionD": "became rich",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) managed to survive\n\n• 'Get by' = കുറഞ്ഞ പണമോ സൗകര്യങ്ങളോ കൊണ്ട് എങ്ങനെയെങ്കിലും ജീവിച്ചുപോകുക, പിടിച്ചുനിൽക്കുക.\n• വാക്യത്തിൽ: കട പൂട്ടിയശേഷം കുടുംബം ചെറിയ സമ്പാദ്യം കൊണ്ട് കഷ്ടിച്ച് ജീവിച്ചുപോയി.\n• 'get by on + (money/resource)' എന്നാണ് സാധാരണ പ്രയോഗം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: get by (on something) = manage to survive with limited resources\n• 'Get' അടിസ്ഥാനമായ phrasal verbs: get over (രോഗം/ദുഃഖം മറികടക്കുക), get along (ഒത്തുപോകുക), get through (വിജയിക്കുക/പൂർത്തിയാക്കുക), get away with (ശിക്ഷ കിട്ടാതെ രക്ഷപ്പെടുക).\n• ⭐ PSC ആവർത്തനം: get, put, take, look, give എന്നീ verbs അടിസ്ഥാനമായ phrasal verbs PSC-യിൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. Students often get by on a small allowance.\n  2. She got over her fever in two days.\n  3. My brother gets along well with his colleagues.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) wasted money\n• പണം പാഴാക്കി — get by-ന്റെ അർഥവുമായി ബന്ധമില്ല; ചെറിയ സമ്പാദ്യം കൊണ്ട് പിടിച്ചുനിൽക്കുന്നതിന് വിപരീതവുമാണ്.\n• 🪤 PSC Trap: 'savings' എന്ന വാക്ക് കണ്ട് പണവുമായി ബന്ധപ്പെട്ട ഏതെങ്കിലും പ്രവൃത്തി ചേർക്കാൻ.\n\n(C) borrowed money\n• കടം വാങ്ങി — വാക്യം പറയുന്നത് സ്വന്തം സമ്പാദ്യത്തെക്കുറിച്ചാണ്.\n• 🪤 PSC Trap: സാമ്പത്തിക ബുദ്ധിമുട്ടിന്റെ സന്ദർഭത്തിൽ സ്വാഭാവികമായി തോന്നുന്ന പ്രവൃത്തി.\n\n(D) became rich\n• സമ്പന്നരായി — 'small savings' എന്ന സൂചനയ്ക്ക് നേർവിപരീതം.\n• 🪤 PSC Trap: 'get' = 'നേടുക' എന്ന literal അർഥത്തിൽ നിന്ന് വരുന്ന തെറ്റായ ഊഹം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'GET BY = ജീവിതം BYE പറയാതെ കടന്നുപോകുന്നു' — എങ്ങനെയെങ്കിലും ഒപ്പിച്ചുപോകൽ!\n• Word family: get by, make do (with), scrape by, make ends meet — എല്ലാം 'കുറഞ്ഞതുകൊണ്ട് കഴിഞ്ഞുകൂടൽ'.\n• PSC exam strategy: phrasal verb-ന് ശേഷമുള്ള വാക്കുകൾ (on their small savings) ആണ് അർഥത്തിന്റെ ഏറ്റവും വലിയ സൂചന — അത് ഒഴിവാക്കരുത്."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-20-Q9",
+    "paperId": "HC-DAILY-2026-12-20",
+    "questionNumber": 9,
+    "topic": "Synonyms",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of the word in italics.\nThe sudden floods put the entire paddy harvest in __jeopardy__.",
+    "optionA": "safety",
+    "optionB": "storage",
+    "optionC": "danger",
+    "optionD": "demand",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) danger\n\n• Jeopardy = അപകടം, നഷ്ടപ്പെടാനുള്ള സാധ്യത (danger of loss or harm).\n• 'in jeopardy' = അപകടത്തിൽ, ഭീഷണിയിൽ — പെട്ടെന്നുള്ള വെള്ളപ്പൊക്കം നെൽകൃഷി മുഴുവൻ അപകടത്തിലാക്കി.\n• Etymology hint: Old French 'jeu parti' — 'തുല്യമായി വിഭജിച്ച കളി', ഫലം അനിശ്ചിതമായ അവസ്ഥ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: jeopardy = danger = peril = risk | Antonym: safety, security\n• Verb രൂപം: jeopardise/jeopardize = അപകടത്തിലാക്കുക.\n• Synonym ചോദ്യങ്ങളിൽ 'in ___' പോലുള്ള fixed phrase-ൽ (in danger, in peril, in jeopardy) ഏത് വാക്ക് ചേരും എന്നത് നല്ല സൂചനയാണ്.\n• ⭐ PSC ആവർത്തനം: Synonyms-ൽ antonym (safety) trap ആയി കൊടുക്കുന്നത് PSC-യുടെ പതിവ്.\n• ഉദാഹരണ sentences:\n  1. The strike put thousands of jobs in jeopardy.\n  2. Careless driving jeopardises the lives of others.\n  3. The fishermen's lives were in danger during the storm.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) safety\n• സുരക്ഷ — jeopardy-യുടെ നേർ antonym.\n• 🪤 PSC Trap: Synonym-ന്റെ സ്ഥാനത്ത് antonym കൊടുക്കുന്ന സ്ഥിരം കെണി.\n\n(B) storage\n• സംഭരണം — 'harvest' എന്ന വാക്കുമായി ബന്ധപ്പെടുന്നതിനാൽ സന്ദർഭത്തിൽ ചേരുമെന്ന് തോന്നും.\n• 🪤 PSC Trap: വാക്യത്തിലെ മറ്റ് വാക്കുകളുമായി (harvest) ബന്ധമുള്ള ഒരു വാക്ക് കൊടുത്ത് ശ്രദ്ധ തിരിക്കുന്നു.\n\n(D) demand\n• ആവശ്യം, ആവശ്യകത — വിളയുടെ വിപണിയുമായി ബന്ധപ്പെട്ട വാക്ക്; jeopardy-യുടെ അർഥമല്ല.\n• 🪤 PSC Trap: 'in demand' എന്ന പരിചിതമായ phrase-ന്റെ ഓർമ്മ ഉപയോഗിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'JEOPARDY-ൽ JEEP മറിയുന്നു' — മലമ്പാതയിൽ മറിയാൻ പോകുന്ന ജീപ്പ് = അപകടം!\n• Word family: jeopardy, peril, hazard, risk, danger (അപകടം) ↔ safety, security (സുരക്ഷ).\n• PSC exam strategy: ആദ്യം antonym (safety) വെട്ടുക, പിന്നെ സന്ദർഭത്തിൽ നിന്ന് വന്ന distractors (storage, demand) ഒഴിവാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-20-Q10",
+    "paperId": "HC-DAILY-2026-12-20",
+    "questionNumber": 10,
+    "topic": "Word Formation",
+    "difficulty": "easy",
+    "questionText": "Fill in the blank with the correct form of the word 'mystery'.\nThe police are investigating the ____________ disappearance of a fishing boat.",
+    "optionA": "mystery",
+    "optionB": "mysteriously",
+    "optionC": "mystify",
+    "optionD": "mysterious",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) mysterious\n\n• Blank-ന് ശേഷം 'disappearance' എന്ന noun ഉണ്ട് — അതിനെ വിശേഷിപ്പിക്കാൻ ഒരു adjective വേണം.\n• Mystery (noun) + -ous → mysterious (adjective) = ദുരൂഹമായ, നിഗൂഢമായ.\n• 'y' മാറി 'i' ആകുന്നത് ശ്രദ്ധിക്കുക: myster-y → myster-i-ous.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: the + ____ + noun → Adjective | verb-നെ വിശേഷിപ്പിക്കാൻ → Adverb (-ly)\n• Noun + -ous = Adjective: mystery → mysterious, fame → famous, poison → poisonous, glory → glorious.\n• Word class കണ്ടെത്താൻ suffix സഹായിക്കും: -ous/-ful/-ive (adjective), -ly (adverb), -ify/-ise (verb), -tion/-ness (noun).\n• ⭐ PSC ആവർത്തനം: Word Formation-ൽ 'blank-ന് ശേഷം ഏത് word class വേണം' എന്ന ചോദ്യം പതിവ്.\n• ഉദാഹരണ sentences:\n  1. A mysterious letter arrived without any address.\n  2. The magician mysteriously vanished from the stage.\n  3. The strange lights in the sky mystified the villagers.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) mystery\n• Noun ആണ് — 'the mystery disappearance' ശരിയായ ഘടനയല്ല; disappearance-നെ വിശേഷിപ്പിക്കാൻ adjective വേണം.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ നൽകിയ വാക്ക് തന്നെ option ആയി — മാറ്റം വരുത്താതെ എടുക്കാനുള്ള പ്രലോഭനം.\n\n(B) mysteriously\n• Adverb (-ly) — verb-നെയാണ് വിശേഷിപ്പിക്കുക (disappeared mysteriously). Noun-ന് മുമ്പ് വരില്ല.\n• 🪤 PSC Trap: 'disappearance' എന്നത് 'disappear' എന്ന verb പോലെ തോന്നിക്കുന്നതിനാൽ adverb തിരഞ്ഞെടുക്കാൻ തോന്നും.\n\n(C) mystify\n• Verb (-ify) = ആശയക്കുഴപ്പത്തിലാക്കുക. 'the mystify disappearance' വ്യാകരണപരമായി തെറ്റ്.\n• 🪤 PSC Trap: ഒരേ root-ൽ നിന്നുള്ള മറ്റൊരു word class ചേർത്ത് കുഴപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'NOUN-ന് മുന്നിൽ ADJECTIVE കാവൽക്കാരൻ' — the ___ disappearance: noun-ന് തൊട്ടുമുമ്പ് adjective!\n• Word family: mystery (n), mysterious (adj), mysteriously (adv), mystify (v).\n• PSC exam strategy: blank-ന് തൊട്ടുമുമ്പും ശേഷവും ഉള്ള വാക്കുകൾ നോക്കി ആവശ്യമായ word class തീരുമാനിക്കുക; പിന്നെ ആ suffix ഉള്ള option തിരഞ്ഞെടുക്കുക — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-21-Q1",
+    "paperId": "HC-DAILY-2026-12-21",
+    "questionNumber": 1,
+    "topic": "Tenses",
+    "difficulty": "easy",
+    "questionText": "Choose the correct option to complete the sentence.\nLook at those dark clouds over the hills! It ____________ rain soon.",
+    "optionA": "is going to",
+    "optionB": "was raining",
+    "optionC": "has gone to",
+    "optionD": "had gone to",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) is going to\n\n• 'Look at those dark clouds!' — ഇപ്പോൾ കാണുന്ന തെളിവ് (കറുത്ത മേഘങ്ങൾ) വെച്ച് ഉടനെ നടക്കാൻ പോകുന്ന കാര്യം പ്രവചിക്കുന്നു.\n• ഇപ്പോഴത്തെ തെളിവിൽ നിന്നുള്ള പ്രവചനത്തിന് 'be going to + V1' ആണ് ഏറ്റവും അനുയോജ്യം → 'It is going to rain soon'.\n• 'is going to' ഒരു future form ആണ്, 'soon' എന്ന സമയസൂചനയുമായി ചേരുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: ഇപ്പോഴത്തെ തെളിവ് + ഭാവി പ്രവചനം → is/am/are going to + V1\n• 'going to' മുൻകൂട്ടി തീരുമാനിച്ച പദ്ധതികൾക്കും ഉപയോഗിക്കും: We are going to visit Munnar next week.\n• 'will' — സംസാരിക്കുന്ന നിമിഷത്തിലെ തീരുമാനങ്ങൾക്കും പൊതു പ്രവചനങ്ങൾക്കും.\n• ⭐ PSC ആവർത്തനം: future forms (will, going to, present continuous for future) Tenses ചോദ്യങ്ങളിൽ ഇടയ്ക്കിടെ വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Be careful! That glass is going to fall.\n  2. Her face is pale; she is going to faint.\n  3. They are going to open a new branch in Kozhikode.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) was raining\n• Past continuous — കഴിഞ്ഞകാലത്ത് നടന്നുകൊണ്ടിരുന്ന പ്രവൃത്തി. 'It was raining rain' എന്ന ഘടനയും തെറ്റാണ്.\n• 🪤 PSC Trap: 'rain' എന്ന വാക്കിന്റെ മറ്റൊരു രൂപം കൊടുത്ത് ശ്രദ്ധിക്കാതെ തിരഞ്ഞെടുക്കാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(C) has gone to\n• 'has gone to' ഒരു സ്ഥലത്തേക്ക് പോയി എന്ന അർഥം (He has gone to Delhi). ഭാവി പ്രവചനമല്ല.\n• 🪤 PSC Trap: 'going to'-യുമായി രൂപസാദൃശ്യമുള്ള 'gone to' കൊടുത്ത് ആശയക്കുഴപ്പം.\n\n(D) had gone to\n• Past perfect — 'look!' എന്ന ഇപ്പോഴത്തെ സന്ദർഭത്തിനും 'soon' എന്ന ഭാവിസൂചനയ്ക്കും ചേരില്ല.\n• 🪤 PSC Trap: ഇതും 'going to'-യുടെ രൂപസാദൃശ്യം ഉപയോഗിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'കണ്ണിൽ കാണുന്നു, ഉടനെ വരുന്നു = GOING TO' — മേഘം കണ്ടു, മഴ വരും!\n• Rule family: will (തൽക്ഷണ തീരുമാനം/പൊതു പ്രവചനം), be going to (തെളിവുള്ള പ്രവചനം/പദ്ധതി), present continuous (ഉറപ്പിച്ച ഏർപ്പാട്).\n• PSC exam strategy: 'Look!', 'Listen!', 'Be careful!' പോലുള്ള ആശ്ചര്യവാക്കുകൾക്കൊപ്പം future ചോദിച്ചാൽ 'going to' ആദ്യം നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-21-Q2",
+    "paperId": "HC-DAILY-2026-12-21",
+    "questionNumber": 2,
+    "topic": "Conditionals",
+    "difficulty": "medium",
+    "questionText": "Choose the correct option to complete the sentence.\nIf the auditorium were larger, the school ____________ invite all the parents to the annual day.",
+    "optionA": "will",
+    "optionB": "would",
+    "optionC": "would have",
+    "optionD": "had",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) would\n\n• 'If the auditorium were larger' — ഇപ്പോൾ യാഥാർഥ്യമല്ലാത്ത ഒരു സാങ്കൽപ്പിക അവസ്ഥ (ഹാൾ ഇപ്പോൾ വലുതല്ല).\n• If + past (were) → result-ൽ would + V1: ഇതാണ് Second Conditional.\n• അർഥം: ഹാൾ വലുതായിരുന്നെങ്കിൽ എല്ലാ രക്ഷിതാക്കളെയും ക്ഷണിക്കുമായിരുന്നു — പക്ഷേ വലുതല്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: If + V2 (were for all subjects) → would/could/might + V1 (Second Conditional)\n• Second Conditional-ൽ 'be' എല്ലാ subjects-നും 'were' ആകാം: If it were, If I were.\n• First: If + V1, will + V1 (സാധ്യമായത്) | Third: If + had + V3, would have + V3 (കഴിഞ്ഞുപോയത്).\n• ⭐ PSC ആവർത്തനം: Conditionals PSC-യിൽ ഏതാണ്ട് എല്ലാ paper-ലും — if-clause-ന്റെ verb നോക്കി result തീരുമാനിക്കുന്ന type ആണ് കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. If the road were wider, the buses would run faster.\n  2. If she lived nearer, she would visit us every week.\n  3. If we had a bigger car, we could take Grandma with us.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) will\n• First Conditional-ന്റെ result — if-clause present (is) ആയിരിക്കുമ്പോൾ മാത്രം.\n• 'were' ഉള്ളതിനാൽ will ചേരില്ല.\n• 🪤 PSC Trap: ഭാവിയിലെ പരിപാടി (annual day) ആയതിനാൽ will ശരിയെന്ന് തോന്നിപ്പിക്കുന്നു.\n\n(C) would have\n• Third Conditional-ന്റെ result — if-clause 'had been larger' ആയിരുന്നെങ്കിൽ മാത്രം. 'would have invite' ഘടനയും തെറ്റ് (V3 വേണം).\n• 🪤 PSC Trap: 'would' ഉള്ളതിനാൽ പകുതി ശരിയെന്ന് തോന്നും.\n\n(D) had\n• 'had invite' വ്യാകരണപരമായി തെറ്റ്; had if-clause-ന്റെ ഭാഗമാണ്, result-ന്റേതല്ല.\n• 🪤 PSC Trap: conditional-ൽ 'had' പലപ്പോഴും കാണുന്നതിനാൽ പ്രലോഭനം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'WERE കണ്ടാൽ WOULD വരും' — W-W ജോഡി: were → would!\n• Rule family: is → will | were/V2 → would | had + V3 → would have + V3.\n• PSC exam strategy: if-clause-ന്റെ verb ആദ്യം വട്ടമിടുക; അതിനനുസരിച്ച് result-ന്റെ രൂപം ഉറപ്പിക്കുക — ഒരിക്കലും miss ആകില്ല!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-21-Q3",
+    "paperId": "HC-DAILY-2026-12-21",
+    "questionNumber": 3,
+    "topic": "Question Tags",
+    "difficulty": "medium",
+    "questionText": "Choose the correct Question Tag to complete the sentence.\nThere are no buses to Munnar after nine o'clock, ____________",
+    "optionA": "aren't there?",
+    "optionB": "are there?",
+    "optionC": "aren't they?",
+    "optionD": "are they?",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) are there?\n\n• 'There are no buses' — 'no' ഉള്ളതിനാൽ വാക്യത്തിന്റെ അർഥം negative ആണ്.\n• Negative statement-ന് positive tag വേണം.\n• 'There' കൊണ്ട് തുടങ്ങുന്ന വാക്യത്തിൽ tag-ലും 'there' തന്നെ വരും → 'are there?'",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: There is/are … → isn't/aren't there? | There is/are no … → is/are there?\n• no, nothing, nobody, never, hardly, seldom, few, little — ഇവ വാക്യത്തെ negative ആക്കുന്നു; tag positive.\n• 'There' വാക്യങ്ങളിൽ tag-ന്റെ subject 'there' ആണ് — they/it അല്ല.\n• ⭐ PSC ആവർത്തനം: 'There' tags-ഉം negative words ഉള്ള tags-ഉം PSC-യിൽ പലതവണ വന്നിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. There is a post office near the temple, isn't there?\n  2. There was nothing in the box, was there?\n  3. There are no exams next week, are there?",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) aren't there?\n• 'no' ഉള്ള negative വാക്യത്തിന് negative tag കൊടുത്തിരിക്കുന്നു.\n• 🪤 PSC Trap: 'are' (positive verb) മാത്രം നോക്കി negative tag ഇടാൻ പ്രലോഭിപ്പിക്കുന്നു — 'no' ശ്രദ്ധിക്കാത്തവർ വീഴും.\n\n(C) aren't they?\n• Subject 'there' ആണ്, 'they' അല്ല; polarity-യും തെറ്റ്.\n• 🪤 PSC Trap: plural 'buses' കണ്ട് 'they' ഇടാൻ തോന്നും.\n\n(D) are they?\n• Polarity ശരി (positive), പക്ഷേ subject 'they' തെറ്റ് — 'there' ആണ് വേണ്ടത്.\n• 🪤 PSC Trap: പകുതി ശരിയായ option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'THERE വന്നാൽ THERE തന്നെ മടങ്ങും' — There are no…, are there?\n• Rule family: no/never/nothing/nobody/hardly/seldom/few/little → positive tag.\n• PSC exam strategy: ആദ്യം വാക്യത്തിൽ 'ഒളിച്ചിരിക്കുന്ന negative' (no, never, hardly) ഉണ്ടോ എന്ന് നോക്കുക; ശേഷം subject (there/it/they) ഉറപ്പിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-21-Q4",
+    "paperId": "HC-DAILY-2026-12-21",
+    "questionNumber": 4,
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "easy",
+    "questionText": "Choose the correct verb to complete the sentence.\nThere ____________ several spelling mistakes in the report you submitted yesterday.",
+    "optionA": "was",
+    "optionB": "is",
+    "optionC": "were",
+    "optionD": "has",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) were\n\n• 'There' വാക്യങ്ങളിൽ verb-ന്റെ രൂപം തീരുമാനിക്കുന്നത് പിന്നാലെ വരുന്ന യഥാർഥ subject ആണ് — ഇവിടെ 'several spelling mistakes' (plural).\n• Plural subject → plural verb.\n• 'submitted yesterday' — കഴിഞ്ഞകാലം, അതിനാൽ 'were'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: There + is/was + singular noun | There + are/were + plural noun\n• 'There' ഒരു 'dummy subject' മാത്രം; agreement പിന്നാലെ വരുന്ന noun-മായി.\n• Uncountable noun-ന് singular: There is some milk / There was little water.\n• ⭐ PSC ആവർത്തനം: 'There is/are' agreement Subject-Verb Agreement-ലും Correction of Sentences-ലും വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. There were many people at the bus stand.\n  2. There is a mango tree behind our house.\n  3. There was very little rain this year.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) was\n• Singular verb — 'several mistakes' plural ആയതിനാൽ ചേരില്ല.\n• 🪤 PSC Trap: 'the report' (singular) വാക്യത്തിന്റെ ഒടുവിൽ ഉള്ളതിനാൽ singular ഇടാൻ തോന്നും.\n\n(B) is\n• Singular-ഉം present-ഉം — രണ്ട് രീതിയിലും തെറ്റ്.\n• 🪤 PSC Trap: സംസാരഭാഷയിലെ 'There's many…' എന്ന തെറ്റായ ശീലം മുതലെടുക്കുന്നു.\n\n(D) has\n• 'There has several mistakes' — 'there' വാക്യങ്ങളിൽ has/have നേരിട്ട് noun-നോടൊപ്പം വരില്ല (There have been … എന്നാകണം).\n• 🪤 PSC Trap: മലയാളത്തിലെ 'ഉണ്ട്' = has എന്ന തർജമ ശീലം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'THERE ഒരു വാതിൽ മാത്രം — അകത്ത് ആരാണ് എന്ന് നോക്കൂ!' — പിന്നാലെ വരുന്ന noun ആണ് യഥാർഥ subject.\n• Rule family: There is/was (singular, uncountable), There are/were (plural), There has/have been (perfect).\n• PSC exam strategy: blank-ന് ശേഷമുള്ള noun singular ആണോ plural ആണോ എന്നും, വാക്യത്തിലെ സമയസൂചന (yesterday) ഏതെന്നും ഒരുമിച്ച് നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-21-Q5",
+    "paperId": "HC-DAILY-2026-12-21",
+    "questionNumber": 5,
+    "topic": "Articles",
+    "difficulty": "easy",
+    "questionText": "Choose the correct article to fill in the blank.\nMy cousin and I were born on ____________ same day.",
+    "optionA": "a",
+    "optionB": "an",
+    "optionC": "no article",
+    "optionD": "the",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) the\n\n• 'Same' എന്ന വാക്കിന് മുമ്പ് എപ്പോഴും 'the' വേണം → 'the same day'.\n• 'Same' ഒരു പ്രത്യേക, തിരിച്ചറിയാവുന്ന കാര്യത്തെ സൂചിപ്പിക്കുന്നതിനാൽ definite article സ്വാഭാവികമായി വരുന്നു.\n• അർഥം: ഞാനും എന്റെ കസിനും ഒരേ ദിവസമാണ് ജനിച്ചത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: the + same / the + superlative / the + ordinal (first, second) / the + only\n• 'a same' അല്ലെങ്കിൽ 'same day' (article ഇല്ലാതെ) standard English-ൽ ശരിയല്ല.\n• ⭐ PSC ആവർത്തനം: 'the' നിർബന്ധമായ സന്ദർഭങ്ങൾ (superlative, ordinal, same, unique things) Articles ചോദ്യങ്ങളിൽ പതിവ്.\n• ഉദാഹരണ sentences:\n  1. Both brothers studied in the same school.\n  2. This is the tallest building in Kochi.\n  3. Kalpana Chawla was the first Indian-born woman to go to space.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) a\n• Indefinite article — ഏതെങ്കിലും ഒരു ദിവസം എന്ന അർഥം വരും; 'same' പ്രത്യേക ദിവസമായതിനാൽ ചേരില്ല.\n• 🪤 PSC Trap: 'a day' സാധാരണയായതിനാൽ 'a same day' ശരിയെന്ന് തോന്നിപ്പിക്കുന്നു.\n\n(B) an\n• 'same' consonant sound (സ) കൊണ്ട് തുടങ്ങുന്നു; കൂടാതെ indefinite article same-ന് മുമ്പ് വരില്ല.\n• 🪤 PSC Trap: ശ്രദ്ധയില്ലാതെ വായിക്കുന്നവർക്കുള്ള distractor.\n\n(C) no article\n• 'born on same day' — Indian English-ൽ കേൾക്കാമെങ്കിലും standard English-ൽ തെറ്റ്.\n• 🪤 PSC Trap: സംസാരഭാഷയിലെ ശീലം ഉപയോഗിക്കുന്ന ഏറ്റവും അപകടകരമായ കെണി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'SAME-ന് എപ്പോഴും THE-യുടെ കൂട്ട്' — the same, the same, the same!\n• Rule family: the same, the only, the first/last, the best/worst, the sun/moon.\n• PSC exam strategy: blank-ന് ശേഷം same, only, superlative (-est), ordinal (first) കണ്ടാൽ ചിന്തിക്കാതെ 'the' — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-21-Q6",
+    "paperId": "HC-DAILY-2026-12-21",
+    "questionNumber": 6,
+    "topic": "Phrasal Verbs",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the phrasal verb in italics.\nThe protest against the new toll booth __fizzled out__ within a week.",
+    "optionA": "gradually came to an end",
+    "optionB": "became violent",
+    "optionC": "spread rapidly",
+    "optionD": "was officially banned",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) gradually came to an end\n\n• 'Fizzle out' = തുടക്കത്തിലെ ആവേശം ക്രമേണ കുറഞ്ഞ് ഒന്നുമാകാതെ അവസാനിക്കുക.\n• വാക്യത്തിൽ: ടോൾ ബൂത്തിനെതിരായ സമരം ഒരാഴ്ചയ്ക്കുള്ളിൽ ക്രമേണ കെട്ടടങ്ങി.\n• Origin hint: നനഞ്ഞ പടക്കം 'ശ്ശ്' (fizzle) എന്ന ശബ്ദത്തോടെ പൊട്ടാതെ കെട്ടുപോകുന്നതിൽ നിന്നാണ് ഈ പ്രയോഗം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: fizzle out = peter out = die down = gradually end\n• 'out' ചേർന്ന phrasal verbs പലതും 'പൂർണമായി ഇല്ലാതാവുക' എന്ന അർഥം നൽകുന്നു: die out, run out, wipe out, phase out.\n• ⭐ PSC ആവർത്തനം: 'out' അടിസ്ഥാനമായ phrasal verbs PSC-യിൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. The rumour fizzled out after the minister's clarification.\n  2. The storm died down by midnight.\n  3. Our enthusiasm for the project slowly petered out.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) became violent\n• അക്രമാസക്തമായി — ഇത് 'flare up' / 'erupt' എന്നതിന്റെ അർഥം; fizzle out-ന് വിപരീതം.\n• 🪤 PSC Trap: 'protest' എന്ന വാക്കിനൊപ്പം പ്രതീക്ഷിക്കാവുന്ന ഒരു വാർത്താ-വാക്ക്.\n\n(C) spread rapidly\n• വേഗത്തിൽ വ്യാപിച്ചു — 'spread like wildfire'-ന്റെ അർഥം; ക്രമേണ അവസാനിക്കുന്നതിന് വിപരീതം.\n• 🪤 PSC Trap: 'out' = പുറത്തേക്ക് വ്യാപിക്കൽ എന്ന literal ചിന്ത.\n\n(D) was officially banned\n• ഔദ്യോഗികമായി നിരോധിച്ചു — ഇത് ഒരു പുറം ഇടപെടലാണ്; fizzle out തനിയെ കെട്ടടങ്ങലാണ്.\n• 🪤 PSC Trap: സമരം അവസാനിക്കാനുള്ള മറ്റൊരു കാരണം കൊടുത്ത് ആശയക്കുഴപ്പം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'നനഞ്ഞ പടക്കം — FIZZZ… OUT!' 🧨 പൊട്ടാതെ കെട്ടുപോകുന്ന ചിത്രം ഓർക്കുക.\n• Word family: fizzle out, peter out, die down, die out, wind down — എല്ലാം 'ക്രമേണ അവസാനിക്കുക'.\n• PSC exam strategy: 'within a week' പോലുള്ള സമയസൂചന ക്രമേണയുള്ള മാറ്റം സൂചിപ്പിക്കുന്നു; പെട്ടെന്നുള്ള മാറ്റം (violent, banned) കാണിക്കുന്ന options ഒഴിവാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-21-Q7",
+    "paperId": "HC-DAILY-2026-12-21",
+    "questionNumber": 7,
+    "topic": "Synonyms",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of the word in italics.\nThe audience broke into __spontaneous__ applause when the old singer walked on stage.",
+    "optionA": "rehearsed",
+    "optionB": "unplanned",
+    "optionC": "polite",
+    "optionD": "delayed",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) unplanned\n\n• Spontaneous = മുൻകൂട്ടി ആസൂത്രണം ചെയ്യാതെ, ഉള്ളിൽ നിന്ന് സ്വാഭാവികമായി ഉണ്ടാകുന്ന.\n• വാക്യത്തിൽ: പഴയ ഗായകൻ വേദിയിലേക്ക് വന്നപ്പോൾ സദസ്സ് ആരും പറയാതെ തന്നെ കയ്യടിച്ചു.\n• Etymology hint: Latin 'sponte' = 'സ്വന്തം ഇഷ്ടപ്രകാരം'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: spontaneous = unplanned = impromptu = natural | Antonym: rehearsed, planned, forced\n• Noun: spontaneity; Adverb: spontaneously.\n• Synonym ചോദ്യങ്ങളിൽ വാക്യത്തിലെ സന്ദർഭം (ഇവിടെ 'broke into' — പെട്ടെന്ന് തുടങ്ങി) പ്രധാന സൂചനയാണ്.\n• ⭐ PSC ആവർത്തനം: Synonyms-ൽ antonym-നെ (rehearsed) distractor ആക്കുന്നത് PSC-യുടെ പതിവ്.\n• ഉദാഹരണ sentences:\n  1. The children gave a spontaneous cheer when the holiday was announced.\n  2. His speech was impromptu, not prepared.\n  3. She laughed spontaneously at the joke.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) rehearsed\n• മുൻകൂട്ടി പരിശീലിച്ച — spontaneous-ന്റെ നേർ antonym.\n• 🪤 PSC Trap: Synonym ചോദ്യത്തിൽ antonym കൊടുക്കുന്ന സ്ഥിരം കെണി; 'stage' എന്ന വാക്കും rehearsal ഓർമ്മിപ്പിക്കുന്നു.\n\n(C) polite\n• മര്യാദയുള്ള — കയ്യടിയുടെ സ്വഭാവം ആകാമെങ്കിലും spontaneous-ന്റെ അർഥമല്ല.\n• 🪤 PSC Trap: applause-നൊപ്പം സ്വാഭാവികമായി ചേരുന്ന ഒരു adjective.\n\n(D) delayed\n• വൈകിയ — 'broke into' എന്ന പെട്ടെന്നുള്ള പ്രവൃത്തിക്ക് വിപരീതം.\n• 🪤 PSC Trap: സമയവുമായി ബന്ധപ്പെട്ട ഒരു വാക്ക് കൊടുത്ത് ശ്രദ്ധ മാറ്റുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'SPONTANEOUS = SPOT-ൽ തന്നെ ഉണ്ടായത്' — on the spot, without a plan!\n• Word family: spontaneous, impromptu, extempore, offhand (ആസൂത്രണമില്ലാത്ത) ↔ rehearsed, premeditated, deliberate (ആസൂത്രിത).\n• PSC exam strategy: ആദ്യം antonym (rehearsed) വെട്ടുക; പിന്നെ വാക്യവുമായി മാത്രം ചേരുന്ന, എന്നാൽ അർഥം വേറെയായ options (polite) ഒഴിവാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-21-Q8",
+    "paperId": "HC-DAILY-2026-12-21",
+    "questionNumber": 8,
+    "topic": "Antonyms",
+    "difficulty": "medium",
+    "questionText": "Choose the antonym of the word in italics.\nPlease do not __exaggerate__ the damage caused by the storm.",
+    "optionA": "overstate",
+    "optionB": "magnify",
+    "optionC": "understate",
+    "optionD": "describe",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) understate\n\n• Exaggerate = ഉള്ളതിനെക്കാൾ വലുതാക്കി പറയുക, പെരുപ്പിച്ചു കാട്ടുക.\n• Understate = ഉള്ളതിനെക്കാൾ ചെറുതാക്കി / കുറച്ചു പറയുക — exaggerate-ന്റെ നേർവിപരീതം.\n• Prefix ശ്രദ്ധിക്കുക: over-state (കൂട്ടിപ്പറയൽ) ↔ under-state (കുറച്ചുപറയൽ).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: exaggerate = overstate = magnify ↔ understate = minimise = play down\n• Noun: exaggeration ↔ understatement.\n• Antonym ചോദ്യങ്ങളിൽ options-ൽ പലപ്പോഴും രണ്ട് synonyms ഉണ്ടാകും — ആദ്യം അവ വെട്ടുക.\n• ⭐ PSC ആവർത്തനം: over-/under- prefix ജോഡികൾ (overestimate/underestimate) Antonyms-ൽ വരാറുണ്ട്.\n• Etymology hint: Latin 'exaggerare' = 'കൂമ്പാരമാക്കുക' (agger = കൂമ്പാരം).\n• ഉദാഹരണ sentences:\n  1. He always exaggerates his fishing stories.\n  2. To call the flood 'a little rain' is an understatement.\n  3. The officials tried to play down the seriousness of the accident.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) overstate\n• കൂട്ടിപ്പറയുക — exaggerate-ന്റെ synonym.\n• 🪤 PSC Trap: understate-ന്റെ prefix-ജോഡി ആയതിനാൽ ഒറ്റനോട്ടത്തിൽ ശരിയുമായി ആശയക്കുഴപ്പം.\n\n(B) magnify\n• വലുതാക്കുക — ഇതും exaggerate-ന്റെ synonym.\n• 🪤 PSC Trap: രണ്ടാമത്തെ synonym — antonym ചോദ്യമാണെന്ന് മറന്നാൽ വീഴും.\n\n(D) describe\n• വിവരിക്കുക — നിഷ്പക്ഷമായ വാക്ക്; വിപരീതമല്ല.\n• 🪤 PSC Trap: 'damage' വിവരിക്കുന്ന സന്ദർഭത്തിൽ ചേരുമെന്ന് തോന്നുന്ന neutral option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'EXAGGERATE-ൽ രണ്ട് G — കൂട്ടിക്കൂട്ടി പറയുന്നവന് അക്ഷരം പോലും ഇരട്ടി!' ↔ UNDER-state = താഴ്ത്തിപ്പറയൽ.\n• Word family: exaggerate/overstate/magnify/inflate ↔ understate/minimise/downplay.\n• PSC exam strategy: Antonym ചോദ്യത്തിൽ രണ്ട് options ഒരേ അർഥമുള്ളതായാൽ (overstate, magnify) അവ രണ്ടും synonyms ആണ് — ഉടനെ വെട്ടുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-21-Q9",
+    "paperId": "HC-DAILY-2026-12-21",
+    "questionNumber": 9,
+    "topic": "One Word Substitutes",
+    "difficulty": "medium",
+    "questionText": "Choose the one-word substitute for the phrase given below.\nA fortress that cannot be captured or broken into",
+    "optionA": "impeccable",
+    "optionB": "implacable",
+    "optionC": "improbable",
+    "optionD": "impregnable",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) impregnable\n\n• Impregnable = ആക്രമിച്ച് പിടിച്ചെടുക്കാനോ തകർത്ത് അകത്തുകടക്കാനോ കഴിയാത്ത (കോട്ട, പ്രതിരോധം).\n• Word parts: im- (അല്ലാത്ത) + pregnable (Latin 'prehendere' — പിടിച്ചെടുക്കുക) → പിടിച്ചെടുക്കാൻ കഴിയാത്തത്.\n• ഉദാ: an impregnable fortress — അജയ്യമായ കോട്ട.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: impregnable = cannot be captured | impeccable = without fault | implacable = cannot be calmed | improbable = not likely\n• 'im-' prefix 'p', 'b', 'm' എന്നിവയ്ക്ക് മുമ്പ് 'in-'-ന്റെ രൂപമാണ് (impossible, imbalance, immortal).\n• ⭐ PSC ആവർത്തനം: 'cannot be…' type one-word substitutes PSC-യിൽ ഏറ്റവും കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. The hilltop fort was considered impregnable for centuries.\n  2. Her English pronunciation is impeccable.\n  3. The implacable enemy refused every offer of peace.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) impeccable\n• ഒരു കുറ്റവും കുറവുമില്ലാത്ത (flawless) — പെരുമാറ്റം, വസ്ത്രധാരണം എന്നിവയ്ക്ക്.\n• 🪤 PSC Trap: 'im-…-able' ഘടനയും ശബ്ദസാമ്യവും.\n\n(B) implacable\n• ശാന്തമാക്കാൻ കഴിയാത്ത, വഴങ്ങാത്ത (ശത്രു, ദേഷ്യം).\n• 🪤 PSC Trap: 'ശത്രുവിന് വഴങ്ങാത്ത' എന്ന ആശയം കോട്ടയുമായി ബന്ധിപ്പിക്കാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(C) improbable\n• സംഭവിക്കാൻ സാധ്യതയില്ലാത്ത (unlikely).\n• 🪤 PSC Trap: അതേ prefix-suffix ഉള്ള പരിചിതമായ വാക്ക് — 'പിടിച്ചെടുക്കാൻ സാധ്യതയില്ല' എന്ന് തെറ്റായി ചിന്തിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'IMPREGNABLE = IMPossible to GRAB' — പിടിച്ചെടുക്കാൻ അസാധ്യം!\n• Word family: impregnable (പിടിച്ചെടുക്കാനാവാത്ത), invincible (തോൽപ്പിക്കാനാവാത്ത), invulnerable (മുറിവേൽപ്പിക്കാനാവാത്ത), impervious (കടക്കാനാവാത്ത).\n• PSC exam strategy: എല്ലാ options-നും 'im-…-able' ആണെങ്കിൽ നടുവിലെ root-ന്റെ അർഥം ഓർക്കുക: pregn (grab), pecc (sin/fault), plac (calm), prob (prove/likely)."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-21-Q10",
+    "paperId": "HC-DAILY-2026-12-21",
+    "questionNumber": 10,
+    "topic": "Spelling",
+    "difficulty": "easy",
+    "questionText": "Choose the correctly spelt word from the options below.",
+    "optionA": "nusiance",
+    "optionB": "nuisance",
+    "optionC": "nuisence",
+    "optionD": "nuissance",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) nuisance\n\n• ശരിയായ spelling: N-U-I-S-A-N-C-E.\n• അർഥം: ശല്യം, അലോസരം ഉണ്ടാക്കുന്ന വ്യക്തി/കാര്യം.\n• Etymology hint: Old French 'nuire' (ഉപദ്രവിക്കുക) — അതുകൊണ്ടാണ് 'nui' എന്ന് തുടങ്ങുന്നത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: NUI + SANCE (u-i ക്രമം, ഒറ്റ s, -ance)\n• '-ance' / '-ence' ആശയക്കുഴപ്പം: nuisance, appearance, assistance (-ance) | existence, independence, reference (-ence).\n• ⭐ PSC ആവർത്തനം: '-ance/-ence' ending ഉള്ള വാക്കുകളും 'ui/iu' ക്രമമുള്ള വാക്കുകളും Spelling ചോദ്യങ്ങളിൽ സാധാരണ.\n• ഉദാഹരണ sentences:\n  1. The loud music from the hall became a nuisance to the neighbours.\n  2. Mosquitoes are a real nuisance during the monsoon.\n  3. Stray dogs have become a public nuisance in the town.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) nusiance\n• 'ui' ക്രമം 'si…' ആയി തിരിഞ്ഞുപോയി (u-s-i).\n• 🪤 PSC Trap: അക്ഷരങ്ങളെല്ലാം ഉണ്ട്, ക്രമം മാത്രം മാറി — ഏറ്റവും വഞ്ചനാപരമായ തെറ്റ്.\n\n(C) nuisence\n• '-ance' എന്നത് '-ence' ആയി.\n• 🪤 PSC Trap: '-ence' ending ഉള്ള വാക്കുകൾ (existence) കൂടുതലായി കാണുന്നതിനാൽ ശരിയെന്ന് തോന്നും.\n\n(D) nuissance\n• 's' ഇരട്ടിച്ചിരിക്കുന്നു — nuisance-ൽ ഒറ്റ 's' മാത്രം.\n• 🪤 PSC Trap: 'issue', 'mission' പോലുള്ള double-s വാക്കുകളുടെ ഓർമ്മ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'NUIsance — U and I are a NUIsance' — U (you) ആദ്യം, പിന്നെ I!\n• Word family: nuisance; -ance കുടുംബം: appearance, assistance, attendance, guidance.\n• PSC exam strategy: Spelling options-ൽ ഏത് ഭാഗത്താണ് വ്യത്യാസം (തുടക്കം / നടു / അവസാനം) എന്ന് കണ്ടെത്തി ആ ഭാഗം മാത്രം താരതമ്യം ചെയ്യുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-22-Q1",
+    "paperId": "HC-DAILY-2026-12-22",
+    "questionNumber": 1,
+    "topic": "Active and Passive Voice",
+    "difficulty": "medium",
+    "questionText": "Choose the correct passive form of the sentence:\nThe manager wants the staff to finish the report today.",
+    "optionA": "The manager wants the report to be finished by the staff today.",
+    "optionB": "The manager wants the report to finish by the staff today.",
+    "optionC": "The report is wanted to be finished by the manager today.",
+    "optionD": "The manager wanted the report to be finished by the staff today.",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) The manager wants the report to be finished by the staff today.\n\n• ഈ വാക്യത്തിൽ passive ആക്കേണ്ടത് infinitive ഭാഗമാണ്: 'the staff to finish the report'.\n• Active infinitive (to + V1) → Passive infinitive (to be + V3): to finish → to be finished.\n• Object 'the report' മുന്നിലേക്ക് വരുന്നു; doer 'the staff' 'by the staff' ആയി പിന്നിലേക്ക് പോകുന്നു.\n• Main verb 'wants' (present) മാറ്റമില്ലാതെ തുടരും.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: want/expect/ask + object + to + V1 → want + new object + to be + V3 (+ by …)\n• Passive-ൽ tense മാറില്ല — main verb-ന്റെ tense അതേപടി നിലനിൽക്കും.\n• Infinitive passive: to be + V3 (to be done, to be repaired, to be completed).\n• ⭐ PSC ആവർത്തനം: Infinitive ഉള്ള വാക്യങ്ങളുടെ passive PSC-യിൽ ഇടയ്ക്കിടെ വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. I want someone to paint the gate. → I want the gate to be painted.\n  2. They expect the workers to complete the bridge. → They expect the bridge to be completed by the workers.\n  3. We would like the council to repair the road. → We would like the road to be repaired by the council.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) …the report to finish by the staff…\n• 'to be' വിട്ടുപോയി — 'to finish' active രൂപമാണ്; report സ്വയം 'finish' ചെയ്യുന്നു എന്ന അർഥം വരും.\n• 🪤 PSC Trap: 'by the staff' ഉള്ളതിനാൽ passive ആണെന്ന് തോന്നിപ്പിക്കുന്നു.\n\n(C) The report is wanted to be finished by the manager today.\n• Doer തെറ്റിപ്പോയി — report പൂർത്തിയാക്കുന്നത് staff ആണ്, manager അല്ല; ഘടനയും അസ്വാഭാവികം.\n• 🪤 PSC Trap: വാക്യത്തിന്റെ തുടക്കത്തിൽ തന്നെ object കൊണ്ടുവന്നതിനാൽ 'passive' ലുക്ക്.\n\n(D) The manager wanted the report…\n• 'wants' എന്നത് 'wanted' ആയി — passive-ൽ tense മാറ്റാൻ പാടില്ല.\n• 🪤 PSC Trap: ബാക്കി എല്ലാം ശരി; ഒരു ചെറിയ tense മാറ്റം മാത്രം — ശ്രദ്ധിക്കാത്തവർ വീഴും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'TO + V1 → TO BE + V3' — infinitive-നും passive കുപ്പായം: to finish → to be finished!\n• Rule family: is → is being/is + V3, can → can be + V3, to → to be + V3, has → has been + V3.\n• PSC exam strategy: Passive options-ൽ ആദ്യം main verb-ന്റെ tense മാറിയവ (wanted) വെട്ടുക; പിന്നെ doer ശരിയാണോ എന്ന് നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-22-Q2",
+    "paperId": "HC-DAILY-2026-12-22",
+    "questionNumber": 2,
+    "topic": "Direct and Indirect Speech",
+    "difficulty": "medium",
+    "questionText": "Change the following sentence into Indirect Speech:\nThe teacher said to Ravi, \"Have you submitted your project?\"",
+    "optionA": "The teacher asked Ravi if he had submitted his project.",
+    "optionB": "The teacher asked Ravi that he had submitted his project.",
+    "optionC": "The teacher asked Ravi if had he submitted his project.",
+    "optionD": "The teacher asked Ravi if he has submitted your project.",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) The teacher asked Ravi if he had submitted his project.\n\n• Direct speech ഒരു Yes/No question ആണ് ('Have you…?') — indirect-ൽ 'asked + if/whether' വേണം.\n• Question order (Have you submitted) statement order ആയി മാറും: he had submitted.\n• Reporting verb past (said) ആയതിനാൽ present perfect 'have submitted' → past perfect 'had submitted'.\n• Pronouns: you → he, your → his (Ravi-യെ സൂചിപ്പിക്കുന്നു).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: said to + \"Aux + S + V…?\" → asked + if/whether + S + (backshifted) V\n• Backshift: is → was, has/have → had, did/V2 → had + V3, will → would, can → could.\n• Indirect question-ൽ question mark (?) ഇല്ല; 'that' ചേർക്കില്ല.\n• ⭐ PSC ആവർത്തനം: Yes/No questions → 'if/whether' PSC-യിൽ ഏറ്റവും കൂടുതൽ വരുന്ന Direct-Indirect type.\n• ഉദാഹരണ sentences:\n  1. She said to me, \"Are you ready?\" → She asked me if I was ready.\n  2. He said to her, \"Will you come tomorrow?\" → He asked her whether she would come the next day.\n  3. Mother said to us, \"Have you eaten?\" → Mother asked us if we had eaten.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) …asked Ravi that he had submitted…\n• ചോദ്യത്തിന്റെ indirect-ൽ 'that' വരില്ല — 'if/whether' വേണം.\n• 🪤 PSC Trap: statement-ന്റെ നിയമം ('that') ചോദ്യത്തിലേക്ക് മാറ്റാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(C) …asked Ravi if had he submitted…\n• Question word order (had he) നിലനിർത്തിയിരിക്കുന്നു — indirect-ൽ subject + verb ക്രമം (he had) വേണം.\n• 🪤 PSC Trap: 'if' ശരിയായതിനാൽ മുഴുവൻ ശരിയെന്ന് തോന്നും.\n\n(D) …if he has submitted your project.\n• Tense backshift ചെയ്തില്ല (has), 'your' മാറ്റിയില്ല — രണ്ട് തെറ്റുകൾ.\n• 🪤 PSC Trap: direct speech-ലെ വാക്കുകൾ ഏതാണ്ട് അതേപടി നിലനിർത്തിയ option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'YES/NO ചോദ്യം = IF ചോദ്യം' — ഉത്തരം yes/no ആണെങ്കിൽ indirect-ൽ if/whether!\n• Rule family: Yes/No → if/whether | Wh-question → അതേ wh-word (where, what, why) | Command → to + V1.\n• PSC exam strategy: മൂന്ന് check: (1) if/whether ഉണ്ടോ? (2) subject + verb ക്രമമാണോ? (3) tense, pronoun മാറിയോ? — ഒരിക്കലും miss ആകില്ല!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-22-Q3",
+    "paperId": "HC-DAILY-2026-12-22",
+    "questionNumber": 3,
+    "topic": "Prepositions",
+    "difficulty": "medium",
+    "questionText": "Choose the correct preposition to fill in the blank.\nThese new leave rules pertain ____________ temporary employees only.",
+    "optionA": "with",
+    "optionB": "for",
+    "optionC": "to",
+    "optionD": "on",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) to\n\n• 'Pertain' (ബന്ധപ്പെട്ടിരിക്കുക, ബാധകമാവുക) എന്ന verb-ന് ശേഷം സ്ഥിരമായി വരുന്ന preposition 'to' ആണ് → pertain to.\n• അർഥം: ഈ പുതിയ ലീവ് നിയമങ്ങൾ താൽക്കാലിക ജീവനക്കാർക്ക് മാത്രമാണ് ബാധകം.\n• ഇതൊരു fixed collocation ആണ് — 'relate to', 'apply to', 'belong to' എന്നിവയുടെ അതേ കുടുംബം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: pertain TO = relate TO = apply TO = belong TO\n• 'Pertinent to' (adjective) — ഇതും 'to' എടുക്കും: questions pertinent to the topic.\n• ⭐ PSC ആവർത്തനം: verb + preposition fixed collocations Prepositions ചോദ്യങ്ങളുടെ പ്രധാന ഭാഗമാണ്.\n• ഉദാഹരണ sentences:\n  1. The documents pertain to the land dispute.\n  2. These rules apply to all students.\n  3. Please ask questions pertinent to today's lesson.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) with\n• 'deal with', 'comply with' എന്നിവയിലാണ് 'with'. Pertain-നൊപ്പം വരില്ല.\n• 🪤 PSC Trap: 'comply with rules' എന്ന പരിചിതമായ collocation-ന്റെ ഓർമ്മ ഉപയോഗിക്കുന്നു.\n\n(B) for\n• 'meant for', 'applicable for' എന്ന മലയാള-ഇംഗ്ലീഷ് ചിന്ത — പക്ഷേ pertain-ന്റെ collocation അല്ല.\n• 🪤 PSC Trap: 'ജീവനക്കാർക്ക് വേണ്ടി' എന്ന തർജമ ചിന്ത 'for' ഇടാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(D) on\n• 'depend on', 'based on' എന്നിവയിലാണ് 'on'.\n• 🪤 PSC Trap: നിയമങ്ങൾ 'ആരുടെ മേൽ' ബാധകം എന്ന ചിന്ത.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'PERTAIN TO = PART OF TO' — ഏതിന്റെ ഭാഗമാണ് എന്ന് പറയുമ്പോൾ 'to'!\n• Word family: pertain to, relate to, refer to, belong to, apply to, object to.\n• PSC exam strategy: preposition ചോദ്യത്തിൽ verb-ന്റെ synonym ഓർക്കുക — pertain = relate, relate-ന് 'to' ആണെങ്കിൽ pertain-നും 'to'."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-22-Q4",
+    "paperId": "HC-DAILY-2026-12-22",
+    "questionNumber": 4,
+    "topic": "Correlatives",
+    "difficulty": "easy",
+    "questionText": "Complete the sentence with the correct option.\nNeither the driver ____________ the conductor noticed the bag left on the seat.",
+    "optionA": "or",
+    "optionB": "nor",
+    "optionC": "and",
+    "optionD": "but",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) nor\n\n• 'Neither' എന്ന correlative-ന്റെ ജോഡി എപ്പോഴും 'nor' ആണ് → neither … nor.\n• അർഥം: ഡ്രൈവറോ കണ്ടക്ടറോ — രണ്ടുപേരും — സീറ്റിൽ ഉപേക്ഷിച്ച ബാഗ് കണ്ടില്ല.\n• Neither…nor രണ്ട് കാര്യങ്ങളെയും ഒരുപോലെ നിഷേധിക്കുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: either … or | neither … nor | both … and | not only … but also\n• Neither…nor subject ആയി വരുമ്പോൾ verb അടുത്തുള്ള subject-നോട് യോജിക്കും: Neither the teacher nor the students were present.\n• Neither…nor ഉള്ള വാക്യത്തിൽ വേറെ 'not' ചേർക്കരുത് (double negative).\n• ⭐ PSC ആവർത്തനം: Correlative ജോഡികൾ PSC-യിൽ എല്ലാ വർഷവും വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Neither my father nor my uncle knows how to swim.\n  2. Either you or your sister must attend the meeting.\n  3. Both the doctor and the nurse were kind to us.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) or\n• 'or' എന്നത് 'either'-ന്റെ ജോഡിയാണ്; 'neither … or' തെറ്റാണ്.\n• 🪤 PSC Trap: സംസാരഭാഷയിൽ 'neither … or' കേൾക്കാറുള്ളതിനാൽ ഏറ്റവും വലിയ കെണി.\n\n(C) and\n• 'and' എന്നത് 'both'-ന്റെ ജോഡിയാണ്.\n• 🪤 PSC Trap: രണ്ട് ആളുകളെ ചേർക്കുന്നതിനാൽ 'and' സ്വാഭാവികമായി തോന്നും.\n\n(D) but\n• 'but (also)' എന്നത് 'not only'-ന്റെ ജോഡിയാണ്.\n• 🪤 PSC Trap: വ്യത്യാസം കാണിക്കുന്ന conjunction — നിഷേധാർഥത്തിൽ ആശയക്കുഴപ്പം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'N കൂടെ N' — Neither-ൽ N ഉണ്ട്, അതിന്റെ ജോഡി Nor-ലും N! (Either-ന് E-യില്ലാത്ത or).\n• Rule family: either-or, neither-nor, both-and, not only-but also, whether-or, no sooner-than, hardly-when.\n• PSC exam strategy: വാക്യത്തിന്റെ തുടക്കത്തിലെ correlative വാക്ക് കണ്ടാൽ ഉടനെ അതിന്റെ ജോഡി തിരയുക — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-22-Q5",
+    "paperId": "HC-DAILY-2026-12-22",
+    "questionNumber": 5,
+    "topic": "Auxiliary Verbs",
+    "difficulty": "easy",
+    "questionText": "Fill in the blank with the most suitable auxiliary.\nWhen she was only five, Anu ____________ already read the Malayalam newspaper.",
+    "optionA": "can",
+    "optionB": "must",
+    "optionC": "should",
+    "optionD": "could",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) could\n\n• 'When she was only five' — കഴിഞ്ഞകാലത്തെ ഒരു സമയം.\n• കഴിഞ്ഞകാലത്തെ കഴിവ് (past ability) പറയാൻ 'could + V1' ഉപയോഗിക്കുന്നു → 'could already read'.\n• അർഥം: അഞ്ചാം വയസ്സിൽ തന്നെ അനുവിന് മലയാളം പത്രം വായിക്കാൻ കഴിയുമായിരുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: present ability → can + V1 | past ability → could + V1 | future ability → will be able to + V1\n• 'could' വിനയപൂർവമായ അഭ്യർഥനയ്ക്കും (Could you help me?) സാധ്യതയ്ക്കും (It could rain) ഉപയോഗിക്കുന്നു — സന്ദർഭം നോക്കി അർഥം തീരുമാനിക്കുക.\n• ⭐ PSC ആവർത്തനം: can/could വ്യത്യാസം Auxiliary Verbs-ൽ ഏറ്റവും കൂടുതൽ ചോദിച്ചിട്ടുള്ളവയിൽ ഒന്നാണ്.\n• ഉദാഹരണ sentences:\n  1. My grandfather could swim across the river when he was young.\n  2. I can type quite fast now.\n  3. After the training, you will be able to drive confidently.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) can\n• Present ability — 'was' (past) എന്ന സന്ദർഭവുമായി tense പൊരുത്തപ്പെടുന്നില്ല.\n• 🪤 PSC Trap: 'കഴിവ്' എന്ന അർഥം ശരിയായതിനാൽ tense ശ്രദ്ധിക്കാതെ തിരഞ്ഞെടുക്കാൻ തോന്നും.\n\n(B) must\n• നിർബന്ധം അല്ലെങ്കിൽ ഉറച്ച ഊഹം — 'അഞ്ചാം വയസ്സിൽ പത്രം വായിക്കണം' എന്ന അർഥം വരും; കഴിവിന്റെ അർഥമില്ല.\n• 🪤 PSC Trap: ശക്തമായ modal ആയതിനാൽ 'already' -യുമായി ചേരുമെന്ന് തോന്നും.\n\n(C) should\n• കടമ/ഉപദേശം — ഇവിടെ ഉപദേശമല്ല, കഴിവിനെക്കുറിച്ചാണ് പറയുന്നത്.\n• 🪤 PSC Trap: past രൂപം പോലെ തോന്നുന്ന (shall → should) modal കൊടുത്ത് ആശയക്കുഴപ്പം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'CAN ഇന്ന്, COULD ഇന്നലെ' — കുട്ടിക്കാലത്തെ കഴിവ് = could!\n• Rule family: can/could (കഴിവ്), may/might (സാധ്യത/അനുവാദം), must/have to (നിർബന്ധം), should/ought to (കടമ).\n• PSC exam strategy: ആദ്യം അർഥം (ability/permission/obligation) തീരുമാനിക്കുക, പിന്നെ വാക്യത്തിലെ time marker (was, yesterday) നോക്കി present/past രൂപം തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-22-Q6",
+    "paperId": "HC-DAILY-2026-12-22",
+    "questionNumber": 6,
+    "topic": "Idioms",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the idiom in italics.\nThe cyber fraud cases reported so far are only __the tip of the iceberg__.",
+    "optionA": "the most serious part of the problem",
+    "optionB": "a problem that has already been solved",
+    "optionC": "a small visible part of a much larger problem",
+    "optionD": "the final stage of a problem",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) a small visible part of a much larger problem\n\n• 'The tip of the iceberg' = ഒരു വലിയ പ്രശ്നത്തിന്റെ പുറത്ത് കാണുന്ന ചെറിയ ഭാഗം മാത്രം; ബാക്കി വലിയ ഭാഗം ഒളിഞ്ഞിരിക്കുന്നു.\n• വാക്യത്തിൽ: റിപ്പോർട്ട് ചെയ്ത സൈബർ തട്ടിപ്പ് കേസുകൾ യഥാർഥ പ്രശ്നത്തിന്റെ ചെറിയൊരു ഭാഗം മാത്രം.\n• ബിംബം: മഞ്ഞുമലയുടെ ഏകദേശം പത്തിലൊന്ന് മാത്രമേ വെള്ളത്തിന് മുകളിൽ കാണൂ; ബാക്കി വെള്ളത്തിനടിയിലാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: tip of the iceberg = small visible part of a big hidden problem\n• Idiom-ന്റെ അർഥം literal അല്ല, ആലങ്കാരികമാണ് — ബിംബം മനസ്സിലാക്കിയാൽ അർഥം എളുപ്പം.\n• സമാന idioms: a drop in the ocean (വളരെ ചെറിയ, നിസ്സാരമായ അളവ്), the last straw (സഹനത്തിന്റെ അവസാന പരിധി).\n• ⭐ PSC ആവർത്തനം: Idioms എല്ലാ paper-ലും; പ്രകൃതി ബിംബങ്ങളുള്ള idioms (iceberg, storm, ocean) PSC-ക്ക് പ്രിയപ്പെട്ടവ.\n• ഉദാഹരണ sentences:\n  1. The few complaints we received are just the tip of the iceberg.\n  2. The money collected was only a drop in the ocean compared to the need.\n  3. The rude remark was the last straw, and she resigned.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) the most serious part of the problem\n• 'tip' (അറ്റം/മുകൾഭാഗം) = ഏറ്റവും പ്രധാനം എന്ന തെറ്റായ ധാരണ. Idiom പറയുന്നത് കാണുന്ന ഭാഗം ചെറുതാണ് എന്നാണ്.\n• 🪤 PSC Trap: 'top = most important' എന്ന ചിന്ത ഉപയോഗിക്കുന്ന പ്രധാന കെണി.\n\n(B) a problem that has already been solved\n• പരിഹരിച്ച പ്രശ്നം — idiom-ന്റെ അർഥം നേരെ വിപരീതമാണ്; പ്രശ്നം ഇപ്പോഴും വലുതായി നിലനിൽക്കുന്നു.\n• 🪤 PSC Trap: 'only' എന്ന വാക്ക് ആശ്വാസസൂചനയായി തെറ്റിദ്ധരിപ്പിക്കുന്നു.\n\n(D) the final stage of a problem\n• അവസാന ഘട്ടം — 'tip' = 'end' എന്ന literal വ്യാഖ്യാനം.\n• 🪤 PSC Trap: 'tip' എന്ന വാക്കിന്റെ 'അഗ്രം/അറ്റം' എന്ന അർഥം ഉപയോഗിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ടൈറ്റാനിക് കപ്പൽ ഓർക്കുക 🚢 — മുകളിൽ കണ്ടത് ചെറിയ മഞ്ഞുകട്ട, അടിയിൽ കപ്പൽ മുക്കിയ വലിയ മല!\n• Word family: tip of the iceberg, a drop in the ocean, the last straw, a storm in a teacup — 'അളവ്/വലിപ്പം' സൂചിപ്പിക്കുന്ന idioms.\n• PSC exam strategy: Idiom-ലെ ചിത്രം മനസ്സിൽ കാണുക; literal വാക്ക് (tip = top/end) കൊണ്ട് ഉണ്ടാക്കിയ options ഒഴിവാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-22-Q7",
+    "paperId": "HC-DAILY-2026-12-22",
+    "questionNumber": 7,
+    "topic": "Words Often Confused",
+    "difficulty": "easy",
+    "questionText": "Choose the correct word to complete the sentence.\nThe tourists ____________ through the narrow lanes of Fort Kochi for hours.",
+    "optionA": "wandered",
+    "optionB": "wondered",
+    "optionC": "wounded",
+    "optionD": "wandering",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) wandered\n\n• Wander (വാൻഡർ) = ലക്ഷ്യമില്ലാതെ അലഞ്ഞുതിരിയുക, ചുറ്റിനടക്കുക.\n• വാക്യത്തിൽ: വിനോദസഞ്ചാരികൾ ഫോർട്ട് കൊച്ചിയിലെ ഇടുങ്ങിയ വഴികളിലൂടെ മണിക്കൂറുകളോളം ചുറ്റിനടന്നു.\n• 'through the narrow lanes' — ചലനം സൂചിപ്പിക്കുന്നതിനാൽ wander മാത്രമേ ചേരൂ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: wAnder = wAlk around (അലയുക) | wOnder = think/feel surprise (ആശ്ചര്യപ്പെടുക, സംശയിക്കുക)\n• Wonder-ന് ശേഷം സാധാരണ ഒരു ചോദ്യ-clause വരും: I wonder why he left. Wander-ന് ശേഷം സ്ഥലസൂചന: wandered in the market.\n• ⭐ PSC ആവർത്തനം: ഒരു അക്ഷരം മാത്രം വ്യത്യാസമുള്ള ജോഡികൾ (wander/wonder, quiet/quite, breath/breathe) Words Often Confused-ൽ പതിവ്.\n• ഉദാഹരണ sentences:\n  1. The cows wandered into the paddy field.\n  2. I wonder whether it will rain tomorrow.\n  3. The child stood there, wondering at the huge elephant.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) wondered\n• ആശ്ചര്യപ്പെട്ടു / സംശയിച്ചു — ചിന്തയുടെ പ്രവൃത്തി; 'through the lanes' എന്ന ചലനവുമായി ചേരില്ല.\n• 🪤 PSC Trap: ഉച്ചാരണം ഏതാണ്ട് ഒരുപോലെ — ഇതാണ് പ്രധാന കെണി.\n\n(C) wounded\n• മുറിവേൽപ്പിച്ചു (wound = മുറിവ്) — 'tourists wounded through the lanes' അർഥശൂന്യം.\n• 🪤 PSC Trap: 'w…nd' എന്ന അക്ഷരസാമ്യം; 'wound' (ചുറ്റി, wind-ന്റെ V2) എന്നതുമായും ആശയക്കുഴപ്പം.\n\n(D) wandering\n• അർഥം ശരിയാണെങ്കിലും V-ing ഒറ്റയ്ക്ക് main verb ആകില്ല — 'were wandering' വേണം.\n• 🪤 PSC Trap: ശരിയായ വാക്കിന്റെ തെറ്റായ രൂപം — വ്യാകരണം ശ്രദ്ധിക്കാത്തവരെ കുടുക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'wAnder = wAlk, wOnder = thOught' — A ഉണ്ടെങ്കിൽ നടത്തം, O ഉണ്ടെങ്കിൽ ചിന്ത!\n• Word family: wander/wanderer/wanderlust | wonder/wonderful/wondrous.\n• PSC exam strategy: രണ്ട് ശരിയായ വാക്കുകൾ ഉണ്ടെന്ന് തോന്നിയാൽ ഒന്ന് verb form തെറ്റിയതാണോ (wandering) എന്ന് പരിശോധിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-22-Q8",
+    "paperId": "HC-DAILY-2026-12-22",
+    "questionNumber": 8,
+    "topic": "Word Formation",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank with the correct form of the word 'humble'.\nDespite his fame, the scientist always spoke with great ____________.",
+    "optionA": "humbly",
+    "optionB": "humility",
+    "optionC": "humble",
+    "optionD": "humiliation",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) humility\n\n• 'spoke with great ____' — 'with great' എന്നതിന് ശേഷം ഒരു noun വേണം.\n• Humble (adjective, വിനീതനായ) → humility (noun, വിനയം).\n• അർഥം: പ്രശസ്തനായിട്ടും ശാസ്ത്രജ്ഞൻ എപ്പോഴും വലിയ വിനയത്തോടെ സംസാരിച്ചു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: with + (great/much) + NOUN — with great courage, with much patience, with great humility\n• Adjective → Noun (-ity): humble → humility, able → ability, generous → generosity, curious → curiosity.\n• ⭐ PSC ആവർത്തനം: 'with great ___', 'the ___ of' പോലുള്ള noun-slots Word Formation ചോദ്യങ്ങളിൽ പതിവ്.\n• ഉദാഹരണ sentences:\n  1. True greatness lies in humility.\n  2. She accepted the award humbly.\n  3. Being scolded in front of the class was a humiliation for him.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) humbly\n• Adverb (-ly) — verb-നെ വിശേഷിപ്പിക്കും (spoke humbly). 'with great humbly' തെറ്റ്.\n• 🪤 PSC Trap: 'spoke' എന്ന verb ഉള്ളതിനാൽ adverb ഇടാൻ തോന്നും — പക്ഷേ 'with great' noun ആവശ്യപ്പെടുന്നു.\n\n(C) humble\n• Adjective — 'with great humble' എന്ന ഘടന തെറ്റാണ്.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ കൊടുത്ത വാക്ക് തന്നെ — മാറ്റം വരുത്താതെ എടുക്കാനുള്ള പ്രലോഭനം.\n\n(D) humiliation\n• Noun ആണ്, പക്ഷേ അർഥം വ്യത്യസ്തം: അപമാനം, നാണക്കേട് (humiliate = അപമാനിക്കുക).\n• 🪤 PSC Trap: അതേ root-ൽ നിന്നുള്ള noun — word class ശരി, അർഥം തെറ്റ്!",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'HUMBLE മനുഷ്യന്റെ ഗുണം HUMILITY, HUMILIATE ചെയ്യുന്നത് മറ്റുള്ളവർ' — വിനയം സ്വന്തം, അപമാനം പുറത്തുനിന്ന്!\n• Word family: humble (adj), humbly (adv), humility (n, വിനയം), humiliate (v, അപമാനിക്കുക), humiliation (n, അപമാനം).\n• PSC exam strategy: ആദ്യം വേണ്ട word class (noun) കണ്ടെത്തുക; ഒന്നിലധികം noun options ഉണ്ടെങ്കിൽ വാക്യത്തിന്റെ അർഥം (fame-ഉം വിനയവും) നോക്കി തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-22-Q9",
+    "paperId": "HC-DAILY-2026-12-22",
+    "questionNumber": 9,
+    "topic": "Compound Words",
+    "difficulty": "easy",
+    "questionText": "Identify the compound word in the following sentence.\nAn eyewitness described the accident to the police.",
+    "optionA": "described",
+    "optionB": "accident",
+    "optionC": "police",
+    "optionD": "eyewitness",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) eyewitness\n\n• Eyewitness = eye (കണ്ണ്) + witness (സാക്ഷി) — രണ്ട് സ്വതന്ത്ര വാക്കുകൾ ചേർന്ന compound word.\n• അർഥം: ഒരു സംഭവം സ്വന്തം കണ്ണുകൊണ്ട് കണ്ട സാക്ഷി (ദൃക്സാക്ഷി).\n• വാക്യത്തിലെ മറ്റ് വാക്കുകൾ ഒറ്റ root-ൽ നിന്ന് ഉണ്ടായവയാണ്, രണ്ട് വാക്കുകൾ ചേർന്നവയല്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Word + Word = Compound (eye + witness, foot + ball, sun + rise)\n• Closed compounds: eyewitness, eyesight, eyebrow, eyelid — 'eye' കുടുംബം.\n• Derived words (prefix/suffix ചേർന്നവ) compound അല്ല: describe, accidental.\n• ⭐ PSC ആവർത്തനം: വാക്യത്തിൽ നിന്ന് compound word കണ്ടെത്തുന്ന type PSC-യിൽ വരാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The eyewitness identified the thief in court.\n  2. Grandma's eyesight is still very good.\n  3. A small insect landed on my eyebrow.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) described\n• describe + -ed (past tense suffix) — 'de-' ഒരു prefix ആണ്, സ്വതന്ത്ര വാക്കല്ല.\n• 🪤 PSC Trap: നീളമുള്ള വാക്ക് രണ്ട് ഭാഗമുള്ളതായി തോന്നിപ്പിക്കുന്നു.\n\n(B) accident\n• ഒറ്റ വാക്ക് (Latin 'accidere' — സംഭവിക്കുക); 'acci' + 'dent' രണ്ടും English-ൽ സ്വതന്ത്ര വാക്കുകളല്ല.\n• 🪤 PSC Trap: 'dent' (ചളുക്ക്) എന്ന വാക്ക് ഉള്ളിൽ ഉള്ളതുപോലെ തോന്നിക്കും.\n\n(C) police\n• ഒറ്റ വാക്ക് (Greek 'polis' — നഗരം) — ഭാഗിക്കാനാവില്ല.\n• 🪤 PSC Trap: 'poli' + 'ce' എന്ന് തെറ്റായി ഭാഗിക്കാൻ സാധ്യത.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'EYE + WITNESS = കണ്ണ് കണ്ട സാക്ഷി' — രണ്ടും dictionary-യിൽ സ്വന്തമായുള്ള വാക്കുകൾ ✔✔\n• Word family: eyewitness, eyesight, eyebrow, eyelash, eyeball.\n• PSC exam strategy: ഓരോ option-ഉം രണ്ടായി മുറിച്ചു നോക്കുക — രണ്ട് കഷണവും അർഥമുള്ള English വാക്കുകളാണോ? എങ്കിൽ മാത്രം compound."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-22-Q10",
+    "paperId": "HC-DAILY-2026-12-22",
+    "questionNumber": 10,
+    "topic": "Abbreviations",
+    "difficulty": "easy",
+    "questionText": "'NRI' stands for",
+    "optionA": "National Registry of Indians",
+    "optionB": "New Resident of India",
+    "optionC": "Non-Resident Indian",
+    "optionD": "Non-Registered Immigrant",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Non-Resident Indian\n\n• NRI = Non-Resident Indian — ജോലിക്കോ മറ്റ് ആവശ്യങ്ങൾക്കോ ഇന്ത്യയ്ക്ക് പുറത്ത് താമസിക്കുന്ന ഇന്ത്യൻ പൗരൻ.\n• കേരളത്തിലെ ലക്ഷക്കണക്കിന് ഗൾഫ് മലയാളികൾ NRI വിഭാഗത്തിൽ പെടുന്നു — ബാങ്കിങ്ങിലും (NRI account) നികുതിയിലും ഈ പദം സ്ഥിരമാണ്.\n• Non-Resident = ഇവിടെ (ഇന്ത്യയിൽ) താമസിക്കാത്ത.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: N-R-I → Non-Resident Indian\n• ബന്ധപ്പെട്ട പദങ്ങൾ: OCI (Overseas Citizen of India), PIO (Person of Indian Origin).\n• Abbreviation ചോദ്യങ്ങളിൽ ഓരോ അക്ഷരത്തിന്റെയും വാക്ക് മാത്രമല്ല, ആ term ഏത് സന്ദർഭത്തിൽ ഉപയോഗിക്കുന്നു എന്നും ഓർക്കുക.\n• ⭐ PSC ആവർത്തനം: കേരളവുമായി ബന്ധമുള്ള abbreviations (NRI, KSRTC, KSEB, NORKA) PSC-യിൽ ഇടയ്ക്കിടെ.\n• ഉദാഹരണ sentences:\n  1. Many NRIs return to Kerala for Onam.\n  2. He opened an NRI account in a Kochi bank.\n  3. NRI investment has helped Kerala's economy grow.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) National Registry of Indians\n• നിലവിലില്ലാത്ത ഒരു term; ദേശീയ പൗരത്വ രജിസ്റ്ററിന്റെ ചുരുക്കം NRC (National Register of Citizens) ആണ്.\n• 🪤 PSC Trap: NRC എന്ന യഥാർഥ abbreviation-ന്റെ ഓർമ്മ ഉപയോഗിച്ച് ആശയക്കുഴപ്പം.\n\n(B) New Resident of India\n• ഇന്ത്യയിൽ പുതുതായി താമസമാക്കിയവൻ — NRI-യുടെ അർഥത്തിന് വിപരീതം (NRI ഇന്ത്യയ്ക്ക് പുറത്താണ്).\n• 🪤 PSC Trap: 'Resident' എന്ന ശരിയായ വാക്ക് ഉൾപ്പെടുത്തി വിശ്വസനീയമാക്കുന്നു.\n\n(D) Non-Registered Immigrant\n• 'Non-' ശരിയാണ്, പക്ഷേ ബാക്കി കൃത്രിമം; NRI കുടിയേറ്റക്കാരൻ (immigrant) അല്ല, പ്രവാസി ആണ്.\n• 🪤 PSC Trap: ആദ്യ വാക്ക് മാത്രം ഓർമ്മയുള്ളവരെ കുടുക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'NRI = Not Residing in India' — ഇന്ത്യയിൽ താമസിക്കാത്ത ഇന്ത്യക്കാരൻ, നമ്മുടെ ഗൾഫ് മലയാളി!\n• Word family: NRI, OCI, PIO, NORKA (Non-Resident Keralites Affairs).\n• PSC exam strategy: Abbreviation-ന്റെ അർഥം യഥാർഥ ജീവിതത്തിൽ എവിടെ കേട്ടിട്ടുണ്ട് എന്ന് ഓർക്കുക (NRI account, NRI quota) — സന്ദർഭം ശരിയുത്തരത്തിലേക്ക് നയിക്കും."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-23-Q1",
+    "paperId": "HC-DAILY-2026-12-23",
+    "questionNumber": 1,
+    "topic": "Correction of Sentences",
+    "difficulty": "easy",
+    "questionText": "Choose the correct version of the section in italics.\n__We ordered for two plates of appam and stew__ at the wayside hotel.",
+    "optionA": "We ordered for two plates of appam and stew",
+    "optionB": "We had ordered for two plates of appam and stew",
+    "optionC": "We ordered two plates of appam and stew",
+    "optionD": "We ordered to two plates of appam and stew",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) We ordered two plates of appam and stew\n\n• 'Order' (ഓർഡർ ചെയ്യുക) എന്ന verb transitive ആണ് — വാങ്ങുന്ന സാധനം നേരിട്ട് object ആയി വരും.\n• അതിനാൽ 'ordered for two plates' തെറ്റ്; 'ordered two plates' ശരി.\n• 'for' വരുന്നത് ആർക്കുവേണ്ടി എന്ന് പറയുമ്പോൾ മാത്രം: I ordered a cake for my sister.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: order + thing (preposition ഇല്ല) | order + thing + for + person\n• Noun ആയി വരുമ്പോൾ 'for' ശരിയാണ്: We placed an order for two plates.\n• അനാവശ്യ preposition ചേർക്കുന്ന സാധാരണ തെറ്റുകൾ: discuss about, reach to, return back, order for, enter into the room.\n• ⭐ PSC ആവർത്തനം: 'unnecessary preposition' തെറ്റുകൾ Correction of Sentences-ൽ ഏറ്റവും കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. She ordered a new phone online.\n  2. Dad ordered biryani for all of us.\n  3. The shop received a large order for school bags.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) We ordered for two plates of appam and stew\n• ചോദ്യത്തിലെ തെറ്റ് അതേപടി — verb 'order'-ന് ശേഷം 'for' വേണ്ട.\n• 🪤 PSC Trap: 'ഓർഡർ ചെയ്തു … ന്' എന്ന മലയാള ചിന്ത 'for' ചേർക്കാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(B) We had ordered for two plates…\n• Tense മാറ്റി (past perfect), പക്ഷേ 'for' എന്ന തെറ്റ് അതേപടി നിലനിൽക്കുന്നു.\n• 🪤 PSC Trap: വേറെ എന്തെങ്കിലും മാറ്റിയാൽ തെറ്റ് തിരുത്തിയെന്ന് തോന്നിപ്പിക്കുന്നു.\n\n(D) We ordered to two plates…\n• 'for'-ന് പകരം 'to' — വീണ്ടും അനാവശ്യ preposition.\n• 🪤 PSC Trap: preposition മാറ്റിയാൽ മതി എന്ന ചിന്ത — യഥാർഥത്തിൽ preposition തന്നെ വേണ്ട.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ORDER നേരിട്ട് ORDER ചെയ്യും — FOR ആർക്കാണോ അവർക്ക് മാത്രം!'\n• Word family: order, discuss, reach, enter, attack, resemble, marry — ഇവയ്ക്ക് നേരിട്ട് object.\n• PSC exam strategy: Spot-the-error-ൽ verb-ന് തൊട്ടുപിന്നാലെ preposition കണ്ടാൽ ആദ്യം അത് ആവശ്യമുണ്ടോ എന്ന് ചോദിക്കുക — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-23-Q2",
+    "paperId": "HC-DAILY-2026-12-23",
+    "questionNumber": 2,
+    "topic": "Degrees of Comparison",
+    "difficulty": "easy",
+    "questionText": "Choose the correct option to complete the sentence.\nThe new bridge over the river is ____________ longer than the old one.",
+    "optionA": "much",
+    "optionB": "very",
+    "optionC": "more",
+    "optionD": "most",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) much\n\n• Comparative degree (longer) ഊന്നിപ്പറയാൻ (intensify) 'much' ആണ് ഉപയോഗിക്കുന്നത് → much longer.\n• 'very' positive degree-നൊപ്പം മാത്രം (very long), comparative-നൊപ്പം അല്ല.\n• അർഥം: പുതിയ പാലം പഴയതിനെക്കാൾ വളരെ നീളം കൂടിയതാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: much / far / a lot / even + comparative (much taller) | very + positive (very tall) | by far / much + superlative (by far the tallest)\n• Comparative-നൊപ്പം 'more' വീണ്ടും ചേർക്കരുത് (more longer — double comparative).\n• ⭐ PSC ആവർത്തനം: very/much വ്യത്യാസം Degrees of Comparison-ലും Correction-ലും ഇടയ്ക്കിടെ വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Munnar is much cooler than Kochi.\n  2. This road is very narrow.\n  3. Her second novel is far better than the first.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) very\n• 'very longer' തെറ്റാണ് — very positive degree-നെ (very long) മാത്രം intensify ചെയ്യും.\n• 🪤 PSC Trap: 'വളരെ' = very എന്ന തർജമ ശീലം ഉപയോഗിക്കുന്ന പ്രധാന കെണി.\n\n(C) more\n• 'longer' ഇതിനകം comparative ആണ്; 'more longer' double comparative — തെറ്റ്.\n• 🪤 PSC Trap: comparison-ൽ 'more' സാധാരണമായതിനാൽ സ്വാഭാവികമായി തോന്നും.\n\n(D) most\n• Superlative marker — comparative 'longer'-നും 'than'-നും ഒപ്പം ചേരില്ല.\n• 🪤 PSC Trap: 'ഏറ്റവും' എന്ന ഊന്നൽ അർഥം ഉപയോഗിച്ച് ആശയക്കുഴപ്പം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'VERY-ക്ക് -ER ഇഷ്ടമല്ല, MUCH-ന് -ER കൂട്ട്' — very tall, much taller!\n• Rule family: very + positive, much/far + comparative, by far/much + superlative.\n• PSC exam strategy: blank-ന് ശേഷം '-er … than' കണ്ടാൽ 'very' ഉം 'more' ഉം ഉടനെ വെട്ടുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-23-Q3",
+    "paperId": "HC-DAILY-2026-12-23",
+    "questionNumber": 3,
+    "topic": "Types of Sentences",
+    "difficulty": "medium",
+    "questionText": "Identify the type of the following sentence.\nThe book that you lent me last week is very interesting.",
+    "optionA": "Simple",
+    "optionB": "Compound",
+    "optionC": "Compound-Complex",
+    "optionD": "Complex",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) Complex\n\n• Main clause: 'The book … is very interesting'.\n• Subordinate (relative) clause: 'that you lent me last week' — 'the book'-നെ വിശേഷിപ്പിക്കുന്നു; ഒറ്റയ്ക്ക് പൂർണ വാക്യമല്ല.\n• ഒരു main clause + ഒന്നോ അതിലധികമോ subordinate clause = Complex sentence.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Main + Subordinate = Complex | Main + Main = Compound | Main മാത്രം = Simple\n• Relative pronouns (who, which, that, whom, whose) ഉള്ള clauses subordinate ആണ് — അവ complex sentence ഉണ്ടാക്കുന്നു.\n• Subordinate clause വാക്യത്തിന്റെ നടുവിലും വരാം — ഇവിടെ subject-നും verb-നും ഇടയിൽ.\n• ⭐ PSC ആവർത്തനം: Simple/Compound/Complex തിരിച്ചറിയൽ PSC-യിൽ ഇടയ്ക്കിടെ.\n• ഉദാഹരണ sentences:\n  1. Complex: The man who lives next door is a doctor.\n  2. Compound: I lent him a book, and he returned it.\n  3. Simple: The book lent by you is very interesting.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Simple\n• Simple sentence-ൽ ഒരു finite verb മാത്രം. ഇവിടെ രണ്ട് finite verbs (lent, is) രണ്ട് clauses-ൽ ഉണ്ട്.\n• 🪤 PSC Trap: 'and/but' ഇല്ലാത്തതിനാലും വാക്യം ചെറുതായതിനാലും simple ആണെന്ന് തോന്നും.\n\n(B) Compound\n• Compound-ന് രണ്ട് main clauses coordinating conjunction-ഓടെ വേണം. 'that you lent me' ഒറ്റയ്ക്ക് നിൽക്കില്ല.\n• 🪤 PSC Trap: രണ്ട് verbs കണ്ട് ഉടനെ compound എന്ന് കരുതുന്നവരെ കുടുക്കുന്നു.\n\n(C) Compound-Complex\n• ഇതിന് കുറഞ്ഞത് രണ്ട് main clauses വേണം; ഇവിടെ ഒന്ന് മാത്രം.\n• 🪤 PSC Trap: നീളമുള്ള പേര് കൂടുതൽ 'സങ്കീർണം' ആണെന്ന് തോന്നിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'WHO/WHICH/THAT വന്നാൽ COMPLEX-ലേക്ക് വഴി' — relative pronoun = subordinate clause!\n• Rule family: subordinators — who, which, that, when, because, although, if, since, unless.\n• PSC exam strategy: (1) finite verbs എണ്ണുക, (2) അവയെ ചേർക്കുന്ന വാക്ക് coordinating (and/but) ആണോ subordinating (that/who/when) ആണോ എന്ന് നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-23-Q4",
+    "paperId": "HC-DAILY-2026-12-23",
+    "questionNumber": 4,
+    "topic": "Parts of Speech",
+    "difficulty": "medium",
+    "questionText": "Identify the part of speech of the word in italics.\nOnly her __near__ relatives attended the simple wedding.",
+    "optionA": "Adverb",
+    "optionB": "Adjective",
+    "optionC": "Preposition",
+    "optionD": "Verb",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) Adjective\n\n• 'near' ഇവിടെ 'relatives' എന്ന noun-ന് തൊട്ടുമുമ്പ് വന്ന് അതിനെ വിശേഷിപ്പിക്കുന്നു — ഏത് ബന്ധുക്കൾ? അടുത്ത ബന്ധുക്കൾ.\n• Noun-നെ വിശേഷിപ്പിക്കുന്ന വാക്ക് adjective ആണ്.\n• 'near relatives' = close relatives (അടുത്ത ബന്ധുക്കൾ).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: near + noun (വിശേഷണം) → Adjective | near + object (സ്ഥലം) → Preposition | verb + near (object ഇല്ലാതെ) → Adverb\n• ഒരു വാക്കിന്റെ part of speech അത് വാക്യത്തിൽ ചെയ്യുന്ന ജോലി അനുസരിച്ചാണ്.\n• ⭐ PSC ആവർത്തനം: ഒരേ വാക്ക് പല parts of speech ആയി വരുന്ന ചോദ്യങ്ങൾ PSC-ക്ക് പ്രിയപ്പെട്ടതാണ്.\n• ഉദാഹരണ sentences:\n  1. Adjective: Only near relatives were invited.\n  2. Preposition: Our house is near the temple.\n  3. Adverb: The exams are drawing near.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Adverb\n• Adverb verb/adjective/adverb-നെയാണ് വിശേഷിപ്പിക്കുക (came near). ഇവിടെ near ഒരു noun-നെ വിശേഷിപ്പിക്കുന്നു.\n• 🪤 PSC Trap: 'near' സാധാരണ സ്ഥലസൂചക adverb ആയി കാണുന്നതിനാൽ ആശയക്കുഴപ്പം.\n\n(C) Preposition\n• Preposition-ന് ശേഷം object വരും, അത് ഒരു ബന്ധം കാണിക്കും (near the school). ഇവിടെ near noun-ന് മുമ്പ് വിശേഷണമായി നിൽക്കുന്നു.\n• 🪤 PSC Trap: 'near + noun' ഘടന preposition-ന്റേതുപോലെ തോന്നും — ഏറ്റവും വലിയ കെണി.\n\n(D) Verb\n• 'near' verb ആയും വരാം (The ship neared the shore) — പക്ഷേ ഇവിടെ പ്രവൃത്തി ഒന്നുമില്ല; verb 'attended' ആണ്.\n• 🪤 PSC Trap: അപൂർവമായ verb ഉപയോഗം അറിയാവുന്നവരെ കുഴപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'NEAR + RELATIVES = ഏത് ബന്ധുക്കൾ? — ചോദ്യത്തിന് ഉത്തരം കൊടുക്കുന്നത് ADJECTIVE!'\n• Word family: near (adj/adv/prep/verb), nearly (adv — ഏതാണ്ട്), nearby (adj/adv), nearness (noun).\n• PSC exam strategy: 'the + ___ + noun' സ്ഥാനത്ത് വരുന്ന വാക്ക് മിക്കപ്പോഴും adjective ആണ്; preposition ആണെങ്കിൽ അതിന് മുമ്പ് article വരില്ല."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-23-Q5",
+    "paperId": "HC-DAILY-2026-12-23",
+    "questionNumber": 5,
+    "topic": "Infinitive and Gerunds",
+    "difficulty": "easy",
+    "questionText": "Choose the correct option to complete the sentence.\nAfter the meal, my uncle insisted on ____________ the bill himself.",
+    "optionA": "to pay",
+    "optionB": "pay",
+    "optionC": "paying",
+    "optionD": "paid",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) paying\n\n• 'Insist on' എന്നതിലെ 'on' ഒരു preposition ആണ്.\n• Preposition-ന് ശേഷം verb വരുമ്പോൾ അത് gerund (V-ing) ആയിരിക്കണം → insisted on paying.\n• അർഥം: ഭക്ഷണത്തിന് ശേഷം അമ്മാവൻ ബില്ല് താൻ തന്നെ കൊടുക്കുമെന്ന് നിർബന്ധം പിടിച്ചു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Preposition (on, in, of, at, about, for, without) + V-ing\n• insist on, succeed in, think of, good at, interested in, fond of, without + V-ing.\n• 'to' preposition ആയി വരുന്നവയിലും V-ing: look forward to, object to, be used to.\n• ⭐ PSC ആവർത്തനം: preposition + gerund PSC-യിൽ Infinitive and Gerunds ചോദ്യങ്ങളിൽ ഏറ്റവും സാധാരണമായ നിയമം.\n• ഉദാഹരണ sentences:\n  1. She succeeded in clearing the PSC exam.\n  2. He left without saying goodbye.\n  3. My brother is good at repairing bicycles.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) to pay\n• 'insisted on to pay' — preposition-ന് ശേഷം infinitive വരില്ല.\n• 🪤 PSC Trap: 'decided to pay', 'wanted to pay' പോലുള്ള പരിചിത രൂപങ്ങളുടെ ഓർമ്മ.\n\n(B) pay\n• Bare infinitive (V1) — preposition-ന് ശേഷം വരില്ല.\n• 🪤 PSC Trap: 'let me pay' പോലുള്ള രൂപങ്ങൾ ഓർമ്മയിൽ ഉള്ളവരെ കുടുക്കുന്നു.\n\n(D) paid\n• Past participle — 'insisted on paid' വ്യാകരണപരമായി തെറ്റ്.\n• 🪤 PSC Trap: 'insisted' past tense ആയതിനാൽ പിന്നാലെയും past form വേണമെന്ന് തോന്നിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'PREPOSITION-ന് ശേഷം -ING എന്ന തീവണ്ടി' — on paying, in winning, of going, without saying!\n• Rule family: insist on, succeed in, think of, fond of, good at, interested in, look forward to + V-ing.\n• PSC exam strategy: blank-ന് തൊട്ടുമുമ്പ് ഒരു preposition ഉണ്ടോ എന്ന് നോക്കുക — ഉണ്ടെങ്കിൽ ചിന്തിക്കാതെ V-ing!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-23-Q6",
+    "paperId": "HC-DAILY-2026-12-23",
+    "questionNumber": 6,
+    "topic": "Foreign Words and Phrases",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the foreign phrase in italics.\nThe two leaders had a long __tête-à-tête__ before the summit began.",
+    "optionA": "a private conversation between two people",
+    "optionB": "a formal public debate",
+    "optionC": "a heated quarrel",
+    "optionD": "a secret plot",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) a private conversation between two people\n\n• Tête-à-tête (ടെറ്റ്-എ-ടെറ്റ്) ഒരു French phrase ആണ് — അക്ഷരാർഥം 'head to head' (തല-തലയോട്).\n• രണ്ടുപേർ മാത്രം തമ്മിലുള്ള സ്വകാര്യമായ, അടുപ്പമുള്ള സംഭാഷണത്തെ സൂചിപ്പിക്കുന്നു.\n• വാക്യത്തിൽ: ഉച്ചകോടി തുടങ്ങുന്നതിന് മുമ്പ് രണ്ട് നേതാക്കളും ദീർഘനേരം സ്വകാര്യമായി സംസാരിച്ചു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: tête (head) + à (to) + tête (head) = a private talk between two\n• സമാന French phrases: vis-à-vis (face to face / ബന്ധത്തിൽ), rendezvous (കൂടിക്കാഴ്ച), en masse (കൂട്ടമായി).\n• ⭐ PSC ആവർത്തനം: French phrases Foreign Words and Phrases-ൽ ഏറ്റവും കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. The two old friends had a cosy tête-à-tête over coffee.\n  2. The Prime Minister held a tête-à-tête with the visiting President.\n  3. The students walked out en masse in protest.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) a formal public debate\n• ഔപചാരിക പൊതു സംവാദം — പരസ്യവും പലരും പങ്കെടുക്കുന്നതും; tête-à-tête സ്വകാര്യവും രണ്ടുപേർ മാത്രവും.\n• 🪤 PSC Trap: 'leaders', 'summit' എന്നിവ ഔപചാരിക സന്ദർഭം സൂചിപ്പിക്കുന്നതിനാൽ ആശയക്കുഴപ്പം.\n\n(C) a heated quarrel\n• ചൂടേറിയ വഴക്ക് — 'head to head' = ഏറ്റുമുട്ടൽ എന്ന literal ചിന്ത.\n• 🪤 PSC Trap: English-ലെ 'head-to-head' (മത്സരം) എന്ന പ്രയോഗവുമായുള്ള ആശയക്കുഴപ്പം.\n\n(D) a secret plot\n• രഹസ്യ ഗൂഢാലോചന — 'private' എന്ന ആശയം 'secret plot' ആയി വലുതാക്കിയത്; tête-à-tête-ന് ഗൂഢാലോചനയുടെ അർഥമില്ല.\n• 🪤 PSC Trap: സ്വകാര്യത = രഹസ്യം = ഗൂഢാലോചന എന്ന തെറ്റായ ചിന്താശൃംഖല.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'TÊTE-À-TÊTE = TWO HEADS close together' — രണ്ട് തലകൾ അടുപ്പിച്ച് സ്വകാര്യമായി സംസാരിക്കുന്ന ചിത്രം!\n• Word family: tête-à-tête, vis-à-vis, rendezvous, en masse, à la carte.\n• PSC exam strategy: French phrase-ലെ ആവർത്തിക്കുന്ന വാക്ക് (tête … tête) 'രണ്ട്' എന്ന സൂചന നൽകുന്നു — രണ്ടുപേരെ സൂചിപ്പിക്കുന്ന option തിരയുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-23-Q7",
+    "paperId": "HC-DAILY-2026-12-23",
+    "questionNumber": 7,
+    "topic": "Singular and Plural",
+    "difficulty": "easy",
+    "questionText": "Choose the correct plural form to fill in the blank.\nMother bought two kilos of ____________ for the stew.",
+    "optionA": "potatos",
+    "optionB": "potato's",
+    "optionC": "potatoe",
+    "optionD": "potatoes",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) potatoes\n\n• 'Potato' consonant + 'o' (t + o) എന്ന് അവസാനിക്കുന്നു — ഇത്തരം പല വാക്കുകൾക്കും plural-ൽ '-es' ചേർക്കും.\n• potato → potatoes (two kilos of potatoes).\n• 'two kilos of' എന്നതിന് ശേഷം plural noun വേണം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: consonant + o → mostly + es: potatoes, tomatoes, heroes, echoes, vetoes\n• ഒഴിവുകൾ (+ s മാത്രം): photos, pianos, radios, kilos, videos, zoos (vowel + o-ഉം s മാത്രം).\n• Apostrophe ('s) plural ഉണ്ടാക്കില്ല — അത് possessive-ന് മാത്രം.\n• ⭐ PSC ആവർത്തനം: '-o' ending plurals Singular and Plural-ൽ ഇടയ്ക്കിടെ വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The farmers sold their potatoes at the market.\n  2. She took many photos at the wedding.\n  3. Our soldiers are true heroes.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) potatos\n• '-es' വേണ്ടിടത്ത് '-s' മാത്രം — photos, pianos മാതൃക തെറ്റായി പ്രയോഗിച്ചു.\n• 🪤 PSC Trap: 'photos' പോലുള്ള ഒഴിവുകൾ ഓർമ്മയുള്ളവരെ കുടുക്കുന്ന പ്രധാന കെണി.\n\n(B) potato's\n• Apostrophe + s possessive ആണ് (the potato's skin) — plural അല്ല.\n• 🪤 PSC Trap: കടകളിലെ ബോർഡുകളിൽ കാണുന്ന 'greengrocer's apostrophe' എന്ന സാധാരണ തെറ്റ്.\n\n(C) potatoe\n• Singular-ന്റെ തെറ്റായ spelling — 'two kilos of' എന്നതിന് ശേഷം plural-ഉം വേണം.\n• 🪤 PSC Trap: plural 'potatoes'-ൽ നിന്ന് 's' മാത്രം മാറ്റിയ രൂപം — singular ഇങ്ങനെയാണെന്ന് തെറ്റിദ്ധരിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'HEROES eat POTATOES and TOMATOES' — മൂന്നും -oes!\n• Word family: potatoes, tomatoes, heroes, echoes, mosquitoes, vetoes | ഒഴിവുകൾ: photos, pianos, radios, kilos.\n• PSC exam strategy: '-o' ending plural ചോദ്യത്തിൽ ആദ്യം apostrophe ഉള്ളതും singular ആയതും വെട്ടുക; പിന്നെ -s/-es ഒഴിവുകളുടെ list ഓർക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-23-Q8",
+    "paperId": "HC-DAILY-2026-12-23",
+    "questionNumber": 8,
+    "topic": "Synonyms",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of the word in italics.\nThe police recruits go through a __rigorous__ training programme.",
+    "optionA": "relaxed",
+    "optionB": "demanding",
+    "optionC": "brief",
+    "optionD": "optional",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) demanding\n\n• Rigorous = വളരെ കർശനവും കഠിനവും സൂക്ഷ്മവുമായ, ഉയർന്ന നിലവാരം ആവശ്യപ്പെടുന്ന.\n• 'rigorous training' = കഠിനമായ, ഏറെ അധ്വാനം ആവശ്യപ്പെടുന്ന പരിശീലനം → demanding training.\n• Etymology hint: Latin 'rigor' = കാഠിന്യം, ദൃഢത (rigid എന്ന വാക്കിന്റെ കുടുംബം).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: rigorous = demanding = strict = tough = thorough | Antonym: lax, lenient, relaxed\n• Noun: rigour (BrE) / rigor (AmE); Adverb: rigorously.\n• Synonym-ൽ സന്ദർഭം പ്രധാനമാണ്: 'rigorous training' (കഠിനം), 'rigorous checking' (സൂക്ഷ്മം).\n• ⭐ PSC ആവർത്തനം: Synonyms-ൽ antonym-നെ (relaxed) distractor ആക്കുന്നത് PSC-യുടെ സ്ഥിരം രീതി.\n• ഉദാഹരണ sentences:\n  1. Every bridge undergoes rigorous safety checks.\n  2. Preparing for the PSC exam is a demanding task.\n  3. The army follows a strict daily routine.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) relaxed\n• അയഞ്ഞ, കാർക്കശ്യമില്ലാത്ത — rigorous-ന്റെ antonym.\n• 🪤 PSC Trap: Synonym ചോദ്യത്തിൽ antonym കൊടുക്കുന്ന പതിവ് കെണി.\n\n(C) brief\n• ചുരുങ്ങിയ — പരിശീലനത്തിന്റെ ദൈർഘ്യത്തെക്കുറിച്ച്; കാഠിന്യവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: 'training programme'-നൊപ്പം സ്വാഭാവികമായി ചേരുന്ന ഒരു adjective.\n\n(D) optional\n• ഐച്ഛികം, നിർബന്ധമില്ലാത്ത — rigorous-ന്റെ അർഥവുമായി ചേരില്ല; ഏതാണ്ട് വിപരീത സൂചന.\n• 🪤 PSC Trap: പരിശീലനത്തെ വിവരിക്കാവുന്ന മറ്റൊരു വാക്ക് കൊടുത്ത് ശ്രദ്ധ മാറ്റുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'RIGOROUS = RIGID + VIGOROUS' — കർക്കശവും ഊർജം വേണ്ടതുമായ കഠിനാധ്വാനം!\n• Word family: rigorous, rigid, rigour, rigorously | synonyms: demanding, strict, tough, exacting.\n• PSC exam strategy: ആദ്യം antonym (relaxed) വെട്ടുക; പിന്നെ സന്ദർഭത്തിന് ചേരുമെങ്കിലും അർഥം വേറെയായ വാക്കുകൾ (brief, optional) ഒഴിവാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-23-Q9",
+    "paperId": "HC-DAILY-2026-12-23",
+    "questionNumber": 9,
+    "topic": "Phrasal Verbs",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the phrasal verb in italics.\nThe company tried to __hush up__ the leak of its customers' data.",
+    "optionA": "publicly announce",
+    "optionB": "repair quickly",
+    "optionC": "keep secret",
+    "optionD": "investigate",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) keep secret\n\n• 'Hush up' = ഒരു മോശം കാര്യം പുറത്തറിയാതിരിക്കാൻ മൂടിവെക്കുക, രഹസ്യമാക്കി വെക്കുക.\n• വാക്യത്തിൽ: ഉപഭോക്താക്കളുടെ വിവരങ്ങൾ ചോർന്ന കാര്യം കമ്പനി പുറത്തറിയാതെ മൂടിവെക്കാൻ ശ്രമിച്ചു.\n• 'Hush' = മിണ്ടാതിരിക്കൂ (ശ്ശ്!) — അതിൽ നിന്നാണ് ഈ അർഥം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: hush up = cover up = keep quiet about = conceal\n• Hush up എപ്പോഴും നിഷേധാത്മക സന്ദർഭത്തിലാണ് — അഴിമതി, അപകടം, തട്ടിപ്പ് പോലുള്ളവ മൂടിവെക്കൽ.\n• Noun രൂപം: a hush-up (മൂടിവെക്കൽ ശ്രമം).\n• ⭐ PSC ആവർത്തനം: Phrasal verbs-ന്റെ meaning-in-italics type എല്ലാ paper-ലും.\n• ഉദാഹരണ sentences:\n  1. The officials tried to hush up the scandal.\n  2. The company covered up the accident for weeks.\n  3. Nobody could hush up the truth for long.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) publicly announce\n• പരസ്യമായി പ്രഖ്യാപിക്കുക — hush up-ന്റെ നേർവിപരീതം.\n• 🪤 PSC Trap: 'up' = മുകളിലേക്ക്/പുറത്തേക്ക് (speak up) എന്ന literal ചിന്ത ഉപയോഗിക്കുന്നു.\n\n(B) repair quickly\n• പെട്ടെന്ന് നന്നാക്കുക — 'leak' (ചോർച്ച) എന്ന വാക്ക് പൈപ്പ് ചോർച്ച പോലെ തോന്നിപ്പിക്കുന്നു.\n• 🪤 PSC Trap: 'leak' എന്ന വാക്കിന്റെ literal അർഥം ഉപയോഗിച്ചുള്ള കെണി.\n\n(D) investigate\n• അന്വേഷിക്കുക — ഇത് look into / probe-ന്റെ അർഥം.\n• 🪤 PSC Trap: data leak-ന്റെ സന്ദർഭത്തിൽ സ്വാഭാവികമായ ഒരു നടപടി — പക്ഷേ phrasal verb-ന്റെ അർഥമല്ല.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ചുണ്ടിൽ വിരൽ വെച്ച് 'HUSH! 🤫' — ആരോടും പറയരുത് = hush up!\n• Word family: hush up, cover up, keep under wraps, sweep under the carpet — എല്ലാം 'മൂടിവെക്കൽ'.\n• PSC exam strategy: phrasal verb-ന്റെ ആദ്യ വാക്കിന് (hush = മിണ്ടാതിരിക്കൂ) സ്വന്തം അർഥമുണ്ടെങ്കിൽ അത് വലിയ സൂചനയാണ്; 'up'-ന്റെ literal അർഥം അവഗണിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-23-Q10",
+    "paperId": "HC-DAILY-2026-12-23",
+    "questionNumber": 10,
+    "topic": "One Word Substitutes",
+    "difficulty": "medium",
+    "questionText": "Choose the one-word substitute for the phrase given below.\nA person who rises in armed revolt against the government",
+    "optionA": "dissident",
+    "optionB": "mercenary",
+    "optionC": "renegade",
+    "optionD": "insurgent",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) insurgent\n\n• Insurgent = സർക്കാരിനെതിരെ ആയുധമെടുത്ത് കലാപം നടത്തുന്ന വ്യക്തി (കലാപകാരി).\n• Noun: insurgency (സായുധ കലാപം).\n• Etymology hint: Latin 'insurgere' = എഴുന്നേൽക്കുക, എതിർത്തുയരുക (in- + surgere 'rise' — surge എന്ന വാക്കിന്റെ കുടുംബം).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: insurgent = armed rebel against government | dissident = one who openly disagrees (സാധാരണ ആയുധമില്ലാതെ) | mercenary = soldier paid to fight for a foreign army | renegade = one who deserts/betrays a cause\n• ഈ നാല് വാക്കുകളും 'എതിർപ്പ്/പോരാട്ടം' കുടുംബത്തിലേതാണ് — വ്യത്യാസം ആയുധം, പണം, വഞ്ചന എന്നിവയിലാണ്.\n• ⭐ PSC ആവർത്തനം: വ്യക്തികളെ വിവരിക്കുന്ന one-word substitutes PSC-യിൽ ഏറ്റവും കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. The army captured several insurgents near the border.\n  2. The dissident writer was arrested for criticising the regime.\n  3. The king hired mercenaries to defend his fort.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) dissident\n• ഭരണകൂടത്തോട് പരസ്യമായി വിയോജിക്കുന്നയാൾ — എഴുത്തിലൂടെയോ പ്രസംഗത്തിലൂടെയോ; സായുധ കലാപം എന്ന അർഥമില്ല.\n• 🪤 PSC Trap: 'against the government' എന്ന ഭാഗം ചേരുന്നതിനാൽ ഏറ്റവും അടുത്ത distractor.\n\n(B) mercenary\n• പണത്തിനുവേണ്ടി മറ്റൊരു രാജ്യത്തിന്റെ സൈന്യത്തിൽ യുദ്ധം ചെയ്യുന്ന പടയാളി.\n• 🪤 PSC Trap: 'armed' എന്ന ഭാഗം ചേരുന്നതിനാൽ ആശയക്കുഴപ്പം.\n\n(C) renegade\n• ഒരു പാർട്ടിയെയോ വിശ്വാസത്തെയോ ഉപേക്ഷിച്ച് എതിർപക്ഷം ചേരുന്നവൻ (deserter, traitor).\n• 🪤 PSC Trap: 'rebel'-നോട് അടുത്ത അർഥമുള്ള, അപരിചിതമായ വാക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'IN-SURGE-NT = INSIDE നിന്ന് SURGE ചെയ്യുന്നവൻ' — രാജ്യത്തിനുള്ളിൽ നിന്ന് തിരമാല പോലെ എതിർത്തുയരുന്ന കലാപകാരി!\n• Word family: insurgent, rebel, revolutionary, guerrilla (സായുധം) | dissident, critic (ആയുധമില്ലാതെ) | mercenary (കൂലിപ്പട്ടാളം) | renegade, traitor (വഞ്ചകൻ).\n• PSC exam strategy: definition-ലെ ഓരോ പ്രധാന വാക്കും (armed + revolt + government) ഏത് option-ൽ മുഴുവൻ ചേരുന്നു എന്ന് പരിശോധിക്കുക — ഒന്നോ രണ്ടോ ഭാഗം മാത്രം ചേരുന്നവ distractors ആണ്."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-24-Q1",
+    "paperId": "HC-DAILY-2026-12-24",
+    "questionNumber": 1,
+    "topic": "Tenses",
+    "difficulty": "easy",
+    "questionText": "Choose the correct option to complete the sentence.\nWhen ____________ the new bus stand in Thrissur?",
+    "optionA": "have they opened",
+    "optionB": "did they open",
+    "optionC": "had they opened",
+    "optionD": "do they open",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) did they open\n\n• 'When' (എപ്പോൾ) എന്ന ചോദ്യം ഒരു കഴിഞ്ഞകാല സംഭവത്തിന്റെ കൃത്യമായ സമയം ചോദിക്കുന്നു.\n• കൃത്യ സമയം ചോദിക്കുന്ന 'When' ചോദ്യങ്ങളിൽ simple past വേണം → When did they open…?\n• Question form: did + subject + V1 (open) — 'did' വന്നാൽ main verb V1 ആകും.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: When + did + S + V1? (കഴിഞ്ഞ സംഭവത്തിന്റെ സമയം) | Present perfect 'When' ചോദ്യത്തിൽ വരില്ല\n• Present perfect കൃത്യ സമയം പറയാത്ത അനുഭവങ്ങൾക്ക്: Have you ever been to Munnar?\n• 'When'-ന് ഉത്തരം ഒരു past time ആയിരിക്കും (last year, in 2024) — അതുകൊണ്ടാണ് simple past.\n• ⭐ PSC ആവർത്തനം: simple past / present perfect വ്യത്യാസം Tenses-ലെ ഏറ്റവും സാധാരണ ചോദ്യങ്ങളിൽ ഒന്ന്.\n• ഉദാഹരണ sentences:\n  1. When did you buy this scooter?\n  2. Where did she learn Kathakali?\n  3. Have you ever seen the Athirappilly falls?",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) have they opened\n• Present perfect — 'When' എന്ന കൃത്യ സമയ ചോദ്യത്തിനൊപ്പം വരില്ല.\n• 🪤 PSC Trap: 'new' bus stand ആയതിനാൽ അടുത്തകാലത്ത് = present perfect എന്ന് തോന്നിപ്പിക്കുന്നു.\n\n(C) had they opened\n• Past perfect-ന് ഒരു രണ്ടാം past reference വേണം (before something). ഇവിടെ അങ്ങനെ ഒന്നില്ല.\n• 🪤 PSC Trap: 'കൂടുതൽ past' ആണെന്ന ധാരണ.\n\n(D) do they open\n• Simple present — ദിവസവും തുറക്കുന്ന സമയം (When do they open the shop?) ചോദിക്കാനാണ്; ബസ് സ്റ്റാൻഡ് ഉദ്ഘാടനം ഒറ്റത്തവണ നടന്ന past സംഭവമാണ്.\n• 🪤 PSC Trap: 'open' എന്ന verb ദൈനംദിന ഷോപ്പ് സമയവുമായി ബന്ധിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'WHEN ചോദിച്ചാൽ HAVE ഓടിപ്പോകും' — When-ന് കൂട്ട് DID!\n• Rule family: When/What time/How long ago → simple past | Ever/Never/Yet/Already/Just → present perfect.\n• PSC exam strategy: ചോദ്യവാക്ക് (When) കണ്ടാൽ ഉടനെ have/has ഉള്ള options വെട്ടുക; ശേഷം did + V1 ഉള്ളത് തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-24-Q2",
+    "paperId": "HC-DAILY-2026-12-24",
+    "questionNumber": 2,
+    "topic": "Articles",
+    "difficulty": "easy",
+    "questionText": "Choose the correct article to fill in the blank.\n____________ Thar Desert lies mostly in the state of Rajasthan.",
+    "optionA": "A",
+    "optionB": "An",
+    "optionC": "The",
+    "optionD": "No article",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) The\n\n• മരുഭൂമികളുടെ (deserts) പേരിന് മുമ്പ് 'the' ഉപയോഗിക്കുന്നു → the Thar Desert, the Sahara.\n• 'Thar' ഒരു proper noun ആണെങ്കിലും, മരുഭൂമി, നദി, കടൽ, പർവതനിര എന്നിവയുടെ പേരുകൾക്ക് 'the' വേണം.\n• അർഥം: താർ മരുഭൂമി കൂടുതലും രാജസ്ഥാൻ സംസ്ഥാനത്താണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: the + rivers, seas, oceans, deserts, mountain ranges, groups of islands (the Periyar, the Arabian Sea, the Thar, the Himalayas, the Andamans)\n• 'the' വേണ്ടാത്തവ: ഒറ്റ മലകൾ (Mount Everest), തടാകങ്ങൾ (Lake Vembanad), രാജ്യങ്ങൾ (India), സംസ്ഥാനങ്ങൾ (Kerala), നഗരങ്ങൾ (Kochi).\n• ⭐ PSC ആവർത്തനം: ഭൂമിശാസ്ത്രപരമായ പേരുകൾക്കൊപ്പമുള്ള 'the' PSC-യിൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. The Sahara is the largest hot desert in the world.\n  2. The Ganga flows into the Bay of Bengal.\n  3. Mount Everest is in the Himalayas.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) A\n• Indefinite article — ഏതെങ്കിലും ഒരു മരുഭൂമി എന്ന അർഥം വരും; Thar ഒരു പ്രത്യേക, ഒരേയൊരു മരുഭൂമിയാണ്.\n• 🪤 PSC Trap: 'desert' countable noun ആയതിനാൽ 'a' സ്വാഭാവികമായി തോന്നും.\n\n(B) An\n• 'Thar' consonant sound-ൽ തുടങ്ങുന്നു; കൂടാതെ indefinite article ചേരില്ല.\n• 🪤 PSC Trap: ശ്രദ്ധയില്ലാത്തവർക്കുള്ള distractor.\n\n(D) No article\n• Proper noun-ന് article വേണ്ട എന്ന പൊതുനിയമം — പക്ഷേ മരുഭൂമികൾ ഒഴിവാണ്.\n• 🪤 PSC Trap: 'Kerala', 'India' പോലെ Thar-നും article വേണ്ടെന്ന് തോന്നിപ്പിക്കുന്ന പ്രധാന കെണി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'വെള്ളവും മണലും പരന്നുകിടന്നാൽ THE' — നദി, കടൽ, മരുഭൂമി → the; ഒറ്റ മല, തടാകം → no the.\n• Rule family: the Periyar, the Arabian Sea, the Thar Desert, the Western Ghats, the Lakshadweep Islands.\n• PSC exam strategy: proper noun കണ്ടാൽ ഉടനെ 'no article' എടുക്കരുത് — ആദ്യം അത് ഏത് തരം സ്ഥലമാണെന്ന് (river/desert/country) നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-24-Q3",
+    "paperId": "HC-DAILY-2026-12-24",
+    "questionNumber": 3,
+    "topic": "Question Tags",
+    "difficulty": "medium",
+    "questionText": "Choose the correct Question Tag to complete the sentence.\nNeither of the twins came to the birthday party, ____________",
+    "optionA": "did they?",
+    "optionB": "didn't they?",
+    "optionC": "do they?",
+    "optionD": "didn't he?",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) did they?\n\n• 'Neither of the twins' — 'neither' വാക്യത്തിന് negative അർഥം നൽകുന്നു (ഇരട്ടകളിൽ ആരും വന്നില്ല).\n• Negative statement → positive tag.\n• 'Neither of + plural noun' tag-ൽ 'they' ആയി; verb 'came' (past) → 'did'. → 'did they?'",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Neither/None/Nobody/Nothing… → positive tag | Neither of them / Nobody / Everyone → tag-ൽ 'they'\n• Main verb മാത്രം ഉള്ള past വാക്യത്തിൽ tag-ൽ 'did' വരും.\n• Nothing → 'it' (Nothing happened, did it?).\n• ⭐ PSC ആവർത്തനം: 'Neither of the brothers knew the answer, did they?' പോലുള്ള ചോദ്യങ്ങൾ PSC-യിൽ വന്നിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. Neither of the girls was late, were they?\n  2. Nobody phoned while I was out, did they?\n  3. Nothing was missing from the bag, was it?",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) didn't they?\n• Negative tag — 'neither' ഉള്ള negative വാക്യത്തിന് ചേരില്ല.\n• 🪤 PSC Trap: 'came' positive verb ആയി തോന്നുന്നതിനാൽ negative tag ഇടാൻ പ്രലോഭനം — 'neither' ശ്രദ്ധിക്കാത്തവർ വീഴും.\n\n(C) do they?\n• Polarity ശരി, പക്ഷേ tense തെറ്റ് — 'came' past ആയതിനാൽ 'did' വേണം.\n• 🪤 PSC Trap: പകുതി ശരിയായ option.\n\n(D) didn't he?\n• Polarity-യും subject-ഉം തെറ്റ് — ഇരട്ടകളെ സൂചിപ്പിക്കാൻ 'they' വേണം.\n• 🪤 PSC Trap: 'neither' singular verb എടുക്കുന്നതിനാൽ tag-ലും singular pronoun വേണമെന്ന് തോന്നിപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'NEITHER = NO ONE — ഒളിച്ചിരിക്കുന്ന NO' — അതുകൊണ്ട് tag positive!\n• Rule family: neither, none, nobody, no one, nothing, never, hardly, seldom → positive tag.\n• PSC exam strategy: (1) ഒളിഞ്ഞ negative ഉണ്ടോ? (2) tense ഏത്? (3) pronoun ഏത്? — മൂന്നും ശരിയായ option മാത്രം തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-24-Q4",
+    "paperId": "HC-DAILY-2026-12-24",
+    "questionNumber": 4,
+    "topic": "Prepositions",
+    "difficulty": "hard",
+    "questionText": "Choose the correct preposition to fill in the blank.\nIgnoring a court order is tantamount ____________ contempt of court.",
+    "optionA": "with",
+    "optionB": "of",
+    "optionC": "for",
+    "optionD": "to",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) to\n\n• 'Tantamount' (തുല്യമായ, സമാനമായ ഫലമുള്ള) എന്ന adjective-ന് ശേഷം എപ്പോഴും 'to' വരും → tantamount to.\n• അർഥം: കോടതി ഉത്തരവ് അവഗണിക്കുന്നത് കോടതിയലക്ഷ്യത്തിന് തുല്യമാണ്.\n• 'equal to', 'equivalent to' എന്നിവയുടെ അതേ കുടുംബം — അർഥവും preposition-ഉം ഒരുപോലെ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: tantamount TO = equivalent TO = equal TO = akin TO\n• 'Tantamount to' സാധാരണയായി നിഷേധാത്മകമായ കാര്യങ്ങൾക്ക് (theft, betrayal, contempt) ഉപയോഗിക്കുന്നു.\n• ⭐ PSC ആവർത്തനം: adjective + preposition collocations Prepositions-ലും Correction of Sentences-ലും പതിവ്.\n• Etymology hint: Anglo-French 'tant amunter' = 'അത്രത്തോളം എത്തുക' (amount to).\n• ഉദാഹരണ sentences:\n  1. His silence was tantamount to an admission of guilt.\n  2. One kilometre is equal to 1,000 metres.\n  3. Copying in the exam is equivalent to cheating.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) with\n• 'equal with' എന്ന് ചിലർ തെറ്റായി പറയാറുണ്ട് — tantamount-നൊപ്പം വരില്ല.\n• 🪤 PSC Trap: 'compare with' പോലുള്ള collocations-ന്റെ ഓർമ്മ.\n\n(B) of\n• 'guilty of contempt' ശരിയാണ് — പക്ഷേ tantamount-ന്റെ collocation 'of' അല്ല.\n• 🪤 PSC Trap: 'contempt of court' എന്ന phrase-ൽ 'of' ഉള്ളതിനാൽ ആശയക്കുഴപ്പം.\n\n(C) for\n• tantamount-നൊപ്പം 'for' വരില്ല.\n• 🪤 PSC Trap: 'punished for contempt' എന്ന നിയമ സന്ദർഭത്തിന്റെ ഓർമ്മ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'TANTAMOUNT = AMOUNTS TO' — 'amount to' പോലെ 'to'!\n• Word family: tantamount to, equivalent to, equal to, similar to, akin to, identical to (ചിലർ identical with ഉം ഉപയോഗിക്കും).\n• PSC exam strategy: അപരിചിതമായ adjective കണ്ടാൽ അതിന്റെ ലളിതമായ synonym (equal) ഓർക്കുക — synonym-ന്റെ preposition തന്നെ മിക്കപ്പോഴും ശരി."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-24-Q5",
+    "paperId": "HC-DAILY-2026-12-24",
+    "questionNumber": 5,
+    "topic": "Active and Passive Voice",
+    "difficulty": "medium",
+    "questionText": "Choose the correct passive form of the sentence:\nThe workers were painting the school building.",
+    "optionA": "The school building was painted by the workers.",
+    "optionB": "The school building was being painted by the workers.",
+    "optionC": "The school building had been painted by the workers.",
+    "optionD": "The school building is being painted by the workers.",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) The school building was being painted by the workers.\n\n• Active വാക്യം past continuous ആണ്: were painting (was/were + V-ing).\n• Past continuous passive: was/were + being + V3 → was being painted.\n• Object 'the school building' (singular) subject ആകുന്നതിനാൽ 'was'; doer 'by the workers' പിന്നിലേക്ക്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Continuous tense passive = be (is/am/are/was/were) + BEING + V3\n• Present continuous: is painting → is being painted | Past continuous: was painting → was being painted.\n• Active-ലെ tense passive-ലും അതേപടി നിലനിൽക്കണം — 'being' ആണ് continuous-ന്റെ അടയാളം.\n• ⭐ PSC ആവർത്തനം: continuous passive (being) PSC-യിൽ ഏറ്റവും കൂടുതൽ തെറ്റുന്ന Active-Passive type.\n• ഉദാഹരണ sentences:\n  1. They were repairing the road. → The road was being repaired.\n  2. She is cooking dinner. → Dinner is being cooked by her.\n  3. The police were questioning the driver. → The driver was being questioned by the police.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) …was painted by the workers.\n• Simple past passive — 'being' വിട്ടുപോയി; continuous അർഥം (നടന്നുകൊണ്ടിരുന്നു) നഷ്ടപ്പെട്ടു.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ passive രൂപം — ഏറ്റവും വലിയ കെണി.\n\n(C) …had been painted by the workers.\n• Past perfect passive — active 'had painted' ആയിരുന്നെങ്കിൽ മാത്രം.\n• 🪤 PSC Trap: 'been' എന്ന വാക്ക് 'being'-നോട് സാദൃശ്യമുള്ളതിനാൽ ആശയക്കുഴപ്പം.\n\n(D) …is being painted by the workers.\n• Present continuous passive — tense past-ൽ നിന്ന് present ആയി മാറി.\n• 🪤 PSC Trap: 'being' ശരിയായതിനാൽ tense ശ്രദ്ധിക്കാതെ തിരഞ്ഞെടുക്കാൻ സാധ്യത.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ING കണ്ടാൽ BEING ചേർക്കുക' — were painting → was BEING painted!\n• Rule family: V1 → is + V3 | V2 → was + V3 | is + V-ing → is being + V3 | has + V3 → has been + V3.\n• PSC exam strategy: active verb-ൽ -ing ഉണ്ടെങ്കിൽ 'being' ഇല്ലാത്ത options ഉടനെ വെട്ടുക; പിന്നെ was/is (tense) ശരിയാണോ എന്ന് നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-24-Q6",
+    "paperId": "HC-DAILY-2026-12-24",
+    "questionNumber": 6,
+    "topic": "Idioms",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the idiom in italics.\nAfter the exams, the students played football to __let off steam__.",
+    "optionA": "release pent-up energy or strong feelings",
+    "optionB": "cook a meal outdoors",
+    "optionC": "waste time foolishly",
+    "optionD": "argue loudly with each other",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) release pent-up energy or strong feelings\n\n• 'Let off steam' = ഉള്ളിൽ കെട്ടിക്കിടക്കുന്ന ഊർജമോ സമ്മർദമോ ദേഷ്യമോ ഏതെങ്കിലും പ്രവൃത്തിയിലൂടെ പുറത്തുവിടുക.\n• വാക്യത്തിൽ: പരീക്ഷയുടെ സമ്മർദം തീർക്കാൻ വിദ്യാർഥികൾ ഫുട്ബോൾ കളിച്ചു.\n• Origin hint: ആവി എഞ്ചിനിലെ അധിക മർദം valve വഴി പുറത്തുവിടുന്നതിൽ നിന്നാണ് ഈ പ്രയോഗം (പ്രഷർ കുക്കറിന്റെ വിസിൽ പോലെ).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: let off steam = blow off steam = release tension/energy\n• Idiom-ന്റെ അർഥം ആലങ്കാരികമാണ് — 'steam' (ആവി) ഇവിടെ സമ്മർദത്തിന്റെ പ്രതീകം.\n• സമാന idioms: to vent one's anger (ദേഷ്യം പ്രകടിപ്പിക്കുക), to blow one's top (പൊട്ടിത്തെറിക്കുക — കൂടുതൽ നിഷേധാത്മകം).\n• ⭐ PSC ആവർത്തനം: വികാരങ്ങളുമായി ബന്ധപ്പെട്ട idioms PSC-യിൽ ഇടയ്ക്കിടെ.\n• ഉദാഹരണ sentences:\n  1. He goes for a run every evening to let off steam.\n  2. The children let off steam in the playground after class.\n  3. She blew her top when she saw the broken window.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) cook a meal outdoors\n• 'steam' = ആവിയിൽ വേവിക്കുക എന്ന literal ചിന്ത — idiom-ന് പാചകവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: പുട്ട്, ഇഡ്ഡലി പോലെ steam-ഉം പാചകവും ബന്ധിപ്പിക്കുന്ന മലയാളി മനസ്സിനുള്ള കെണി!\n\n(C) waste time foolishly\n• സമയം പാഴാക്കൽ — കളി കണ്ട് സമയനഷ്ടം എന്ന് തോന്നാം; പക്ഷേ idiom-ന്റെ അർഥം സമ്മർദം പുറത്തുവിടലാണ്.\n• 🪤 PSC Trap: 'played football' എന്ന പ്രവൃത്തിയെ നിഷേധാത്മകമായി വ്യാഖ്യാനിപ്പിക്കുന്നു.\n\n(D) argue loudly with each other\n• ഉറക്കെ വഴക്കിടൽ — ദേഷ്യം പുറത്തുവിടുന്നതുമായി ബന്ധമുണ്ടെന്ന് തോന്നുമെങ്കിലും പരസ്പര വഴക്ക് എന്ന അർഥം idiom-ന് ഇല്ല.\n• 🪤 PSC Trap: 'strong feelings' എന്ന ആശയത്തെ വഴക്കായി വഴിതിരിച്ചുവിടുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: പ്രഷർ കുക്കറിന്റെ വിസിൽ 🚂💨 — മർദം കൂടിയാൽ ആവി പുറത്തുവിടും; അല്ലെങ്കിൽ പൊട്ടും!\n• Word family: let off steam, blow off steam, unwind, vent (one's feelings).\n• PSC exam strategy: Idiom-ലെ വസ്തുവിന്റെ (steam) literal ഉപയോഗം (cooking) കാണിക്കുന്ന option ആദ്യം വെട്ടുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-24-Q7",
+    "paperId": "HC-DAILY-2026-12-24",
+    "questionNumber": 7,
+    "topic": "Antonyms",
+    "difficulty": "medium",
+    "questionText": "Choose the antonym of the word in italics.\nThe government decided to __abolish__ the old toll system.",
+    "optionA": "cancel",
+    "optionB": "end",
+    "optionC": "establish",
+    "optionD": "remove",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) establish\n\n• Abolish = ഒരു നിയമമോ സംവിധാനമോ ഔദ്യോഗികമായി നിർത്തലാക്കുക, ഇല്ലാതാക്കുക.\n• Establish = ഒരു സംവിധാനമോ സ്ഥാപനമോ പുതുതായി സ്ഥാപിക്കുക, ആരംഭിക്കുക — abolish-ന്റെ നേർവിപരീതം.\n• വാക്യത്തിൽ: പഴയ ടോൾ സംവിധാനം നിർത്തലാക്കാൻ സർക്കാർ തീരുമാനിച്ചു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: abolish ↔ establish / introduce / institute\n• Noun: abolition ↔ establishment.\n• Antonym ചോദ്യത്തിൽ ഒന്നിലധികം synonyms options-ൽ ഉണ്ടെങ്കിൽ അവ ആദ്യം ഒഴിവാക്കുക.\n• ⭐ PSC ആവർത്തനം: ഭരണ/നിയമ സന്ദർഭത്തിലെ വാക്കുകൾ (abolish, enact, repeal, ratify) Antonyms-ലും Synonyms-ലും വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Untouchability was abolished by the Indian Constitution.\n  2. The university was established in 1957.\n  3. The council plans to introduce a new waste collection system.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) cancel\n• റദ്ദാക്കുക — abolish-ന്റെ synonym.\n• 🪤 PSC Trap: Antonym ചോദ്യത്തിൽ synonym — വേഗത്തിൽ വായിക്കുന്നവർ വീഴും.\n\n(B) end\n• അവസാനിപ്പിക്കുക — ഇതും synonym.\n• 🪤 PSC Trap: രണ്ടാമത്തെ synonym — 'ഏതാണ് കൂടുതൽ ചേരുന്നത്' എന്ന സംശയം ഉണ്ടാക്കാൻ.\n\n(D) remove\n• നീക്കം ചെയ്യുക — abolish-ന്റെ അർഥത്തോട് അടുത്ത വാക്ക്.\n• 🪤 PSC Trap: മൂന്നാമത്തെ synonym — മൂന്നും ഒരേ ദിശയിൽ, ഒന്ന് മാത്രം വിപരീതം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ABOLISH = ALL GONE, ESTABLISH = BUILD STABLE' — ESTABlish-ൽ STABLE ഒളിച്ചിരിക്കുന്നു!\n• Word family: abolish, repeal, scrap, cancel (നിർത്തലാക്കൽ) ↔ establish, introduce, institute, set up (സ്ഥാപിക്കൽ).\n• PSC exam strategy: options-ൽ മൂന്നെണ്ണം ഒരേ അർഥമുള്ളതായാൽ, വ്യത്യസ്തമായ നാലാമത്തേതാണ് antonym — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-24-Q8",
+    "paperId": "HC-DAILY-2026-12-24",
+    "questionNumber": 8,
+    "topic": "Spelling",
+    "difficulty": "medium",
+    "questionText": "Pick out the word with the correct spelling.",
+    "optionA": "Renaisance",
+    "optionB": "Rennaissance",
+    "optionC": "Renaissence",
+    "optionD": "Renaissance",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) Renaissance\n\n• ശരിയായ spelling: R-E-N-A-I-S-S-A-N-C-E — ഒറ്റ 'n' തുടക്കത്തിൽ, 'ai', ഇരട്ട 'ss', അവസാനം '-ance'.\n• അർഥം: നവോത്ഥാനം — 14–17 നൂറ്റാണ്ടുകളിൽ യൂറോപ്പിലുണ്ടായ കലാ-സാഹിത്യ-ശാസ്ത്ര ഉണർവ്; കേരള നവോത്ഥാനം (Kerala Renaissance) എന്നും ഉപയോഗിക്കുന്നു.\n• Etymology hint: French 're' (വീണ്ടും) + 'naissance' (ജനനം) = പുനർജന്മം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: RE + NAISSANCE (French 'birth') = RE-N-AI-SS-ANCE\n• French വാക്കുകളിൽ നിന്ന് വന്നവയുടെ spelling ഉച്ചാരണത്തിൽ നിന്ന് വ്യത്യസ്തമാകാം: rendezvous, connoisseur, bourgeois.\n• ⭐ PSC ആവർത്തനം: 'Kerala Renaissance' PSC GK-യിലും പ്രധാനമായതിനാൽ ഈ വാക്ക് ഏറെ പ്രസക്തം.\n• ഉദാഹരണ sentences:\n  1. Leonardo da Vinci was a great Renaissance artist.\n  2. Sree Narayana Guru was a leader of the Kerala Renaissance.\n  3. The town is enjoying a cultural renaissance.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Renaisance\n• ഇരട്ട 'ss'-ന് പകരം ഒറ്റ 's'.\n• 🪤 PSC Trap: ഉച്ചാരണത്തിൽ ഇരട്ട s കേൾക്കാത്തതിനാൽ ശരിയെന്ന് തോന്നും.\n\n(B) Rennaissance\n• തുടക്കത്തിൽ ഇരട്ട 'nn' — ശരിയായതിൽ ഒറ്റ 'n'.\n• 🪤 PSC Trap: ഇരട്ടിപ്പ് മാറിയ സ്ഥാനത്ത് — 'ss' ഉള്ളതിനാൽ 'nn'-ഉം വേണമെന്ന് തോന്നിപ്പിക്കുന്നു.\n\n(C) Renaissence\n• '-ance' എന്നത് '-ence' ആയി.\n• 🪤 PSC Trap: '-ence' ending (existence, presence) പരിചിതമായതിനാൽ ആശയക്കുഴപ്പം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ONE N, TWO S' — Re-N-ai-SS-ance: ഒരു N-ഉം രണ്ട് S-ഉം, AI നടുവിൽ!\n• Word family: renaissance, naissance (ജനനം), naive (ജന്മസിദ്ധം — same root).\n• PSC exam strategy: spelling options-ൽ ഇരട്ട അക്ഷരങ്ങൾ (nn/ss) എവിടെയാണ് എന്ന് മാത്രം താരതമ്യം ചെയ്യുക — അതാണ് മിക്കപ്പോഴും വ്യത്യാസം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-24-Q9",
+    "paperId": "HC-DAILY-2026-12-24",
+    "questionNumber": 9,
+    "topic": "Words Often Confused",
+    "difficulty": "easy",
+    "questionText": "Choose the correct word to complete the sentence.\nMy aunt decided to ____________ her grey hair black for the wedding.",
+    "optionA": "dye",
+    "optionB": "die",
+    "optionC": "dyeing",
+    "optionD": "died",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) dye\n\n• Dye (ഡൈ) = നിറം കൊടുക്കുക, ചായം പൂശുക (മുടി, തുണി).\n• 'decided to ____' — 'to'-ന് ശേഷം V1 വേണം → to dye her hair.\n• അർഥം: കല്യാണത്തിന് വേണ്ടി അമ്മായി നരച്ച മുടി കറുപ്പിക്കാൻ തീരുമാനിച്ചു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: dye = colour (dyeing, dyed) | die = stop living (dying, died)\n• -ing രൂപത്തിൽ ശ്രദ്ധ: dye → dyeing (e നിലനിൽക്കും) | die → dying (ie → y).\n• ഉച്ചാരണം ഒന്നായതിനാൽ (homophones) അർഥം നോക്കി മാത്രം തിരഞ്ഞെടുക്കുക.\n• ⭐ PSC ആവർത്തനം: homophones (dye/die, flour/flower, principal/principle) Words Often Confused-ൽ പതിവ്.\n• ഉദാഹരണ sentences:\n  1. The weavers dye the cotton with natural colours.\n  2. Plants die without water.\n  3. She is dyeing the saree blue.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) die\n• മരിക്കുക — 'to die her grey hair' അർഥശൂന്യം.\n• 🪤 PSC Trap: ഉച്ചാരണം dye-യുടേതുപോലെ തന്നെ — ഇതാണ് പ്രധാന കെണി.\n\n(C) dyeing\n• അർഥം ശരി, പക്ഷേ 'to'-ന് ശേഷം V-ing വരില്ല (decided to dyeing — തെറ്റ്).\n• 🪤 PSC Trap: ശരിയായ വാക്കിന്റെ തെറ്റായ രൂപം.\n\n(D) died\n• മരിച്ചു (die-യുടെ past) — അർഥവും രൂപവും തെറ്റ്.\n• 🪤 PSC Trap: 'dyed' (നിറം കൊടുത്തു) എന്നതുമായി ശബ്ദസാമ്യം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'DYE-ൽ E ഉണ്ട് — E for Easy colour' | 'DIE-ൽ I — I am gone' 😅\n• Word family: dye/dyed/dyeing/dyer | die/died/dying/death.\n• PSC exam strategy: ആദ്യം അർഥം കൊണ്ട് ശരിയായ വാക്ക് (dye) കണ്ടെത്തുക; പിന്നെ വ്യാകരണം (to + V1) കൊണ്ട് ശരിയായ രൂപം ഉറപ്പിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-24-Q10",
+    "paperId": "HC-DAILY-2026-12-24",
+    "questionNumber": 10,
+    "topic": "Word Formation",
+    "difficulty": "easy",
+    "questionText": "Fill in the blank with the correct form of the word 'space'.\nThe new flat has a ____________ balcony facing the backwaters.",
+    "optionA": "space",
+    "optionB": "spacious",
+    "optionC": "spaciously",
+    "optionD": "spacing",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) spacious\n\n• 'a ____ balcony' — article-നും noun-നും ഇടയിൽ ഒരു adjective വേണം.\n• Space (noun) → spacious (adjective) = വിശാലമായ, ധാരാളം സ്ഥലമുള്ള.\n• 'c' ശ്രദ്ധിക്കുക: space → spa-c-ious (spacious-ൽ 'e' പോയി 'ious' വന്നു).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: a/the + ADJECTIVE + noun\n• Noun + -ous/-ious = Adjective: space → spacious, grace → gracious, fame → famous, mystery → mysterious.\n• Suffix കൊണ്ട് word class: -ious (adj), -iously (adv), -ing (verb form/gerund).\n• ⭐ PSC ആവർത്തനം: വാക്യത്തിലെ ശൂന്യസ്ഥാനത്തിന് ചേരുന്ന word class കണ്ടെത്തുന്ന type Word Formation-ൽ ഏറ്റവും കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. Our school has a spacious playground.\n  2. The hall was spaciously designed.\n  3. The queen was gracious to her guests.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) space\n• Noun — 'a space balcony' എന്നത് ബഹിരാകാശ balcony പോലെ അർഥം മാറും; വിശേഷണമായി ശരിയല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ വാക്ക് തന്നെ — മാറ്റം വരുത്താതെ എടുക്കാനുള്ള പ്രലോഭനം.\n\n(C) spaciously\n• Adverb — verb-നെ വിശേഷിപ്പിക്കും (spaciously designed); noun-ന് മുമ്പ് വരില്ല.\n• 🪤 PSC Trap: '-ly' ചേർത്ത രൂപം കൂടുതൽ 'വിശേഷണം' ആണെന്ന് തോന്നിപ്പിക്കുന്നു.\n\n(D) spacing\n• Noun/gerund — അക്ഷരങ്ങൾക്കിടയിലെ അകലം പോലെയുള്ള അർഥം; വലിപ്പം വിവരിക്കില്ല.\n• 🪤 PSC Trap: അതേ root-ൽ നിന്നുള്ള മറ്റൊരു രൂപം കൊണ്ട് ആശയക്കുഴപ്പം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'SPACE ഉള്ളത് SPACIOUS' — ധാരാളം space = spacious balcony!\n• Word family: space (n), spacious (adj), spaciously (adv), spaciousness (n).\n• PSC exam strategy: 'a/the + ___ + noun' ഘടന കണ്ടാൽ adjective suffix (-ous, -ful, -ive, -al) ഉള്ള option തിരയുക — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-25-Q1",
+    "paperId": "HC-DAILY-2026-12-25",
+    "questionNumber": 1,
+    "topic": "Conditionals",
+    "difficulty": "hard",
+    "questionText": "Choose the correct option to complete the sentence.\nIf I had taken my medicine yesterday, I ____________ fine now.",
+    "optionA": "will be",
+    "optionB": "would be",
+    "optionC": "would have been",
+    "optionD": "had been",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) would be\n\n• ഇതൊരു Mixed Conditional ആണ് — if-clause കഴിഞ്ഞകാലത്തെക്കുറിച്ചും (yesterday), result ഇപ്പോഴത്തെ അവസ്ഥയെക്കുറിച്ചും (now).\n• If + had + V3 (കഴിഞ്ഞകാലത്ത് ചെയ്യാത്തത്) → would + V1 (ഇപ്പോഴത്തെ ഫലം) → 'would be fine now'.\n• അർഥം: ഇന്നലെ മരുന്ന് കഴിച്ചിരുന്നെങ്കിൽ ഞാൻ ഇപ്പോൾ സുഖമായിരുന്നേനെ — പക്ഷേ കഴിച്ചില്ല, ഇപ്പോൾ സുഖമില്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula (Mixed): If + had + V3 (past) → would + V1 + now (present result)\n• സാധാരണ Third Conditional: If + had + V3 → would have + V3 (ഫലവും കഴിഞ്ഞകാലത്ത്).\n• Result clause-ലെ time marker (now, today) ആണ് mixed ആണോ എന്ന് തീരുമാനിക്കുന്നത്.\n• ⭐ PSC ആവർത്തനം: Conditionals എല്ലാ paper-ലും; time markers ശ്രദ്ധിച്ചാൽ മാത്രം ശരിയാകുന്ന ചോദ്യങ്ങൾ ഇപ്പോൾ കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. If she had studied medicine, she would be a doctor now.\n  2. If we had left earlier, we would be home by now.\n  3. If he had saved money last year, he would not be in debt today.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) will be\n• First Conditional-ന്റെ result — if-clause present ആയിരിക്കുമ്പോൾ മാത്രം; 'had taken'-നൊപ്പം ചേരില്ല.\n• 🪤 PSC Trap: 'now' കണ്ട് future/present രൂപം ഇടാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(C) would have been\n• സാധാരണ Third Conditional-ന്റെ result — കഴിഞ്ഞകാലത്തെ ഫലത്തിന്. പക്ഷേ വാക്യം 'now' (ഇപ്പോൾ) എന്ന ഫലത്തെക്കുറിച്ചാണ്.\n• 🪤 PSC Trap: 'had taken' കണ്ടാൽ യാന്ത്രികമായി 'would have' ഇടുന്നവരെ കുടുക്കുന്ന പ്രധാന കെണി.\n\n(D) had been\n• had + V3 if-clause-ന്റെ രൂപം — result-ൽ വരില്ല.\n• 🪤 PSC Trap: രണ്ട് clause-ലും ഒരേ രൂപം വേണമെന്ന തെറ്റായ ധാരണ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'YESTERDAY-യുടെ കാരണം, NOW-ന്റെ ഫലം = MIXED' — ഇന്നലെ had + V3, ഇന്ന് would + V1!\n• Rule family: First (is → will), Second (were → would), Third (had + V3 → would have + V3), Mixed (had + V3 → would + V1 now).\n• PSC exam strategy: result clause-ൽ 'now/today' ഉണ്ടോ എന്ന് ആദ്യം നോക്കുക — ഉണ്ടെങ്കിൽ 'would have' options വെട്ടുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-25-Q2",
+    "paperId": "HC-DAILY-2026-12-25",
+    "questionNumber": 2,
+    "topic": "Direct and Indirect Speech",
+    "difficulty": "medium",
+    "questionText": "Change the following sentence into Indirect Speech:\nThe tourist said, \"How beautiful the backwaters are!\"",
+    "optionA": "The tourist said that how beautiful the backwaters are.",
+    "optionB": "The tourist asked how beautiful the backwaters were.",
+    "optionC": "The tourist exclaimed that the backwaters were very beautiful.",
+    "optionD": "The tourist exclaimed that the backwaters are very beautiful.",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) The tourist exclaimed that the backwaters were very beautiful.\n\n• Direct speech ഒരു exclamatory sentence ആണ് ('How beautiful…!').\n• Indirect-ൽ: said → exclaimed (with joy/wonder), 'How beautiful' → 'very beautiful', ആശ്ചര്യചിഹ്നം ഒഴിവാക്കി 'that' ചേർക്കുന്നു.\n• Reporting verb past ആയതിനാൽ 'are' → 'were' (backshift).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: said, \"How/What + adj…!\" → exclaimed (with joy/sorrow/wonder) + that + S + V (backshifted) + very/great + adj\n• 'How' / 'What a' → 'very' / 'great' ആയി മാറും; വാക്യം assertive രൂപത്തിലാകും.\n• Interjections (Alas!, Hurrah!) → exclaimed with sorrow/joy.\n• ⭐ PSC ആവർത്തനം: Exclamatory → Indirect PSC-യിൽ ഇടയ്ക്കിടെ വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. She said, \"What a lovely garden!\" → She exclaimed that it was a very lovely garden.\n  2. He said, \"Alas! I have lost my purse.\" → He exclaimed with sorrow that he had lost his purse.\n  3. The boys said, \"Hurrah! We have won.\" → The boys exclaimed with joy that they had won.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) …said that how beautiful the backwaters are.\n• 'that how' ഒരുമിച്ച് വരില്ല; exclamatory ഘടന (how) അതേപടി, tense മാറ്റിയില്ല.\n• 🪤 PSC Trap: direct speech-ലെ വാക്കുകൾ കഴിയുന്നത്ര നിലനിർത്തിയ option.\n\n(B) …asked how beautiful the backwaters were.\n• 'asked' ചോദ്യത്തിനാണ് — ഇത് ചോദ്യമല്ല, ആശ്ചര്യമാണ്.\n• 🪤 PSC Trap: 'How' കണ്ട് wh-question ആണെന്ന് തെറ്റിദ്ധരിപ്പിക്കുന്ന പ്രധാന കെണി.\n\n(D) …exclaimed that the backwaters are very beautiful.\n• Reporting verb ശരി, പക്ഷേ backshift ചെയ്തില്ല (are → were വേണം).\n• 🪤 PSC Trap: ഏതാണ്ട് ശരി — ഒരു tense മാത്രം തെറ്റ്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: '! കണ്ടാൽ EXCLAIMED, HOW/WHAT → VERY' — ആശ്ചര്യം 'very' ആയി ശാന്തമാകുന്നു!\n• Rule family: Statement → said/told that | Question → asked if/wh- | Command → ordered/told to | Exclamation → exclaimed that.\n• PSC exam strategy: ആദ്യം sentence type (! ? .) നോക്കി reporting verb തീരുമാനിക്കുക; പിന്നെ tense backshift പരിശോധിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-25-Q3",
+    "paperId": "HC-DAILY-2026-12-25",
+    "questionNumber": 3,
+    "topic": "Subject-Verb Agreement",
+    "difficulty": "medium",
+    "questionText": "Choose the correct verb to complete the sentence.\nEach and every passenger ____________ to show a valid ticket at the gate.",
+    "optionA": "have",
+    "optionB": "are",
+    "optionC": "were",
+    "optionD": "has",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) has\n\n• 'Each and every' എന്നത് ഒരു singular വിശേഷണമാണ് — ഓരോ യാത്രക്കാരനെയും ഒറ്റയ്ക്കൊറ്റയ്ക്ക് സൂചിപ്പിക്കുന്നു.\n• 'Each and every + singular noun' → singular verb → 'has to show'.\n• 'and' ഉണ്ടെങ്കിലും ഇവിടെ രണ്ട് subjects ഇല്ല; each, every രണ്ടും ഒരേ noun-നെ ഊന്നിപ്പറയുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Each / Every / Each and every / Every one of + singular verb\n• Each/Every ഉള്ള രണ്ട് nouns 'and' കൊണ്ട് ചേർന്നാലും singular: Every boy and every girl was given a prize.\n• 'has to' = നിർബന്ധം (must) — singular subject-ന്.\n• ⭐ PSC ആവർത്തനം: Each/Every agreement PSC Subject-Verb Agreement-ലെ സ്ഥിരം നിയമം.\n• ഉദാഹരണ sentences:\n  1. Each and every student has received the hall ticket.\n  2. Every house in the street was decorated for Onam.\n  3. Each of the players is ready for the match.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) have\n• Plural verb — 'and' കണ്ട് plural ആണെന്ന് കരുതിയാൽ മാത്രം.\n• 🪤 PSC Trap: 'Each AND every' എന്നതിലെ 'and' രണ്ട് subjects ഉണ്ടെന്ന് തോന്നിപ്പിക്കുന്ന പ്രധാന കെണി.\n\n(B) are\n• Plural; കൂടാതെ 'are to show' അർഥവും (planned arrangement) ഇവിടെ ചേരില്ല.\n• 🪤 PSC Trap: യാത്രക്കാർ പലരാണെന്ന ബോധം plural ഇടാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(C) were\n• Plural past — subject singular ആണ്.\n• 🪤 PSC Trap: ഔപചാരിക നിർദേശങ്ങളിൽ കാണുന്ന 'were to' രൂപത്തിന്റെ ഓർമ്മ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'EACH = ഓരോരുത്തരായി വരിയിൽ, ഒറ്റയ്ക്ക്' — ഒരാൾ വീതം = singular verb!\n• Rule family: each, every, either, neither, everyone, everybody, nobody, each and every → singular.\n• PSC exam strategy: subject-ന്റെ തുടക്കത്തിൽ each/every ഉണ്ടെങ്കിൽ 'and' അവഗണിച്ച് singular verb (is/has/was) തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-25-Q4",
+    "paperId": "HC-DAILY-2026-12-25",
+    "questionNumber": 4,
+    "topic": "Correlatives",
+    "difficulty": "medium",
+    "questionText": "Complete the sentence with the correct option.\nNo sooner had the minister cut the ribbon ____________ the crowd began to cheer.",
+    "optionA": "then",
+    "optionB": "than",
+    "optionC": "when",
+    "optionD": "that",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) than\n\n• 'No sooner' എന്ന correlative-ന്റെ ജോഡി എപ്പോഴും 'than' ആണ് → No sooner … than.\n• അർഥം: മന്ത്രി റിബൺ മുറിച്ചതും ജനക്കൂട്ടം ആർപ്പുവിളി തുടങ്ങി (ഒന്നിന് തൊട്ടുപിന്നാലെ മറ്റൊന്ന്).\n• 'No sooner' വാക്യത്തിന്റെ തുടക്കത്തിൽ വന്നാൽ inversion: No sooner + had + subject + V3.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: No sooner … THAN | Hardly / Scarcely / Barely … WHEN\n• 'sooner' ഒരു comparative (sooner = കൂടുതൽ വേഗം) ആയതിനാലാണ് 'than' — comparative-ന് than!\n• Inversion: No sooner had he arrived … (He had no sooner arrived … എന്നും എഴുതാം).\n• ⭐ PSC ആവർത്തനം: No sooner…than / Hardly…when PSC-യുടെ ഏറ്റവും പ്രിയപ്പെട്ട correlative ചോദ്യങ്ങൾ.\n• ഉദാഹരണ sentences:\n  1. No sooner had I reached the bus stop than the bus left.\n  2. Hardly had she sat down when the phone rang.\n  3. No sooner did the rain stop than the children ran outside.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) then\n• 'then' (പിന്നെ) സമയക്രമം കാണിക്കുന്ന adverb — than-മായി spelling-ലും ഉച്ചാരണത്തിലും സാമ്യം.\n• 🪤 PSC Trap: 'ഒന്നിന് ശേഷം മറ്റൊന്ന്' എന്ന അർഥം കാരണം then ശരിയെന്ന് തോന്നും — ഏറ്റവും വലിയ കെണി.\n\n(C) when\n• 'when' Hardly/Scarcely-യുടെ ജോഡിയാണ്, No sooner-ന്റേതല്ല.\n• 🪤 PSC Trap: Hardly…when, No sooner…than ജോഡികൾ കലർത്തുന്ന ശീലം.\n\n(D) that\n• 'so…that', 'such…that' ജോഡികളിലാണ് 'that'.\n• 🪤 PSC Trap: മറ്റൊരു correlative ജോഡിയുടെ ഭാഗം കൊടുത്ത് ആശയക്കുഴപ്പം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'SOONER = comparative → THAN' (taller than, faster than, sooner than)!\n• Rule family: No sooner–than, Hardly–when, Scarcely–when, Barely–when, Rather–than.\n• PSC exam strategy: correlative ചോദ്യത്തിൽ ആദ്യ വാക്ക് comparative (-er) ആണെങ്കിൽ ജോഡി 'than'; അല്ലെങ്കിൽ ജോഡികളുടെ list ഓർക്കുക — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-25-Q5",
+    "paperId": "HC-DAILY-2026-12-25",
+    "questionNumber": 5,
+    "topic": "Correction of Sentences",
+    "difficulty": "easy",
+    "questionText": "Choose the correct version of the section in italics.\n__Myself Arun from Kollam__, and I am a PSC aspirant.",
+    "optionA": "I am Arun from Kollam",
+    "optionB": "Myself Arun from Kollam",
+    "optionC": "I myself Arun from Kollam",
+    "optionD": "Me Arun from Kollam",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) I am Arun from Kollam\n\n• 'Myself' ഒരു reflexive pronoun ആണ് — അത് വാക്യത്തിന്റെ subject ആയി ഉപയോഗിക്കാൻ പാടില്ല.\n• സ്വയം പരിചയപ്പെടുത്താൻ ശരിയായ രൂപം: 'I am Arun' അല്ലെങ്കിൽ 'My name is Arun'.\n• 'Myself Arun' ഇന്ത്യയിൽ വ്യാപകമായി കേൾക്കുന്ന ഒരു തെറ്റാണ് — ഇന്റർവ്യൂവിൽ ഒഴിവാക്കേണ്ട ഒന്ന്!",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Reflexive pronoun (myself, himself…) = subject-ലേക്ക് തിരിച്ചുവരുന്ന object അല്ലെങ്കിൽ ഊന്നൽ മാത്രം — ഒരിക്കലും subject അല്ല\n• ശരിയായ ഉപയോഗം: I hurt myself (object) | I myself saw it (ഊന്നൽ, subject 'I' ഉണ്ട്).\n• Verb ഇല്ലാത്ത 'Myself Arun' പൂർണ വാക്യവുമല്ല — 'am' പോലുള്ള verb വേണം.\n• ⭐ PSC ആവർത്തനം: pronoun-ന്റെ തെറ്റായ ഉപയോഗം Correction of Sentences-ൽ പതിവ്.\n• ഉദാഹരണ sentences:\n  1. I am Meera, and I teach English.\n  2. She cut herself while chopping vegetables.\n  3. The principal himself congratulated the winners.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) Myself Arun from Kollam\n• ചോദ്യത്തിലെ തെറ്റ് അതേപടി — reflexive pronoun subject ആയി, verb ഇല്ല.\n• 🪤 PSC Trap: ദിവസവും കേൾക്കുന്നതിനാൽ ശരിയെന്ന് തോന്നുന്ന ഏറ്റവും അപകടകരമായ option.\n\n(C) I myself Arun from Kollam\n• Subject 'I' ചേർത്തു, പക്ഷേ verb (am) ഇപ്പോഴും ഇല്ല; 'myself' ഇവിടെ അനാവശ്യം.\n• 🪤 PSC Trap: 'I myself' എന്ന ശരിയായ emphatic രൂപത്തിന്റെ ഓർമ്മ.\n\n(D) Me Arun from Kollam\n• 'Me' object pronoun — subject ആയി വരില്ല; verb-ഉം ഇല്ല.\n• 🪤 PSC Trap: സംസാരഭാഷയിലെ 'Me Arun' ശീലം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'MYSELF ഒരു കണ്ണാടി 🪞 — അതിന് മുന്നിൽ ഒരു I വേണം' — I hurt myself, I myself did it!\n• Rule family: I/me/myself, he/him/himself, she/her/herself — subject/object/reflexive.\n• PSC exam strategy: correction options-ൽ subject + verb രണ്ടും ശരിയായി ഉള്ള വാക്യം മാത്രം തിരഞ്ഞെടുക്കുക; verb ഇല്ലാത്തവ ഉടനെ വെട്ടുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-25-Q6",
+    "paperId": "HC-DAILY-2026-12-25",
+    "questionNumber": 6,
+    "topic": "One Word Substitutes",
+    "difficulty": "medium",
+    "questionText": "Choose the one-word substitute for the phrase given below.\nA person who is recovering from an illness",
+    "optionA": "hypochondriac",
+    "optionB": "malingerer",
+    "optionC": "convalescent",
+    "optionD": "quack",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) convalescent\n\n• Convalescent = രോഗത്തിൽ നിന്നോ ശസ്ത്രക്രിയയിൽ നിന്നോ സുഖം പ്രാപിച്ചുകൊണ്ടിരിക്കുന്ന വ്യക്തി.\n• Noun: convalescence (സുഖം പ്രാപിക്കുന്ന കാലം); Verb: convalesce.\n• Etymology hint: Latin 'con-' (പൂർണമായി) + 'valescere' (ശക്തി നേടുക) — 'valiant', 'valid' എന്നിവയുടെ കുടുംബം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: convalescent = recovering patient | hypochondriac = imaginary illness | malingerer = pretends illness | quack = fake doctor\n• ആരോഗ്യവുമായി ബന്ധപ്പെട്ട one-word substitutes ഒരു കുടുംബമായി പഠിക്കുക.\n• ⭐ PSC ആവർത്തനം: വ്യക്തികളെ വിവരിക്കുന്ന one-word substitutes PSC-യിൽ ഏറ്റവും കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. The convalescent soldier was sent home for rest.\n  2. My uncle is a hypochondriac who thinks every cough is serious.\n  3. The malingerer pretended to have fever to skip work.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) hypochondriac\n• ഇല്ലാത്ത രോഗങ്ങളെക്കുറിച്ച് എപ്പോഴും ആകുലപ്പെടുന്നയാൾ.\n• 🪤 PSC Trap: രോഗവുമായി ബന്ധപ്പെട്ട, PSC-യിൽ പരിചിതമായ വാക്ക്.\n\n(B) malingerer\n• ജോലിയിൽ നിന്ന് ഒഴിവാകാൻ രോഗം നടിക്കുന്നയാൾ.\n• 🪤 PSC Trap: 'രോഗി' എന്ന സൂചന ഉള്ളതിനാൽ ആശയക്കുഴപ്പം — പക്ഷേ യഥാർഥ രോഗമില്ല.\n\n(D) quack\n• യോഗ്യതയില്ലാതെ ചികിത്സിക്കുന്ന വ്യാജ ഡോക്ടർ.\n• 🪤 PSC Trap: രോഗി അല്ല, 'ചികിത്സകൻ' — വൈദ്യസന്ദർഭം മാത്രം പങ്കിടുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'CONVALESCENT = CON + VALUE back' — ആരോഗ്യത്തിന്റെ value തിരികെ നേടുന്നയാൾ!\n• Word family: convalescent (സുഖം പ്രാപിക്കുന്നയാൾ), invalid (ദീർഘകാല രോഗി/അശക്തൻ), hypochondriac, malingerer, quack, valetudinarian (ആരോഗ്യത്തെക്കുറിച്ച് അമിത ഉത്കണ്ഠ).\n• PSC exam strategy: definition-ലെ പ്രധാന ക്രിയ (recovering) ഏത് option-ന്റെ അർഥവുമായി കൃത്യമായി ചേരുന്നു എന്ന് നോക്കുക; വെറും 'രോഗ' സന്ദർഭം മാത്രം പങ്കിടുന്നവ ഒഴിവാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-25-Q7",
+    "paperId": "HC-DAILY-2026-12-25",
+    "questionNumber": 7,
+    "topic": "Phrasal Verbs",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the phrasal verb in italics.\nDon't __pass up__ this chance to study abroad on a scholarship.",
+    "optionA": "grab eagerly",
+    "optionB": "postpone",
+    "optionC": "discuss",
+    "optionD": "let go of",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) let go of\n\n• 'Pass up' = ഒരു അവസരം ഉപയോഗിക്കാതെ വിട്ടുകളയുക, നിരസിക്കുക.\n• വാക്യത്തിൽ: സ്കോളർഷിപ്പോടെ വിദേശത്ത് പഠിക്കാനുള്ള ഈ അവസരം കളയരുത്.\n• മിക്കപ്പോഴും 'chance', 'opportunity', 'offer' എന്നിവയോടൊപ്പമാണ് ഉപയോഗം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: pass up (an opportunity) = let go of = miss = decline\n• 'Pass' അടിസ്ഥാനമായ phrasal verbs: pass away (മരിക്കുക), pass out (ബോധം കെടുക/പഠനം പൂർത്തിയാക്കുക), pass on (കൈമാറുക), pass by (അരികിലൂടെ പോകുക).\n• ⭐ PSC ആവർത്തനം: ഒരേ verb-ന്റെ വ്യത്യസ്ത phrasal verbs PSC options-ൽ പതിവായി വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. She passed up a job offer in Delhi to stay with her parents.\n  2. My grandfather passed away last year.\n  3. Please pass on this message to your teacher.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) grab eagerly\n• ആവേശത്തോടെ പിടിച്ചെടുക്കുക — pass up-ന്റെ നേർവിപരീതം (= jump at).\n• 🪤 PSC Trap: 'up' = മുകളിലേക്ക് എടുക്കുക എന്ന literal ചിന്ത (pick up) ഉപയോഗിക്കുന്നു.\n\n(B) postpone\n• നീട്ടിവെക്കുക — put off-ന്റെ അർഥം; pass up അവസരം പൂർണമായി ഉപേക്ഷിക്കലാണ്.\n• 🪤 PSC Trap: 'പിന്നീട് നോക്കാം' എന്ന അടുത്ത ആശയം.\n\n(C) discuss\n• ചർച്ച ചെയ്യുക — talk over-ന്റെ അർഥം; ബന്ധമില്ല.\n• 🪤 PSC Trap: സ്കോളർഷിപ്പിനെക്കുറിച്ച് സംസാരിക്കുക എന്ന സന്ദർഭ ചിന്ത.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ബസ് സ്റ്റോപ്പിൽ ബസ് നിർത്തിയിട്ടും കയറാതെ 'PASS' ആക്കി വിടുന്നത് 🚌 = pass up the chance!\n• Word family: pass up ↔ jump at / seize / grab (an opportunity).\n• PSC exam strategy: 'Don't ___ this chance' പോലുള്ള negative വാക്യത്തിൽ വാക്യത്തിന്റെ മൊത്തം അർഥം (അവസരം കളയരുത്) ഓർത്ത് phrasal verb-ന്റെ അർഥം തിരിച്ചറിയുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-25-Q8",
+    "paperId": "HC-DAILY-2026-12-25",
+    "questionNumber": 8,
+    "topic": "Compound Words",
+    "difficulty": "easy",
+    "questionText": "Which word in the following sentence is a compound word?\nThe children ran to the playground when the bell rang.",
+    "optionA": "children",
+    "optionB": "playground",
+    "optionC": "ran",
+    "optionD": "bell",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) playground\n\n• Playground = play (കളി) + ground (മൈതാനം) — രണ്ട് സ്വതന്ത്ര വാക്കുകൾ ചേർന്ന compound word.\n• അർഥം: കളിസ്ഥലം, കളിമൈതാനം.\n• വാക്യത്തിലെ മറ്റ് വാക്കുകൾ ഒറ്റ വാക്കുകളാണ്, രണ്ട് സ്വതന്ത്ര വാക്കുകൾ ചേർന്നവയല്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Word + Word = Compound (play + ground, class + room, sun + set)\n• Compounds-ൽ സാധാരണ രണ്ടാമത്തെ വാക്കാണ് പ്രധാന അർഥം (ground), ആദ്യത്തേത് അതിനെ വിശേഷിപ്പിക്കുന്നു (play).\n• Irregular plural (children) compound അല്ല — അത് child-ന്റെ plural രൂപം മാത്രം.\n• ⭐ PSC ആവർത്തനം: വാക്യത്തിൽ നിന്ന് compound word കണ്ടെത്തുന്ന type PSC-യിൽ വരാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The new playground has swings and a slide.\n  2. Our classroom faces the paddy fields.\n  3. We watched the sunset from Kovalam beach.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) children\n• child-ന്റെ irregular plural — 'child + ren'-ലെ 'ren' സ്വതന്ത്ര വാക്കല്ല.\n• 🪤 PSC Trap: നീളമുള്ള, അസാധാരണ രൂപം compound ആണെന്ന് തോന്നിപ്പിക്കുന്നു.\n\n(C) ran\n• run-ന്റെ past tense — ഒറ്റ വാക്ക്.\n• 🪤 PSC Trap: വാക്യത്തിലെ verb — ഭാഗം തിരിച്ചറിയാൻ ശ്രമിക്കുന്നവരെ കുഴപ്പിക്കാൻ.\n\n(D) bell\n• ഒറ്റ noun — ഭാഗിക്കാനാവില്ല.\n• 🪤 PSC Trap: ലളിതമായ filler option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'PLAY + GROUND = കളിക്കാനുള്ള GROUND' — രണ്ട് കഷണവും dictionary-യിൽ ✔✔\n• Word family: playground, playtime, playmate, playhouse | classroom, bedroom, bathroom.\n• PSC exam strategy: വാക്യത്തിലെ ഓരോ നീളമുള്ള വാക്കും രണ്ടായി മുറിച്ചു നോക്കുക; ഇരുഭാഗവും അർഥമുള്ള English വാക്കുകളായാൽ മാത്രം compound."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-25-Q9",
+    "paperId": "HC-DAILY-2026-12-25",
+    "questionNumber": 9,
+    "topic": "Synonyms",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of the word in italics.\nIn the old days, this forest road was __notorious__ for highway robberies.",
+    "optionA": "famous",
+    "optionB": "popular",
+    "optionC": "infamous",
+    "optionD": "safe",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) infamous\n\n• Notorious = ഒരു മോശം കാര്യത്തിന് കുപ്രസിദ്ധമായ (famous for something bad).\n• Infamous = കുപ്രസിദ്ധം — ഇതേ അർഥം. 'in-' ഇവിടെ 'not famous' അല്ല, 'ചീത്തപ്പേരുള്ള' എന്നാണ്.\n• വാക്യത്തിൽ: പണ്ട് ഈ വനപാത വഴിക്കൊള്ളയ്ക്ക് കുപ്രസിദ്ധമായിരുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: notorious = infamous (bad fame) | famous = renowned = celebrated (good fame)\n• ശ്രദ്ധിക്കുക: infamous ≠ 'not famous'! ഉച്ചാരണം: IN-fuh-mus.\n• Noun: notoriety (കുപ്രസിദ്ധി), infamy.\n• ⭐ PSC ആവർത്തനം: positive/negative connotation വ്യത്യാസം (famous/notorious, thrifty/miserly) Synonyms-ൽ PSC-യുടെ പ്രിയപ്പെട്ട കെണി.\n• ഉദാഹരണ sentences:\n  1. The town was notorious for its traffic jams.\n  2. The infamous smuggler was finally arrested.\n  3. Kerala is famous for its backwaters.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) famous\n• പ്രശസ്തമായ — നല്ല കാര്യത്തിനുള്ള പ്രസിദ്ധി; notorious-ന്റെ negative അർഥമില്ല.\n• 🪤 PSC Trap: 'well known' എന്ന പൊതു അർഥം പങ്കിടുന്നതിനാൽ ഏറ്റവും വലിയ കെണി.\n\n(B) popular\n• ജനപ്രിയമായ — ആളുകൾക്ക് ഇഷ്ടമുള്ളത്; കൊള്ളയ്ക്ക് കുപ്രസിദ്ധമായ സ്ഥലം popular ആകില്ല.\n• 🪤 PSC Trap: famous-ന്റെ മറ്റൊരു positive synonym.\n\n(D) safe\n• സുരക്ഷിതമായ — കൊള്ള നടക്കുന്ന വഴിയുടെ വിപരീതം.\n• 🪤 PSC Trap: സന്ദർഭത്തിന്റെ വിപരീതാർഥം കൊടുത്ത് ശ്രദ്ധയില്ലാത്തവരെ കുടുക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'NOTORIOUS = NOT GLORIOUS' — പ്രസിദ്ധമാണ്, പക്ഷേ മഹത്വമുള്ളതല്ല!\n• Word family: notorious, infamous, disreputable (ചീത്തപ്പേര്) ↔ famous, renowned, celebrated (സൽപ്പേര്).\n• PSC exam strategy: Synonym-ൽ വാക്കിന്റെ 'tone' (positive/negative) കൂടി പൊരുത്തപ്പെടണം — tone വ്യത്യസ്തമായ options (famous, popular) വെട്ടുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-25-Q10",
+    "paperId": "HC-DAILY-2026-12-25",
+    "questionNumber": 10,
+    "topic": "Abbreviations",
+    "difficulty": "easy",
+    "questionText": "'KSRTC' stands for",
+    "optionA": "Kerala State Road Transport Corporation",
+    "optionB": "Kerala State Railway Transport Company",
+    "optionC": "Kerala Surface Road Traffic Commission",
+    "optionD": "Kerala State Regional Transport Council",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) Kerala State Road Transport Corporation\n\n• KSRTC = Kerala State Road Transport Corporation — കേരള സർക്കാരിന്റെ പൊതുമേഖലാ ബസ് ഗതാഗത സ്ഥാപനം (ആനവണ്ടി!).\n• ഓരോ അക്ഷരവും: K-Kerala, S-State, R-Road, T-Transport, C-Corporation.\n• Karnataka-യ്ക്കും KSRTC എന്ന ചുരുക്കമുണ്ട് — അത് Karnataka State Road Transport Corporation.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: K-S-R-T-C → Kerala State Road Transport Corporation\n• സർക്കാർ സ്ഥാപനങ്ങളുടെ പേരിൽ 'Corporation' (പൊതുമേഖലാ കമ്പനി), 'Board' (KSEB — Kerala State Electricity Board), 'Commission' (PSC — Public Service Commission) എന്നിവ ശ്രദ്ധിക്കുക.\n• ⭐ PSC ആവർത്തനം: കേരളവുമായി ബന്ധപ്പെട്ട സ്ഥാപനങ്ങളുടെ abbreviations PSC English-ലും GK-യിലും വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. We took a KSRTC bus from Thiruvananthapuram to Kozhikode.\n  2. The KSEB restored power after the storm.\n  3. The Kerala PSC conducts examinations for government jobs.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) Kerala State Railway Transport Company\n• KSRTC ബസ് ഗതാഗതമാണ്, റെയിൽവേ അല്ല; റെയിൽവേ കേന്ദ്ര സർക്കാരിന് കീഴിലാണ്; 'Company' എന്നതും തെറ്റ്.\n• 🪤 PSC Trap: 'R' = Railway എന്ന ഊഹം.\n\n(C) Kerala Surface Road Traffic Commission\n• 'S' = Surface, 'T' = Traffic, 'C' = Commission — മൂന്ന് തെറ്റായ വാക്കുകൾ; ഇങ്ങനെ ഒരു സ്ഥാപനമില്ല.\n• 🪤 PSC Trap: അക്ഷരങ്ങളെല്ലാം ചേരുന്ന വിശ്വസനീയമായ കൃത്രിമ വിപുലീകരണം.\n\n(D) Kerala State Regional Transport Council\n• 'R' = Regional, 'C' = Council — RTO (Regional Transport Office) എന്ന യഥാർഥ പദവുമായുള്ള സാമ്യം ഉപയോഗിക്കുന്നു.\n• 🪤 PSC Trap: ലൈസൻസ് എടുക്കുന്ന RTO-യുടെ ഓർമ്മ കൊണ്ടുള്ള ആശയക്കുഴപ്പം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ആനവണ്ടി ROAD-ലൂടെ ഓടുന്ന CORPORATION ബസ്' — Road + Corporation!\n• Word family: KSRTC (ബസ്), KSEB (വൈദ്യുതി), KWA (Kerala Water Authority), KSFE (Kerala State Financial Enterprises).\n• PSC exam strategy: എല്ലാ options-ഉം ഒരേ അക്ഷരങ്ങൾക്ക് ചേരുമ്പോൾ, ആ സ്ഥാപനം യഥാർഥത്തിൽ എന്താണ് ചെയ്യുന്നത് (ബസ് ഗതാഗതം) എന്ന് ഓർത്ത് തിരഞ്ഞെടുക്കുക."
+    }
   }
 ]
