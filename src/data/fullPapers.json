@@ -1363,5 +1363,31 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2025-07-05 079-2025 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "133-2024-M",
+    "paperCode": "133/2024/M",
+    "post": "Clerk- Various ( Ernakulam, Wayanad)",
+    "categoryCode": "503/2023",
+    "date": "05-Oct-2024",
+    "medium": "M",
+    "year": "2024",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2024-10-05 133-2024 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "72-2026-M",
+    "paperCode": "72/2026/M",
+    "post": "LAST GRADE SERVANTS, STOREMAN, LOWER DIVISION CLERK 423/2025,",
+    "categoryCode": "423/2025,618/2025,619/2025,620/2025",
+    "date": "01-Aug-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2026-08-01 072-2026 KEY.pdf",
+    "status": "published"
   }
 ]

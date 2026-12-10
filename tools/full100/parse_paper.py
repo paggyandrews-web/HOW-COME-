@@ -10,7 +10,7 @@ def parse(path, qx_max=None):
         xs=sorted(x for p,y,x,s in lines if p>1 and re.match(r'^\d{1,3}\s*\.\s*\S',s))
         qx_max=(xs[0]+20) if xs else 75
     COVER=r'(?i)നിർദ്ദേശങ്ങൾ|instructions to (the )?candidates'
-    cover={pp for pp in {l[0] for l in lines} if any(re.search(COVER,s) for q,y,x,s in lines if q==pp)}
+    cover={pp for pp in {l[0] for l in lines} if pp<=2 and any(re.search(COVER,s) for q,y,x,s in lines if q==pp)}
     qs={}; cur=None; field=None; nxt=1; hdr=None; hdr_open=False
     ylo,yhi={},{}
     for p,y,x,s in lines:
