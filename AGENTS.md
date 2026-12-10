@@ -10,8 +10,11 @@
   `python batch.py survey`, then `python batch.py draft CODE...`. Hand fixes for maths/tables go
   in `tools/full100/overrides.json`, read from the page images (`crop_q.py`).
 - Per batch: `check_drafts.py` (completeness, key re-read, sheet deletions, stray/garbled text,
-  leaks), `verify_opts.py drafts` (option order), `triage.py` (which flags need an image), then
-  `add_drafts.py`. After any converter change run `regress.py` (re-converts live papers; `--apply`).
+  leaks), `verify_opts.py drafts` (option order), `triage.py` (which flags need an image),
+  `mathsus.py` + `drawn.py CODE...` (scrambled maths; fractions/roots drawn as strokes, which the
+  text layer silently drops), `coverage.py CODE...` (dropped lines), `leakopt.py` (prose stuck on
+  a numeric option), then `add_drafts.py`. Record hand fixes with `ov.py` (`ov.set` / `ov.sub`).
+  Kartika-font papers are decoded by `kartika.py` (needs `C:/Windows/Fonts/kartika.ttf`). After any converter change run `regress.py` (re-converts live papers; `--apply`).
 - Verify every batch before adding: 100 questions with 4 options each, no stray characters,
   answers re-checked with `verify_key.py`, deleted questions match `Full Papers List.xlsx`,
   one random question per paper compared with its page image.
