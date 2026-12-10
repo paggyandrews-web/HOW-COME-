@@ -1129,5 +1129,31 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2026-09-09 082-2026 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "148-2023-M",
+    "paperCode": "148/2023/M",
+    "post": "L.D. Typist, Clerk Typist, Computer Asst./C A Gr.II, PS to M D etc.",
+    "categoryCode": "",
+    "date": "12-Aug-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-08-12 148-2023 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "16-2023-M",
+    "paperCode": "16/2023/M",
+    "post": "Typist, Reporter Gr.II & C.A Gr.II etc. - KEAEA & Legislature Secretariat",
+    "categoryCode": "",
+    "date": "22-Feb-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-02-22 016-2023 KEY.pdf",
+    "status": "published"
   }
 ]

@@ -5,7 +5,7 @@ def sup(t):
     s=t.strip().replace("–","-").replace("−","-")
     return s.translate(SUP) if all(c in "0123456789+-=()n" for c in s) else "^("+s+")"
 def norm(s):
-    return s.replace("\u0d46\u0d0e","ഐ").replace("്യ്ര","്ര്യ").replace("ഒാ","ഓ").replace("ഇൗ","ഈ").replace("ഉൗ","ഊ").replace("\u0d46\u0d3e","\u0d4a").replace("\u0d47\u0d3e","\u0d4b")
+    return s.replace("\u0d46\u0d0e","ഐ").replace("്യ്ര","്ര്യ").replace("ഒാ","ഓ").replace("ഇൗ","ഈ").replace("ഉൗ","ഊ").replace("\u0d46\u0d3e","\u0d4a").replace("\u0d47\u0d3e","\u0d4b").replace("\ufb01","fi").replace("\ufb02","fl").replace("\ufb00","ff").replace("\ufb03","ffi").replace("\ufb04","ffl")
 def paper_lines(path):
     doc=fitz.open(path); lines=[]; unknown=set()
     for pno,pg in enumerate(doc):

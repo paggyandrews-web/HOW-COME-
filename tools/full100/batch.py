@@ -80,6 +80,7 @@ def try_one(code, files):
         r["fonts"] = mal_fonts(files["PAPER"])
         alpha = alphacode(files["PAPER"])
         sm = sheet_meta(code)
+        sm = [s for s in sm if "English pages" not in str(s["Paper Code"])] or sm
         r["sheet"] = [(s["Paper Code"], s["Medium"], s["Alpha Code"]) for s in sm]
         if len(sm) == 1 and sm[0]["Alpha Code"] in list("ABCD"):
             if alpha and alpha != sm[0]["Alpha Code"]:

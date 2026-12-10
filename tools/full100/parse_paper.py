@@ -1,8 +1,9 @@
 import re, json, sys
 from extract import paper_lines
 NOISE=[r'^-\s*\d+\s*-$', r'^\[?\s*P\.?\s*T\.?\s*O\.?\s*\]?$', r'^[A-D]$', r'^\d{1,3}\s*/\s*\d{2,4}\s*[-–]?\s*[A-Z]?$',
-       r'(?i)^space for rough work']
-SUB=re.compile(r'^(\d+\s*[.)]|\(?[ivxIVX]+\s*[.)]|\([a-d]\)|[a-d]\s*[.)]|[PQRS]\s*[.)-])\s')
+       r'(?i)^space for rough work', r'^[—_\-–\s]{4,}$']
+HDR=re.compile(r'(?i)^(directions?\s*(\(|:|q\b|for\b|\d)|instructions?\s*(for\b|:)|qns?\.?\s*(nos?\.?\s*)?\d+\s*(to|-|–)\s*\d+|read the (following |given )?passage|നിർദ്ദേശ(ം|ങ്ങൾ)(\s|:|$))')
+SUB=re.compile(r'^(\d+\s*[.)]|\(\d+\)|\(?[ivxIVX]+\s*[.)]|\([a-d]\)|[a-d]\s*[.)]|[PQRS]\s*[.)-])(\s|$)')
 def parse(path, qx_max=None):
     lines,unk=paper_lines(path)
     if qx_max is None:   # questions sit at the leftmost x among lines starting with "N."
@@ -10,19 +11,31 @@ def parse(path, qx_max=None):
         qx_max=(xs[0]+20) if xs else 75
     COVER=r'(?i)നിർദ്ദേശങ്ങൾ|instructions to (the )?candidates'
     cover={pp for pp in {l[0] for l in lines} if any(re.search(COVER,s) for q,y,x,s in lines if q==pp)}
-    qs={}; cur=None; field=None; nxt=1
+    qs={}; cur=None; field=None; nxt=1; hdr=None; hdr_open=False
     ylo,yhi={},{}
     for p,y,x,s in lines:
         ylo[p]=min(ylo.get(p,y),y); yhi[p]=max(yhi.get(p,y),y)
     for p,y,x,s in lines:
         if any(re.match(r,s) for r in NOISE): continue
-        if re.fullmatch(r'\d{1,3}',s) and (int(s)==p or y<=ylo[p]+3 or y>=yhi[p]-3): continue   # page number
+        if re.fullmatch(r'\d{1,3}',s) and (int(s)==p or y<=ylo[p]+3 or y>=yhi[p]-3
+                or (int(s) in (p-1,p-2) and (y>=yhi[p]-80 or y<=ylo[p]+40))
+                or (y>=yhi[p]-20 and 200<x<400)): continue   # page number
         if p in cover: continue
         m=re.match(r'^(\d{1,3})\s*\.\s*(.*)$',s)
         if m and int(m[1])==1 and x<qx_max and qs and not any(q["opts"] for q in qs.values()):
             qs={}; nxt=1; cur=None   # what we had were numbered instructions, not questions
-        if m and int(m[1])==nxt and x<qx_max:
-            cur={"q":m[2].strip(),"opts":{}, "page":p, "ys":[(p,y)], "last":p, "lasty":y}; qs[nxt]=cur; field="q"; nxt+=1; continue
+        is_q = bool(m and int(m[1])==nxt and x<qx_max)
+        if not is_q and HDR.match(s):   # group instruction / passage for following questions
+            r=re.search(r'(\d{1,3})\s*(?:to|-|–|&|and)\s*(\d{1,3})',s)
+            hdr={"text":s.strip(),"lo":int(r[1]) if r else nxt,"hi":int(r[2]) if r else nxt,"norange":not r}; hdr_open=True; continue
+        if hdr_open and not is_q:
+            hdr["text"]+=("\n" if SUB.match(s) else " ")+s.strip(); continue
+        if is_q:
+            hdr_open=False
+            pre=hdr["text"]+"\n" if hdr and hdr["lo"]<=nxt<=hdr["hi"] else ""
+            cur={"q":pre+m[2].strip(),"opts":{}, "page":p, "ys":[(p,y)], "last":p, "lasty":y}; qs[nxt]=cur; field="q"
+            if pre and hdr["norange"]: cur["frag"]=True   # range unknown: check which questions it covers
+            nxt+=1; continue
         if cur is None: continue
         cur["ys"].append((p,y))
         # split a line that may hold several options

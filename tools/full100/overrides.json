@@ -135,6 +135,9 @@
         "C": "1/8",
         "D": "1/12"
       }
+    },
+    "83": {
+      "q": "നമ്പർ    മദ്യം    കേരളത്തിൽ ഒരു വ്യക്തിക്ക് സൂക്ഷിക്കാവുന്ന പരമാവധി അളവ്\ni)    കള്ള്    2.5 ലിറ്റർ\nii)    IMFL    3 ലിറ്റർ\niii)    ബിയർ    3.5 ലിറ്റർ\niv)    വൈൻ    7.8 ലിറ്റർ\nv)    FMFL    3.5 ലിറ്റർ\nvi)    കൊക്കോബ്രാണ്ടി (Coco-Brandy)    1.5 ലിറ്റർ\nപട്ടികയിലെ മദ്യ ഇനങ്ങളുടെ അളവ് സംബന്ധിച്ച് ചുവടെ കാണുന്ന ഓപ്ഷനുകളിൽ ശരി ഏതാണ് ?"
     }
   },
   "094-2024": {
@@ -387,6 +390,28 @@
     },
     "54": {
       "q": "p : q = 1 1/2 : 2 1/3 യും q : r = 4 1/2 : 5 1/4 യും ആയാൽ p : r എത്ര ?"
+    }
+  },
+  "038-2023": {
+    "68": {
+      "q": "Read the passage and answer The ideal detection dog is extremely energetic with an excessive play drive. These dogs will happily work all day long motivated by the expectation of a ball game as a reward for sample detection. The obsessive, high energy personalities of detection dogs also make them difficult to maintain as pets. As  a result they frequently find themselves abundant to animal shelters, facing euthanasia. The program rescues these dogs and offers them a satisfying career in conversation research.\nThe dogs expect ______ as a reward for their hardwork."
+    },
+    "69": {
+      "q": "Read the passage and answer The ideal detection dog is extremely energetic with an excessive play drive. These dogs will happily work all day long motivated by the expectation of a ball game as a reward for sample detection. The obsessive, high energy personalities of detection dogs also make them difficult to maintain as pets. As  a result they frequently find themselves abundant to animal shelters, facing euthanasia. The program rescues these dogs and offers them a satisfying career in conversation research.\nThe word euthanasia means _______"
+    },
+    "70": {
+      "q": "Read the passage and answer The ideal detection dog is extremely energetic with an excessive play drive. These dogs will happily work all day long motivated by the expectation of a ball game as a reward for sample detection. The obsessive, high energy personalities of detection dogs also make them difficult to maintain as pets. As  a result they frequently find themselves abundant to animal shelters, facing euthanasia. The program rescues these dogs and offers them a satisfying career in conversation research.\nThese dogs find career in _______"
+    }
+  },
+  "016-2023": {
+    "31": {
+      "q": "The following are the steps for inserting foot note in an MS Word 2007 document. But the steps are not in the proper order :\n(1)    Type the text/notes at the end part of the page.\n(2)    On reference tab, Click insert foot note.\n(3)    Place the cursor on the last letter of the word where the foot note refer to.\n(4)    A foot note number will appear on the last part of the page.\nSelect the correct order for inserting foot note."
+    },
+    "35": {
+      "q": "Following are the steps for zoom in and zoom out respectively in an MS Excel 2007 work sheet, but the steps are not in the proper order :\n(1)    Click the slider.\n(2)    Drag the slider to the left to zoom out.\n(3)    Locate the zoom bar in the bottom right corner.\n(4)    Drag the slider to the right to zoom in.\nSelect the correct order for zoom in and zoom out respectively."
+    },
+    "46": {
+      "q": "Following are the steps to change the slide page orientation from land scape to portrait layout in an MS Power Point 2007 slide. But the steps are not in the proper order :\n(1)    Select Design\n(2)    Select Slide Orientation\n(3)    Select the Portrait\nSelect the correct order."
     }
   }
 }
