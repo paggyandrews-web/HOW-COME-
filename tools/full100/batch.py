@@ -128,9 +128,9 @@ if __name__ == "__main__":
             print(json.dumps(r, ensure_ascii=False))
     elif cmd == "draft":
         os.makedirs(DRAFTS, exist_ok=True)
-        for code in sys.argv[2:]:
-            r = try_one(code, todo[code])
-            if r["status"] != "ok":
+        for code in [a for a in sys.argv[2:] if not a.startswith("--")]:
+            r = try_one(code, pairs()[code] if "--redo" in sys.argv else todo[code])
+            if r["status"] != "ok" and not (r["status"] == "low-malayalam" and "--allow-english" in sys.argv):
                 print(code, r["status"], r.get("error") or r.get("unknown"))
                 continue
             paper, qs = r["_data"]

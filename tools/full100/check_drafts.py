@@ -1,0 +1,25 @@
+"""Run every automatic check on drafts/*.json and pick one random question per paper for a visual check.
+python check_drafts.py [seed]  -> prints a report and the crop_q.py spec for the spot check."""
+import json, glob, random, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from batch import pairs
+from verify_key import key_by_position
+P = pairs(); random.seed(int(sys.argv[1]) if len(sys.argv) > 1 else 1)
+ok, spec = True, []
+for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "drafts", "*.json"))):
+    d = json.load(open(f, encoding="utf-8")); p = d["paper"]; qs = d["questions"]
+    code = [c for c in P if f"{int(c[:3])}-{c[4:]}-M" == p["id"]][0]
+    k = key_by_position(P[code]["KEY"]); a = p["alphacode"]
+    km = [q["questionNumber"] for q in qs if (q["correctAnswer"] or "X") != k.get(q["questionNumber"], {}).get(a)]
+    F = ("questionText", "optionA", "optionB", "optionC", "optionD")
+    blob = " ".join(q[x] for q in qs for x in F)
+    stray = sorted({c for c in blob if (ord(c) < 32 and c != "\n") or c in "@\\" or 0xE000 <= ord(c) <= 0xF8FF})
+    full = len(qs) == 100 and all(all(q[x].strip() for x in F) for q in qs)
+    nums = [q["questionNumber"] for q in qs] == list(range(1, 101))
+    cm = d["check"]["cancel_mismatch"]
+    good = full and nums and not km and not cm and not stray
+    ok &= good
+    print(f"{'OK ' if good else 'BAD'} {p['id']:12} complete {full and nums} | key mismatches {km} | sheet {cm or 'match'} | stray {stray} | {p['post'][:40]}")
+    spec.append(f"{code}:{random.randint(3, 97)}")
+print("ALL OK" if ok else "PROBLEMS FOUND")
+print("SPOT", " ".join(spec))

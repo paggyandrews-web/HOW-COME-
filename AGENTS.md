@@ -1,0 +1,19 @@
+## Imported Claude Cowork project instructions
+
+## Full 100 (raw PSC papers) — standing rules from the owner
+
+- Source folder: `C:\CORNER STONE\COMBINED PDF\QUESTIONS AND FINAL ANSWER KEY MALAYALAM`.
+- Skip online exams: any file with `OL` in the name.
+- **No explanations** for Full 100 papers, ever. No translation. PSC's Final Answer Key is the
+  source of truth — never second-guess or correct it.
+- Use the converter in `tools/full100/` (these PDFs are Shree-Lipi text, not scans):
+  `python batch.py survey`, then `python batch.py draft CODE...`. Hand fixes for maths/tables go
+  in `tools/full100/overrides.json`, read from the page images (`crop_q.py`).
+- Verify every batch before adding: 100 questions with 4 options each, no stray characters,
+  answers re-checked with `verify_key.py`, deleted questions match `Full Papers List.xlsx`,
+  one random question per paper compared with its page image.
+- Work in batches of ~10 papers without asking between batches; stop only if something looks wrong.
+- Commit each batch separately (only `src/data/fullPapers.json`, `src/data/fullQuestions.json`,
+  `tools/full100/`). Never stage the owner's unrelated changes (e.g. `shop-setup/`).
+- Approved to push to GitHub (`git push`, same effect as `push.bat`) when a run of batches is done,
+  which deploys the site and the Android WebView app via Vercel.

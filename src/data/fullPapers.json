@@ -1077,5 +1077,57 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2024-07-27 094-2024 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "154-2023-M",
+    "paperCode": "154/2023/M",
+    "post": "Preliminary Exam Stage 2 - University L.G.S, Cooly Worker etc.",
+    "categoryCode": "",
+    "date": "19-Aug-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-08-19 154-2023 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "39-2023-M",
+    "paperCode": "39/2023/M",
+    "post": "Ayah/Attender/Work Asst. etc. (SSLC Level Main Exam 2022)",
+    "categoryCode": "",
+    "date": "17-May-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-05-17 039-2023 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "53-2025-M",
+    "paperCode": "53/2025/M",
+    "post": "Civil Excise Officer (Trainee)/Women Civil Excise Officer (Trainee) 455/24,",
+    "categoryCode": "092/2024,455/2024,515/2023,557/2024,558/2024,559/2024,560/2024,561/2024,",
+    "date": "17-May-2025",
+    "medium": "M",
+    "year": "2025",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2025-05-17 053-2025 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "82-2026-M",
+    "paperCode": "82/2026/M",
+    "post": "Junior Project Assistant 746/2025,",
+    "categoryCode": "746/2025,747/2025",
+    "date": "09-Sep-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2026-09-09 082-2026 KEY.pdf",
+    "status": "published"
   }
 ]
