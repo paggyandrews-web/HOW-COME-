@@ -105,6 +105,10 @@ def try_one(code, files):
         r.update(id=paper["id"], unknown=sorted(unk), flags=flags, post=paper["post"][:50],
                  deleted=sum(q["status"] == "deleted" for q in qs))
         r["status"] = "unknown-glyphs" if unk else ("incomplete" if inc else "ok")
+        ml = sum(1 for q in qs if re.search(r"[\u0d00-\u0d7f]", q["questionText"]))
+        r["malayalam_qs"] = ml
+        if r["status"] == "ok" and r.get("sheet_medium") == "Malayalam" and ml < 40:
+            r["status"] = "low-malayalam"
         r["_data"] = (paper, qs)
     except Exception as e:
         r["status"] = "error"

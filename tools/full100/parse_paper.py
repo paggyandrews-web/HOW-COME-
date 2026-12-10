@@ -32,6 +32,7 @@ def parse(path, qx_max=None):
             if mo and mo[1] not in cur["opts"] and (field=="q" or field<mo[1]):
                 cur["opts"][mo[1]]=mo[2].strip(); field=mo[1]; continue
             if re.fullmatch(r'[\d\s.,+\-×÷=/()²³]{1,6}',part): cur["frag"]=True
+            if re.search(r'[\ue000-\uf8ff]',part): cur["frag"]=True
             if field=="q":
                 same_row = cur.get("last")==p and abs(y-cur.get("lasty",-99))<=3
                 sep="    " if same_row else ("\n" if SUB.match(part) else " ")
