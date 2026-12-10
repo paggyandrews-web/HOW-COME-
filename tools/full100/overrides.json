@@ -413,5 +413,55 @@
     "46": {
       "q": "Following are the steps to change the slide page orientation from land scape to portrait layout in an MS Power Point 2007 slide. But the steps are not in the proper order :\n(1)    Select Design\n(2)    Select Slide Orientation\n(3)    Select the Portrait\nSelect the correct order."
     }
+  },
+  "148-2023": {
+    "90": {
+      "opts": {
+        "A": "നല്ല+ നൂൽ"
+      }
+    }
+  },
+  "116-2024": {
+    "93": {
+      "q": "If A : B = 7 : 9 and B : C = 5 : 7, then A : C =",
+      "opts": {
+        "A": "5 : 9",
+        "B": "9 : 5",
+        "C": "7 : 5",
+        "D": "9 : 7"
+      }
+    },
+    "95": {
+      "q": "Find the value of\n(1 – 1/5)(1 – 1/6)(1 – 1/7)...(1 – 1/100)",
+      "opts": {
+        "A": "1/10",
+        "B": "1/25",
+        "C": "1/45",
+        "D": "1/50"
+      }
+    },
+    "99": {
+      "q": "Find the value of\n(0.46×0.46 + 2×0.46×0.54 + 0.54×0.54)/0.5",
+      "opts": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      }
+    }
+  },
+  "070-2022": {
+    "45": {
+      "q": "The amount of work done to lift a body of mass 3 kg to a height of 10 m, above the ground is ———— (g = 9.8 m/s²)."
+    },
+    "47": {
+      "q": "The value of Boyle Temperature for an ideal gas :",
+      "opts": {
+        "A": "a/R",
+        "B": "a/bR",
+        "C": "2a/bR",
+        "D": "2a/R"
+      }
+    }
   }
 }

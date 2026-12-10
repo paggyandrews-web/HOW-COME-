@@ -4,7 +4,10 @@ SUP=str.maketrans("0123456789+-=()n","⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾
 def sup(t):
     s=t.strip().replace("–","-").replace("−","-")
     return s.translate(SUP) if all(c in "0123456789+-=()n" for c in s) else "^("+s+")"
+SYMBOL={0xf02b:"+",0xf02d:"–",0xf03d:"=",0xf0b4:"×",0xf0b8:"÷",0xf0b1:"±",0xf028:"(",0xf029:")",0xf02f:"/",
+        0xf0a3:"≤",0xf0b3:"≥",0xf0b9:"≠",0xf0d6:"√",0xf070:"π",0xf071:"θ",0xf0b0:"°",0xf0ae:"→",0xf0bb:"≈",0xf0a5:"∞",0xf044:"Δ",0xf061:"α",0xf062:"β",0xf067:"γ",0xf06d:"μ",0xf0d7:"·",0xf025:"%",0xf02e:".",0xf02c:","}
 def norm(s):
+    s=s.translate(SYMBOL)
     return s.replace("\u0d46\u0d0e","ഐ").replace("്യ്ര","്ര്യ").replace("ഒാ","ഓ").replace("ഇൗ","ഈ").replace("ഉൗ","ഊ").replace("\u0d46\u0d3e","\u0d4a").replace("\u0d47\u0d3e","\u0d4b").replace("\ufb01","fi").replace("\ufb02","fl").replace("\ufb00","ff").replace("\ufb03","ffi").replace("\ufb04","ffl")
 def paper_lines(path):
     doc=fitz.open(path); lines=[]; unknown=set()

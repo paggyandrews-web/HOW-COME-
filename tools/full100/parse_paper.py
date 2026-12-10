@@ -2,7 +2,7 @@ import re, json, sys
 from extract import paper_lines
 NOISE=[r'^-\s*\d+\s*-$', r'^\[?\s*P\.?\s*T\.?\s*O\.?\s*\]?$', r'^[A-D]$', r'^\d{1,3}\s*/\s*\d{2,4}\s*[-–]?\s*[A-Z]?$',
        r'(?i)^space for rough work', r'^[—_\-–\s]{4,}$']
-HDR=re.compile(r'(?i)^(directions?\s*(\(|:|q\b|for\b|\d)|instructions?\s*(for\b|:)|qns?\.?\s*(nos?\.?\s*)?\d+\s*(to|-|–)\s*\d+|read the (following |given )?passage|നിർദ്ദേശ(ം|ങ്ങൾ)(\s|:|$))')
+HDR=re.compile(r'(?i)^(directions?\s*(\(|:|q\b|for\b|\d)|instructions?\s*(for\b|:)|(qns?|questions?)\.?\s*(nos?\.?\s*)?\d+\s*(to|-|–)\s*\d+|read the (following |given )?passage|നിർദ്ദേശ(ം|ങ്ങൾ)(\s|:|$))')
 SUB=re.compile(r'^(\d+\s*[.)]|\(\d+\)|\(?[ivxIVX]+\s*[.)]|\([a-d]\)|[a-d]\s*[.)]|[PQRS]\s*[.)-])(\s|$)')
 def parse(path, qx_max=None):
     lines,unk=paper_lines(path)
