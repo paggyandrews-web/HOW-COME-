@@ -162,3 +162,27 @@ def decode_span(doc, span):
         elif chr(ch[0]) == " " or ch[0] == 32: parts.append(" ")
         else: parts.append("�"); unk.append(g)
     return reorder(parts), unk
+
+_IMG = None
+def image_glyphs(doc, pg, kg):
+    """Letters drawn as small soft-masked pictures -> [(x, baseline y, text)]; unknown shapes give U+FFFD."""
+    global _IMG
+    if _IMG is None:
+        import json, os, hashlib
+        _IMG = json.load(open(os.path.join(os.path.dirname(__file__), "imgglyphs.json"), encoding="utf-8"))
+    import hashlib, pymupdf as fitz
+    out = []
+    names = {img[7]: img[1] for img in pg.get_images(full=True) if img[1]}
+    if not names: return out
+    src = b"".join(doc.xref_stream(x) or b"" for x in pg.get_contents()).decode("latin1")
+    # every picture is the same 2x2 image, so placements must be read from the content stream
+    for m in re.finditer(r"([-\d.]+) ([-\d.]+) ([-\d.]+) ([-\d.]+) ([-\d.]+) ([-\d.]+) cm\s*/(\S+) Do", src):
+        if m.group(7) not in names: continue
+        a_, b_, c_, d_, e_, f_ = map(float, m.groups()[:6])
+        r = fitz.Rect(e_, f_, e_ + a_, f_ + d_) * pg.transformation_matrix; r.normalize()
+        if r.height > 20 or r.width > 40: continue
+        h = hashlib.md5(doc.xref_stream(names[m.group(7)])).hexdigest()[:8]
+        ys = [k[1] for k in kg if r.y0 < k[1] < r.y1 + 2 and r.x0 - 80 < k[0] < r.x1 + 80]
+        y = max(set(ys), key=ys.count) if ys else r.y1 - 3
+        out.append((round(r.x0 + 0.5, 2), y, _IMG.get(h, "\ufffd"), r.x1))
+    return out

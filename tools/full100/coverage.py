@@ -12,4 +12,4 @@ for code in sys.argv[1:]:
     need = collections.Counter(w for p, y, x, s in L[start:] for w in re.findall(r'[ഀ-ൿ]+', s))
     miss = {w: n - have[w] for w, n in need.items() if n > have[w]}
     lines = [(p, s[:70]) for p, y, x, s in L[start:] if any(w in miss for w in re.findall(r'[ഀ-ൿ]+', s))]
-    print(code, "missing words", sum(miss.values()), lines[:8])
+    print(code, "missing words", sum(miss.values()), miss if len(miss) < 12 else "", lines[:8] if len(miss) >= 12 else "")

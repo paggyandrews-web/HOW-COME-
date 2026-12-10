@@ -1,0 +1,14 @@
+{
+ "_note": "Letters some Kartika papers draw as small pictures (a 2x2 image whose soft mask is the glyph). Key: md5 of the soft-mask stream, first 8 hex. Seen in 025/2024. Values are in visual order; '|' separates glyphs (e.g. the e-sign drawn before ന്റ).",
+ "567a40d5": "െ|ന്റ",
+ "b1ef937d": "െ|ന്റ",
+ "4564e76f": "െ|ന്റ",
+ "21b9566f": "െ|ന്റ",
+ "d369c7bd": "ന്റ",
+ "63516521": "ന്റ",
+ "48f6e56f": "ന്റ്",
+ "e407fb72": "?",
+ "b7c14528": "?",
+ "859a4aef": "?",
+ "2d9accef": "+"
+}

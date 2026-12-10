@@ -8,11 +8,32 @@ SYMBOL={0xf02b:"+",0xf02d:"–",0xf03d:"=",0xf0b4:"×",0xf0b8:"÷",0xf0b1:"±",0
         0xf0a3:"≤",0xf0b3:"≥",0xf0b9:"≠",0xf0d6:"√",0xf070:"π",0xf071:"θ",0xf0b0:"°",0xf0ae:"→",0xf0bb:"≈",0xf0a5:"∞",0xf044:"Δ",0xf061:"α",0xf062:"β",0xf067:"γ",0xf06d:"μ",0xf0d7:"·",0xf025:"%",0xf02e:".",0xf02c:","}
 def norm(s):
     s=s.translate(SYMBOL)
-    return s.replace("\u0d46\u0d0e","ഐ").replace("\u0d46\u0d10","\u0d10").replace("്യ്ര","്ര്യ").replace("ഒാ","ഓ").replace("ഇൗ","ഈ").replace("ഉൗ","ഊ").replace("\u0d46\u0d3e","\u0d4a").replace("\u0d47\u0d3e","\u0d4b").replace("\u00ad","-").replace("\ufb01","fi").replace("\ufb02","fl").replace("\ufb00","ff").replace("\ufb03","ffi").replace("\ufb04","ffl")
+    return s.replace("\u0d46\u0d0e","ഐ").replace("\u0d46\u0d10","\u0d10").replace("്യ്ര","്ര്യ").replace("ഒാ","ഓ").replace("ഇൗ","ഈ").replace("ഒൗ","ഔ").replace("ഉൗ","ഊ").replace("\u0d46\u0d3e","\u0d4a").replace("\u0d47\u0d3e","\u0d4b").replace("\u00ad","-").replace("\ufb01","fi").replace("\ufb02","fl").replace("\ufb00","ff").replace("\ufb03","ffi").replace("\ufb04","ffl")
+SHREE0501=("025-2024 PAPER",)
+def main_base(spans):
+    """baseline of the span with the most visible characters (a lone oversized placeholder glyph
+    must not set the baseline of the line)"""
+    return max(spans,key=lambda s:(sum(1 for c in s["chars"] if c["c"].strip()),s["size"]))["origin"][1]
+def rows(RL):
+    """Kartika pages: lines sharing a baseline form one row, read left to right; a row keeps the place
+    of its earliest line (rawdict sometimes puts the end of a row before the question number)."""
+    def bl(l):
+        sp=[s for s in l["spans"] if s["chars"]]
+        if not sp: return None
+        return main_base(sp)
+    B=[bl(l) for l in RL]
+    # only lines with Kartika text are regrouped; others (fraction digits, symbols) keep their place
+    idx=[i for i in range(len(RL)) if B[i] is not None]
+    rs=[]
+    for i in sorted(idx,key=lambda i:B[i]):
+        if rs and abs(B[i]-B[rs[-1][-1]])<1.0: rs[-1].append(i)
+        else: rs.append([i])
+    rs.sort(key=min)
+    return [RL[i] for r in rs for i in sorted(r,key=lambda i:RL[i]["bbox"][0])]
 def paper_lines(path):
-    doc=fitz.open(path); lines=[]; unknown=set(); lastx1=0
+    doc=fitz.open(path); lines=[]; unknown=set(); lastx1=0; pmeta=None
     for pno,pg in enumerate(doc):
-        kg={}
+        kg={}; imgk=set(); kx1={}
         if any("Kartika" in f[3] for f in doc.get_page_fonts(pno)):
             from kartika import doc_maps
             km=doc_maps(doc)
@@ -29,20 +50,27 @@ def paper_lines(path):
                             u=chr(ch[0])
                             if u in "\u200c\u200d": u=""
                             if pos==prevk and not prev_known: kg[key]+=u
-                            else: key=pos+(len(kg),); kg[key]=u
+                            else: key=pos+(len(kg),); kg[key]=u; kx1[key]=ch[3][2]
                             prevk=pos; prev_known=False; continue
                         key=pos+(len(kg),)   # several glyphs can share one origin (zero-advance marks)
-                        kg[key]=mm.get(ch[1], " " if ch[0]==32 else "\ufffd"); prevk=pos; prev_known=True
+                        kg[key]=mm.get(ch[1], " " if ch[0]==32 else "\ufffd"); kx1[key]=ch[3][2]; prevk=pos; prev_known=True
+            from kartika import image_glyphs
+            for x,y,u,x1 in image_glyphs(doc,pg,kg):
+                for j,g in enumerate(u.split("|")):
+                    key=(round(x+0.01*j,2),y,len(kg)); kg[key]=g; kx1[key]=x1; imgk.add(key)
         kgi={}; used=set(); ps=len(lines); pbase=[]; pheight=[]; psize=[]
         for k in kg:
             for yy in (round(k[1])-1,round(k[1]),round(k[1])+1): kgi.setdefault(yy,[]).append(k)
-        for b in pg.get_text("rawdict",sort=True)["blocks"]:
-            for l in b.get("lines",[]):
+        RL=[l for b in pg.get_text("rawdict",sort=True)["blocks"] for l in b.get("lines",[])]
+        if imgk: RL=rows(RL)   # only pages with pictured letters (their rows come out of order)
+        if True:
+            for li,l in enumerate(RL):
                 spans=[sp for sp in l["spans"] if sp["chars"]]
                 if not spans: continue
                 big=max(sp["size"] for sp in spans)
                 base=max(sp["origin"][1] for sp in spans if sp["size"]==big)
-                parts=[]; kbuf=[]; prevx=None
+                if imgk: base=main_base(spans)
+                parts=[]; kbuf=[]; prevx=None; lk=[]; kstart=None; kend=False; strand=[]
                 for si,sp in enumerate(spans):
                     if kg and si+1<len(spans) and not "".join(c["c"] for c in sp["chars"]).strip() \
                        and abs(spans[si+1]["chars"][0]["origin"][0]-sp["chars"][0]["origin"][0])<0.5:
@@ -52,7 +80,8 @@ def paper_lines(path):
                         ys=sp["chars"][0]["origin"][1]; xe=sp["chars"][-1]["origin"][0]+0.05
                         xs=prevx if prevx is not None else sp["chars"][0]["origin"][0]-15
                         for k in sorted(k for k in kgi.get(round(ys),()) if k not in used and abs(k[1]-ys)<0.6 and xs<k[0]<=xe):
-                            used.add(k); g=kg[k]
+                            used.add(k); g=kg[k]; lk.append((k,g==" "))
+                            if kstart is None: kstart=not parts
                             if g==" " and any(k2[2]>k[2] and kg[k2].strip() and abs(k2[0]-k[0])<0.3 and abs(k2[1]-k[1])<0.6 for k2 in kgi.get(round(ys),())):
                                 # zero-width separator glyph sitting on the next letter: after a virama it keeps
                                 # the chandrakkala visible (ZWNJ), elsewhere it is nothing
@@ -60,21 +89,34 @@ def paper_lines(path):
                                 continue
                             if g=="\ufffd": unknown.add("kartika glyph")
                             kbuf.append(g)
-                        prevx=xe; continue
+                        prevx=xe; kend=True; continue
                     if sp["chars"]: prevx=sp["chars"][-1]["origin"][0]+0.05
+                    kend=False
                     if kbuf:
                         from kartika import reorder
                         parts.append(reorder(kbuf)); kbuf=[]
                     txt="".join(c["c"] for c in sp["chars"])
                     fu=sp["font"].upper()
                     if re.search(r"SHREE-?MAL", fu):
-                        try: txt=convert_variant(txt, "001" if "-001" in fu else "0501")
+                        # some Kartika papers use Shree only as Word's fallback font: named -001, encoded 0501
+                        try: txt=convert_variant(txt, "001" if "-001" in fu and not any(c in path for c in SHREE0501) else "0501")
                         except Unknown as e: unknown.add(str(e)); txt="⟦?⟧"
                     if txt.strip() and sp["size"]<0.8*big and sp["origin"][1]<base-1.5:
                         txt=sup(txt)
                     parts.append(txt)
+                if kg and kend and prevx is not None:
+                    # trace glyphs just past the last Kartika span (rawdict can drop a final sign), and
+                    # pictured letters a little further out
+                    nx=next((r for r in RL[li+1:li+2] if r["spans"] and r["spans"][0]["chars"]
+                             and abs(r["spans"][0]["origin"][1]-base)<1 and r["bbox"][0]>l["bbox"][0]),None)
+                    lim=nx["bbox"][0]-0.5 if nx else l["bbox"][2]+15
+                    for k in sorted(k for k in kgi.get(round(base),()) if k not in used and abs(k[1]-base)<0.6
+                                    and prevx<k[0]<lim and (k in imgk or (re.search(r"[\u0d00-\u0d7f]",kg[k]) and kg[k] not in ("\u0d46","\u0d47","\u0d48","\u0d4d\u0d30")))):
+                        used.add(k); kbuf.append(kg[k]); lk.append((k,False)); kend=True
                 if kbuf:
                     from kartika import reorder
+                    while kbuf and len(strand)<len(kbuf) and kbuf[-1-len(strand)] in ("\u0d46","\u0d47","\u0d48","\u0d4d\u0d30"):
+                        strand.insert(0,kbuf[-1-len(strand)])
                     parts.append(reorder(kbuf)); kbuf=[]
                 s=norm(re.sub(r"[\x00-\x08\x0b-\x1f]","","".join(parts)).strip())
                 if not s: continue
@@ -82,7 +124,19 @@ def paper_lines(path):
                 if kg and lines and lines[-1][0]==pno+1 and abs(lines[-1][1]-round(l["bbox"][1]))<=3 \
                    and 0<=l["bbox"][0]-lastx1<=25 and not re.match(LBL,s) and not re.match(LBL,lines[-1][3]):
                     # justified Kartika text comes out one word per line: rejoin the row
-                    lines[-1]=lines[-1][:3]+(lines[-1][3]+(" " if l["bbox"][0]-lastx1>1.2 else "")+s,); lastx1=l["bbox"][2]; continue
+                    prev=lines[-1][3]; sep=" " if l["bbox"][0]-lastx1>1.2 else ""
+                    if pmeta and lk and kstart and pmeta[2] and lk[0][0][2]==pmeta[0][2]+1 and not pmeta[1] and not lk[0][1] \
+                       and lk[0][0][0]-kx1.get(pmeta[0],-99)<1.5:
+                        # the next glyph in the trace: one word split across two rawdict lines
+                        sep=""
+                        ps_=pmeta[3]; m=re.match(r"[\u0d15-\u0d39](\u0d4d[\u0d15-\u0d39])*",s)
+                        if ps_ and m and prev.endswith("".join(ps_)):
+                            sg=[x for x in ps_ if x=="\u0d4d\u0d30"]+[x for x in ps_ if x!="\u0d4d\u0d30"]
+                            prev=prev[:-len("".join(ps_))]; s=norm(m.group(0)+"".join(sg)+s[m.end():])
+                    lines[-1]=lines[-1][:3]+(prev+sep+s,); lastx1=l["bbox"][2]
+                    if lk: pmeta=(lk[-1][0],lk[-1][1],kend,strand)
+                    continue
+                pmeta=(lk[-1][0],lk[-1][1],kend,strand) if lk else None
                 lines.append((pno+1,round(l["bbox"][1]),round(l["bbox"][0]),s)); lastx1=l["bbox"][2]; pbase.append(base); pheight.append(l['bbox'][3]-l['bbox'][1]); psize.append(big)
         if kg and len(pbase)==len(lines)-ps:
             # a line holding a raised fraction numerator has its top edge far above its text: rawdict

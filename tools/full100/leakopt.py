@@ -11,3 +11,8 @@ for q in Q:
     if sum(bool(re.fullmatch(NUM, x)) for x in o) >= 2:
         bad = [x for x in o if re.search(r'[ഀ-ൿ]', x) and not re.match(GENUINE, x.strip())]
         if bad and any(re.match(r'^[\d\s.,/]+\S*\s+\S*[ഀ-ൿ]', x) for x in bad): print(q["id"], o)
+# Right-hand label column (A) ... D) of a match-the-following table) swallowed into the options.
+for q in Q:
+    for k in "ABCD":
+        o = q["option" + k] or ""
+        if re.search(r"\s[1-4]\)\s", o) or re.search(r"\s[A-D]\)\s.*\s[A-D]\)\s", o): print("LABELS", q["id"], k, o[:70])
