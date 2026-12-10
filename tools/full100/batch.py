@@ -132,7 +132,7 @@ if __name__ == "__main__":
         for code in [a for a in sys.argv[2:] if not a.startswith("--")]:
             r = try_one(code, pairs()[code] if "--redo" in sys.argv else todo[code])
             if r["status"] != "ok" and not (r["status"] == "low-malayalam" and "--allow-english" in sys.argv):
-                print(code, r["status"], r.get("error") or r.get("unknown"))
+                print(code, r["status"], r.get("error") or r.get("unknown") or r.get("incomplete"))
                 continue
             paper, qs = r["_data"]
             json.dump({"paper": paper, "questions": qs, "flags": r["flags"], "check": {k: r.get(k) for k in ("sheet", "alpha", "cancel_mismatch", "alpha_conflict", "sheet_medium")}},

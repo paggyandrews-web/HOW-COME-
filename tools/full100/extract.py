@@ -98,6 +98,10 @@ def paper_lines(path):
                     txt="".join(c["c"] for c in sp["chars"])
                     fu=sp["font"].upper()
                     if re.search(r"SHREE-?MAL", fu):
+                        # zero-width "-": a line-break hint some papers put between syllables
+                        cs=sp["chars"]
+                        txt="".join(c["c"] for i,c in enumerate(cs) if not (c["c"]=="-" and c["bbox"][2]-c["bbox"][0]<0.5
+                                    and 0<i<len(cs)-1 and not re.match(r"[\s\d\-]",cs[i-1]["c"]+cs[i+1]["c"]) and not re.match(r"[\s\d\-]",cs[i+1]["c"])))
                         # some Kartika papers use Shree only as Word's fallback font: named -001, encoded 0501
                         try: txt=convert_variant(txt, "001" if "-001" in fu and not any(c in path for c in SHREE0501) else "0501")
                         except Unknown as e: unknown.add(str(e)); txt="⟦?⟧"

@@ -15,9 +15,13 @@ def parse(path, qx_max=None):
     ylo,yhi={},{}
     for p,y,x,s in lines:
         ylo[p]=min(ylo.get(p,y),y); yhi[p]=max(yhi.get(p,y),y)
+    prevl=None
     for p,y,x,s in lines:
-        if any(re.match(r,s) for r in NOISE): continue
-        if re.fullmatch(r'\d{1,3}',s) and (y<=ylo[p]+3 or y>=yhi[p]-3
+        pl=prevl; prevl=(p,y,s)
+        # a bare number or letter right after an option label on the same row is that option's value
+        after_label = pl and pl[0]==p and abs(pl[1]-y)<=3 and re.fullmatch(r'\(?[A-D]\)',pl[2].strip())
+        if any(re.match(r,s) for r in NOISE) and not (after_label and re.fullmatch(r'[A-D]',s)): continue
+        if re.fullmatch(r'\d{1,3}',s) and not after_label and (y<=ylo[p]+3 or y>=yhi[p]-3
                 or (int(s) in (p,p-1,p-2) and (y>=yhi[p]-80 or y<=ylo[p]+40))
                 or (y>=yhi[p]-20 and 200<x<400)): continue   # page number
         if p in cover: continue
@@ -40,9 +44,13 @@ def parse(path, qx_max=None):
         cur["ys"].append((p,y))
         # split a line that may hold several options
         parts=re.split(r'\s+(?=\(?[B-D]\)\s*)', s) if re.match(r'^\(?[A-D]\)',s) else [s]
+        if len(parts)==1 and field in ("A","B","C"):
+            # the next option's label in the middle of a line that carries on the current option
+            nl=chr(ord(field)+1); sp=re.split(r'\s+(?=\('+nl+r'\)(\s|$))', s, maxsplit=1)[::2]
+            if len(sp)==2: parts=sp
         for part in parts:
             mo=re.match(r'^\(?([A-D])\)\s*(.*)$',part)
-            if mo and mo[1] not in cur["opts"] and (field=="q" or field<mo[1]):
+            if mo and mo[1] not in cur["opts"] and (field=="q" or field<mo[1] or (len(parts)>1 and part is not parts[0])):
                 cur["opts"][mo[1]]=mo[2].strip(); field=mo[1]; continue
             if re.fullmatch(r'[\d\s.,+\-×÷=/()²³]{1,6}',part): cur["frag"]=True
             if re.search(r'[\ue000-\uf8ff]',part): cur["frag"]=True
