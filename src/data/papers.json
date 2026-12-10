@@ -2313,5 +2313,15 @@
     "year": "2026",
     "categoryCode": "383/2025, 463/2025, 573/2025",
     "answerKeyStatus": "provisional"
+  },
+  {
+    "id": "103-2026-M",
+    "paperCode": "103/2026 M",
+    "post": "Assistant (Kerala Administrative Tribunal)",
+    "date": "08-Dec-2026",
+    "medium": "M",
+    "year": "2026",
+    "categoryCode": "269/2025",
+    "answerKeyStatus": "provisional"
   }
 ]
