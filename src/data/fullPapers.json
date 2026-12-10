@@ -1194,5 +1194,44 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2023-06-21 081-2023 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "10-2023-M",
+    "paperCode": "10/2023/M",
+    "post": "Attender, Store Attender - KSIDC / Industrial Training",
+    "categoryCode": "",
+    "date": "04-Feb-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-02-04 010-2023 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "77-2022-M",
+    "paperCode": "77/2022/M",
+    "post": "Common Preliminary Examination 2022 (Up to SSLC Level) - Stage VI - Various",
+    "categoryCode": "34/2020, 61/2020, 14/2021",
+    "date": "16-Jul-2022",
+    "medium": "M",
+    "year": "2022",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2022-07-16 077-2022 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "84-2022-M",
+    "paperCode": "84/2022/M",
+    "post": "Common Preliminary Examination 2022 (Plus 2 Level) - Stage II - Various",
+    "categoryCode": "",
+    "date": "27-Aug-2022",
+    "medium": "M",
+    "year": "2022",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2022-08-27 084-2022 KEY.pdf",
+    "status": "published"
   }
 ]

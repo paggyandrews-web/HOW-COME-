@@ -17,8 +17,8 @@ def parse(path, qx_max=None):
         ylo[p]=min(ylo.get(p,y),y); yhi[p]=max(yhi.get(p,y),y)
     for p,y,x,s in lines:
         if any(re.match(r,s) for r in NOISE): continue
-        if re.fullmatch(r'\d{1,3}',s) and (int(s)==p or y<=ylo[p]+3 or y>=yhi[p]-3
-                or (int(s) in (p-1,p-2) and (y>=yhi[p]-80 or y<=ylo[p]+40))
+        if re.fullmatch(r'\d{1,3}',s) and (y<=ylo[p]+3 or y>=yhi[p]-3
+                or (int(s) in (p,p-1,p-2) and (y>=yhi[p]-80 or y<=ylo[p]+40))
                 or (y>=yhi[p]-20 and 200<x<400)): continue   # page number
         if p in cover: continue
         m=re.match(r'^(\d{1,3})\s*\.\s*(.*)$',s)
@@ -39,7 +39,7 @@ def parse(path, qx_max=None):
         if cur is None: continue
         cur["ys"].append((p,y))
         # split a line that may hold several options
-        parts=re.split(r'\s+(?=[B-D]\)\s*)', s) if re.match(r'^[A-D]\)',s) else [s]
+        parts=re.split(r'\s+(?=\(?[B-D]\)\s*)', s) if re.match(r'^\(?[A-D]\)',s) else [s]
         for part in parts:
             mo=re.match(r'^\(?([A-D])\)\s*(.*)$',part)
             if mo and mo[1] not in cur["opts"] and (field=="q" or field<mo[1]):
