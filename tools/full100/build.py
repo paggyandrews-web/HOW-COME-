@@ -2,7 +2,7 @@ import re
 import json, sys, re
 from parse_paper import parse
 from parse_key import parse_key, key_meta
-_C = "[\u0d15-\u0d39]"; _V = "[\u0d3e-\u0d4c]"
+_C = "[\u0d15-\u0d39]"; _V = "[\u0d02\u0d03\u0d3e-\u0d4c]"
 def fixorder(s):
     """Some papers emit a conjunct's vowel sign before its second half (ലാ്ല, ഷേ്ഠാ, സ്രി്ട): put it after."""
     s = re.sub("\u0d4d\u0d30(" + _V + ")\u0d4d(" + _C + ")", "\u0d4d\\2\u0d4d\u0d30\\1", s)
