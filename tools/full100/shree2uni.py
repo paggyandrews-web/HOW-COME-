@@ -161,8 +161,11 @@ def convert_variant(s, variant):
                 run.append(chr(MAPX[o]))
             elif o >= 0xF000:
                 raise Unknown(f"unmapped X code {o:X}")
-            elif o < 128:
-                run.append(ch)
+            elif o < 128 and ch not in MAP:
+                run.append(ch)       # space, digits, punctuation
+            elif o < 128:            # Latin letters and _ are real text here, not 0501 letters
+                if run: res.append(convert("".join(run))); run = []
+                res.append(ch)
             else:
                 if run: res.append(convert("".join(run))); run = []
                 res.append({0xBA: "°", 0xA0: " ", 0xAD: ""}.get(o, ch))
@@ -184,7 +187,8 @@ def convert_variant(s, variant):
 
 # ---- SHREE-MALX-0501 (Unicode private-use codes U+F104..): same glyphs as 0501, other positions.
 # Table built by matching glyph outlines against 0501 fonts (exact shape match, majority vote);
-# ക ഖ ഘ ദ ന (no 0501 outline in the corpus to match) read from rendered glyphs. Maps to 0501 codes.
+# ക ഖ ഘ ദ ന (no 0501 outline in the corpus to match) read from rendered glyphs; F17E മ്ല and F19E ഗ്മ
+# from page images (അമ്ലപരീക്ഷണം, എനിഗ്മചന്ന). Maps to 0501 codes.
 MAPX = {
     0xF104: 85, 0xF105: 64, 0xF106: 65, 0xF107: 66, 0xF108: 67, 0xF10A: 68, 0xF10C: 69, 0xF10E: 73,
     0xF10F: 74, 0xF111: 75, 0xF114: 87, 0xF115: 88, 0xF116: 89, 0xF117: 90, 0xF118: 8218, 0xF119: 92,
@@ -196,11 +200,11 @@ MAPX = {
     0xF164: 402, 0xF165: 124, 0xF166: 78, 0xF167: 126, 0xF168: 168, 0xF169: 203, 0xF16A: 176, 0xF16B: 710,
     0xF16C: 181, 0xF16D: 180, 0xF16E: 376, 0xF16F: 186, 0xF170: 185, 0xF171: 190, 0xF172: 205, 0xF173: 208,
     0xF174: 213, 0xF175: 210, 0xF176: 218, 0xF177: 225, 0xF178: 8249, 0xF179: 352, 0xF17A: 8222, 0xF17B: 8230,
-    0xF17C: 8224, 0xF17D: 8225, 0xF17E: 98, 0xF17F: 732, 0xF180: 254, 0xF182: 227, 0xF183: 199, 0xF184: 244,
+    0xF17C: 8224, 0xF17D: 8225, 0xF17E: 219, 0xF17F: 732, 0xF180: 254, 0xF182: 227, 0xF183: 199, 0xF184: 244,
     0xF185: 171, 0xF186: 177, 0xF187: 178, 0xF188: 169, 0xF189: 193, 0xF18A: 236, 0xF18B: 206, 0xF18C: 8240,
     0xF18D: 234, 0xF18E: 204, 0xF18F: 242, 0xF190: 192, 0xF191: 207, 0xF192: 233, 0xF193: 248, 0xF194: 200,
     0xF195: 231, 0xF196: 249, 0xF197: 232, 0xF198: 195, 0xF199: 211, 0xF19A: 196, 0xF19C: 179, 0xF19D: 194,
-    0xF19E: 82, 0xF19F: 216, 0xF1A0: 174, 0xF1A1: 188, 0xF1A2: 198, 0xF1A4: 163, 0xF1A5: 240, 0xF1A6: 184,
+    0xF19E: 175, 0xF19F: 216, 0xF1A0: 174, 0xF1A1: 188, 0xF1A2: 198, 0xF1A4: 163, 0xF1A5: 240, 0xF1A6: 184,
     0xF1A8: 253, 0xF1A9: 251, 0xF1AD: 224, 0xF1AE: 229, 0xF1AF: 235, 0xF1B0: 228, 0xF1B1: 241, 0xF1B2: 243,
     0xF1B4: 8250, 0xF1B5: 197, 0xF1B7: 212, 0xF1B8: 215, 0xF1B9: 220, 0xF1BA: 230, 0xF1BB: 245, 0xF1BD: 166,
     0xF1BE: 162, 0xF1BF: 161, 0xF1C0: 164, 0xF1C1: 165,
