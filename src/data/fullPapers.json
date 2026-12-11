@@ -2377,5 +2377,83 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2022-08-06 080-2022 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "111-2023-M",
+    "paperCode": "111/2023/M",
+    "post": "Woman Police Constable (Woman Police Battalion) / Police Constable (Band/Bugler/Drummer) - Police",
+    "categoryCode": "",
+    "date": "08-Jul-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-07-08 111-2023 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "25-2022-M",
+    "paperCode": "25/2022/M",
+    "post": "Civil Excise Officer / Women Civil Excise Officer (Plus 2 Level Main Exam) - Excise",
+    "categoryCode": "",
+    "date": "26-Feb-2022",
+    "medium": "M",
+    "year": "2022",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2022-02-26 025-2022 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "26-2022-M",
+    "paperCode": "26/2022/M",
+    "post": "Inspecting Assistant (Plus 2 Level Main Exam) - Legal Metrology",
+    "categoryCode": "",
+    "date": "28-Feb-2022",
+    "medium": "M",
+    "year": "2022",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2022-02-28 026-2022 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "60-2022-M",
+    "paperCode": "60/2022/M",
+    "post": "Common Preliminary Examination 2022 (Up to SSLC Level) - Stage II - Various",
+    "categoryCode": "34/2020, 61/2020, 14/2021 etc",
+    "date": "28-May-2022",
+    "medium": "M",
+    "year": "2022",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2022-05-28 060-2022 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "68-2022-M",
+    "paperCode": "68/2022/M",
+    "post": "Common Preliminary Examination 2022 (Up to SSLC Level) - Stage III - Various",
+    "categoryCode": "34/2020, 61/2020, 14/2021",
+    "date": "11-Jun-2022",
+    "medium": "M",
+    "year": "2022",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2022-06-11 068-2022 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "76-2022-M",
+    "paperCode": "76/2022/M",
+    "post": "Common Preliminary Examination 2022 (Up to SSLC Level) - Stage V - Various",
+    "categoryCode": "",
+    "date": "02-Jul-2022",
+    "medium": "M",
+    "year": "2022",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2022-07-02 076-2022 KEY.pdf",
+    "status": "published"
   }
 ]
