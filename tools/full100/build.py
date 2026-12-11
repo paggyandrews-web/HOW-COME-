@@ -2,6 +2,12 @@ import re
 import json, sys, re
 from parse_paper import parse
 from parse_key import parse_key, key_meta
+_C = "[\u0d15-\u0d39]"; _V = "[\u0d3e-\u0d4c]"
+def fixorder(s):
+    """Some papers emit a conjunct's vowel sign before its second half (ലാ്ല, ഷേ്ഠാ, സ്രി്ട): put it after."""
+    s = re.sub("\u0d4d\u0d30(" + _V + ")\u0d4d(" + _C + ")", "\u0d4d\\2\u0d4d\u0d30\\1", s)
+    s = re.sub("(" + _V + ")\u0d4d(" + _C + ")", "\u0d4d\\2\\1", s)
+    return s.replace("\u0d47\u0d3e", "\u0d4b").replace("\u0d46\u0d3e", "\u0d4a").replace("\u0d46\u0d57", "\u0d4c")
 def build(paper_pdf, key_pdf, overrides=None, alpha="A", code=None, date=None):
     qs,unk=parse(paper_pdf); key=parse_key(key_pdf); m=key_meta(key_pdf)
     for n,v in (overrides or {}).items():
@@ -26,6 +32,7 @@ def build(paper_pdf, key_pdf, overrides=None, alpha="A", code=None, date=None):
         q["opts"]={k:q["opts"].get(k,"") for k in "ABCD"}
         if n==100:   # the closing rule line of the booklet sticks to the last option
             q["opts"]={k:re.sub(r"(?<=[\u0d00-\u0d7f])\s+[A-Z]$","",re.sub(r"\s+[_—]{8,}(\s+[A-Z])?\s*$","",v)) for k,v in q["opts"].items()}
+        q["q"]=fixorder(q["q"]); q["opts"]={k:fixorder(v) for k,v in q["opts"].items()}
         out.append({"id":f"{pid}-Q{n}","paperId":pid,"questionNumber":n,"questionText":q["q"],
           "optionA":q["opts"]["A"],"optionB":q["opts"]["B"],"optionC":q["opts"]["C"],"optionD":q["opts"]["D"],
           "correctAnswer":None if a=="X" else a,"status":"deleted" if a=="X" else "active"})
