@@ -2687,5 +2687,40 @@
     "60": {
       "q": "ഒരു നെറ്റ്വർക്കിന്റെ ഭാഗമായി ഘടിപ്പിക്കപ്പെട്ടിരിക്കുന്ന ഓരോ ഉപകരണത്തെയും പറയുന്ന പേര് :"
     }
+  },
+  "114-2024": {
+    "38": {
+      "opts": {
+        "A": "3 × 10⁸ m/s",
+        "B": "3 × 10¹⁰ m/s",
+        "C": "3.5 × 10⁸ m/s",
+        "D": "4 × 10⁹ m/s"
+      }
+    },
+    "40": {
+      "opts": {
+        "A": "11.5 Km/s",
+        "B": "59.5 Km/s",
+        "C": "11.2 Km/s",
+        "D": "2.38 Km/s"
+      }
+    },
+    "54": {
+      "q": "If A : B = 4 : 5, B : C = 7 : 8 find A : B : C :",
+      "opts": {
+        "A": "28 : 35 : 40",
+        "B": "32 : 35 : 28",
+        "C": "28 : 32 : 40",
+        "D": "35 : 40 : 32"
+      }
+    }
+  },
+  "108-2024": {
+    "54": {
+      "q": "Items required for cleaning a typewriter :\n(a)    Long brush, Polishing cloth\n(b)    Oil can, hat pin\n(c)    Petrol, Soft rag\n(d)  Screw driver, Cleaning paste\nWhich of the following is true in this?\n(i)    (a) and (b)\n(ii)    (b) and (c)\n(iii) (c) and (d)\n(iv) (d) and (a)"
+    },
+    "80": {
+      "q": "Put the phrases in the correct order to unscramble the sentence : the most interesting movies / I have ever seen / This is one of\n(a)    (b)    (c)"
+    }
   }
 }
