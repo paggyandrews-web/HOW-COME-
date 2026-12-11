@@ -2188,5 +2188,289 @@
     "61": {
       "q": "ചേരുംപടി ചേർക്കുക :\n(i) ഓപ്പറേറ്റിംഗ് സിസ്റ്റം    (1) ഫയർഫോക്സ്\n(ii) ബ്രൌസർ    (2) പ്ലോട്ടർ\n(iii) ഇൻപുട്ട് ഡിവൈസ്    (3) ആൻഡ്രോയിഡ്\n(iv) ഔട്ട്പുട്ട് ഡിവൈസ്    (4) ജോയ് സ്റ്റിക്ക്"
     }
+  },
+  "149-2024": {
+    "49": {
+      "opts": {
+        "A": "10",
+        "B": "1/10",
+        "C": "100",
+        "D": "1/100"
+      }
+    },
+    "74": {
+      "q": "A company sells a product with a marked price of ₹ 120/-. They offer a 15% discount and another 10% discount. What is the final selling price?",
+      "opts": {
+        "A": "₹ 84",
+        "B": "₹ 91.8",
+        "C": "₹ 96.7",
+        "D": "₹ 102"
+      }
+    }
+  },
+  "165-2024": {
+    "84": {
+      "opts": {
+        "A": "5/3",
+        "B": "13/11",
+        "C": "113/111",
+        "D": "17/5"
+      }
+    },
+    "82": {
+      "q": "5 + 2 × 3 – 1/2 × 6 = ?"
+    },
+    "86": {
+      "q": "√(x/221) = 2 ആയാൽ x ന്റെ വില എന്ത് ?"
+    }
+  },
+  "170-2024": {
+    "100": {
+      "q": "? എന്ന സ്ഥാനത്തെ സംഖ്യ ഏത്?\n(ചിത്രം: മൂന്ന് ത്രികോണങ്ങൾ – ഒന്നാമത്തേതിനുള്ളിൽ 96, താഴെ മൂലകളിൽ 8, 4; രണ്ടാമത്തേതിനുള്ളിൽ 24, താഴെ മൂലകളിൽ 4, 1; മൂന്നാമത്തേതിനുള്ളിൽ 72, താഴെ മൂലകളിൽ ?, 9)"
+    },
+    "83": {
+      "q": "ഒരു സംഖ്യയിൽ നിന്നും 3/8 കുറച്ച് വീണ്ടും 1/8 കുറക്കുമ്പോൾ 5/12 കിട്ടുന്നു. ആദ്യത്തെ സംഖ്യ ഏത്?",
+      "opts": {
+        "A": "11/12",
+        "B": "3/8",
+        "C": "13/24",
+        "D": "11/24"
+      }
+    },
+    "84": {
+      "q": "(1.25 – 0.25) / (1.25 + 0.75) ="
+    },
+    "89": {
+      "q": "+8 × +12 ÷ +4 × –6 ="
+    }
+  },
+  "005-2025": {
+    "87": {
+      "opts": {
+        "A": "25/2",
+        "B": "125/10",
+        "C": "5/2",
+        "D": "5/4"
+      }
+    },
+    "93": {
+      "q": "1 – 1/2 × 1/2 + 1/2 =",
+      "opts": {
+        "A": "1 1/4",
+        "B": "3/4",
+        "C": "1 1/2",
+        "D": "1/2"
+      }
+    },
+    "82": {
+      "opts": {
+        "A": "1/2, 1/2",
+        "B": "2/3, 1/3",
+        "C": "5/11, 4/11",
+        "D": "7/15, 8/15"
+      }
+    },
+    "83": {
+      "q": "36 ലിറ്റർ വെള്ളം കൊള്ളുന്ന ഒരു ടാങ്കിൽ കുറച്ചു വെള്ളം ഉണ്ട്. 20 ലിറ്റർ വെള്ളം കൂടി ഒഴിച്ചപ്പോൾ 3/4 ഭാഗം നിറഞ്ഞു. എങ്കിൽ ആദ്യം ടാങ്കിൽ എത്ര ലിറ്റർ വെള്ളം ഉണ്ടായിരുന്നു ?"
+    }
+  },
+  "032-2025": {
+    "78": {
+      "q": "(–2/3)³ × (3/5)² =",
+      "opts": {
+        "A": "8/75",
+        "B": "25/4",
+        "C": "–8/75",
+        "D": "–75/8"
+      }
+    },
+    "77": {
+      "opts": {
+        "D": "4"
+      }
+    }
+  },
+  "085-2025": {
+    "88": {
+      "q": "പൊതുസ്ഥലത്ത് യൂണിഫോമിൽ നിൽക്കുന്ന നിയമപാലകൻ നൽകുന്ന നിർദ്ദേശങ്ങൾ ബോധപൂർവ്വം അനുസരിക്കാത്ത ഡ്രൈവർക്കെതിരെയുള്ള മോട്ടോർ വാഹനനിയമത്തിലെ വകുപ്പ് ഏതാണ് ?",
+      "opts": {
+        "A": "Section 184",
+        "B": "Section 185",
+        "C": "Section 179",
+        "D": "Section 183"
+      }
+    },
+    "89": {
+      "q": "മോട്ടോർ വാഹന നിയമം 1988-ലെ Section 190 (2) എന്തുമായി ബന്ധപ്പെട്ടതാണ് ?"
+    }
+  },
+  "120-2025": {
+    "24": {
+      "q": "Water from a tap emerges vertically downwards with an initial speed of √2.0 m/s. The cross-sectional area of the tap is 10⁻⁴ m². Assume that the pressure is constant throughout the stream of water and that the flow is steady, the cross-sectional area of stream 0.10 m below the tap is (Given g = 10 m/s²) :",
+      "opts": {
+        "A": "2 × 10⁻⁴ m²",
+        "B": "√2 × 10⁻⁴ m²",
+        "C": "(10⁻⁴/2) m²",
+        "D": "(10⁻⁴/√2) m²"
+      }
+    },
+    "80": {
+      "q": "Which of the following is the polar form of the complex number 1 + i ?",
+      "opts": {
+        "A": "2e^((π/3)i)",
+        "B": "2e^((π/4)i)",
+        "C": "√2e^((π/3)i)",
+        "D": "√2e^((π/4)i)"
+      }
+    },
+    "22": {
+      "q": "Estimate the work done against the surface tension in blowing a soap bubble of diameter 2 cm. The surface tension of soap solution is 2.5 × 10⁻² N/m :",
+      "opts": {
+        "A": "6.28 × 10⁻⁵ J",
+        "B": "3.14 × 10⁻⁵ J",
+        "C": "6.28 × 10⁻³ J",
+        "D": "3.14 × 10⁻³ J"
+      }
+    },
+    "23": {
+      "opts": {
+        "A": "d = D/(2√2)",
+        "B": "d = D/√2",
+        "C": "d = √2 D",
+        "D": "d = D/2"
+      }
+    },
+    "27": {
+      "q": "An ice cube at 0°C is dropped on the ground melts to water at 0°C. If all the kinetic energy of the ice went into melting it, from what height did it fall. (Latent heat of fusion of ice = 3.35 × 10⁵ J/Kg); g = 10 m/s²?"
+    },
+    "29": {
+      "q": "The core and cladding of a silica optical fiber have refractive index n₁ = 1.55 and n₂ = 1.44. Calculate the acceptance angle of the optical fiber :"
+    },
+    "30": {
+      "q": "How many half period elements are there in a circular portion of 2 × 10⁻² m radius of a plane wavefront given that the wavelength is 500 × 10⁻⁷ m and the distance of the point of observation of the wavefront is 2 meter?"
+    },
+    "31": {
+      "opts": {
+        "A": "√(12) ħ",
+        "B": "√(20) ħ",
+        "C": "√(30) ħ",
+        "D": "√(40) ħ"
+      }
+    },
+    "33": {
+      "q": "The photoelectric threshold wavelength of silver is 275 nm. Find the maximum kinetic energy of the ejected electron when the surface of the silver is illuminated with ultra violet light of wavelength 200 nm. (where h = 6.63 × 10⁻³⁴ J/s) :",
+      "opts": {
+        "A": "1.98 × 10⁻¹⁹ J",
+        "B": "1.98 × 10⁻²⁰ J",
+        "C": "1.98 × 10⁻¹⁸ J",
+        "D": "1.98 × 10⁻²¹ J"
+      }
+    },
+    "39": {
+      "opts": {
+        "A": "H₂ molecule",
+        "B": "O₂ molecule",
+        "D": "H₃O⁺ ion"
+      }
+    },
+    "40": {
+      "opts": {
+        "D": "Electrophilic additions where the electrophile is H⁺"
+      }
+    },
+    "79": {
+      "q": "If a, b, c are the distinct cube roots of unity (1), then which of the following is true?",
+      "opts": {
+        "A": "a + b² + c³ = 0",
+        "B": "a + b + c = 1",
+        "C": "abc = 1",
+        "D": "abc = 0"
+      }
+    },
+    "81": {
+      "opts": {
+        "A": "r sin θ = 1",
+        "B": "r = θ",
+        "C": "θ = 5π/4",
+        "D": "r = π/4"
+      }
+    },
+    "82": {
+      "q": "The acute angle between the lines x – 2y – 2 = 0 and 3x + 2y – 6 = 0 is :",
+      "opts": {
+        "A": "tan⁻¹ 8",
+        "B": "tan⁻¹ 6",
+        "C": "tan⁻¹ (3/2)",
+        "D": "tan⁻¹ (2/3)"
+      }
+    },
+    "83": {
+      "q": "What is the value of lim(x→1) (1 – x)/log x ?"
+    },
+    "84": {
+      "q": "Which of the following is a point of inflection of the curve y = 3x⁴ – 4x³ + 1 ?",
+      "opts": {
+        "A": "(0, 1)",
+        "B": "(1, 0)",
+        "C": "(2/3, 8/3)",
+        "D": "(8/3, 2/3)"
+      }
+    },
+    "85": {
+      "q": "Order and degree of the differential equation d²y/dx² + (dy/dx)³ + 2xy² = 0 are respectively :"
+    },
+    "86": {
+      "opts": {
+        "A": "sec y (x tan y dy + dx) = 0",
+        "B": "sin y (x cos y dy + dx) = 0",
+        "C": "xy dx + x² dy = 0",
+        "D": "xy dy + y² dx = 0"
+      }
+    },
+    "87": {
+      "q": "Angle between the vectors 3î – 4k̂ and –3ĵ + 4k̂ is",
+      "opts": {
+        "A": "tan⁻¹ (–16/25)",
+        "B": "sec⁻¹ (–16/25)",
+        "C": "sin⁻¹ (–16/25)",
+        "D": "cos⁻¹ (–16/25)"
+      }
+    },
+    "88": {
+      "opts": {
+        "A": "3xî + (2y + z)ĵ – 4k̂",
+        "B": "(x + 3y)î + (y – 2z)ĵ + (x – 2z)k̂",
+        "C": "(–2x + z)î + 3yĵ + 2zk̂",
+        "D": "(x – 2z)î – (x + 3y)j + (x + 2y)k̂"
+      }
+    },
+    "99": {
+      "q": "താഴെ തന്നിരിക്കുന്നവയിൽ പുല്ലിംഗത്തിന് ഉദാഹരണം ഏത്?"
+    },
+    "89": {
+      "q": "In the cyclic group Z₁₂ (under addition modulo 12), Which of the following is a generator?"
+    }
+  },
+  "245-2023": {
+    "80": {
+      "opts": {
+        "D": "18.5-24.9 kg/m²"
+      }
+    },
+    "81": {
+      "q": "[(5²)² × (5¹)²] / [(5²)¹ × (5¹)¹] ലഘൂകരിക്കുക :"
+    },
+    "83": {
+      "q": "1 – 1/4 എത്ര?",
+      "opts": {
+        "A": "1/2",
+        "B": "3/4",
+        "C": "1/4",
+        "D": "1"
+      }
+    },
+    "82": {
+      "q": "10⁶/10³ എത്രയാണെന്ന് എഴുതുക :"
+    }
   }
 }
