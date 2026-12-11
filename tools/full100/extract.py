@@ -9,7 +9,7 @@ SYMBOL={0xf02b:"+",0xf02d:"–",0xf03d:"=",0xf0b4:"×",0xf0b8:"÷",0xf0b1:"±",0
 def norm(s):
     s=s.translate(SYMBOL)
     return s.replace("\u0d46\u0d0e","ഐ").replace("\u0d46\u0d10","\u0d10").replace("്യ്ര","്ര്യ").replace("ഒാ","ഓ").replace("ഇൗ","ഈ").replace("ഒൗ","ഔ").replace("ഉൗ","ഊ").replace("\u0d46\u0d3e","\u0d4a").replace("\u0d47\u0d3e","\u0d4b").replace("\u00ad","-").replace("\ufb01","fi").replace("\ufb02","fl").replace("\ufb00","ff").replace("\ufb03","ffi").replace("\ufb04","ffl")
-SHREE0501=("025-2024 PAPER",)
+SHREE0501=("025-2024 PAPER", "060-2025 PAPER", "084-2025 PAPER")
 def main_base(spans):
     """baseline of the span with the most visible characters (a lone oversized placeholder glyph
     must not set the baseline of the line)"""
@@ -103,7 +103,7 @@ def paper_lines(path):
                         txt="".join(c["c"] for i,c in enumerate(cs) if not (c["c"]=="-" and c["bbox"][2]-c["bbox"][0]<0.5
                                     and 0<i<len(cs)-1 and not re.match(r"[\s\d\-]",cs[i-1]["c"]+cs[i+1]["c"]) and not re.match(r"[\s\d\-]",cs[i+1]["c"])))
                         # some Kartika papers use Shree only as Word's fallback font: named -001, encoded 0501
-                        try: txt=convert_variant(txt, "001" if "-001" in fu and not any(c in path for c in SHREE0501) else "0501")
+                        try: txt=convert_variant(txt, "X" if "MALX" in fu else "001" if "-001" in fu and not any(c in path for c in SHREE0501) else "0501")
                         except Unknown as e: unknown.add(str(e)); txt="⟦?⟧"
                     if txt.strip() and sp["size"]<0.8*big and sp["origin"][1]<base-1.5:
                         txt=sup(txt)
