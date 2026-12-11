@@ -2455,5 +2455,44 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2022-07-02 076-2022 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "4-2023-M",
+    "paperCode": "4/2023/M",
+    "post": "LD Typist / Clerk Typist / Typist Clerk - NCC / Sainik Welfare / Various",
+    "categoryCode": "",
+    "date": "19-Jan-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-01-19 004-2023 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "42-2023-M",
+    "paperCode": "42/2023/M",
+    "post": "Junior Typist Clerk (SSLC Level Main Exam 2022) - Kerala Agro Industries Corpn. Ltd.",
+    "categoryCode": "",
+    "date": "20-May-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-05-20 042-2023 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "61-2022-M",
+    "paperCode": "61/2022/M",
+    "post": "Junior Assistant / Assistant Gr II / EDP Assistant - KSBCDC Ltd / ODEPC Ltd / KSIEL / KSCRMF Ltd",
+    "categoryCode": "348/2021, 599/2021, 601/2021, 604/2021",
+    "date": "31-May-2022",
+    "medium": "M",
+    "year": "2022",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2022-05-31 061-2022 KEY.pdf",
+    "status": "published"
   }
 ]
