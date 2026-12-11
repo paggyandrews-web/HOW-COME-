@@ -33,6 +33,8 @@ def build(paper_pdf, key_pdf, overrides=None, alpha="A", code=None, date=None):
         if n==100:   # the closing rule line of the booklet sticks to the last option
             q["opts"]={k:re.sub(r"(?<=[\u0d00-\u0d7f])\s+[A-Z]$","",re.sub(r"\s+[_—]{8,}(\s+[A-Z])?\s*$","",v)) for k,v in q["opts"].items()}
         q["q"]=fixorder(q["q"]); q["opts"]={k:fixorder(v) for k,v in q["opts"].items()}
+        # U+2063 = a zero-width hyphen hint that ended a printed line (extract.py): join the word back
+        q["q"]=re.sub("\u2063\\s*","",q["q"]); q["opts"]={k:re.sub("\u2063\\s*","",v) for k,v in q["opts"].items()}
         out.append({"id":f"{pid}-Q{n}","paperId":pid,"questionNumber":n,"questionText":q["q"],
           "optionA":q["opts"]["A"],"optionB":q["opts"]["B"],"optionC":q["opts"]["C"],"optionD":q["opts"]["D"],
           "correctAnswer":None if a=="X" else a,"status":"deleted" if a=="X" else "active"})

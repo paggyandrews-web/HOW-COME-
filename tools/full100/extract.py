@@ -100,11 +100,18 @@ def paper_lines(path):
                     if re.search(r"SHREE-?MAL", fu):
                         # zero-width "-": a line-break hint some papers put between syllables
                         cs=sp["chars"]
+                        # (also at a line end or beside a space: ഉണ്ടാ- കുന്നത്, ലോക- വ്യാപാര; a digit or dash beside it keeps it)
                         txt="".join(c["c"] for i,c in enumerate(cs) if not (c["c"]=="-" and c["bbox"][2]-c["bbox"][0]<0.5
-                                    and 0<i<len(cs)-1 and not re.match(r"[\s\d\-]",cs[i-1]["c"]+cs[i+1]["c"]) and not re.match(r"[\s\d\-]",cs[i+1]["c"])))
+                                    and not (i>0 and re.match(r"[\d\-–]",cs[i-1]["c"])) and not (i<len(cs)-1 and re.match(r"[\d\-–]",cs[i+1]["c"]))
+                                    and any(i+d<len(cs) and i+d>=0 and not cs[i+d]["c"].isspace() for d in (-1,1))))
+                        # a hint ending the printed line splits a word: mark it so build.py joins the halves
+                        t0="".join(c["c"] for c in cs).rstrip(); j=len(t0)-1
+                        wrap=(si==len(spans)-1 and j>0 and t0[j]=="-" and cs[j]["bbox"][2]-cs[j]["bbox"][0]<0.5
+                              and not re.match(r"[\s\d\-–]",t0[j-1]))
                         # some Kartika papers use Shree only as Word's fallback font: named -001, encoded 0501
                         try: txt=convert_variant(txt, "X" if "MALX" in fu else "001" if "-001" in fu and not any(c in path for c in SHREE0501) else "0501")
                         except Unknown as e: unknown.add(str(e)); txt="⟦?⟧"
+                        if wrap: txt=txt.rstrip()+"\u2063"
                     if txt.strip() and sp["size"]<0.8*big and sp["origin"][1]<base-1.5:
                         txt=sup(txt)
                     parts.append(txt)
