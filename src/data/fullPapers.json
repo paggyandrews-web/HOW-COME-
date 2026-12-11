@@ -2494,5 +2494,18 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2022-05-31 061-2022 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "48-2023-M",
+    "paperCode": "48/2023/M",
+    "post": "Fire Rescue Officer (+2 Level Main Exam 2022) - Fire & Rescue Services",
+    "categoryCode": "",
+    "date": "29-May-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-05-29 048-2023 KEY.pdf",
+    "status": "published"
   }
 ]
