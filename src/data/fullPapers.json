@@ -2507,5 +2507,44 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2023-05-29 048-2023 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "11-2024-M",
+    "paperCode": "11/2024/M",
+    "post": "Fire and Rescue Officer (Driver) (Trainee) - Fire and Rescue Services",
+    "categoryCode": "",
+    "date": "18-Jan-2024",
+    "medium": "M",
+    "year": "2024",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2024-01-18 011-2024 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "39-2024-M",
+    "paperCode": "39/2024/M",
+    "post": "Police Constable Driver / Women Police Constable Driver - Kerala Police",
+    "categoryCode": "",
+    "date": "16-Apr-2024",
+    "medium": "M",
+    "year": "2024",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2024-04-16 039-2024 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "52-2023-M",
+    "paperCode": "52/2023/M",
+    "post": "Supervisor (ICDS) (Degree Level Main Exam 2022) - Women and Child Development",
+    "categoryCode": "",
+    "date": "13-Jun-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-06-13 052-2023 KEY.pdf",
+    "status": "published"
   }
 ]
