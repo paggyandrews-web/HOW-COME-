@@ -2624,5 +2624,18 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2025-07-31 081-2025 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "4-2020-E",
+    "paperCode": "4/2020/E",
+    "post": "Computer Assistant Gr II - Govt Secretariat / KPSC / AG's Office / LFAD / Universities",
+    "categoryCode": "",
+    "date": "11-Jan-2020",
+    "medium": "E",
+    "year": "2020",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2020-01-11 004-2020 KEY.pdf",
+    "status": "published"
   }
 ]

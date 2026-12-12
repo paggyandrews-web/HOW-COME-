@@ -2150,6 +2150,9 @@
     },
     "58": {
       "q": "From the following symbols used for proof correction, find the correct answer :\n(i) [symbol: two curves facing each other, ⊂ ⊃] – Close-up\n(ii) [symbol: an apostrophe inside a V-shaped caret] – Put apostrophe\n(iii) [symbol: ( ) followed by a slash] – Insert bracket\n(iv) [symbol: a dash between two slashes, /–/] – Avoid dash"
+    },
+    "100": {
+      "q": "Pick out the meaning of the following phrase : Her experiences left her __shell shocked__."
     }
   },
   "122-2024": {
@@ -3848,7 +3851,7 @@
   },
   "077-2021": {
     "17": {
-      "q": "Malayalam film industry is the fourth biggest film industry in India. In connection with Malayalam film industry which of the following statements are correct ?\n1. The first cinema hall in Kerala was opened in Thrissur by Jose Kattookkaran in 1907.\n2. First Malayalam feature film, Vigathakumaran was produced and directed by J. C. Daniel in 1933.\n3. The first 3D film produced in India, My Dear Kuttichathan (1984), was made in Malayalam.\n4. Amma Ariyan (1986) was the first film made in India with money collected from the public."
+      "q": "Malayalam film industry is the fourth biggest film industry in India. In connection with Malayalam film industry which of the following statements are correct ?\n1. The first cinema hall in Kerala was opened in Thrissur by Jose Kattookkaran in 1907.\n2. First Malayalam feature film, Vigathakumaran was produced and directed by J. C. Daniel in 1933.\n3. The first 3D film produced in India, My Dear Kuttichathan (1984), was made in Malayalam.\n4. __Amma Ariyan__ (1986) was the first film made in India with money collected from the public."
     },
     "32": {
       "q": "Match the following.\n1. Peter Drucker – a. Guardian Bureaucracy\n2. Robert R. Blake and J. S. Mouton – b. Knowledge Worker\n3. Donald J. Kingsley – c. Situational Theory of Leadership\n4. F. M. Marx – d. Representative Bureaucracy\nSelect the correct codes from below : 1 2 3 4"
@@ -4200,6 +4203,131 @@
     },
     "79": {
       "q": "Arrange the following Acts in the chronological order of their enactment :\n(a)    Deposit Insurance and Credit Guarantee Corporation Act\n(b)    State Bank of India Act\n(c)    National Bank for Agriculture and Rural Development Act\n(d)    Regional Rural Banks Act\nChoose the correct option :"
+    }
+  },
+  "004-2020": {
+    "61": {
+      "q": "Read the following passage carefully and answer the questions given below :\nNo one knows exactly where or when cricket began, but it is most likely that it began as a children’s game in England, and was played only by children for many centuries. It is believed that the game was invented by children who belonged to the farming families of South-East England. They would play in grass clearing or grass gazed by sheep. A matted lump of sheep’s wool, or even a stone or lump of wood, would be used as ball, a stick or some other farm tool would server as the bat, and a gate or tree stump would be used for the wicket. Earliest written reference to the game was in 1598, where it was called “Creeket”. In, the 17th century, it slowly became a village game and adults began to take part in it. Today cricket is one of the most popular sports of the world and is played and watched by millions.\nWhere did the game cricket begin ?"
+    },
+    "65": {
+      "q": "Pick out the present form of the verb __began__.",
+      "opts": {
+        "D": "begin"
+      }
+    },
+    "66": {
+      "q": "Edit the sentences :\nA small group of men __is waiting__ in a queue outside the bakery."
+    },
+    "67": {
+      "q": "Edit the sentences :\nWomen __cooks__ food in their kitchen."
+    },
+    "70": {
+      "q": "Complete the sentences :\nIt will harm our children, _________ ?"
+    },
+    "71": {
+      "q": "Complete the sentences :\nYou look very tired, you had better ________."
+    },
+    "72": {
+      "q": "Complete the sentences :\nIf you invite me, _______."
+    },
+    "73": {
+      "q": "Complete the sentences :\nYou will be sick unless you ________."
+    },
+    "69": {
+      "opts": {
+        "D": "meet"
+      }
+    },
+    "76": {
+      "q": "Words are given in jumbled order. Frame sentences :\nblack | she | lovely | is | woman | British | a"
+    },
+    "77": {
+      "q": "Words are given in jumbled order. Frame sentences :\navoid | and | plastic | save | earth | our | Please",
+      "opts": {
+        "D": "Please, avoid plastic and save our earth."
+      }
+    },
+    "75": {
+      "opts": {
+        "D": "feel happy"
+      }
+    },
+    "78": {
+      "q": "Fill in the blanks :\nI will meet you ________ 10 am."
+    },
+    "79": {
+      "q": "Fill in the blanks :\nWe always reading news paper ________ the morning."
+    },
+    "80": {
+      "q": "Fill in the blanks :\nAmerica is ________ richest country."
+    },
+    "81": {
+      "q": "Fill in the blanks :\nSri Lanka is _______ Island.",
+      "opts": {
+        "D": "for"
+      }
+    },
+    "82": {
+      "q": "Use the correct tense form :\nWhen I finished the exam the train ________."
+    },
+    "83": {
+      "q": "Use the correct tense form :\nI  ________ English for ten years."
+    },
+    "84": {
+      "q": "Use the correct tense form :\nThe earth ________ around the Sun.",
+      "opts": {
+        "D": "rotating"
+      }
+    },
+    "85": {
+      "q": "Complete the sentences using suitable Relative Pronouns :\nI know the man ________ inaugurated the function."
+    },
+    "86": {
+      "q": "Complete the sentences using suitable Relative Pronouns :\nHe knows the subject  ________ is very difficult."
+    },
+    "88": {
+      "q": "Use correct phrasal verbs for the underlined words :\nThe oldman __met__ his enemy yesterday."
+    },
+    "89": {
+      "q": "Use correct phrasal verbs for the underlined words :\nThe teacher could not __tolerate__ the disturbing attitude of the student."
+    },
+    "90": {
+      "q": "Use correct phrasal verbs for the underlined words :\nThe stranger __wore__ his shirt and started his journey.",
+      "opts": {
+        "D": "go on"
+      }
+    },
+    "87": {
+      "opts": {
+        "D": "I would have come."
+      }
+    },
+    "91": {
+      "q": "Pick out correctly spelt word :"
+    },
+    "92": {
+      "q": "Pick out correctly spelt word :"
+    },
+    "93": {
+      "q": "Pick out correctly spelt word :",
+      "opts": {
+        "D": "Competition"
+      }
+    },
+    "94": {
+      "q": "Change Active voice into Passive voice :\nMr. John made the cage."
+    },
+    "95": {
+      "q": "Change Active voice into Passive voice :\nHe is writing a story.",
+      "opts": {
+        "D": "A story was writing by him."
+      }
+    },
+    "96": {
+      "q": "Read the dialogues and complete the sentences :\nMr. Stephen : What did you do ?\nMr. Raj : I gave a complaint to the police.\nMr. Stephen asked Mr. Raj …"
+    },
+    "97": {
+      "q": "Read the dialogues and complete the sentences :\nMr. Stephen : What did you do ?\nMr. Raj : I gave a complaint to the police.\nMr. Raj replied that …"
     }
   }
 }
