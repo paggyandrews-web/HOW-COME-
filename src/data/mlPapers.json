@@ -264,5 +264,115 @@
     "categoryCode": "197/2025",
     "alphacode": "A",
     "mlRange": "81-100"
+  },
+  {
+    "id": "167-2025-M",
+    "paperCode": "167/2025 M",
+    "post": "Woman Fire & Rescue Officer (Trainee)",
+    "date": "06-Dec-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "215/2025",
+    "alphacode": "A",
+    "mlRange": "91-100"
+  },
+  {
+    "id": "149-2025-M",
+    "paperCode": "149/2025 M",
+    "post": "LIFT OPERATOR/ MIXING YARD SUPERVISOR/ SALESMAN/ COBBLER etc.",
+    "date": "15-Nov-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "040/2024,083/2024,329/2024,386/2024,448/2024,526/2024,581/2024",
+    "alphacode": "A",
+    "mlRange": "91-100"
+  },
+  {
+    "id": "132-2025-M",
+    "paperCode": "132/2025 M",
+    "post": "LD Typist, Stenographer, Confidential Assistant etc.",
+    "date": "22-Oct-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "019/2025,106/2025,107/2025,138/2024,177/2024,178/2024,179/2024,247/2024",
+    "alphacode": "A",
+    "mlRange": "81-100"
+  },
+  {
+    "id": "128-2025-M",
+    "paperCode": "128/2025 M",
+    "post": "Store Keeper (Main), Theatre Assistant (Additional Main)",
+    "date": "16-Oct-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "134/2023,259/2023,729/2022",
+    "alphacode": "A",
+    "mlRange": "91-100"
+  },
+  {
+    "id": "125-2025-M",
+    "paperCode": "125/2025 M",
+    "post": "Assistant Time Keeper (Main Examination)",
+    "date": "07-Oct-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "446/2023",
+    "alphacode": "A",
+    "mlRange": "91-100"
+  },
+  {
+    "id": "122-2025-M",
+    "paperCode": "122/2025 M",
+    "post": "Assistant Auditor Secretariat/ KPSC etc.",
+    "date": "27-Sep-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "576/2024,577/2024",
+    "alphacode": "A",
+    "mlRange": "88-100"
+  },
+  {
+    "id": "120-2025-M",
+    "paperCode": "120/2025/M",
+    "post": "Field Officer 449/2024, 450/2024, 784/2024, 785/2024, 786/2024,",
+    "date": "25-Sep-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "449/2024,450/2024,784/2024,785/2024,786/2024,787/2024",
+    "alphacode": "A",
+    "mlRange": "91-100"
+  },
+  {
+    "id": "109-2025-M",
+    "paperCode": "109/2025 M",
+    "post": "SUB INSPECTOR OF POLICE, ARMED POLICE SUB INSPECTOR (MAIN) 051/24",
+    "date": "30-Aug-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "051/2024, 508/2024, 509/2024, 510/2024, 511/2024, 512/2024",
+    "alphacode": "A",
+    "mlRange": "91-100"
+  },
+  {
+    "id": "102-2025-M",
+    "paperCode": "102/2025/M",
+    "post": "Assistant Salesman",
+    "date": "09-Aug-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "527/2024",
+    "alphacode": "A",
+    "mlRange": "91-100"
+  },
+  {
+    "id": "97-2025-M",
+    "paperCode": "97/2025/M",
+    "post": "Assistant Salesman (TVM,PTA,KTM,TSR,MLP,KKD)",
+    "date": "02-Aug-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "527/2024",
+    "alphacode": "A",
+    "mlRange": "91-100"
   }
 ]
