@@ -2637,5 +2637,31 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2020-01-11 004-2020 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "126-2023-M",
+    "paperCode": "126/2023/M",
+    "post": "UP School Teacher (Malayalam Medium) - Education",
+    "categoryCode": "",
+    "date": "21-Jul-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-07-21 126-2023 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "221-2023-M",
+    "paperCode": "221/2023/M",
+    "post": "Forest Boat Driver - Forest",
+    "categoryCode": "",
+    "date": "08-Nov-2023",
+    "medium": "M",
+    "year": "2023",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2023-11-08 221-2023 KEY.pdf",
+    "status": "published"
   }
 ]
