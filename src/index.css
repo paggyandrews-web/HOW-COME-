@@ -1,5 +1,6 @@
 @import url('https://fonts.cdnfonts.com/css/sifonn');
-@import '@fontsource-variable/anek-malayalam/standard.css';
+@import '@fontsource-variable/noto-sans/wght.css';
+@import '@fontsource-variable/noto-sans-malayalam/wght.css';
 
 @tailwind base;
 @tailwind components;
@@ -222,9 +223,9 @@ body {
   background-color: var(--bg);
   color: var(--text);
   transition: background-color 0.2s, color 0.2s;
-  /* Anek Malayalam: one variable family drawn for both Latin and Malayalam,
-     so English questions and Malayalam explanations share one voice. */
-  font-family: 'Anek Malayalam Variable', system-ui, -apple-system, sans-serif;
+  /* Noto Sans (English) + Noto Sans Malayalam: same pairing as the topic-wise PDFs.
+     Both fonts are Noto, so English and Malayalam share one voice. */
+  font-family: 'Noto Sans Variable', 'Noto Sans Malayalam Variable', system-ui, -apple-system, sans-serif;
   font-stretch: 100%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
