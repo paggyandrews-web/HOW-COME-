@@ -100,6 +100,12 @@ def try_one(code, files):
             if not paper["categoryCode"] and s0["Category Code"]: paper["categoryCode"] = str(s0["Category Code"])
             med = {"Malayalam": "M", "English": "E", "Tamil": "T", "Kannada": "K"}.get(s0["Medium"])
             r["sheet_medium"] = s0["Medium"]
+            # key PDF gave no/other medium, the sheet says English and there is no Malayalam at all
+            # (English papers with a Malayalam section, e.g. 161-2023, 120-2025, stay -M as they went live)
+            if med == "E" and paper["medium"] != "E" and not any(re.search(r"[ഀ-ൿ]", q["questionText"]) for q in qs):
+                old = paper["id"]; new = old.rsplit("-", 1)[0] + "-E"
+                paper.update(id=new, medium="E", paperCode=paper["paperCode"].rsplit("/", 1)[0] + "/E")
+                for q in qs: q["paperId"] = new; q["id"] = q["id"].replace(old + "-Q", new + "-Q")
             canc = sorted(int(x) for x in re.findall(r"\d+", str(s0["Cancelled Qs"] or "")))
             mine = sorted(q["questionNumber"] for q in qs if q["status"] == "deleted")
             if canc != mine: r["cancel_mismatch"] = (canc, mine)

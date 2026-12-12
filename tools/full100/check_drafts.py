@@ -8,7 +8,7 @@ P = pairs(); random.seed(int(sys.argv[1]) if len(sys.argv) > 1 else 1)
 ok, spec = True, []
 for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "drafts", "*.json"))):
     d = json.load(open(f, encoding="utf-8")); p = d["paper"]; qs = d["questions"]
-    code = [c for c in P if f"{int(c[:3])}-{c[4:]}-M" == p["id"]][0]
+    code = [c for c in P if f"{int(c[:3])}-{c[4:]}" == "-".join(p["id"].split("-")[:2])][0]
     k = key_by_position(P[code]["KEY"]); a = p["alphacode"]
     km = [q["questionNumber"] for q in qs if (q["correctAnswer"] or "X") != k.get(q["questionNumber"], {}).get(a)]
     F = ("questionText", "optionA", "optionB", "optionC", "optionD")

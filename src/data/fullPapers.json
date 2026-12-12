@@ -2546,5 +2546,83 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2023-06-13 052-2023 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "115-2024-E",
+    "paperCode": "115/2024/E",
+    "post": "REPORTER GR.II (MALAYALAM) (Legislature Secretariat )",
+    "categoryCode": "638/2023",
+    "date": "27-Aug-2024",
+    "medium": "E",
+    "year": "2024",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2024-08-27 115-2024 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "142-2024-E",
+    "paperCode": "142/2024/E",
+    "post": "SUPERVISOR ICDS (WOMEN AND CHILD DEVELOPMENT)",
+    "categoryCode": "245/2023",
+    "date": "22-Oct-2024",
+    "medium": "E",
+    "year": "2024",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2024-10-22 142-2024 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "148-2024-E",
+    "paperCode": "148/2024/E",
+    "post": "TOURIST INFORMATION OFFICER (Tourism)",
+    "categoryCode": "523/2023",
+    "date": "28-Oct-2024",
+    "medium": "E",
+    "year": "2024",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2024-10-28 148-2024 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "50-2025-E",
+    "paperCode": "50/2025/E",
+    "post": "Divisional Accountant/ Divisional Accounts Officer- Preliminary",
+    "categoryCode": "261/2024,344/2024,345/2024,346/2024,723/2024,724/2024,725/2024,771/2024,",
+    "date": "10-May-2025",
+    "medium": "E",
+    "year": "2025",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2025-05-10 050-2025 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "77-2021-E",
+    "paperCode": "77/2021/E",
+    "post": "SC Development Officer / District Manager - SC Development / KSDC for SC/ST Ltd.",
+    "categoryCode": "",
+    "date": "07-Aug-2021",
+    "medium": "E",
+    "year": "2021",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2021-08-07 077-2021 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "81-2025-E",
+    "paperCode": "81/2025/E",
+    "post": "STATISTICAL ASSISTANT/ INVESTIGATOR GRADE II",
+    "categoryCode": "741/2024",
+    "date": "31-Jul-2025",
+    "medium": "E",
+    "year": "2025",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2025-07-31 081-2025 KEY.pdf",
+    "status": "published"
   }
 ]

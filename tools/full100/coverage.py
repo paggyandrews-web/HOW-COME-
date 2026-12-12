@@ -1,9 +1,9 @@
 """Every Malayalam word printed in the paper must appear in the draft: catches dropped lines."""
-import sys, re, json, collections
+import sys, re, json, collections, os
 from batch import pairs
 from extract import paper_lines
 for code in sys.argv[1:]:
-    num, yr = code.split("-"); pid = f"{int(num)}-{yr}-M"
+    num, yr = code.split("-"); pid = next((p for m in "METK" for p in [f"{int(num)}-{yr}-{m}"] if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "drafts", p + ".json"))), f"{int(num)}-{yr}-M")
     d = json.load(open(f"drafts/{pid}.json", encoding="utf-8")); Q = d["questions"] if isinstance(d, dict) else d
     have = collections.Counter(w for q in Q for k in ("questionText","optionA","optionB","optionC","optionD") for w in re.findall(r'[ഀ-ൿ]+', q[k] or ""))
     L, _ = paper_lines(pairs()[code]["PAPER"])

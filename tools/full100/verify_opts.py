@@ -41,5 +41,5 @@ if __name__ == "__main__":
         allq = json.load(open(os.path.join(H, "../../src/data/fullQuestions.json"), encoding="utf-8"))
         items = [(p["id"], [q for q in allq if q["paperId"] == p["id"]]) for p in papers]
     for pid, qs in items:
-        code = [c for c in P if f"{int(c[:3])}-{c[4:]}-M" == pid][0]
+        code = [c for c in P if f"{int(c[:3])}-{c[4:]}" == "-".join(pid.split("-")[:2])][0]
         b = check(code, qs); print(pid, "suspect:", b[:8] if b else "none")
