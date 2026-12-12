@@ -1,6 +1,16 @@
 @import url('https://fonts.cdnfonts.com/css/sifonn');
-@import '@fontsource-variable/noto-sans/wght.css';
-@import '@fontsource-variable/noto-sans-malayalam/wght.css';
+@import '@fontsource-variable/anek-malayalam/standard.css';
+
+/* Malayalam letters only, in Noto Sans Malayalam; English stays Anek Malayalam. */
+@font-face {
+  font-family: 'HC Malayalam';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('@fontsource-variable/noto-sans-malayalam/files/noto-sans-malayalam-malayalam-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0307,U+0323,U+0951-0952,U+0964-0965,U+0D00-0D7F,U+1CDA,U+1CF2,U+200C-200D,U+20B9,U+25CC,U+A830-A832;
+}
+
 
 @tailwind base;
 @tailwind components;
@@ -223,9 +233,8 @@ body {
   background-color: var(--bg);
   color: var(--text);
   transition: background-color 0.2s, color 0.2s;
-  /* Noto Sans (English) + Noto Sans Malayalam: same pairing as the topic-wise PDFs.
-     Both fonts are Noto, so English and Malayalam share one voice. */
-  font-family: 'Noto Sans Variable', 'Noto Sans Malayalam Variable', system-ui, -apple-system, sans-serif;
+  /* English: Anek Malayalam. Malayalam letters: Noto Sans Malayalam ('HC Malayalam' above). */
+  font-family: 'HC Malayalam', 'Anek Malayalam Variable', system-ui, -apple-system, sans-serif;
   font-stretch: 100%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
