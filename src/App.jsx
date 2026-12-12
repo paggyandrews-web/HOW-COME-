@@ -69,6 +69,7 @@ const MalayalamPapers = lazy(() => import('./pages/MalayalamPapers'))
 const MalayalamPaper = lazy(() => import('./pages/MalayalamPaper'))
 const MalayalamTopics = lazy(() => import('./pages/MalayalamTopics'))
 const MalayalamTopic = lazy(() => import('./pages/MalayalamTopic'))
+const PyqSubject = lazy(() => import('./pages/PyqSubject'))
 
 /* Lightweight fallback shown while a lazy page chunk downloads */
 function PageLoading() {
@@ -231,6 +232,9 @@ function AnimatedRoutes() {
           <Route path="/purchases" element={<Purchases />} />
           <Route path="/faq" element={<Faq />} />
           <Route path="/subjects" element={<Subjects />} />
+          <Route path="/subjects/:slug" element={<PyqSubject />} />
+          <Route path="/subjects/:slug/:topic" element={<PyqSubject />} />
+          <Route path="/subjects/:slug/:topic/:sub" element={<PyqSubject />} />
           <Route path="/malayalam" element={<Navigate to="/malayalam/papers" replace />} />
           <Route path="/malayalam/papers" element={<MalayalamPapers />} />
           <Route path="/malayalam/papers/:paperId" element={<MalayalamPaper />} />

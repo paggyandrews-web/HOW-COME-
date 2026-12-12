@@ -1,6 +1,15 @@
 import { Link } from 'react-router-dom'
 import papers from '../data/papers.json'
 import mlQuestions from '../data/mlQuestions.json'
+import pyqSubjects from '../data/pyqSubjects.json'
+
+// Subjects built from the Full 100 papers, grouped as in pyqSubjects.json
+const PYQ_GROUPS = []
+pyqSubjects.forEach(s => {
+  let g = PYQ_GROUPS.find(x => x.name === s.group)
+  if (!g) PYQ_GROUPS.push(g = { name: s.group, items: [] })
+  g.items.push(s)
+})
 
 const card = {
   borderRadius: 20,
@@ -86,6 +95,28 @@ export default function Subjects() {
             </svg>
           } />
         </div>
+
+        {PYQ_GROUPS.map(g => (
+          <section key={g.name} aria-labelledby={'grp-' + g.name}>
+            <h2 id={'grp-' + g.name} style={{ margin: '14px 0 8px', fontSize: 13, fontWeight: 700, letterSpacing: 0.4, textTransform: 'uppercase', color: 'var(--text2)' }}>
+              {g.name}
+            </h2>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 12 }}>
+              {g.items.map(s => (
+                <Link key={s.slug} to={'/subjects/' + s.slug} style={{ ...card, padding: 14, minHeight: 96, display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 8 }}>
+                  <span style={{ fontSize: 15, fontWeight: 600, lineHeight: 1.3 }}>{s.name}</span>
+                  <span style={{ fontSize: 12, color: 'var(--text2)' }}>
+                    {s.topics} topics{s.subtopics ? ` · ${s.subtopics} subtopics` : ''}<br />
+                    <span style={{ color: 'var(--accent)', fontWeight: 600 }}>{s.n} questions</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ))}
+        <p style={{ margin: '4px 0 0', fontSize: 12, color: 'var(--text2)' }}>
+          Topic-wise questions from the Full 100 papers, with the PSC final answer key.
+        </p>
       </div>
     </div>
   )
