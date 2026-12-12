@@ -2663,5 +2663,18 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2023-11-08 221-2023 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "146-2024-M",
+    "paperCode": "146/2024/M",
+    "post": "ASSISTANT INFORMATION OFFICER (Information and Public Relations)",
+    "categoryCode": "639/2023",
+    "date": "25-Oct-2024",
+    "medium": "M",
+    "year": "2024",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2024-10-25 146-2024 KEY.pdf",
+    "status": "published"
   }
 ]

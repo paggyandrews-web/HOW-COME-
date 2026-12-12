@@ -20,6 +20,10 @@ for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)
     full = len(qs) == 100 and all(all(q[x].strip() for x in F) for q in qs)
     nums = [q["questionNumber"] for q in qs] == list(range(1, 101))
     leak = [q["questionNumber"] for q in qs for x in F[1:] if re.search(r"\s\d{1,3}\.\s+[\u0d00-\u0d7fA-Za-z‘]", q[x])]
+    # page footer/header ("146/2024-M ... A") carried into a question: the paper's own printed code
+    _n, _y = code.split("-")
+    foot = re.compile(rf"\b0*{int(_n)}\s*/\s*(?:20)?{_y[2:]}\b(?:\s*-\s*[MEKT]\b)?")
+    leak += [q["questionNumber"] for q in qs for x in F if foot.search(q[x])]
     cm = d["check"]["cancel_mismatch"] or (None if d["check"]["sheet_medium"] else "NO SHEET ROW")
     good = full and nums and not km and not cm and not stray and not leak
     ok &= good
