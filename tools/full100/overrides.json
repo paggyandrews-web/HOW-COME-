@@ -2338,6 +2338,12 @@
     },
     "89": {
       "q": "മോട്ടോർ വാഹന നിയമം 1988-ലെ Section 190 (2) എന്തുമായി ബന്ധപ്പെട്ടതാണ് ?"
+    },
+    "96": {
+      "opts": {
+        "A": "Ist Gear",
+        "B": "IInd Gear"
+      }
     }
   },
   "120-2025": {
@@ -3620,6 +3626,9 @@
       "opts": {
         "A": "(−3)⁸"
       }
+    },
+    "10": {
+      "q": "Which one of the following does not belong to the Retreating Monsoon season of India?\n(i) It started by the end of September, as the sun apparently move towards the southern hemisphere.\n(ii) It's actually a transition period between rainy season and forthcoming winter.\n(iii) It is also known as Southwest Monsoon\n(iv) It is starting in between June 1st week and September 1st week"
     }
   },
   "048-2023": {

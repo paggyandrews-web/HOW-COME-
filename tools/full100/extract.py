@@ -3,6 +3,8 @@ from shree2uni import convert, convert_variant, Unknown
 SUP=str.maketrans("0123456789+-=()n","⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿ")
 def sup(t):
     s=t.strip().replace("–","-").replace("−","-")
+    # raised ordinal suffix (15th, 1st): the app can't render ^(th), so keep it as plain text
+    if re.fullmatch(r"(?i)st|nd|rd|th", s): return s
     return s.translate(SUP) if all(c in "0123456789+-=()n" for c in s) else "^("+s+")"
 SYMBOL={0xf02b:"+",0xf02d:"–",0xf03d:"=",0xf0b4:"×",0xf0b8:"÷",0xf0b1:"±",0xf028:"(",0xf029:")",0xf02f:"/",
         0xf0a3:"≤",0xf0b3:"≥",0xf0b9:"≠",0xf0d6:"√",0xf070:"π",0xf071:"θ",0xf0b0:"°",0xf0ae:"→",0xf0bb:"≈",0xf0a5:"∞",0xf044:"Δ",0xf061:"α",0xf062:"β",0xf067:"γ",0xf06d:"μ",0xf0d7:"·",0xf025:"%",0xf02e:".",0xf02c:","}
