@@ -37,6 +37,21 @@
         "C": "1 – I, 2 – II, 3 – III, 4 – IV",
         "D": "1 – IV, 2 – II, 3 – I, 4 – III"
       }
+    },
+    "61": {
+      "q": "Please __bottle__ all these strawberries after washing and drying (Identify the underlined word’s part of speech)."
+    },
+    "66": {
+      "q": "She made the announcement __in camera__ (Choose the word which can replace the one underlined)."
+    },
+    "67": {
+      "q": "We were surprised by his __temerity__ (Select the word which has the same meaning as the one underlined)."
+    },
+    "68": {
+      "q": "John is a __person who hates women__ (Select the one word equivalent to the underlined part)."
+    },
+    "70": {
+      "q": "__Affluent__ patients go to this hospital (Choose the word opposite to the one underlined)."
     }
   },
   "139-2021": {
@@ -58,6 +73,9 @@
     },
     "75": {
       "q": "13/40 ന്റെ ദശാംശ രൂപം"
+    },
+    "95": {
+      "q": "__ഉചിതമായ മറുപടി__ :- അടിവരയിട്ട വാചകത്തിന് അനുയോജ്യമായ ശൈലി"
     }
   },
   "018-2022": {
@@ -79,6 +97,9 @@
         "C": "9 1/6",
         "D": "12 1/10"
       }
+    },
+    "68": {
+      "q": "His speech has __taken the wind out of my sails__."
     }
   },
   "029-2021": {
@@ -103,11 +124,17 @@
   "215-2023": {
     "56": {
       "q": "–6, –11/2, –5 ..... എന്ന സമാന്തരശ്രേണിയെ സംബന്ധിച്ച് ശരിയായ പ്രസ്താവന/ പ്രസ്താവനകൾ ഏവ ?\nI) ആദ്യത്തെ 5 പദങ്ങളുടെ തുകയും ആദ്യത്തെ 20 പദങ്ങളുടെ തുകയും തുല്യമാണ്.\nII) പൊതുവ്യത്യാസം –1/2 ആണ്."
+    },
+    "70": {
+      "q": "Which of the following options are most similar in meaning to the word, __pensively__ ?\ni) speculative    ii) ruminative\niii) thoughtless    iv) thoughtful"
     }
   },
   "173-2024": {
     "77": {
       "q": "(1.7 × .0028)/(.068 × .014) ="
+    },
+    "90": {
+      "q": "Substitute the underlined phrase with any one of the following words. Hitler believed himself to be __all powerful__."
     }
   },
   "030-2023": {
@@ -405,6 +432,9 @@
     },
     "70": {
       "q": "Read the passage and answer The ideal detection dog is extremely energetic with an excessive play drive. These dogs will happily work all day long motivated by the expectation of a ball game as a reward for sample detection. The obsessive, high energy personalities of detection dogs also make them difficult to maintain as pets. As  a result they frequently find themselves abundant to animal shelters, facing euthanasia. The program rescues these dogs and offers them a satisfying career in conversation research.\nThese dogs find career in _______"
+    },
+    "66": {
+      "q": "Suganiya stood by her husband in __weal and woe__."
     }
   },
   "016-2023": {
@@ -416,6 +446,9 @@
     },
     "46": {
       "q": "Following are the steps to change the slide page orientation from land scape to portrait layout in an MS Power Point 2007 slide. But the steps are not in the proper order :\n(1)    Select Design\n(2)    Select Slide Orientation\n(3)    Select the Portrait\nSelect the correct order."
+    },
+    "88": {
+      "q": "Fill in the blanks using the antonym of the underlined word : He took medicine to __alleviate__ the pain but it only served to ———————— the pain."
     }
   },
   "148-2023": {
@@ -452,6 +485,12 @@
         "C": "3",
         "D": "4"
       }
+    },
+    "66": {
+      "q": "Use the one word substitute for the underlined phrasal verb. The two boys __went at__ each other furiously."
+    },
+    "68": {
+      "q": "Find out the meaning of the underlined idiom. To succeed in life one should __burn the midnight oil__"
     }
   },
   "070-2022": {
@@ -466,6 +505,15 @@
         "C": "2a/bR",
         "D": "2a/R"
       }
+    },
+    "38": {
+      "q": "Identify the disease/disorder not related to __Kidney__ :\n(i)    Renal calculi\n(ii)    Gout\n(iii) Glomerulonephritis\n(iv) Myasthenia gravis"
+    },
+    "40": {
+      "q": "Which one of the following is/are sick-effects of use of __anabolic steroids__ in females?\n(i)    Abnormal menstrual cycle\n(ii)    Increased aggressiveness\n(iii) Excessive hair growth on face and body\n(iv) Uterine cancer"
+    },
+    "41": {
+      "q": "Cancer is __NOT__ caused due to :"
     }
   },
   "010-2023": {
@@ -512,6 +560,18 @@
     },
     "68": {
       "q": "(3 + 7) × 6 – 4 × (4 + 6) ="
+    },
+    "81": {
+      "q": "Choose the correct option to mean the same as the idiom given below : Are you okay? You  look a bit __down  in the mouth__."
+    },
+    "82": {
+      "q": "She travelled the world in __pursuit__ of her dreams. Choose the correct option from the choices below which would be a synonym to the underlined word"
+    },
+    "83": {
+      "q": "The man stood with his arms __akimbo__ smiling before the large mirror. Choose the correct option to mean the  underlined word"
+    },
+    "84": {
+      "q": "The summer sun was at it’s __zenith__ in a cloudless sky. Which of the options is not a synonym of the underlined word?"
     }
   },
   "052-2024": {
@@ -851,6 +911,9 @@
     },
     "78": {
       "q": "വില കാണുക :\n3000 ÷ 5² + 1200 ÷ 2³ − 2²"
+    },
+    "88": {
+      "q": "Select the most appropriate meaning of the idiom, __in black and white__ :"
     }
   },
   "133-2024": {
@@ -858,6 +921,9 @@
       "opts": {
         "D": "75"
       }
+    },
+    "89": {
+      "q": "Substitute the underlined phrase with suitable word from the following : Susan doesn’t go to church as she calls herself as __someone who doesn’t believe in the existence of God__."
     }
   },
   "072-2026": {
@@ -986,6 +1052,12 @@
     },
     "92": {
       "q": "കേരള പോലീസ് ആക്ടിലെ സെക്ഷൻ 37 പ്രകാരം താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി ?\ni) ആചാരം, മാന്യത, സ്വകാര്യത, മാന്യത എന്നിവ കണക്കിലെടുത്ത് സുരക്ഷ ഉറപ്പാക്കുന്നതിനോ ആസന്നമായ അപകടം ഒഴിവാക്കുന്നതിനോ വേണ്ടി ഓരോ പോലീസ് ഉദ്യോഗസ്ഥനും ഏത് സ്വകാര്യസ്ഥലത്തേക്കും പ്രവേശനം ഉണ്ടായിരിക്കും.\nii) ഈ അധികാരം വിനിയോഗിക്കുന്നതിന് മുമ്പ് കെട്ടിടത്തിന്റെയും പരിസരത്തിന്റെയും ചുമതലയുള്ള വ്യക്തിയുടെ സഹകരണവും സമ്മതവും നേടുന്നതിന് ഒരു പോലീസ് ഉദ്യോഗസ്ഥൻ പരമാവധി ശ്രമിക്കേണ്ടതാണ്."
+    },
+    "68": {
+      "q": "Choose the suitable idiom from the options to replace the underlined word. Riya does not like to go for parties. She goes to one __very rarely__."
+    },
+    "69": {
+      "q": "Pick out the synonym for the word underlined. A medicine that __mitigates__ the complications should be prescribed by the doctor."
     }
   },
   "019-2024": {
@@ -1167,6 +1239,15 @@
     },
     "76": {
       "q": "(0.36 × 6.25)/(0.5 × 0.5 × 0.06) ="
+    },
+    "87": {
+      "q": "Fill in the blank with the opposite of the underlined word : Swalih looked __cheerful__ where  as Sumin looked —————."
+    },
+    "88": {
+      "q": "Which is the apt synonym for the word underlined? The woman looked very __weak__."
+    },
+    "90": {
+      "q": "Pick out the correct sentence with the right phrasal verb for the underlined word : The doctor advised me to __abandon__ smoking."
     }
   },
   "112-2024": {
@@ -1202,6 +1283,9 @@
     },
     "71": {
       "q": "2ⁿ – 2ⁿ⁻² = 96 ആയാൽ n ന്റെ വില എന്ത്?"
+    },
+    "83": {
+      "q": "Identify the part of speech of the underlined word in the sentence below : She danced __gracefully__ in the spotlight during the performance"
     }
   },
   "057-2025": {
@@ -1245,6 +1329,9 @@
         "C": "n ഒരു ഒറ്റസംഖ്യ ആയാൽ n² – 1 എന്നതിനെ 8 കൊണ്ട് ഹരിക്കാം.",
         "D": "ഒരു ഒറ്റസംഖ്യയുടെ വർഗം 4M + 1 എന്ന രൂപത്തിൽ എഴുതാം. ( M ഒരു എണ്ണൽസംഖ്യ)"
       }
+    },
+    "62": {
+      "q": "Select the most appropriate antonym of the word, __indefatigable__"
     }
   },
   "022-2022": {
@@ -1270,6 +1357,12 @@
       "opts": {
         "D": "54102143"
       }
+    },
+    "89": {
+      "q": "Her health has always been very __fragile__. Pick out the word that is similar in meaning to the underlined word."
+    },
+    "90": {
+      "q": "He didn’t think of the __unwelcome consequence__ for his unwise action. Identify the single word that can replace the underlined words."
     }
   },
   "106-2022": {
@@ -1347,6 +1440,9 @@
         "C": "40/9",
         "D": "6/40"
       }
+    },
+    "67": {
+      "q": "The project report requires __a clear idea__. Replace the word underlined with a suitable word from the options :"
     }
   },
   "040-2023": {
@@ -1435,6 +1531,9 @@
     },
     "21": {
       "q": "ഭരണഘടനയിലെ സാംസ്കാരികവും വിദ്യാഭ്യാസപരവുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനയേത്?\n(i) ന്യൂനപക്ഷങ്ങൾക്ക് ഭാഷയും സംസ്കാരവും സംരക്ഷിക്കാം.\n(ii) ന്യൂനപക്ഷങ്ങൾക്ക് വിദ്യാഭ്യാസ സ്ഥാപനങ്ങൾ സ്ഥാപിക്കാം.\n(iii) ന്യൂനപക്ഷങ്ങൾക്ക് പൊതുവിദ്യാഭ്യാസ സ്ഥാപനങ്ങളിൽ മതപഠനാവകാശമുണ്ട്."
+    },
+    "65": {
+      "q": "He spoke very __diplomatically__. Identify the part of speech underlined"
     }
   },
   "161-2023": {
@@ -1575,6 +1674,12 @@
         "C": "6√3",
         "D": "8√3"
       }
+    },
+    "18": {
+      "q": "The antonym of __naive__ :"
+    },
+    "20": {
+      "q": "Our former Prime Minister, P.V. Narasimha Rao, was a __person who could speak many languages__. (give one-word substitute for the underlined words) :"
     }
   },
   "224-2023": {
@@ -1851,6 +1956,9 @@
     },
     "72": {
       "q": "ഒരു മട്ടത്രികോണത്തിന്റെ കർണ്ണം 1 1/2 മീറ്ററും മറ്റൊരുവശം 1/2 മീറ്ററും ആയാൽ അതിന്റെ ചുറ്റളവ് എന്ത്? (√2 = 1.41)"
+    },
+    "92": {
+      "q": "__മാരാർ__ ചെണ്ട കൊട്ടുന്നു. അടിവരയിട്ട പദം ഏത് വിഭാഗത്തിൽ പെടുന്നു?"
     }
   },
   "144-2023": {
@@ -2223,6 +2331,12 @@
     },
     "61": {
       "q": "ചേരുംപടി ചേർക്കുക :\n(i) ഓപ്പറേറ്റിംഗ് സിസ്റ്റം    (1) ഫയർഫോക്സ്\n(ii) ബ്രൌസർ    (2) പ്ലോട്ടർ\n(iii) ഇൻപുട്ട് ഡിവൈസ്    (3) ആൻഡ്രോയിഡ്\n(iv) ഔട്ട്പുട്ട് ഡിവൈസ്    (4) ജോയ് സ്റ്റിക്ക്"
+    },
+    "86": {
+      "q": "Identify the underlined words with correct parts of speech : We had an expensive and delicious dinner at __Italian__ restaurant."
+    },
+    "89": {
+      "q": "Find  out the meaning of the idiom underlined : She refused __to be led by the nose__"
     }
   },
   "149-2024": {
@@ -2324,6 +2438,12 @@
       "opts": {
         "D": "4"
       }
+    },
+    "81": {
+      "q": "Modern technology makes it easier than ever to __eavesdrop__ on electronic communication. Find the option that is closest in meaning to the underlined word."
+    },
+    "84": {
+      "q": "Pursuing a graduate degree from a reputable institution these days can cost __an arm and a leg__. Identify the meaning of the idiom underlined."
     }
   },
   "085-2025": {
@@ -2542,6 +2662,9 @@
     },
     "23": {
       "q": "വില്ലേജ് പഞ്ചായത്തുകൾ രൂപീകരിക്കാൻ സംസ്ഥാന ഗവണ്മെന്റുകളെ ചുമതലപ്പെടുത്തുന്ന ഭരണഘടനാ അനുച്ഛേദം :"
+    },
+    "93": {
+      "q": "ജനങ്ങൾക്കിടയിൽ __സ്വാധീന__മുണ്ടായിട്ടും അനന്തുവിന് വിജയിക്കാനായില്ല. – അടിവരയിട്ടിരിക്കുന്ന പദത്തിന്റെ വിപരീതപദം കണ്ടെത്തുക :"
     }
   },
   "078-2024": {
@@ -2762,7 +2885,7 @@
       "q": "Items required for cleaning a typewriter :\n(a)    Long brush, Polishing cloth\n(b)    Oil can, hat pin\n(c)    Petrol, Soft rag\n(d)  Screw driver, Cleaning paste\nWhich of the following is true in this?\n(i)    (a) and (b)\n(ii)    (b) and (c)\n(iii) (c) and (d)\n(iv) (d) and (a)"
     },
     "80": {
-      "q": "Put the phrases in the correct order to unscramble the sentence : the most interesting movies / I have ever seen / This is one of\n(a)    (b)    (c)"
+      "q": "Put the phrases in the correct order to unscramble the sentence : __the most interesting movies__ / __I have ever seen__ / __This is one of__\n(a)    (b)    (c)"
     }
   },
   "022-2024": {
@@ -2787,6 +2910,9 @@
     },
     "32": {
       "q": "പട്ടിക I (ആരോഗ്യക്ഷേമ പ്രവർത്തനങ്ങൾ), പട്ടിക II (ഗുണഭോക്താക്കൾ) എന്നിവയുമായി പൊരുത്തപ്പെടുന്ന ശരിയായ ഉത്തരം താഴെ നൽകിയിരിക്കുന്ന കോഡുകളിൽ നിന്ന് തെരഞ്ഞെടുക്കുക.\nപട്ടിക I | പട്ടിക II\na) മന്ദഹാസം പദ്ധതി | 1) നിരാലംബരായ വിധവകൾ\nb) സമന്വയ പരിപാടി | 2) കുറ്റകൃത്യത്തിൽ നിന്ന് രക്ഷപ്പെട്ടവർ (ഇരകൾ)\nc) അഭയകിരണം പദ്ധതി | 3) ഭിന്നശേഷിയുള്ളവർ\nd) നിരാമയ ആരോഗ്യ ഇൻഷൂറൻസ് സ്കീം | 4) ബിപിഎൽ വിഭാഗത്തിലെ മുതിർന്ന പൗരന്മാർ\n | 5) ട്രാൻസ്ജെൻഡേഴ്സ്"
+    },
+    "63": {
+      "q": "Siddharth is __a straight arrow__."
     }
   },
   "166-2023": {
@@ -2870,6 +2996,9 @@
     },
     "71": {
       "q": "K + 1/K − 2 = 0, K > 0 ആയാൽ K²⁹ + 1/K²⁹ − 2ന്റെ വില എത്ര ആകും ?"
+    },
+    "81": {
+      "q": "‘__Hurrah!__ He won the match.’ Identify the part of speech of the underlined word."
     }
   },
   "135-2023": {
@@ -2930,6 +3059,18 @@
     },
     "55": {
       "q": "x − 1/x = 2 ആയാൽ x² + 1/x² = ?"
+    },
+    "93": {
+      "q": "The word ‘__DEPOSITION__’ in legal context means Identify the option which is closest in meaning to the underlined word."
+    },
+    "96": {
+      "q": "One word substitute for __the killing of women and girls because of their gender__. Choose the suitable word for underlined sentence from the options."
+    },
+    "99": {
+      "q": "Their discussion always ended in __disagreement__. Pick out the antonym for the underlined word."
+    },
+    "100": {
+      "q": "Even though I was a beginner in this field, there had been my friend __to show me the ropes__. Identify the meaning of the underlined idiom."
     }
   },
   "070-2025": {
@@ -2957,6 +3098,9 @@
   "154-2024": {
     "77": {
       "q": "5/16 -ന്റെ ദശാംശ രൂപം എന്ത് ?"
+    },
+    "88": {
+      "q": "Identify the underlined word with correct parts of speech. A long night of travelling left me with __bloodshot__ eyes."
     }
   },
   "011-2025": {
@@ -3055,6 +3199,17 @@
     },
     "72": {
       "q": "(0.003 × 0.45) / 0.009 = ______"
+    },
+    "86": {
+      "q": "Replace the underlined word in the following sentence with the suitable phrasal verb: We will __cancel__ the trip if the weather is bad."
+    },
+    "91": {
+      "opts": {
+        "A": "ശിരസ്സിന്റെ __അർദ്ധം__ തല",
+        "B": "നിന്റെ ഈ വരവിന്റെ __ഉദ്ദേശം__ എന്ത്?",
+        "C": "എല്ലാത്തിനും ഒരേ __വ്യവസ്ഥ__ വേണ്ട",
+        "D": "നേതാവിനെ __ഐക്യകണ്ഠേന__ തെരഞ്ഞെടുത്തു"
+      }
     }
   },
   "151-2024": {
@@ -3316,6 +3471,9 @@
     },
     "59": {
       "q": "√[((0.27)² + (0.21)² + (0.29)²) / ((0.027)² + (0.021)² + (0.029)²)] ="
+    },
+    "63": {
+      "q": "Identify the part of speech of the underlined portion of the sentence given below I will die __before I yield__."
     }
   },
   "026-2022": {
@@ -3350,6 +3508,14 @@
     },
     "58": {
       "q": "x² + 1/x² = 223 എങ്കിൽ x + 1/x എത്ര ?"
+    },
+    "79": {
+      "opts": {
+        "A": "He seldom visits the library, __does he__ ?",
+        "B": "He seldom visits the library, __doesn’t he__ ?",
+        "C": "He seldom visits the library, __don’t he__ ?",
+        "D": "He seldom visits the library, __didn’t he__ ?"
+      }
     }
   },
   "076-2022": {
@@ -3552,6 +3718,9 @@
     },
     "57": {
       "q": "6 മിനിട്ടുകൊണ്ട് ഒരു ടാങ്കിന്റെ 3/5 ഭാഗം നിറഞ്ഞു. ഇനി നിറയാൻ എത്ര മിനിട്ടു വേണം ?"
+    },
+    "62": {
+      "q": "my grandparents used to give me a lot of __sagacious__ advice. Find the antonym for the word __sagacious__."
     }
   },
   "042-2023": {
@@ -3729,6 +3898,15 @@
         "C": "1 2/3 Km വടക്ക്",
         "D": "1 2/3 Km തെക്ക്"
       }
+    },
+    "65": {
+      "q": "Find the __odd__ one out"
+    },
+    "68": {
+      "q": "Change __into passive__ voice 'Raju has cleaned the plates'."
+    },
+    "69": {
+      "q": "Change __into indirect__ speech. Anna said, \"They have come here many times.\""
     }
   },
   "011-2024": {
@@ -4468,6 +4646,84 @@
       "opts": {
         "D": "None of the above"
       }
+    }
+  },
+  "149-2025": {
+    "81": {
+      "q": "__Oh!__ I just forgot to bring the book. Identify the part of speech of the underlined word."
+    }
+  },
+  "003-2026": {
+    "83": {
+      "q": "Replace the underlined words with one word in the following sentence: When I met my friend after several years, he/she spoke to me __with an unsatisfied desire__ about our good old school days."
+    },
+    "88": {
+      "q": "He was __trying to convince her, but it was pointless__.\nIn the above sentence, the underlined words can be replaced by an idiomatic expression. Choose the appropriate idiom from the list given below:"
+    }
+  },
+  "054-2026": {
+    "85": {
+      "q": "Pick out the correct prefix to get the opposite of the word __manage__."
+    }
+  },
+  "048-2026": {
+    "85": {
+      "q": "Pick out the correct prefix to get the opposite of the word \"__organize__\":"
+    }
+  },
+  "173-2025": {
+    "61": {
+      "q": "Read the Passage and answer the questions given below:\nWe walked the short distance in silence, even our foot steps muffled by the fog, and turned into the narrow entrance of an old building. As we mounted the creaking staircase, my nostrils were stung by the sick-sweet odour of illuminating gas. On the upper storey the __agitated__ land lady showed us to a bare little attic where, stretched on a narrow bed, lay the body of a young man.\n\nWhich of the following options are most similar in meaning to the word, agitated mentioned in the passage?\n(i) worried\n(ii) tranquilized\n(iii) troubled\n(iv) flustered"
+    },
+    "70": {
+      "q": "Select the most appropriate meaning of the given idiom:\nLife is full of __ups and downs__"
+    }
+  },
+  "132-2025": {
+    "66": {
+      "q": "അടിവരയിട്ട ശൈലിയുടെ (idiom) അർത്ഥം കണ്ടെത്തുക. My friend __has too many irons in the fire__."
+    },
+    "67": {
+      "q": "അടിവരയിട്ട വാക്കിന്റെ വിപരീതപദം കണ്ടെത്തുക. He seemed affected by __diffidence__."
+    },
+    "69": {
+      "q": "അടിവരയിട്ട വാക്കിന്റെ സമാനപദം (synonym) കണ്ടെത്തുക. I went for a picnic to relieve the __tedium__ of everyday life."
+    },
+    "72": {
+      "q": "അടിവരയിട്ട വാക്കുകൾക്ക് പകരം ഒറ്റപ്പദം തിരഞ്ഞെടുക്കുക. Raju is __a person who builds in or works with stone__."
+    },
+    "75": {
+      "q": "അടിവരയിട്ട വാക്കിന് അനുയോജ്യമായ ഫ്രേസൽ വെർബ് (phrasal verb) തിരഞ്ഞെടുക്കുക. Varun's parents help him to __overcome__ his difficulties."
+    }
+  },
+  "122-2025": {
+    "78": {
+      "q": "They __postponed__ the meeting due to an unexpected delay in processing the documents. (Pick a phrasal verb that can substitute the underlined word.)"
+    }
+  },
+  "081-2023": {
+    "66": {
+      "q": "What does the underlined idiom mean in this sentence? I cannot trust my friend as he is sure to __spill the beans__"
+    },
+    "69": {
+      "q": "My brother __rejected__ a job offer from an organization as the I pay was too low: What is an ideal phrasal verb that can be used instead of the C word rejected’?"
+    },
+    "90": {
+      "q": "‘‘മാതാവിൻ വാത്സല്യ__ദുഗ്ദ്ധം__ നുകർന്നാലേ പൈതങ്ങൾ പൂർണ്ണ വളർച്ച നേടൂ’’ അടിവരയിട്ട പദത്തിന് സമാനമായ പദമേത്?"
+    }
+  },
+  "004-2023": {
+    "65": {
+      "q": "Select the most appropriate option to substitute the underlined segment in the given sentence. If no substitution is required, select ‘No Improvement’. I have read __quite number of__ books."
+    },
+    "66": {
+      "q": "Choose the correct meaning of the underlined idiom. When the music was played the audience was __all ears__."
+    },
+    "85": {
+      "q": "‘‘__ചക്ഷു: ശ്രവണ__ ഗളസ്ഥമാം ദർദുരം ഭക്ഷണത്തിനപേക്ഷിക്കുന്നതുപോലെ’’ – ഈ വരികളിൽ അടിവരയിട്ട പദത്തിന്റെ സമാനപദം."
+    },
+    "94": {
+      "q": "‘‘ആർപ്പു വിളിക്കുവിനുണ്ണികളേ, യല കടലേ, __മേന്മേൽ__ കുരവയിടൂ, കൊ – ച്ചരുവികളേ, ചെറുകന്യകളേ, ന – ല്ലതിഥി നമുക്കിനിയാരിതു പോലെ’’. – തന്നിരിക്കുന്ന വരികളിൽ അടിവരയിട്ട പദത്തിൽ വരുന്ന സന്ധി."
     }
   }
 }
