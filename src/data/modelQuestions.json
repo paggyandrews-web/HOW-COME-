@@ -28219,5 +28219,205 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) Public Inquiry Law\n• ഇങ്ങനെയൊരു നിയമമോ പദമോ ഇന്ത്യൻ നിയമ വ്യവസ്ഥയിൽ ഇല്ല. 'Inquiry' അന്വേഷണമാണ്, കോടതിയിലെ ഹർജിയല്ല.\n• 🪤 PSC Trap: ആദ്യ വാക്ക് 'Public' ശരിയാക്കി വിശ്വാസ്യത കൂട്ടിയ option.\n\n(C) Penal Investigation Legislation\n• 'Penal' (ശിക്ഷാസംബന്ധം), 'Legislation' (നിയമനിർമ്മാണം) എന്നിവ നിയമമേഖലയിലെ യഥാർഥ വാക്കുകളാണെങ്കിലും ഈ expansion നിലവിലില്ല.\n• 🪤 PSC Trap: Legal വാക്കുകൾ നിരത്തി ശരിയാണെന്ന് തോന്നിപ്പിക്കുന്ന option.\n\n(D) People's Interest Liability\n• 'Liability' എന്നാൽ ബാധ്യത — കേസ് അല്ല. 'People's Interest' അർഥത്തിൽ അടുത്തുവരുമെങ്കിലും expansion തെറ്റാണ്.\n• 🪤 PSC Trap: 'Public' എന്നതിന് പകരം 'People's' വെച്ച് അർഥസാമ്യം കൊണ്ട് കുഴപ്പിക്കുന്ന option.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'PIL = Public-ന് വേണ്ടി Interest എടുത്ത് Litigation' — 'പൊതുജനത്തിനായി ഒരു കേസ്'.\n• Word family: litigation (കേസ്), litigant (കേസ് നടത്തുന്നയാൾ), litigate (കേസ് നടത്തുക) — L = Law Court.\n• PSC exam strategy: Abbreviation ചോദ്യങ്ങളിൽ expansion-ലെ അവസാന വാക്ക് ആ സംഗതിയുടെ തരം പറയും (Report, Act, Litigation, Board). 'കോടതിയിലെ ഹർജി' എന്ന അർഥത്തിന് ചേരുന്ന 'Litigation' ഉള്ള option തിരഞ്ഞെടുക്കുക."
     }
+  },
+  {
+    "id": "HC-DAILY-2027-01-02-Q1",
+    "paperId": "HC-DAILY-2027-01-02",
+    "questionNumber": 1,
+    "topic": "Auxiliary Verbs",
+    "topicDetail": "past obligation: had to + V1 (must has no past form)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct auxiliary to complete the sentence.\nThe bus strike stopped all services, so we ____________ walk to the railway station yesterday.",
+    "optionA": "must",
+    "optionB": "ought",
+    "optionC": "had to",
+    "optionD": "need",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) had to\n\n• വാക്യത്തിലെ 'yesterday' കാണിക്കുന്നത് കാര്യം കഴിഞ്ഞുപോയ സമയത്താണ് നടന്നത് എന്നാണ്.\n• ബസ് സമരം കാരണം നടക്കാതെ വേറെ വഴിയില്ലായിരുന്നു — അതായത് 'നിർബന്ധമായും ചെയ്യേണ്ടിവന്നു' എന്ന past obligation.\n• Past-ലെ നിർബന്ധം പറയാൻ ഇംഗ്ലീഷിൽ ഉപയോഗിക്കുന്നത് had to + V1 ആണ്: 'we had to walk to the railway station yesterday'.\n• 'had to' എന്നാൽ 'ചെയ്യേണ്ടി വന്നു' — ഈ ഒരു feel ഓർത്താൽ മതി.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Present-ൽ must / have to + V1 → Past-ൽ had to + V1 മാത്രം.\n• 'must'-ന് സ്വന്തമായി ഒരു past form ഇല്ല. അതുകൊണ്ട് കഴിഞ്ഞുപോയ നിർബന്ധം പറയാൻ must-ന് പകരം had to വരും.\n• 'must have + V3' എന്നത് past obligation അല്ല — കഴിഞ്ഞ കാര്യത്തെക്കുറിച്ചുള്ള ഉറപ്പുള്ള ഊഹമാണ് (He must have missed the bus = അവൻ ബസ് മിസ്സ് ചെയ്തിട്ടുണ്ടാകും).\n• Negative: didn't have to + V1 = 'ചെയ്യേണ്ടി വന്നില്ല' (We didn't have to wait).\n• ⭐ PSC ആവർത്തനം: must / have to / had to / must have വ്യത്യാസം Auxiliary Verbs ചോദ്യങ്ങളിൽ പതിവായി വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The lift was not working, so I had to climb six floors.\n  2. My brother had to repeat the test last year.\n  3. We had to cancel the trip because of the heavy rain.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) must\n• must ഇപ്പോഴത്തെയോ വരാനിരിക്കുന്നതോ ആയ നിർബന്ധം പറയാനാണ്. 'yesterday' ഉള്ള വാക്യത്തിൽ past obligation ആയി must ചേരില്ല.\n• 🪤 PSC Trap: 'നിർബന്ധം' എന്ന അർഥം കണ്ട് ഉടനെ must എടുപ്പിക്കാനുള്ള option.\n\n(B) ought\n• ought-ന് ശേഷം എപ്പോഴും 'to' വേണം (ought to + V1). ഇവിടെ 'ought walk' എന്ന് ആകുന്നു — അത് തെറ്റ്. മാത്രമല്ല ought to എന്നത് ഉപദേശം / ധാർമ്മിക കടമയാണ്; past-ൽ നടന്ന ഒരു പുറം നിർബന്ധം അത് കാണിക്കില്ല.\n• 🪤 PSC Trap: 'to' ഇല്ലാതെ ought കൊടുത്ത് ശ്രദ്ധ പരീക്ഷിക്കുന്ന option.\n\n(D) need\n• Modal ആയി 'need' (to ഇല്ലാതെ) negative-ലും question-ലും മാത്രമേ വരൂ — 'You need not walk', 'Need we walk?'. Positive വാക്യത്തിൽ 'we need walk' തെറ്റാണ്.\n• 🪤 PSC Trap: need = ആവശ്യം എന്ന അർഥം കണ്ട് തിരഞ്ഞെടുപ്പിക്കാനുള്ള option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Must-ന് ഇന്നലെ ഇല്ല!' — must-നോട് yesterday ചേർക്കേണ്ടി വന്നാൽ അത് had to ആയി മാറും.\n• Rule family: must → had to (past obligation); can → could; will → would; may → might.\n• PSC exam strategy: ബ്ലാങ്കിന് ചുറ്റും yesterday, last week, last night പോലുള്ള past signal ഉണ്ടോ എന്ന് ആദ്യം നോക്കുക. ഉണ്ടെങ്കിൽ obligation-ന് had to തന്നെ — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-02-Q2",
+    "paperId": "HC-DAILY-2027-01-02",
+    "questionNumber": 2,
+    "topic": "Infinitive and Gerunds",
+    "topicDetail": "feel like + gerund (V-ing)",
+    "difficulty": "easy",
+    "questionText": "Choose the correct option to complete the sentence.\nAfter the long night shift at the hospital, Shalini did not feel like ____________ dinner.",
+    "optionA": "cook",
+    "optionB": "to cook",
+    "optionC": "cooked",
+    "optionD": "cooking",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) cooking\n\n• 'feel like' എന്നാൽ 'ചെയ്യാൻ തോന്നുക, മനസ്സ് വരിക' എന്നർഥം.\n• 'feel like'-ലെ 'like' ഇവിടെ ഒരു preposition പോലെയാണ് പ്രവർത്തിക്കുന്നത്. Preposition-ന് ശേഷം verb വരുമ്പോൾ അത് V-ing (gerund) ആകണം.\n• അതുകൊണ്ട് 'Shalini did not feel like cooking dinner' = 'ഷാലിനിക്ക് അത്താഴം ഉണ്ടാക്കാൻ മനസ്സ് വന്നില്ല'.\n• നീണ്ട night shift കഴിഞ്ഞ ക്ഷീണം — ആ സന്ദർഭത്തിന് ഈ അർഥം നന്നായി ചേരുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: feel like + V-ing  /  feel like + noun\n• 'feel like' കഴിഞ്ഞ് ഒരിക്കലും to + V1 വരില്ല. Noun-ഉം വരാം: 'I feel like a cup of tea'.\n• ഇതേ കുടുംബത്തിൽ preposition-ന് ശേഷം gerund വരുന്ന മറ്റ് പ്രയോഗങ്ങൾ: look forward to + V-ing, be used to + V-ing, insist on + V-ing, succeed in + V-ing.\n• ⭐ PSC ആവർത്തനം: verb-ന് ശേഷം gerund വേണോ infinitive വേണോ എന്ന ചോദ്യം PSC-യിൽ വളരെ സാധാരണമാണ് (enjoy, avoid, give up, can't help, feel like…).\n• ഉദാഹരണ sentences:\n  1. I don't feel like going out in this rain.\n  2. After the match, the players felt like celebrating.\n  3. Do you feel like watching a movie tonight?",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) cook\n• Bare infinitive (V1) make, let, can, should പോലുള്ളവയ്ക്ക് ശേഷമാണ് വരുന്നത്. 'feel like cook' തെറ്റാണ്.\n• 🪤 PSC Trap: 'did not' കണ്ട് ശേഷം V1 വേണം എന്ന് തോന്നിപ്പിക്കാനുള്ള option — പക്ഷേ 'did not'-ന്റെ V1 'feel' ആണ്, blank അല്ല.\n\n(B) to cook\n• 'would like to cook' ശരിയാണ്, പക്ഷേ 'feel like to cook' തെറ്റാണ്.\n• 🪤 PSC Trap: 'would like to' എന്ന പരിചിതമായ രൂപവുമായി കൂട്ടിക്കുഴയ്ക്കാനുള്ള option.\n\n(C) cooked\n• V3 (past participle) ഇവിടെ അർഥമില്ലാത്തതാണ് — passive-ഉം perfect-ഉം ഇല്ല.\n• 🪤 PSC Trap: 'did not' past ആയതുകൊണ്ട് past form എടുപ്പിക്കാനുള്ള option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Feel like-ന് ശേഷം ing-ന്റെ feel!' — feel like cooking, feel like sleeping, feel like crying.\n• Rule family: would like TO + V1 (ആഗ്രഹം)  vs  feel like + V-ING (തോന്നൽ). രണ്ടും ഒരുമിച്ച് പഠിച്ചാൽ ഒരിക്കലും miss ആകില്ല.\n• PSC exam strategy: blank-ന് തൊട്ടുമുമ്പ് feel like, look forward to, insist on, succeed in പോലുള്ള preposition-ൽ അവസാനിക്കുന്ന പ്രയോഗം ഉണ്ടോ എന്ന് നോക്കുക. ഉണ്ടെങ്കിൽ V-ing. (ശ്രദ്ധിക്കുക: would like-ന് ശേഷം to + V1.)"
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-02-Q3",
+    "paperId": "HC-DAILY-2027-01-02",
+    "questionNumber": 3,
+    "topic": "Degrees of Comparison",
+    "topicDetail": "superlative of a one-syllable adjective: the + -est (no double superlative)",
+    "difficulty": "easy",
+    "questionText": "Choose the correct sentence.",
+    "optionA": "Mrs. Thomas is the most kindest teacher in our school.",
+    "optionB": "Mrs. Thomas is the kindest teacher in our school.",
+    "optionC": "Mrs. Thomas is a kindest teacher in our school.",
+    "optionD": "Mrs. Thomas is the more kinder teacher in our school.",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) Mrs. Thomas is the kindest teacher in our school.\n\n• 'kind' ഒരു syllable മാത്രമുള്ള adjective ആണ്. ഇത്തരം വാക്കുകളുടെ superlative -est ചേർത്താണ് ഉണ്ടാക്കുന്നത്: kind → kinder → kindest.\n• Superlative-ന് മുന്നിൽ 'the' വേണം — 'the kindest teacher in our school'.\n• 'in our school' എന്ന് പറഞ്ഞ് ഒരു കൂട്ടത്തിൽ ഏറ്റവും മികച്ചതിനെ ചൂണ്ടിക്കാട്ടുന്നതുകൊണ്ട് superlative തന്നെയാണ് ശരി.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: ഒരു syllable → the + adj-est;  മിക്ക നീണ്ട adjectives → the most + adj.  ഒരേ സമയം രണ്ടും പാടില്ല.\n• 'most kindest', 'more kinder' എന്നത് double comparison ആണ് — -er/-est ഉം more/most ഉം ഒരുമിച്ച് ഉപയോഗിക്കുന്നത് തെറ്റാണ്.\n• Superlative-ന് മുന്നിൽ 'a' അല്ല, 'the' ആണ് വരുന്നത്, കാരണം അത് ഒരു കൂട്ടത്തിലെ ഒരേയൊരു 'ഏറ്റവും' ആണ്.\n• ⭐ PSC ആവർത്തനം: 'most cheapest', 'more better' പോലുള്ള double comparison തെറ്റുകൾ PSC-യിൽ ആവർത്തിച്ച് വരുന്ന trap ആണ്.\n• ഉദാഹരണ sentences:\n  1. Anu is the youngest member of the team.\n  2. This is the most beautiful beach in Kerala.\n  3. This is the shortest route to the market.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) …the most kindest teacher…\n• 'most'-ഉം '-est'-ഉം ഒരുമിച്ച് — double superlative. ഇത് തെറ്റാണ്.\n• 🪤 PSC Trap: 'most' കൂടി ചേർത്താൽ കൂടുതൽ ഊന്നൽ കിട്ടും എന്ന് തോന്നിപ്പിക്കുന്ന option.\n\n(C) …a kindest teacher…\n• Superlative-ന് മുന്നിൽ 'a' ചേരില്ല; 'the' വേണം.\n• 🪤 PSC Trap: വാക്ക് ശരിയായ രൂപത്തിലാണ്, article മാത്രം തെറ്റാണ് — ഓടിച്ച് വായിച്ചാൽ ശ്രദ്ധിക്കാതെ പോകും.\n\n(D) …the more kinder teacher…\n• 'more'-ഉം '-er'-ഉം ഒരുമിച്ച് — double comparative. മാത്രമല്ല, രണ്ടിലധികം പേരിൽ നിന്ന് ഒരാളെ തിരഞ്ഞെടുക്കുമ്പോൾ comparative അല്ല, superlative ആണ് വേണ്ടത്.\n• 🪤 PSC Trap: 'more' കണ്ട് comparison ആണെന്ന് തോന്നിപ്പിക്കുന്ന option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ഒരു വാക്കിന് ഒരു മാർക്കർ മാത്രം!' — ഒന്നുകിൽ -est, അല്ലെങ്കിൽ most. രണ്ടും കണ്ടാൽ ഉടൻ വെട്ടുക.\n• Rule family: kind–kinder–kindest; tall–taller–tallest; careful–more careful–most careful; good–better–best (irregular).\n• PSC exam strategy: 'Choose the correct sentence' കണ്ടാൽ ആദ്യം more/most-ഉം -er/-est-ഉം ഒരുമിച്ചുള്ള options വെട്ടിക്കളയുക; പിന്നെ article (a/the) നോക്കുക. ബാക്കിയാവുന്നതാണ് ഉത്തരം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-02-Q4",
+    "paperId": "HC-DAILY-2027-01-02",
+    "questionNumber": 4,
+    "topic": "Types of Sentences",
+    "topicDetail": "Imperative + and → complex (If-clause of condition)",
+    "difficulty": "medium",
+    "questionText": "Choose the complex form of the following sentence.\nLeave now, and you will catch the last ferry to Vypin.",
+    "optionA": "If you leave now, you will catch the last ferry to Vypin.",
+    "optionB": "Leave now to catch the last ferry to Vypin.",
+    "optionC": "You leave now and catch the last ferry to Vypin.",
+    "optionD": "Unless you leave now, you will catch the last ferry to Vypin.",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) If you leave now, you will catch the last ferry to Vypin.\n\n• 'Leave now, and you will catch…' എന്ന വാക്യം ഒരു നിബന്ധന (condition) ആണ് പറയുന്നത് — 'ഇപ്പോൾ ഇറങ്ങിയാൽ അവസാന ഫെറി കിട്ടും'.\n• Complex sentence-ൽ ഒരു main clause-ഉം ഒരു subordinate clause-ഉം വേണം. 'If you leave now' എന്നത് condition പറയുന്ന adverb clause ആണ്; 'you will catch the last ferry to Vypin' main clause.\n• അർഥം ഒട്ടും മാറാതെ രൂപം മാത്രം complex ആയി മാറിയത് (A)-ൽ മാത്രമാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Imperative + and + result  →  If + you + V1…, you will + V1…\n• Imperative + or + result  →  If you do not… / Unless you…  (ഉദാ: Hurry, or you will miss the bus → Unless you hurry, you will miss the bus.)\n• Simple sentence = ഒരു finite verb മാത്രം; Compound = and/but/or കൊണ്ട് ചേർത്ത രണ്ട് main clauses; Complex = main clause + subordinate clause (if, because, when, though…).\n• ⭐ PSC ആവർത്തനം: Simple ↔ Compound ↔ Complex മാറ്റങ്ങൾ Types of Sentences-ൽ പതിവായി ചോദിക്കാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. Study regularly, and you will clear the test. → If you study regularly, you will clear the test.\n  2. Save water, and you will never face a shortage. → If you save water, you will never face a shortage.\n  3. Run fast, or you will lose the race. → Unless you run fast, you will lose the race.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) Leave now to catch the last ferry to Vypin.\n• ഇതിൽ ഒരു finite verb (Leave) മാത്രം; 'to catch' infinitive ആണ്. അതുകൊണ്ട് ഇത് simple sentence ആണ്, complex അല്ല.\n• 🪤 PSC Trap: അർഥം ഏകദേശം ഒന്നായതിനാൽ ശരിയെന്ന് തോന്നിപ്പിക്കും — പക്ഷേ ചോദ്യം complex form ആണ്.\n\n(C) You leave now and catch the last ferry to Vypin.\n• 'and' കൊണ്ട് ചേർത്ത രണ്ട് action — compound pattern. മാത്രമല്ല condition-ന്റെ അർഥം (ഇറങ്ങിയാൽ മാത്രം കിട്ടും) നഷ്ടമായി.\n• 🪤 PSC Trap: യഥാർഥ വാക്യത്തിലെ വാക്കുകൾ അതേപടി നിലനിർത്തിയ option.\n\n(D) Unless you leave now, you will catch the last ferry to Vypin.\n• Unless = If…not. ഇതിന്റെ അർഥം 'ഇപ്പോൾ ഇറങ്ങിയില്ലെങ്കിൽ ഫെറി കിട്ടും' — യഥാർഥ അർഥത്തിന്റെ നേർ വിപരീതം.\n• 🪤 PSC Trap: Complex രൂപമാണ്, പക്ഷേ അർഥം തലകീഴായി മറിഞ്ഞു. 'or' വാക്യങ്ങൾക്കുള്ള unless ഇവിടെ കൊണ്ടുവന്ന് കുഴപ്പിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'AND → IF, OR → UNLESS'. കല്പന + and = ചെയ്താൽ; കല്പന + or = ചെയ്തില്ലെങ്കിൽ.\n• Rule family: Imperative + and → If…; Imperative + or → Unless… / If…not…\n• PSC exam strategy: Transformation ചോദ്യങ്ങളിൽ രണ്ട് കാര്യം ഉറപ്പാക്കുക — (1) ചോദിച്ച type (simple/compound/complex) തന്നെയാണോ, (2) അർഥം മാറിയിട്ടുണ്ടോ. രണ്ടും ശരിയായ option മാത്രമേ ഉത്തരമാകൂ."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-02-Q5",
+    "paperId": "HC-DAILY-2027-01-02",
+    "questionNumber": 5,
+    "topic": "Parts of Speech",
+    "topicDetail": "'while' as a noun (for a while = a period of time)",
+    "difficulty": "medium",
+    "questionText": "Identify the part of speech of the word in italics.\nThe doctor asked the patient to rest for a __while__ before the next test.",
+    "optionA": "Conjunction",
+    "optionB": "Adverb",
+    "optionC": "Preposition",
+    "optionD": "Noun",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) Noun\n\n• 'for a while' എന്നാൽ 'കുറച്ചു നേരം' എന്നർഥം. ഇവിടെ 'while' ഒരു സമയദൈർഘ്യത്തെ (period of time) സൂചിപ്പിക്കുന്നു.\n• 'while'-ന് മുന്നിൽ article 'a' ഉണ്ട്, അതിന് മുന്നിൽ preposition 'for' ഉണ്ട്. Article-ഉം preposition-ഉം വരുന്നത് noun-ന്റെ മുന്നിലാണ് — 'for a minute', 'for a day' എന്നതുപോലെ.\n• അതുകൊണ്ട് ഈ വാക്യത്തിൽ 'while' ഒരു noun ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Part of speech തീരുമാനിക്കുന്നത് വാക്കല്ല, വാക്യത്തിലെ ജോലിയാണ്.\n• 'while'-ന്റെ മൂന്ന് മുഖങ്ങൾ:\n  – Conjunction: രണ്ട് clause-കളെ ചേർക്കുമ്പോൾ — She sang while she cooked.\n  – Noun: a/the/for കൂടെ സമയദൈർഘ്യം പറയുമ്പോൾ — Wait for a while.\n  – Verb: 'while away' = സമയം ചെലവഴിക്കുക — We whiled away the evening playing cards.\n• 'awhile' (ഒറ്റ വാക്ക്) ആണ് adverb: 'Rest awhile.' 'a while' (രണ്ട് വാക്ക്) ആകുമ്പോൾ while noun ആണ്.\n• ⭐ PSC ആവർത്തനം: ഒരേ വാക്ക് വ്യത്യസ്ത part of speech ആയി വരുന്ന ചോദ്യങ്ങൾ (since, before, round, fast…) PSC-യിൽ വളരെ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. The shop will open after a while. (Noun)\n  2. Keep the milk on the stove while I answer the phone. (Conjunction)\n  3. The old men whiled away the afternoon at the tea shop. (Verb)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Conjunction\n• Conjunction ആകുമ്പോൾ 'while'-ന് ശേഷം ഒരു clause (while she cooked) അല്ലെങ്കിൽ ചുരുക്കിയ clause (while walking, while at work) വരും. ഇവിടെ 'while'-ന് മുന്നിൽ article 'a' ഉണ്ട്, ശേഷം clause ഒന്നുമില്ല.\n• 🪤 PSC Trap: 'while' മിക്കപ്പോഴും conjunction ആയി കാണുന്നതുകൊണ്ട് ഓർമ്മയിൽ നിന്ന് ഉടൻ എടുപ്പിക്കുന്ന option.\n\n(B) Adverb\n• Adverb രൂപം ഒറ്റ വാക്കായ 'awhile' ആണ്. 'a while' എന്നതിൽ article ഉള്ളതുകൊണ്ട് while noun ആണ്.\n• 🪤 PSC Trap: 'കുറച്ചു നേരം' എന്ന സമയസൂചന കണ്ട് adverb ആണെന്ന് തോന്നിപ്പിക്കുന്ന option.\n\n(C) Preposition\n• Preposition 'for' ആണ്; 'while' അതിന്റെ object ആണ്. standard English-ൽ 'while' preposition ആയി ഉപയോഗിക്കാറില്ല.\n• 🪤 PSC Trap: 'for' തൊട്ടടുത്തുള്ളതുകൊണ്ട് preposition എന്ന label-ലേക്ക് ശ്രദ്ധ തിരിക്കുന്ന option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'a while' — മുന്നിൽ a ഉള്ള while noun-ന്റെ വീട്! a while, a minute, a moment — എല്ലാം noun.\n• Word family: a while (noun) · awhile (adverb) · while (conjunction) · while away (verb).\n• PSC exam strategy: Part of speech ചോദ്യത്തിൽ വാക്കിന്റെ തൊട്ടുമുന്നിലും പിന്നിലും എന്താണ് എന്ന് നോക്കുക. മുന്നിൽ article ആണെങ്കിൽ noun; പിന്നിൽ ഒരു മുഴുവൻ clause ആണെങ്കിൽ conjunction."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-02-Q6",
+    "paperId": "HC-DAILY-2027-01-02",
+    "questionNumber": 6,
+    "topic": "Foreign Words and Phrases",
+    "topicDetail": "volte-face (French/Italian): a complete reversal of opinion or policy",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the foreign phrase in italics.\nAfter promising to cut the hostel fees, the management did a complete __volte-face__ and raised them instead.",
+    "optionA": "a careful review of the accounts",
+    "optionB": "a sudden reversal of opinion or policy",
+    "optionC": "a public apology",
+    "optionD": "a polite refusal",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) a sudden reversal of opinion or policy\n\n• 'volte-face' എന്നാൽ നിലപാട് പെട്ടെന്ന് പൂർണ്ണമായി തിരിച്ചുമാറ്റുക — 'മലക്കം മറിയുക' എന്ന് നമ്മൾ പറയുന്നതുപോലെ.\n• വാക്യത്തിൽ മാനേജ്മെന്റ് ആദ്യം ഫീസ് കുറയ്ക്കുമെന്ന് പറഞ്ഞു, പിന്നെ നേരെ വിപരീതമായി ഫീസ് കൂട്ടി — ഇതാണ് volte-face.\n• Etymology: Italian 'voltafaccia' (volta = തിരിയുക, faccia = മുഖം) → French 'volte-face' = 'മുഖം തിരിക്കൽ'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: volte-face = U-turn in opinion / policy (നിലപാടിൽ U-turn).\n• സാധാരണയായി 'do a volte-face' അല്ലെങ്കിൽ 'make a volte-face' എന്നാണ് ഉപയോഗം; പത്രങ്ങളിൽ രാഷ്ട്രീയ നിലപാട് മാറ്റത്തെക്കുറിച്ച് പറയുമ്പോൾ ഏറെ കാണാം.\n• ഇതേ കുടുംബത്തിലെ മറ്റ് French പ്രയോഗങ്ങൾ: fait accompli (നടന്നുകഴിഞ്ഞ കാര്യം), faux pas (സാമൂഹിക അബദ്ധം), coup d'état (ഭരണ അട്ടിമറി).\n• ⭐ PSC ആവർത്തനം: Foreign Words and Phrases മിക്ക PSC പരീക്ഷകളിലും കാണാറുണ്ട്; French, Latin പ്രയോഗങ്ങൾ ആണ് കൂടുതൽ.\n• ഉദാഹരണ sentences:\n  1. The minister's volte-face on the new tax surprised everyone.\n  2. After opposing the project for years, the council did a complete volte-face.\n  3. Her sudden volte-face left her supporters confused.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) a careful review of the accounts\n• കണക്കുകൾ ശ്രദ്ധയോടെ പരിശോധിക്കുക എന്നത് audit ആണ്, volte-face അല്ല.\n• 🪤 PSC Trap: ഫീസ്, മാനേജ്മെന്റ് എന്ന സന്ദർഭം കണ്ട് കണക്കുമായി ബന്ധപ്പെടുത്തി ചിന്തിപ്പിക്കുന്ന option.\n\n(C) a public apology\n• പരസ്യമായ ക്ഷമാപണം — ഇതിന് നിലപാട് മാറ്റവുമായി ബന്ധമില്ല; വാക്യത്തിൽ ആരും ക്ഷമ ചോദിക്കുന്നില്ല.\n• 🪤 PSC Trap: വാക്ക് ഓർമ്മയില്ലാത്തവർ 'face' എന്ന ഭാഗം കണ്ട് 'face the public' എന്ന് ഊഹിക്കാനുള്ള option.\n\n(D) a polite refusal\n• മാന്യമായ നിരസിക്കൽ — വാക്യത്തിൽ മാനേജ്മെന്റ് ഒന്നും നിരസിക്കുന്നില്ല, അവർ നിലപാട് തിരിക്കുകയാണ്.\n• 🪤 PSC Trap: 'വാക്ക് മാറ്റി' എന്ന നെഗറ്റീവ് tone കണ്ട് refusal എന്ന് കരുതിക്കാനുള്ള option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'VOLTE = VOLT ആയി തിരിഞ്ഞു, FACE = മുഖം' — കറന്റടിച്ചപോലെ മുഖം നേരെ തിരിച്ചുവെച്ചു! (ഇത് ഓർമ്മസൂത്രം മാത്രം; volt എന്ന വാക്കുമായി ബന്ധമില്ല.)\n• Phrase family: volte-face, U-turn, about-turn, flip-flop — എല്ലാം നിലപാട് മാറ്റം.\n• PSC exam strategy: Foreign phrase ചോദ്യങ്ങളിൽ വാക്യത്തിലെ 'മുമ്പ്' എന്നതും 'ശേഷം' എന്നതും താരതമ്യം ചെയ്യുക. വാക്യം തന്നെ മിക്കപ്പോഴും അർഥം പറഞ്ഞുതരും."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-02-Q7",
+    "paperId": "HC-DAILY-2027-01-02",
+    "questionNumber": 7,
+    "topic": "Singular and Plural",
+    "topicDetail": "Latin plural: genus → genera",
+    "difficulty": "hard",
+    "questionText": "Choose the correct plural form of the word 'genus'.",
+    "optionA": "genera",
+    "optionB": "generae",
+    "optionC": "geni",
+    "optionD": "genii",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) genera\n\n• 'genus' എന്നത് ജീവശാസ്ത്രത്തിലെ ഒരു വർഗ്ഗീകരണ വിഭാഗമാണ് — species-നും family-ക്കും ഇടയിലുള്ള ജനുസ്സ്.\n• ഇത് Latin-ൽ നിന്ന് വന്ന വാക്കാണ്. Latin-ൽ ഇതിന്റെ മൂലരൂപം 'gener-' ആണ്, അതുകൊണ്ട് plural 'genera' ആകുന്നു.\n• 'general', 'generation', 'genre' എന്നീ വാക്കുകളും ഇതേ മൂലത്തിൽ നിന്നാണ് — ഇത് ഓർത്താൽ 'genera' എളുപ്പം ഓർമ്മ നിൽക്കും.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: genus → genera  (-us → -era, ചില Latin വാക്കുകളിൽ മാത്രം)\n• Latin -us വാക്കുകൾക്ക് സാധാരണ plural -i ആണ് (nucleus → nuclei, alumnus → alumni). പക്ഷേ genus, corpus പോലുള്ള ചില വാക്കുകൾ ഈ നിയമം പാലിക്കില്ല: genus → genera, corpus → corpora.\n• Latin/Greek plural pattern-കൾ: -us → -i, -um → -a (bacterium → bacteria) — Latin; -is → -es (crisis → crises), -on → -a (criterion → criteria) — Greek.\n• ⭐ PSC ആവർത്തനം: Latin, Greek വാക്കുകളുടെ plural (crises, criteria, phenomena, nuclei) PSC-യിലെ ഇഷ്ടവിഷയമാണ്.\n• ഉദാഹരണ sentences:\n  1. The lion and the tiger belong to the same genus, Panthera.\n  2. Scientists have described several new genera of fungi this year.\n  3. Many genera of orchids grow in the Western Ghats.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) generae\n• ഇങ്ങനെ ഒരു രൂപം ഇല്ല. -ae plural -a-യിൽ അവസാനിക്കുന്ന വാക്കുകൾക്കാണ് (larva → larvae, formula → formulae).\n• 🪤 PSC Trap: 'genera'-യോട് ഒരു -e കൂടി ചേർത്ത് larvae പോലെ തോന്നിപ്പിക്കുന്ന option.\n\n(C) geni\n• -us → -i എന്ന സാധാരണ നിയമം genus-ന് ബാധകമല്ല; 'geni' എന്ന രൂപം ഇല്ല.\n• 🪤 PSC Trap: nucleus → nuclei എന്ന pattern അന്ധമായി പ്രയോഗിപ്പിക്കാനുള്ള option.\n\n(D) genii\n• 'genii' എന്നത് 'genius' (ആത്മാവ്, ജിന്ന് എന്ന അർഥത്തിൽ) എന്ന വാക്കിന്റെ plural ആണ്, genus-ന്റേതല്ല.\n• 🪤 PSC Trap: genus, genius എന്ന കാഴ്ചയിൽ സാമ്യമുള്ള രണ്ട് വാക്കുകൾ കൂട്ടിക്കുഴയ്ക്കാനുള്ള option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'GENus → GENERAtion' — genera എന്നത് generation-ന്റെ തുടക്കം തന്നെ!\n• Word family: genus → genera; corpus → corpora; opus → opera (കല/സംഗീത രചന).\n• PSC exam strategy: Latin plural ചോദ്യങ്ങളിൽ എല്ലാ -us വാക്കിനും -i ഇടരുത്. ആദ്യം വാക്കിന്റെ ഇംഗ്ലീഷ് ബന്ധുക്കളെ (general, generation) ഓർക്കുക — അവയിലെ 'gener-' ആണ് plural-ന്റെ താക്കോൽ."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-02-Q8",
+    "paperId": "HC-DAILY-2027-01-02",
+    "questionNumber": 8,
+    "topic": "Idioms",
+    "topicDetail": "hang by a thread = be in a very uncertain, dangerous state",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the idiom in italics.\nWith only a week's funds left, the village library's survival was __hanging by a thread__.",
+    "optionA": "growing slowly but steadily",
+    "optionB": "completely certain",
+    "optionC": "in a very uncertain and dangerous state",
+    "optionD": "under government protection",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) in a very uncertain and dangerous state\n\n• 'hanging by a thread' എന്നാൽ 'ഒരു നൂലിൽ തൂങ്ങിക്കിടക്കുക' — ഏത് നിമിഷവും പൊട്ടി വീഴാവുന്ന അവസ്ഥ.\n• മലയാളത്തിൽ 'ഒരു നൂലിഴയിൽ' എന്ന് പറയുന്നതിന് തുല്യം.\n• ഒരാഴ്ചത്തേക്കുള്ള ഫണ്ട് മാത്രം ബാക്കി — ലൈബ്രറി നിലനിൽക്കുമോ എന്ന് തീർച്ചയില്ല. അതുകൊണ്ട് അതിന്റെ നിലനിൽപ്പ് hanging by a thread.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: hang by a thread = in great danger / very uncertain / about to fail\n• Idioms-ന്റെ അർഥം വാക്കുകളുടെ നേരർഥത്തിൽ നിന്നല്ല, ചിത്രത്തിൽ നിന്നാണ് മനസ്സിലാക്കേണ്ടത് — ഒരു നേർത്ത നൂലിൽ തൂങ്ങുന്ന ഭാരം സങ്കൽപ്പിക്കുക.\n• Origin: Damocles-ന്റെ കഥ — രാജസിംഹാസനത്തിന് മുകളിൽ ഒരു കുതിരരോമത്തിൽ തൂക്കിയിട്ട വാൾ. അതിൽ നിന്നാണ് ഈ ചിത്രം പ്രചാരത്തിലായത് എന്ന് പറയപ്പെടുന്നു.\n• ഇതേ അർഥമുള്ള മറ്റ് പ്രയോഗങ്ങൾ: on a knife-edge, in the balance, in jeopardy.\n• ⭐ PSC ആവർത്തനം: Idioms ഏകദേശം എല്ലാ PSC English section-ലും ഉണ്ട്; അപകടം/അനിശ്ചിതത്വം കാണിക്കുന്ന idioms പ്രത്യേകം ശ്രദ്ധിക്കുക.\n• ഉദാഹരണ sentences:\n  1. After the accident, the driver's life hung by a thread for two days.\n  2. The peace talks are hanging by a thread.\n  3. With two wickets left, our team's hopes were hanging by a thread.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) growing slowly but steadily\n• പതുക്കെയെങ്കിലും സ്ഥിരമായ വളർച്ച — ഇത് പോസിറ്റീവ് അർഥമാണ്; ഫണ്ട് തീരാറായ സന്ദർഭത്തിന് ചേരില്ല.\n• 🪤 PSC Trap: 'thread' എന്നത് തുടർച്ചയായ ഒരു വര പോലെയാണെന്ന് കരുതി സ്ഥിരത എന്ന് ഊഹിപ്പിക്കാനുള്ള option.\n\n(B) completely certain\n• പൂർണ്ണമായും ഉറപ്പുള്ളത് — idiom-ന്റെ നേർ വിപരീതം.\n• 🪤 PSC Trap: Idiom-ന്റെ antonym തന്നെ option ആക്കി, അർഥം പകുതി ഓർമ്മയുള്ളവരെ കുഴപ്പിക്കുന്നു.\n\n(D) under government protection\n• സർക്കാർ സംരക്ഷണത്തിൽ — idiom-ൽ സംരക്ഷണത്തിന്റെ ഒരു സൂചനയുമില്ല.\n• 🪤 PSC Trap: 'library', 'funds' എന്ന പൊതുസ്ഥാപന സന്ദർഭം കണ്ട് സർക്കാരുമായി ബന്ധിപ്പിക്കാനുള്ള option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ഒരു കനമുള്ള ചക്ക ഒരു നേർത്ത നൂലിൽ തൂങ്ങിക്കിടക്കുന്നത് മനസ്സിൽ കാണുക — ഏത് നിമിഷവും വീഴാം! അതാണ് hanging by a thread.\n• Idiom family: hang by a thread · on a knife-edge · in the balance · in jeopardy — എല്ലാം 'അപകടകരമായ അനിശ്ചിതത്വം'.\n• PSC exam strategy: Idiom-ന്റെ അർഥം ഉറപ്പില്ലെങ്കിൽ വാക്യത്തിന്റെ tone നോക്കുക. ഇവിടെ 'only a week's funds left' എന്നത് വ്യക്തമായ അപകടസൂചനയാണ് — പോസിറ്റീവ് options ഉടനെ വെട്ടാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-02-Q9",
+    "paperId": "HC-DAILY-2027-01-02",
+    "questionNumber": 9,
+    "topic": "Words Often Confused",
+    "topicDetail": "depreciate (fall in value) vs deprecate (disapprove of)",
+    "difficulty": "hard",
+    "questionText": "Choose the correct word to complete the sentence.\nThe value of a new car begins to ____________ the moment it leaves the showroom.",
+    "optionA": "deprecate",
+    "optionB": "depreciate",
+    "optionC": "deprive",
+    "optionD": "derogate",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) depreciate\n\n• 'depreciate' എന്നാൽ മൂല്യം കുറയുക, വില ഇടിയുക എന്നർഥം.\n• പുതിയ കാർ showroom-ൽ നിന്ന് പുറത്തിറങ്ങുന്ന നിമിഷം മുതൽ അതിന്റെ resale value കുറഞ്ഞു തുടങ്ങും — അതാണ് വാക്യം പറയുന്നത്.\n• Etymology: Latin 'de' (താഴേക്ക്) + 'pretium' (വില) → വില താഴേക്ക് പോകുക. 'price', 'precious' എന്നിവയും ഇതേ 'pretium'-ൽ നിന്നാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: depreCIATE = വില (price) കുറയുക;  depreCATE = എതിർക്കുക / ഇകഴ്ത്തുക.\n• depreciate × appreciate: appreciate എന്നതിന് 'മൂല്യം കൂടുക' എന്ന അർഥവുമുണ്ട് (Land values appreciate over time).\n• deprecate: ഒരു കാര്യത്തോട് ശക്തമായ എതിർപ്പ് പ്രകടിപ്പിക്കുക — The teacher deprecated the use of mobile phones in class. 'self-deprecating' = സ്വയം താഴ്ത്തി സംസാരിക്കുന്ന.\n• ⭐ PSC ആവർത്തനം: എഴുത്തിലും ഉച്ചാരണത്തിലും സാമ്യമുള്ള വാക്കുകൾ (affect/effect, eminent/imminent, depreciate/deprecate) Words Often Confused-ൽ PSC-യുടെ സ്ഥിരം ശൈലിയാണ്.\n• ഉദാഹരണ sentences:\n  1. The rupee depreciated against the dollar last month.\n  2. Mobile phones depreciate faster than gold jewellery.\n  3. The principal deprecated the students' rude behaviour.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) deprecate\n• അർഥം 'എതിർക്കുക, കുറച്ചുകാണുക'. ഒരു വസ്തുവിന്റെ വില കുറയുന്നതിനെക്കുറിച്ച് ഇത് ഉപയോഗിക്കില്ല.\n• 🪤 PSC Trap: depreciate-ൽ നിന്ന് 'i' മാത്രം കളഞ്ഞ് കാഴ്ചയിൽ ഒരുപോലെ തോന്നിക്കുന്ന ക്ലാസിക് confusable.\n\n(C) deprive\n• അർഥം 'ഒരാളിൽ നിന്ന് എന്തെങ്കിലും എടുത്തുകളയുക' — deprive someone of something. ഇതിന് ഒരു object വേണം; 'the value begins to deprive' അർഥമില്ലാത്തതാണ്.\n• 🪤 PSC Trap: 'de-' തുടക്കവും 'നഷ്ടം' എന്ന ആശയവും കാണിച്ച് ആകർഷിക്കുന്ന option.\n\n(D) derogate\n• അർഥം 'മൂല്യമോ അധികാരമോ കുറച്ചുകാണിക്കുക' — സാധാരണയായി 'derogate from' എന്ന് ഉപയോഗിക്കുന്ന formal വാക്ക്. കാറിന്റെ market value ഇടിയുന്നതിന് ഇത് ചേരില്ല.\n• 🪤 PSC Trap: 'derogatory' (അപമാനകരമായ) എന്ന പരിചിതമായ വാക്ക് ഓർമ്മിപ്പിച്ച് കുഴപ്പിക്കുന്ന option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: depreCIAte-ൽ 'i' ഉണ്ട് — 'i' for 'income / investment'. പണത്തിന്റെ കാര്യം വന്നാൽ i ഉള്ള depreciate.\n• Word family: depreciate × appreciate (വില); deprecate → self-deprecating (എതിർപ്പ് / താഴ്ത്തൽ).\n• PSC exam strategy: Confusable ചോദ്യങ്ങളിൽ ആദ്യം വാക്യത്തിന്റെ വിഷയം നോക്കുക — പണം, വില, മൂല്യം ആണെങ്കിൽ depreciate; അഭിപ്രായം, എതിർപ്പ് ആണെങ്കിൽ deprecate. (depreciate-ന് 'വിലകുറച്ചു കാണുക' എന്ന അർഥവും ഉണ്ടെങ്കിലും വില ഇടിയുന്ന സന്ദർഭത്തിൽ depreciate മാത്രമേ ചേരൂ.)"
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-02-Q10",
+    "paperId": "HC-DAILY-2027-01-02",
+    "questionNumber": 10,
+    "topic": "Antonyms",
+    "topicDetail": "docile (easily controlled) ↔ unruly",
+    "difficulty": "medium",
+    "questionText": "Choose the antonym of the word in italics.\nThe new elephant at the temple turned out to be surprisingly __docile__.",
+    "optionA": "gentle",
+    "optionB": "obedient",
+    "optionC": "unruly",
+    "optionD": "tame",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) unruly\n\n• 'docile' എന്നാൽ 'എളുപ്പത്തിൽ നിയന്ത്രിക്കാവുന്ന, അനുസരണയുള്ള, ശാന്തസ്വഭാവമുള്ള' എന്നർഥം.\n• 'unruly' എന്നാൽ 'നിയന്ത്രിക്കാൻ പ്രയാസമുള്ള, അനുസരണയില്ലാത്ത' — docile-ന്റെ നേർ വിപരീതം.\n• Antonym കണ്ടെത്തുന്നത് വാക്കിന്റെ അർഥത്തിൽ നിന്നാണ്; വാക്യം അത് ഉറപ്പിക്കുന്നു — പുതിയ ആന നിയന്ത്രിക്കാൻ പ്രയാസമുള്ളതാകും (unruly) എന്ന് കരുതിയെങ്കിലും അത് 'surprisingly docile' ആയി.\n• Etymology: Latin 'docere' (പഠിപ്പിക്കുക) → docilis = എളുപ്പം പഠിപ്പിക്കാവുന്ന. 'doctor', 'doctrine' എന്നിവയും ഇതേ മൂലത്തിൽ നിന്നാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: docile = easy to control  ↔  unruly = hard to control\n• unruly = un + rule + -y → 'നിയമത്തിന് (rule) വഴങ്ങാത്ത'. ഈ ഘടന ഓർത്താൽ അർഥം മറക്കില്ല.\n• docile-ന്റെ synonyms: gentle, obedient, tame, submissive, meek.\n• docile-ന്റെ antonyms: unruly, wild, rebellious, defiant, stubborn.\n• ⭐ PSC ആവർത്തനം: Antonym ചോദ്യങ്ങളിൽ PSC മിക്കപ്പോഴും synonyms തന്നെ wrong options ആയി നൽകും — ഈ ചോദ്യവും അങ്ങനെ തന്നെ.\n• ഉദാഹരണ sentences:\n  1. The once docile puppy became unruly after a week in the city.\n  2. The teacher calmed the unruly crowd of students.\n  3. Cows are generally docile animals.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) gentle\n• 'സൗമ്യമായ' — docile-ന്റെ synonym ആണ്, antonym അല്ല.\n• 🪤 PSC Trap: Antonym ചോദിക്കുമ്പോൾ synonym option-ൽ ചേർത്ത്, ചോദ്യം ശ്രദ്ധിക്കാതെ വായിക്കുന്നവരെ പിടിക്കുന്നു.\n\n(B) obedient\n• 'അനുസരണയുള്ള' — ഇതും docile-ന്റെ synonym ആണ്.\n• 🪤 PSC Trap: വാക്കിന്റെ അർഥം അറിയുന്നവർക്ക് പോലും 'ശരിയായ അർഥം' കണ്ട് ഉടൻ tick ചെയ്യാൻ തോന്നിക്കുന്ന option.\n\n(D) tame\n• 'ഇണക്കമുള്ള' (മൃഗങ്ങളെക്കുറിച്ച്) — ആനയുടെ സന്ദർഭത്തിന് നന്നായി ചേരുന്ന synonym.\n• 🪤 PSC Trap: വാക്യത്തിലെ ആനയുമായി ഏറ്റവും ബന്ധമുള്ള വാക്ക് കൊടുത്ത് കുഴപ്പിക്കുന്ന option — പക്ഷേ ഇത് ഒരേ അർഥമാണ്, വിപരീതമല്ല.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'DOCile = DOCtor പറഞ്ഞാൽ അനുസരിക്കുന്ന രോഗി' — പഠിപ്പിച്ചാൽ പഠിക്കും, പറഞ്ഞാൽ കേൾക്കും. UN-RULY = rule അനുസരിക്കാത്തവൻ.\n• Word family: docile · docility (noun) · indocile (antonym, അപൂർവം) · unruly · unruliness.\n• PSC exam strategy: Antonym ചോദ്യത്തിൽ ആദ്യം നാല് options-ൽ ഏതൊക്കെ synonyms ആണെന്ന് കണ്ടുപിടിച്ച് വെട്ടുക. ഇവിടെ മൂന്നും synonyms ആയതുകൊണ്ട് ബാക്കിയാവുന്ന unruly ആണ് ഉത്തരം — guaranteed mark!"
+    }
   }
 ]
