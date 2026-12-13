@@ -29019,5 +29019,205 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) General Positioning Satellite\n• 'G' = General അല്ല, Global; 'S' = Satellite അല്ല, System. ഉപഗ്രഹങ്ങൾ ഉപയോഗിക്കുന്നുണ്ടെങ്കിലും പേരിൽ 'Satellite' ഇല്ല.\n• 🪤 PSC Trap: GPS ഉപഗ്രഹങ്ങൾ ഉപയോഗിക്കുന്നു എന്ന അറിവ് വെച്ച് 'Satellite' ശരിയെന്ന് കരുതുന്നവരെ പിടിക്കാൻ.\n\n(C) Global Position Signal\n• 'Position' അല്ല 'Positioning'; 'Signal' അല്ല 'System'. Global മാത്രം ശരി.\n• 🪤 PSC Trap: ആദ്യ വാക്ക് (Global) ശരിയായതിനാൽ ബാക്കി ശ്രദ്ധിക്കാതെ tick ചെയ്യുന്നവരെ ലക്ഷ്യമിടുന്നു.\n\n(D) Geographic Pointing System\n• 'Geographic', 'Pointing' — രണ്ടും തെറ്റ്; 'System' മാത്രം ശരി.\n• 🪤 PSC Trap: map-ഉം geography-യുമായുള്ള ബന്ധം കൊണ്ട് ശരിയെന്ന് തോന്നിക്കാൻ.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ഗ്ലോബ് (Global) കറക്കി സ്ഥാനം (Positioning) കണ്ടുപിടിക്കുന്ന സംവിധാനം (System)'.\n• Abbreviation family (technology): GPS (Global Positioning System), SIM (Subscriber Identity Module), OTP (One Time Password), QR (Quick Response).\n• PSC exam strategy: ഓരോ option-ലെയും മൂന്ന് വാക്കുകളും ഒന്നൊന്നായി പരിശോധിക്കുക; ഒരു വാക്ക് തെറ്റിയാൽ ആ option മുഴുവൻ തെറ്റാണ്. 'Position' vs 'Positioning' പോലുള്ള ചെറിയ വ്യത്യാസങ്ങൾ ശ്രദ്ധിക്കുക."
     }
+  },
+  {
+    "id": "HC-DAILY-2027-01-06-Q1",
+    "paperId": "HC-DAILY-2027-01-06",
+    "questionNumber": 1,
+    "topic": "Correction of Sentences",
+    "topicDetail": "Both + not -> Neither (negative idea with two people)",
+    "difficulty": "medium",
+    "questionText": "Spot the error in the section in italics and choose the correct option.\n__Both the brothers did not attend the meeting__, so the family dispute could not be settled.",
+    "optionA": "Neither of the brothers did not attend the meeting",
+    "optionB": "Both the brothers did not attended the meeting",
+    "optionC": "Neither of the brothers attended the meeting",
+    "optionD": "Either of the brothers did not attend the meeting",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Neither of the brothers attended the meeting\n\n• വാക്യത്തിന്റെ ആശയം: രണ്ടു സഹോദരന്മാരിൽ ഒരാളും യോഗത്തിന് വന്നില്ല; അതുകൊണ്ടാണ് കുടുംബ തർക്കം തീർക്കാൻ കഴിയാതിരുന്നത്.\n• രണ്ടു പേരെക്കുറിച്ച് 'ഒരാളും ചെയ്തില്ല' എന്ന് പറയാൻ ഇംഗ്ലീഷിൽ 'Neither' ആണ് ശരിയായ വഴി — 'Both ... not' അല്ല.\n• 'Neither' തന്നെ negative ആയതിനാൽ verb positive ആയി വരും: Neither of the brothers attended (did not വേണ്ട).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Both + not ❌ → Neither + positive verb ✅\n• 'Both' ഒരു positive ആശയമാണ് (രണ്ടുപേരും). അതിനോടൊപ്പം 'not' ചേർത്താൽ അർഥം അവ്യക്തമാകും — 'രണ്ടുപേരും വന്നില്ല' എന്നോ 'രണ്ടുപേരും വന്നില്ല, ഒരാളേ വന്നുള്ളൂ' എന്നോ വായിക്കാം. അതിനാൽ PSC-യും ഗ്രാമർ പുസ്തകങ്ങളും ഇതിനെ തെറ്റായി കണക്കാക്കുന്നു.\n• രണ്ടു പേരും ചെയ്തില്ല എന്ന് പറയാൻ: Neither of + plural noun + singular verb / Neither A nor B.\n• Neither ഒരു negative word ആയതിനാൽ അതിനൊപ്പം മറ്റൊരു 'not' ചേർക്കരുത് (double negative).\n• ⭐ PSC ആവർത്തനം: 'Both ... not', 'Neither ... not' പോലുള്ള double negative തെറ്റുകൾ Correction of Sentences-ൽ പതിവായി വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Neither of the twins likes spicy food.\n  2. Neither Anu nor Biju was present at the rehearsal.\n  3. Both the girls passed, but neither of the boys did.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Neither of the brothers did not attend the meeting\n• Neither-നൊപ്പം 'did not' കൂടി വന്നപ്പോൾ രണ്ടു negative ആയി (double negative) — ഇത് ശരിയായ ഇംഗ്ലീഷല്ല.\n• 🪤 PSC Trap: 'Neither' എന്ന ശരിയായ വാക്ക് കണ്ട് പെട്ടെന്ന് ഈ option തിരഞ്ഞെടുക്കാൻ പ്രേരിപ്പിക്കാനാണ് ഇത്.\n\n(B) Both the brothers did not attended the meeting\n• യഥാർഥ തെറ്റ് (Both ... not) മാറ്റിയിട്ടില്ല; കൂടാതെ did-ന് ശേഷം V1 (attend) ആണ് വേണ്ടത്, 'attended' അല്ല.\n• 🪤 PSC Trap: verb form മാത്രം ശ്രദ്ധിക്കുന്നവരെ കുടുക്കാൻ — ഇവിടെ രണ്ടു തെറ്റുകളുണ്ട്.\n\n(D) Either of the brothers did not attend the meeting\n• 'Either' = രണ്ടിൽ ഏതെങ്കിലും ഒരാൾ. 'Either of the brothers did not attend' എന്നാൽ 'ഒരാൾ വന്നില്ല' എന്ന അർഥം വരാം — 'ഒരാളും വന്നില്ല' എന്ന ആശയം കൃത്യമായി വരുന്നില്ല. ഒരാളും ചെയ്തില്ല എന്നതിന് ശരി 'Neither' ആണ്.\n• 🪤 PSC Trap: Either / Neither എന്നിവയുടെ സാമ്യം ഉപയോഗിച്ച് ആശയക്കുഴപ്പമുണ്ടാക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'N' = 'No one of the two' → Neither. 'Both' കണ്ടാൽ 'not' അടുത്തുണ്ടോ എന്ന് നോക്കുക — ഉണ്ടെങ്കിൽ ഉടനെ Neither-ലേക്ക് മാറ്റുക.\n• Rule family: Neither ... nor, Either ... or, Both ... and — ഓരോ ജോടിയും മാറ്റി ഉപയോഗിക്കരുത്; Neither, None, Nobody, Hardly, Scarcely എന്നിവയോടൊപ്പം 'not' വേണ്ട.\n• PSC exam strategy: italics ഭാഗത്ത് negative വാക്കുകൾ (not, never, no, neither, none, nobody, hardly, scarcely) എണ്ണി നോക്കുക; Neither…nor എന്ന ജോടി ഒഴികെ രണ്ടെണ്ണം ഉണ്ടെങ്കിൽ ആ option തള്ളിക്കളയുക. ശേഷിക്കുന്നതിൽ verb form-ഉം ശരിയാണോ എന്ന് ഉറപ്പാക്കുക; 'ഒരാളും ചെയ്തില്ല' എന്ന ആശയത്തിന് Either…not അല്ല, Neither + positive verb തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-06-Q2",
+    "paperId": "HC-DAILY-2027-01-06",
+    "questionNumber": 2,
+    "topic": "Degrees of Comparison",
+    "topicDetail": "Comparative -> Positive: swap subjects, use not as/so ... as",
+    "difficulty": "easy",
+    "questionText": "Change the following sentence into the Positive degree without changing its meaning:\nThe Periyar is longer than the Bharathapuzha.",
+    "optionA": "The Bharathapuzha is not as long as the Periyar.",
+    "optionB": "The Periyar is not as long as the Bharathapuzha.",
+    "optionC": "The Bharathapuzha is as long as the Periyar.",
+    "optionD": "The Bharathapuzha is not longer than the Periyar.",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) The Bharathapuzha is not as long as the Periyar.\n\n• മൂല വാക്യം: പെരിയാർ ഭാരതപ്പുഴയെക്കാൾ നീളമുള്ളതാണ് (comparative degree — longer than).\n• Positive degree-ലേക്ക് മാറ്റുമ്പോൾ ചെറിയതിനെ (ഭാരതപ്പുഴ) subject ആക്കി 'not as long as' എന്ന് ഉപയോഗിക്കണം — അർഥം മാറുന്നില്ല.\n• 'not so long as' എന്നും എഴുതാം; രണ്ടും Positive degree-യിൽ ശരിയാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: A is ___er / more ___ than B → B is not as/so ___ as A\n• Degrees of Comparison: Positive (long), Comparative (longer), Superlative (longest).\n• Comparative → Positive മാറ്റുമ്പോൾ: (1) രണ്ടു subjects-ന്റെ സ്ഥാനം മാറ്റുക, (2) 'not as ... as' / 'not so ... as' ചേർക്കുക, (3) adjective അതിന്റെ അടിസ്ഥാന രൂപത്തിൽ (long) വരണം.\n• ⭐ PSC ആവർത്തനം: degree മാറ്റുന്ന ചോദ്യങ്ങൾ (Positive ↔ Comparative ↔ Superlative) പല PSC പരീക്ഷകളിലും വന്നിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. Copper is cheaper than silver. → Silver is not as cheap as copper.\n  2. Rahul is taller than Vinu. → Vinu is not so tall as Rahul.\n  3. This train is faster than the bus. → The bus is not as fast as this train.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) The Periyar is not as long as the Bharathapuzha.\n• Subject മാറ്റാതെ 'not as ... as' ചേർത്തപ്പോൾ അർഥം തലകീഴായി — ഭാരതപ്പുഴയാണ് നീളം കൂടിയത് എന്നായി. ഇത് മൂല വാക്യത്തിന് വിരുദ്ധമാണ്.\n• 🪤 PSC Trap: subjects-ന്റെ സ്ഥാനം മാറ്റാൻ മറക്കുന്നവരെ കുടുക്കാൻ.\n\n(C) The Bharathapuzha is as long as the Periyar.\n• 'as long as' = രണ്ടിനും ഒരേ നീളം എന്നർഥം. മൂല വാക്യം പറയുന്നത് പെരിയാറിന് നീളം കൂടുതലാണ് എന്നാണ് — അർഥം മാറി.\n• 🪤 PSC Trap: 'not' വിട്ടുപോയ ഈ option ഒറ്റനോട്ടത്തിൽ ശരിയെന്ന് തോന്നും.\n\n(D) The Bharathapuzha is not longer than the Periyar.\n• ഇതിൽ ഇപ്പോഴും 'longer than' — comparative degree തന്നെ. Positive degree-ലേക്ക് മാറ്റിയിട്ടില്ല. കൂടാതെ 'not longer than' രണ്ടിനും ഒരേ നീളം ആകാനുള്ള സാധ്യതയും തുറന്നിടുന്നു — മൂല അർഥം കൃത്യമായി വരുന്നില്ല.\n• 🪤 PSC Trap: subject ശരിയായി മാറ്റിയതുകൊണ്ട് ശരിയെന്ന് തോന്നിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Small first, NOT AS … AS' — ചെറുതിനെ ആദ്യം വെക്കുക, പിന്നെ not as ___ as വലുത്.\n• Rule family: Positive (as … as / not so … as), Comparative (-er than / more … than), Superlative (the -est / the most).\n• PSC exam strategy: ഉത്തരം തിരഞ്ഞെടുക്കുന്നതിന് മുമ്പ് ഓരോ option-ന്റെയും അർഥം മൂല വാക്യവുമായി ഒത്തുനോക്കുക — ഏത് വലുത്, ഏത് ചെറുത് എന്ന വസ്തുത മാറരുത്; എന്നിട്ട് degree ശരിയാണോ എന്ന് നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-06-Q3",
+    "paperId": "HC-DAILY-2027-01-06",
+    "questionNumber": 3,
+    "topic": "Types of Sentences",
+    "topicDetail": "Assertive (You should not ...) -> Imperative (Do not ...)",
+    "difficulty": "easy",
+    "questionText": "Change the following sentence into an Imperative sentence:\nYou should not waste water while brushing your teeth.",
+    "optionA": "You do not waste water while brushing your teeth.",
+    "optionB": "Why do you waste water while brushing your teeth?",
+    "optionC": "What a waste of water it is to brush your teeth!",
+    "optionD": "Do not waste water while brushing your teeth.",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) Do not waste water while brushing your teeth.\n\n• Imperative sentence = ആജ്ഞ, ഉപദേശം, അപേക്ഷ, നിരോധനം എന്നിവ പറയുന്ന വാക്യം.\n• മൂല വാക്യം ഒരു ഉപദേശമാണ് ('You should not waste water'). Imperative-ൽ subject 'You' പുറത്ത് പറയില്ല; വാക്യം സാധാരണ V1 കൊണ്ടാണ് തുടങ്ങുക (Please / Never / Let's കൊണ്ടും തുടങ്ങാം).\n• Negative ഉപദേശം ആയതിനാൽ 'Do not / Don't + V1' ഉപയോഗിക്കുന്നു → Do not waste water ...",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: You should + V1 → V1 ... ; You should not + V1 → Do not + V1 ...\n• Imperative sentence-ന്റെ subject 'You' ആണ്, പക്ഷേ അത് മറഞ്ഞിരിക്കും (understood subject).\n• അവസാനം full stop (.) ആണ് പതിവ്; ശക്തമായ ആജ്ഞയ്ക്ക് (!) ഉപയോഗിക്കാം.\n• Sentence types (meaning അനുസരിച്ച്): Assertive, Interrogative, Imperative, Exclamatory, Optative.\n• ⭐ PSC ആവർത്തനം: ഒരു type-ൽ നിന്ന് മറ്റൊന്നിലേക്ക് മാറ്റുന്ന ചോദ്യങ്ങൾ PSC-ക്ക് പ്രിയപ്പെട്ടതാണ്.\n• ഉദാഹരണ sentences:\n  1. You should close the gate. → Close the gate.\n  2. You should not touch the wires. → Do not touch the wires.\n  3. You must wait here till I return. → Wait here till I return.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) You do not waste water while brushing your teeth.\n• ഇത് ഒരു വസ്തുത പറയുന്ന Assertive sentence ആണ് — 'നീ വെള്ളം പാഴാക്കുന്നില്ല'. ഉപദേശമോ ആജ്ഞയോ അല്ല.\n• 🪤 PSC Trap: 'not', 'waste water' എന്നിവ നിലനിൽക്കുന്നതിനാൽ ശരിയെന്ന് തോന്നിപ്പിക്കാൻ.\n\n(B) Why do you waste water while brushing your teeth?\n• ഇത് Interrogative sentence (ചോദ്യം) ആണ്. ചോദ്യചിഹ്നം (?) തന്നെ സൂചന.\n• 🪤 PSC Trap: ഉപദേശിക്കുന്ന ഭാവം ഉള്ളതുകൊണ്ട് ആശയക്കുഴപ്പമുണ്ടാക്കാൻ.\n\n(C) What a waste of water it is to brush your teeth!\n• ഇത് Exclamatory sentence ആണ്; മാത്രമല്ല അർഥവും മാറി — പല്ലുതേക്കുന്നത് തന്നെ വെള്ളം പാഴാക്കലാണ് എന്നായി.\n• 🪤 PSC Trap: '!' കണ്ട് ആജ്ഞയാണെന്ന് തെറ്റിദ്ധരിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: Imperative = കൽപന / ഉപദേശം / അപേക്ഷ / നിരോധനം — 'You' മറഞ്ഞിരിക്കും, സാധാരണ V1 / Please / Do not / Never / Let-ൽ തുടങ്ങും. പക്ഷേ ആശംസ (Wish you…!, May you…!) Optative ആണ്, Imperative അല്ല.\n• Rule family: Let's + V1 (നിർദേശം), Please + V1 (അപേക്ഷ), Do not + V1 (നിരോധനം), Never + V1 (ശക്തമായ നിരോധനം).\n• PSC exam strategy: ആദ്യം വാക്യത്തിന്റെ അവസാന ചിഹ്നം (. ? !) നോക്കുക, പിന്നെ വാക്യം കൽപനയോ ഉപദേശമോ ആണോ എന്ന് — അത്തരം option കണ്ടെത്തിയാൽ അർഥം മൂല വാക്യവുമായി ഒത്തുനോക്കി ഉറപ്പിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-06-Q4",
+    "paperId": "HC-DAILY-2027-01-06",
+    "questionNumber": 4,
+    "topic": "Parts of Speech",
+    "topicDetail": "save = except (preposition) before a noun phrase",
+    "difficulty": "medium",
+    "questionText": "Identify the part of speech of the word in italics.\nNo one __save__ the headmaster knew about the surprise farewell party.",
+    "optionA": "Verb",
+    "optionB": "Conjunction",
+    "optionC": "Adverb",
+    "optionD": "Preposition",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) Preposition\n\n• ഇവിടെ 'save' എന്നതിന്റെ അർഥം 'except' (ഒഴികെ) എന്നാണ് — 'ഹെഡ്മാസ്റ്റർ ഒഴികെ ആർക്കും ആ യാത്രയയപ്പിനെക്കുറിച്ച് അറിയില്ലായിരുന്നു'.\n• 'save'-ന് ശേഷം ഒരു noun phrase (the headmaster) ആണ് വരുന്നത്; അതിനെ വാക്യത്തിലെ 'No one'-മായി ബന്ധിപ്പിക്കുന്നു — ഇതാണ് preposition-ന്റെ ജോലി.\n• വാക്യത്തിലെ യഥാർഥ verb 'knew' ആണ്; 'save' ഇവിടെ 'രക്ഷിക്കുക' എന്ന verb അല്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: save / but / except + noun or pronoun = Preposition ('ഒഴികെ')\n• ഒരു വാക്കിന്റെ part of speech നിശ്ചയിക്കുന്നത് അത് വാക്യത്തിൽ ചെയ്യുന്ന ജോലിയാണ്, വാക്കിന്റെ രൂപമല്ല.\n• 'save' പല റോളിൽ: verb (She saved the child), noun (football-ൽ goalkeeper-ന്റെ save), preposition (all save one = ഒന്നൊഴികെ എല്ലാം). 'save that + clause' എന്ന പഴയ formal ഘടനയിൽ conjunction ആയും വരാം — പക്ഷേ ഇവിടെ ശേഷം clause ഇല്ല, noun phrase മാത്രം.\n• ⭐ PSC ആവർത്തനം: ഒരേ വാക്ക് വ്യത്യസ്ത parts of speech ആയി വരുന്ന ചോദ്യങ്ങൾ (but, since, before, round, near) PSC-യിൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. All the guests save two left before dinner. (preposition)\n  2. The firemen saved the old man from the flames. (verb)\n  3. The goalkeeper made a brilliant save in the last minute. (noun)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Verb\n• 'save' സാധാരണയായി 'രക്ഷിക്കുക' എന്ന verb ആണ്. പക്ഷേ ഇവിടെ വാക്യത്തിന്റെ verb 'knew' ആണ്; 'save the headmaster' എന്നതിന് 'ഹെഡ്മാസ്റ്ററെ രക്ഷിക്കുക' എന്ന അർഥമില്ല.\n• 🪤 PSC Trap: വാക്കിന്റെ ഏറ്റവും പരിചിതമായ അർഥം വെച്ച് ഉത്തരം എഴുതുന്നവരെ കുടുക്കാൻ — ഏറ്റവും വലിയ കെണി ഇതാണ്.\n\n(B) Conjunction\n• Conjunction വാക്കുകളെയോ phrases-നെയോ clauses-നെയോ ചേർക്കുന്നു (I tried hard but failed). ഇവിടെ 'save' 'ഒഴികെ' എന്ന അർഥത്തിൽ 'the headmaster' എന്ന noun phrase-നെ object ആക്കി 'No one'-മായി ബന്ധിപ്പിക്കുന്നു — അത് preposition-ന്റെ ജോലിയാണ്.\n• 🪤 PSC Trap: 'but' പോലെ conjunction ആയും വരുന്ന വാക്കായതിനാൽ ആശയക്കുഴപ്പം.\n\n(C) Adverb\n• Adverb ഒരു verb, adjective, അല്ലെങ്കിൽ മറ്റൊരു adverb-നെ വിശേഷിപ്പിക്കുന്നു. 'save' ഇവിടെ ഒന്നിനെയും വിശേഷിപ്പിക്കുന്നില്ല; ഒരു noun-നെ വാക്യവുമായി ബന്ധിപ്പിക്കുകയാണ്.\n• 🪤 PSC Trap: പരിചയമില്ലാത്ത ഉപയോഗം കണ്ട് ഊഹിച്ച് എഴുതുന്നവർക്കായി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ശേഷം noun/pronoun ആണെങ്കിൽ 'save' എന്നതിന് പകരം 'except' വെച്ചു നോക്കുക — 'No one except the headmaster knew' — അർഥം ശരിയാകുന്നുണ്ടെങ്കിൽ അത് Preposition!\n• Word family (ഒഴികെ എന്നർഥം വരുന്ന prepositions): except, but, save, excluding, apart from.\n• PSC exam strategy: 'Identify the part of speech' ചോദ്യങ്ങളിൽ വാക്ക് വാക്യത്തിൽ ചെയ്യുന്ന ജോലി നോക്കുക — noun/pronoun-നെ object ആക്കി ബന്ധിപ്പിക്കുന്നു → preposition (save the headmaster); noun-നെ വിശേഷിപ്പിക്കുന്നു → adjective (near relatives); clause-നെയോ verb ഭാഗത്തെയോ ചേർക്കുന്നു → conjunction (since he was ill / but failed); object ഇല്ലാതെ verb-നെ വിശേഷിപ്പിക്കുന്നു → adverb (waited inside)."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-06-Q5",
+    "paperId": "HC-DAILY-2027-01-06",
+    "questionNumber": 5,
+    "topic": "Infinitive and Gerunds",
+    "topicDetail": "manage + to-infinitive",
+    "difficulty": "easy",
+    "questionText": "Choose the correct option to complete the sentence.\nDespite the heavy traffic, the ambulance driver managed __________ the injured man to the hospital in time.",
+    "optionA": "rushing",
+    "optionB": "rush",
+    "optionC": "to rush",
+    "optionD": "rushed",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) to rush\n\n• 'manage'-ന് ശേഷം മറ്റൊരു verb വരുമ്പോൾ എപ്പോഴും to-infinitive (to + V1) ആണ് വരുന്നത് — managed to rush.\n• അർഥം: കനത്ത ഗതാഗതക്കുരുക്ക് ഉണ്ടായിട്ടും ആംബുലൻസ് ഡ്രൈവർ പരിക്കേറ്റയാളെ കൃത്യസമയത്ത് ആശുപത്രിയിൽ എത്തിക്കുന്നതിൽ (കഷ്ടപ്പെട്ട്) വിജയിച്ചു.\n• 'Despite' കഠിനമായ സാഹചര്യം കാണിക്കുന്നു; 'managed to' ആ തടസ്സം മറികടന്ന് വിജയിച്ചു എന്ന് പറയുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: manage / decide / agree / refuse / hope / afford + to + V1\n• ചില verbs-ന് ശേഷം to-infinitive മാത്രം (manage, decide, agree, hope, refuse, afford, promise, pretend). മറ്റു ചിലതിന് ശേഷം gerund (-ing) മാത്രം (enjoy, avoid, finish, mind, deny, consider).\n• 'manage to + V1' = പ്രയാസമുള്ള ഒരു കാര്യം ചെയ്യുന്നതിൽ വിജയിക്കുക.\n• ⭐ PSC ആവർത്തനം: verb + infinitive / gerund തിരഞ്ഞെടുപ്പ് Infinitive and Gerunds വിഭാഗത്തിലെ ഏറ്റവും സാധാരണ ചോദ്യരീതിയാണ്.\n• ഉദാഹരണ sentences:\n  1. Despite the rain, we managed to reach the station on time.\n  2. The boy managed to open the rusty lock.\n  3. She finally managed to finish the project before the deadline.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) rushing\n• 'manage'-ന് ശേഷം gerund (-ing) വരില്ല; 'managed rushing' തെറ്റാണ്.\n• 🪤 PSC Trap: enjoy, avoid പോലുള്ള -ing verbs-ന്റെ നിയമം എല്ലാ verbs-നും ബാധകമാണെന്ന് കരുതുന്നവരെ കുടുക്കാൻ.\n\n(B) rush\n• 'to' ഇല്ലാത്ത bare infinitive (V1) let, make, help പോലുള്ള ചില verbs-നും modals-നും ശേഷമാണ് വരുന്നത് — manage-ന് ശേഷം അല്ല.\n• 🪤 PSC Trap: 'made him take' പോലുള്ള ഘടനകൾ ഓർമയിലുള്ളവരെ ആശയക്കുഴപ്പത്തിലാക്കാൻ.\n\n(D) rushed\n• 'rushed' past tense / past participle രൂപമാണ്. 'managed' ഇതിനകം past tense കാണിക്കുന്നതിനാൽ രണ്ടാമത്തെ verb വീണ്ടും past ആകില്ല.\n• 🪤 PSC Trap: വാക്യം മുഴുവൻ past ആണല്ലോ എന്ന് കരുതി past form തിരഞ്ഞെടുക്കാൻ പ്രേരിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Manage TO' — Management ഒരു TARGET (ലക്ഷ്യം) നോക്കുന്നു; ലക്ഷ്യത്തിലേക്ക് പോകുന്നത് 'to'. ഭാവിയിലേക്ക് / ലക്ഷ്യത്തിലേക്ക് നോക്കുന്ന verbs (hope, plan, decide, manage) പൊതുവെ to + V1 എടുക്കുന്നു.\n• Rule family: to-infinitive verbs — manage, decide, agree, refuse, hope, afford, promise; gerund verbs — enjoy, avoid, finish, mind, deny.\n• PSC exam strategy: blank-ന് തൊട്ടുമുമ്പുള്ള verb ഏതെന്ന് നോക്കി അത് ഏത് ഗ്രൂപ്പിലാണെന്ന് ഓർക്കുക; ഈ രണ്ടു ലിസ്റ്റുകൾ മനഃപാഠമാക്കിയാൽ ഈ ചോദ്യം ഒരിക്കലും miss ആകില്ല."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-06-Q6",
+    "paperId": "HC-DAILY-2027-01-06",
+    "questionNumber": 6,
+    "topic": "Foreign Words and Phrases",
+    "topicDetail": "sotto voce (Italian) = in a low voice, so as not to be overheard",
+    "difficulty": "hard",
+    "questionText": "Choose the correct meaning of the foreign phrase in italics.\nAt the meeting, the secretary remarked __sotto voce__ that the treasurer's report was full of mistakes.",
+    "optionA": "in a low voice, so that others would not hear",
+    "optionB": "loudly, so that everyone would hear",
+    "optionC": "in writing, as an official note",
+    "optionD": "after a long and thoughtful pause",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) in a low voice, so that others would not hear\n\n• 'Sotto voce' (സോട്ടോ വോച്ചേ) ഒരു ഇറ്റാലിയൻ പ്രയോഗമാണ് — അക്ഷരാർഥം 'under the voice' (ശബ്ദത്തിന് താഴെ).\n• അർഥം: മറ്റുള്ളവർ കേൾക്കാതിരിക്കാൻ ശബ്ദം താഴ്ത്തി, പതുക്കെ പറയുക.\n• വാക്യത്തിൽ: ട്രഷററുടെ റിപ്പോർട്ടിൽ നിറയെ തെറ്റുകളാണെന്ന് സെക്രട്ടറി മറ്റുള്ളവർ കേൾക്കാതെ പതുക്കെ പറഞ്ഞു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: sotto voce = in an undertone = പതുക്കെ, സ്വകാര്യമായി\n• Etymology hint: ഇറ്റാലിയൻ — sotto = under (താഴെ), voce = voice (ശബ്ദം). സംഗീതത്തിൽ 'മൃദുവായി പാടുക / വായിക്കുക' എന്ന നിർദേശമായും ഇത് ഉപയോഗിക്കുന്നു.\n• ഇംഗ്ലീഷിൽ സാധാരണയായി adverb ആയി വരുന്നു: say/remark/mutter something sotto voce.\n• ⭐ PSC ആവർത്തനം: ഫ്രഞ്ച്, ലാറ്റിൻ, ഇറ്റാലിയൻ പ്രയോഗങ്ങളുടെ അർഥം ചോദിക്കുന്ന Foreign Words and Phrases ചോദ്യങ്ങൾ പല PSC പരീക്ഷകളിലും ഉണ്ട്.\n• ഉദാഹരണ sentences:\n  1. \"This film is far too long,\" my uncle muttered sotto voce.\n  2. The students discussed the answers sotto voce while the teacher was busy.\n  3. The choir sang the opening verse sotto voce.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) loudly, so that everyone would hear\n• ഇത് sotto voce-ന്റെ നേർവിപരീതമാണ് — ഉറക്കെ, എല്ലാവരും കേൾക്കാൻ.\n• 🪤 PSC Trap: ഓപ്ഷനുകളിൽ നേർവിപരീത അർഥം വെക്കുന്നത് PSC-യുടെ പതിവ് രീതിയാണ്.\n\n(C) in writing, as an official note\n• sotto voce സംസാരിക്കുന്ന രീതിയെക്കുറിച്ചാണ് — എഴുതുന്നതിനെക്കുറിച്ചല്ല.\n• 🪤 PSC Trap: യോഗം, റിപ്പോർട്ട് എന്നിവയുടെ സന്ദർഭം കണ്ട് ഔദ്യോഗിക കുറിപ്പ് എന്ന് ഊഹിക്കാൻ.\n\n(D) after a long and thoughtful pause\n• ഇടവേളയോ ചിന്തയോ sotto voce-ന്റെ അർഥത്തിൽ ഇല്ല.\n• 🪤 PSC Trap: വാക്യത്തിൽ ശരിയായി ചേരുന്ന മറ്റൊരു അർഥം നൽകി അർഥം അറിയാത്തവരെ കുടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Sotto' കേൾക്കുമ്പോൾ 'Soft-o' എന്ന് ഓർക്കുക; 'voce' = voice → soft voice = പതുക്കെ പറയുക.\n• Word family (ശബ്ദവുമായി ബന്ധപ്പെട്ട പ്രയോഗങ്ങൾ): viva voce (Latin — വാമൊഴിയായി, oral exam), vox populi (Latin — ജനങ്ങളുടെ ശബ്ദം), sotto voce (Italian — താഴ്ന്ന ശബ്ദത്തിൽ).\n• PSC exam strategy: വിദേശ പ്രയോഗത്തിലെ ഇംഗ്ലീഷിനോട് സാമ്യമുള്ള ഭാഗം (voce → voice) കണ്ടെത്തി അർഥം ഊഹിക്കുക; എന്നിട്ട് വിപരീത അർഥമുള്ള option ഒഴിവാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-06-Q7",
+    "paperId": "HC-DAILY-2027-01-06",
+    "questionNumber": 7,
+    "topic": "Singular and Plural",
+    "topicDetail": "innings: same form for singular and plural",
+    "difficulty": "medium",
+    "questionText": "Identify the sentence in which the plural form is used correctly.",
+    "optionA": "The shepherd counted all his sheeps before sunset.",
+    "optionB": "The runner hurt both his foots during the race.",
+    "optionC": "In a Ranji Trophy match, each team can bat for two innings.",
+    "optionD": "The childrens waited patiently for the school bus.",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) In a Ranji Trophy match, each team can bat for two innings.\n\n• 'Innings' (ക്രിക്കറ്റിൽ ഒരു ടീമിന്റെ ബാറ്റിങ് ഊഴം) singular-ഉം plural-ഉം ഒരേ രൂപത്തിലാണ്: one innings, two innings.\n• അതുകൊണ്ട് 'two innings' ശരി. Ranji Trophy പോലുള്ള first-class മത്സരങ്ങളിൽ ഓരോ ടീമിനും രണ്ട് innings വരെ ബാറ്റ് ചെയ്യാം.\n• മറ്റു മൂന്ന് വാക്യങ്ങളിലും plural രൂപം തെറ്റാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: sheep → sheep, deer → deer, innings → innings, aircraft → aircraft (മാറ്റമില്ല); tooth → teeth, foot → feet, goose → geese (vowel മാറ്റം); child → children (-ren)\n• എല്ലാ nouns-ഉം '-s' ചേർത്ത് plural ആകുന്നില്ല. ചിലത് മാറ്റമില്ലാതെ തുടരും, ചിലത് vowel മാറ്റി plural ആകും, ചിലത് പഴയ ഇംഗ്ലീഷ് രൂപം (-en/-ren) എടുക്കും.\n• ⭐ PSC ആവർത്തനം: irregular plurals (teeth, feet, children, sheep, deer) Singular and Plural വിഭാഗത്തിൽ ആവർത്തിച്ചു വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Our captain played a brilliant innings in the final.\n  2. The farmer has twenty sheep in his field.\n  3. The baby has already got two teeth.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) The shepherd counted all his sheeps before sunset.\n• 'Sheep'-ന്റെ plural 'sheep' തന്നെയാണ് — 'sheeps' എന്ന രൂപമില്ല.\n• 🪤 PSC Trap: സാധാരണ '-s' നിയമം യാന്ത്രികമായി പ്രയോഗിക്കുന്നവരെ കുടുക്കാൻ.\n\n(B) The runner hurt both his foots during the race.\n• 'Foot'-ന്റെ plural 'feet' ആണ് (vowel മാറ്റം: oo → ee). ശരിയായ വാക്യം: The runner hurt both his feet.\n• 🪤 PSC Trap: tooth–teeth, goose–geese പോലുള്ള vowel മാറ്റം ഓർക്കാത്തവർക്ക് 'foots' ശരിയെന്ന് തോന്നാം.\n\n(D) The childrens waited patiently for the school bus.\n• 'Children' ഇതിനകം plural ആണ് (child → children). അതിനോട് വീണ്ടും '-s' ചേർക്കുന്നത് double plural — തെറ്റ്.\n• 🪤 PSC Trap: സംസാരഭാഷയിൽ കേൾക്കുന്ന 'childrens' ശരിയെന്ന് തോന്നിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Cricket-ൽ innings മാറില്ല, ആടുകളും (sheep) മാനുകളും (deer) മാറില്ല; പല്ലും (teeth) കാലും (feet) Vowel മാറും; children-ന് ഇനി 's' വേണ്ട.'\n• Word family: ഒരേ രൂപമുള്ളവ — sheep, deer, swine, aircraft, series, species, innings.\n• PSC exam strategy: 'plural correctly used' ചോദ്യങ്ങളിൽ ഓരോ option-ലെയും noun മാത്രം എടുത്ത് അതിന്റെ singular ഏതെന്ന് ചിന്തിക്കുക; '-s' ചേർത്ത irregular nouns (sheeps, foots, childrens) കണ്ടാൽ ഉടനെ ഒഴിവാക്കുക. innings, series, species എന്നിവയിലെ '-s' വാക്കിന്റെ തന്നെ ഭാഗമാണ് — അവ തെറ്റല്ല."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-06-Q8",
+    "paperId": "HC-DAILY-2027-01-06",
+    "questionNumber": 8,
+    "topic": "Synonyms",
+    "topicDetail": "superfluous = unnecessary, more than needed",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of the word in italics.\nThe editor cut all the __superfluous__ details from the news report to make it shorter.",
+    "optionA": "essential",
+    "optionB": "unnecessary",
+    "optionC": "accurate",
+    "optionD": "shocking",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) unnecessary\n\n• 'Superfluous' (സൂപ്പർഫ്ലൂവസ്) = ആവശ്യത്തിൽ കൂടുതലായ, അനാവശ്യമായ.\n• വാക്യത്തിൽ: റിപ്പോർട്ട് ചുരുക്കാൻ എഡിറ്റർ അനാവശ്യ വിശദാംശങ്ങൾ എല്ലാം വെട്ടിമാറ്റി — 'to make it shorter' എന്ന ഭാഗം തന്നെ സൂചന.\n• അതുകൊണ്ട് synonym: unnecessary (അനാവശ്യമായ).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: superfluous = unnecessary = surplus = redundant ↔ essential\n• Etymology hint: ലാറ്റിൻ — super (മുകളിൽ, അധികം) + fluere (ഒഴുകുക) → 'കവിഞ്ഞൊഴുകുന്നത്', ആവശ്യത്തിലധികം.\n• Synonyms: unnecessary, needless, surplus, redundant, excess. Antonyms: essential, necessary, vital.\n• ⭐ PSC ആവർത്തനം: Synonyms ചോദ്യങ്ങളിൽ antonym (ഇവിടെ essential) ഒരു option ആയി വെക്കുന്നത് PSC-യുടെ സ്ഥിരം രീതിയാണ്.\n• ഉദാഹരണ sentences:\n  1. Please avoid superfluous words in your answer.\n  2. After the new machine arrived, two of the old workers felt superfluous.\n  3. The decorations were superfluous; the hall already looked beautiful.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) essential\n• Essential = അത്യാവശ്യമായ — superfluous-ന്റെ നേർവിപരീതം (antonym).\n• 🪤 PSC Trap: antonym-നെ synonym ആയി തിരഞ്ഞെടുക്കാൻ പ്രേരിപ്പിക്കുന്ന ക്ലാസിക് കെണി.\n\n(C) accurate\n• Accurate = കൃത്യമായ, ശരിയായ. വിശദാംശങ്ങളുടെ ആവശ്യകതയെക്കുറിച്ചല്ല, ശരിയെക്കുറിച്ചാണ് ഇത് പറയുന്നത്.\n• 🪤 PSC Trap: news report-ന്റെ സന്ദർഭത്തിൽ സ്വാഭാവികമായി ചേരുന്ന വാക്കായതിനാൽ.\n\n(D) shocking\n• Shocking = ഞെട്ടിക്കുന്ന. superfluous-മായി അർഥബന്ധമില്ല.\n• 🪤 PSC Trap: വാർത്തയുടെ സന്ദർഭത്തിൽ 'ഞെട്ടിക്കുന്ന വിശദാംശങ്ങൾ' വെട്ടിമാറ്റി എന്ന് ഊഹിക്കാൻ ഇടയുള്ളവർക്കായി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: SUPER + FLOOD → വെള്ളം കവിഞ്ഞൊഴുകുന്നതുപോലെ ആവശ്യത്തിലധികം = superfluous.\n• Word family: superfluous (adj), superfluity (noun) — ഒപ്പം പഠിക്കുക: redundant, surplus, excessive.\n• PSC exam strategy: വാക്യത്തിലെ സൂചനാ വാക്കുകൾ (to make it shorter) കണ്ടെത്തുക; ആദ്യം antonym ഏതെന്ന് തിരിച്ചറിഞ്ഞ് ഒഴിവാക്കുക — ബാക്കി ഒന്നേ ശരിയാകൂ."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-06-Q9",
+    "paperId": "HC-DAILY-2027-01-06",
+    "questionNumber": 9,
+    "topic": "Phrasal Verbs",
+    "topicDetail": "play down = make something seem less important than it is",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the phrasal verb in italics.\nThe company's spokesperson tried to __play down__ the seriousness of the gas leak.",
+    "optionA": "exaggerate",
+    "optionB": "investigate",
+    "optionC": "make seem less important",
+    "optionD": "report in full detail",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) make seem less important\n\n• 'Play down' = ഒരു കാര്യം യഥാർഥത്തിലുള്ളതിനേക്കാൾ നിസ്സാരമായി / കുറഞ്ഞ പ്രാധാന്യമുള്ളതായി തോന്നിപ്പിക്കുക.\n• വാക്യത്തിൽ: ഗ്യാസ് ചോർച്ചയുടെ ഗൗരവം കുറച്ചു കാണിക്കാൻ കമ്പനിയുടെ വക്താവ് ശ്രമിച്ചു — കമ്പനിയുടെ പേര് രക്ഷിക്കാനുള്ള ശ്രമം.\n• 'Play' എന്ന verb-ന്റെ സാധാരണ അർഥവുമായി ഇതിന് ബന്ധമില്ല — phrasal verb-ന്റെ idiomatic അർഥമാണ് പ്രധാനം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: play down = downplay = minimise ↔ play up / exaggerate\n• Phrasal verb = verb + particle; ഒരുമിച്ച് പുതിയൊരു അർഥം നൽകുന്നു. 'down' ഇവിടെ 'കുറയ്ക്കൽ' എന്ന ആശയം നൽകുന്നു.\n• 'play up' = ഒരു കാര്യത്തിന് കൂടുതൽ പ്രാധാന്യം നൽകി കാണിക്കുക — play down-ന്റെ വിപരീതം.\n• ⭐ PSC ആവർത്തനം: Phrasal Verbs-ന്റെ അർഥം ചോദിക്കുന്ന ചോദ്യം മിക്കവാറും എല്ലാ PSC English section-ലും ഉണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The coach played down the team's defeat and praised their effort.\n  2. She always plays down her own achievements.\n  3. The officials tried to play down the delay in the project.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) exaggerate\n• Exaggerate = പെരുപ്പിച്ചു കാണിക്കുക — play down-ന്റെ നേർവിപരീതം (play up-ന്റെ അർഥം).\n• 🪤 PSC Trap: വിപരീത അർഥം option ആയി വെക്കുന്ന പതിവ് കെണി; 'play' കണ്ട് 'വലുതാക്കി കാണിക്കുക' എന്ന് ഊഹിക്കാം.\n\n(B) investigate\n• Investigate = അന്വേഷിക്കുക. ഗ്യാസ് ചോർച്ചയുടെ സന്ദർഭത്തിൽ ചേരുമെങ്കിലും play down-ന്റെ അർഥമല്ല.\n• 🪤 PSC Trap: സന്ദർഭത്തിന് അനുയോജ്യമായ ഒരു verb നൽകി അർഥം അറിയാത്തവരെ കുടുക്കാൻ.\n\n(D) report in full detail\n• മുഴുവൻ വിശദമായി റിപ്പോർട്ട് ചെയ്യുക — ഗൗരവം കുറച്ചു കാണിക്കുന്നതിന് വിരുദ്ധം.\n• 🪤 PSC Trap: spokesperson-ന്റെ ജോലി റിപ്പോർട്ട് ചെയ്യലാണല്ലോ എന്ന് കരുതി തിരഞ്ഞെടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: Volume button 'DOWN' ആക്കുന്നതുപോലെ — ഒരു വാർത്തയുടെ 'ശബ്ദം' കുറയ്ക്കുന്നു = play down; 'UP' ആക്കിയാൽ play up.\n• Word family: play down, play up, play along (ഒപ്പം നിൽക്കുന്നതായി അഭിനയിക്കുക), play out (സംഭവിക്കുക, അവസാനം വരെ നടക്കുക).\n• PSC exam strategy: phrasal verb-ന്റെ particle (down/up/off) നൽകുന്ന ദിശ ശ്രദ്ധിക്കുക; ആദ്യം വിപരീത അർഥമുള്ള option കണ്ടെത്തി ഒഴിവാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-06-Q10",
+    "paperId": "HC-DAILY-2027-01-06",
+    "questionNumber": 10,
+    "topic": "One Word Substitutes",
+    "topicDetail": "benefactor = one who gives money or help; beneficiary = one who receives it",
+    "difficulty": "medium",
+    "questionText": "Choose the most suitable one-word substitute for the phrase in italics.\nThe new school hall was named after __a person who had generously given money to help build it__.",
+    "optionA": "beneficiary",
+    "optionB": "benefactor",
+    "optionC": "malefactor",
+    "optionD": "trustee",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) benefactor\n\n• 'Benefactor' = ഒരു വ്യക്തിക്കോ സ്ഥാപനത്തിനോ ഉദാരമായി പണമോ സഹായമോ നൽകുന്ന ആൾ (ഉപകാരി, ദാതാവ്).\n• വാക്യത്തിൽ: സ്കൂൾ ഹാൾ പണിയാൻ ഉദാരമായി പണം നൽകിയ ആളുടെ പേരാണ് ഹാളിന് നൽകിയത് → named after a benefactor.\n• സഹായം നൽകുന്ന ആൾ = benefactor; സഹായം സ്വീകരിക്കുന്ന ആൾ = beneficiary.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: bene (നല്ലത്) + factor (ചെയ്യുന്നവൻ) = നന്മ ചെയ്യുന്നവൻ → benefactor\n• Etymology hint: ലാറ്റിൻ — bene = well/good, facere = to do. 'Factory' (ഉണ്ടാക്കുന്ന സ്ഥലം), 'factor' എന്നിവയിലും ഇതേ root.\n• ബന്ധപ്പെട്ട വാക്കുകൾ: benefit, beneficial, benevolent (ദയാലുവായ), beneficiary (ഗുണഭോക്താവ്).\n• ⭐ PSC ആവർത്തനം: വ്യക്തികളെ സൂചിപ്പിക്കുന്ന one-word substitutes (philanthropist, misanthrope, benefactor) PSC-യിൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. An unknown benefactor paid the poor student's college fees.\n  2. The museum thanked its benefactors at the annual meeting.\n  3. She was the sole beneficiary of her uncle's will.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) beneficiary\n• Beneficiary = സഹായമോ ആനുകൂല്യമോ സ്വീകരിക്കുന്ന ആൾ (ഗുണഭോക്താവ്) — നൽകുന്ന ആളല്ല.\n• 🪤 PSC Trap: 'bene-' ൽ തുടങ്ങുന്ന ഈ വാക്കാണ് ഏറ്റവും വലിയ കെണി; നൽകുന്നവനും സ്വീകരിക്കുന്നവനും തമ്മിലുള്ള വ്യത്യാസം ശ്രദ്ധിക്കുക.\n\n(C) malefactor\n• Malefactor = തിന്മ ചെയ്യുന്നവൻ, കുറ്റവാളി (male = bad). benefactor-ന്റെ നേർവിപരീതം.\n• 🪤 PSC Trap: '-factor' എന്ന ഒരേ അവസാനം ഉപയോഗിച്ച് ആശയക്കുഴപ്പമുണ്ടാക്കാൻ.\n\n(D) trustee\n• Trustee = മറ്റുള്ളവർക്ക് വേണ്ടി ഒരു സ്വത്തോ സ്ഥാപനമോ ഭരിക്കാൻ ചുമതലപ്പെട്ട ആൾ. പണം നൽകുന്ന ആൾ എന്ന അർഥമില്ല.\n• 🪤 PSC Trap: സ്കൂൾ, ഫണ്ട് എന്നിവയുടെ സന്ദർഭത്തിൽ കേൾക്കുന്ന വാക്കായതിനാൽ ശരിയെന്ന് തോന്നാം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: benefacTOR = giver (നൽകുന്നവൻ, -or = ചെയ്യുന്നവൻ, ഉദാ: actor, donor); beneficiARY = receiver (സ്വീകരിക്കുന്നവൻ).\n• Word family: bene- (നല്ലത്) → benefit, benevolent, benediction; male- / mal- (ചീത്ത) → malefactor, malevolent, malnutrition.\n• PSC exam strategy: one-word substitute-ൽ prefix (bene/male) നോക്കി നല്ലതാണോ ചീത്തയാണോ എന്ന് ആദ്യം തീരുമാനിക്കുക; പിന്നെ നൽകുന്നവനോ സ്വീകരിക്കുന്നവനോ എന്ന് അർഥം നോക്കി ഉറപ്പിക്കുക."
+    }
   }
 ]
