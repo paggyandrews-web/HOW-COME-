@@ -27448,5 +27448,195 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) liesure\n• 'ie' തെറ്റായ ക്രമം — ശരി 'ei'.\n• 🪤 PSC Trap: 'i before e' എന്ന നിയമം ഇവിടെ പ്രയോഗിച്ചാൽ തെറ്റും.\n\n(B) leasure\n• 'ea' ഉപയോഗിച്ചു — 'pleasure', 'measure' എന്നിവയുടെ സാമ്യം കൊണ്ടുള്ള തെറ്റ്.\n• 🪤 PSC Trap: Pleasure-ന്റെ spelling ഓർമ്മയിൽ വെച്ച് ea എഴുതാനുള്ള പ്രലോഭനം.\n\n(D) leisur\n• അവസാനത്തെ 'e' വിട്ടുപോയി.\n• 🪤 PSC Trap: ഉച്ചാരണത്തിൽ അവസാനത്തെ e കേൾക്കാത്തതുകൊണ്ട് ഒഴിവാക്കുന്ന തെറ്റ്.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'LEISURE-ൽ E-യും I-യും — Enjoy It (E-I) at your leisure!'\n• Word family: leisure, leisurely (adj/adv), seize, weird, neither — 'ei' ഉള്ള അപവാദങ്ങൾ.\n• PSC exam strategy: Spelling ചോദ്യങ്ങളിൽ ആദ്യം ie/ei, ഇരട്ട അക്ഷരം, അവസാനത്തെ silent e — ഈ മൂന്നു സ്ഥലങ്ങൾ പരിശോധിക്കുക."
     }
+  },
+  {
+    "id": "HC-DAILY-2026-12-29-Q1",
+    "paperId": "HC-DAILY-2026-12-29",
+    "questionNumber": 1,
+    "topic": "Active and Passive Voice",
+    "difficulty": "medium",
+    "questionText": "Choose the correct passive form of the sentence:\nThe farmers had harvested the paddy before the heavy rain began.",
+    "optionA": "The paddy was harvested by the farmers before the heavy rain began.",
+    "optionB": "The paddy had been harvested by the farmers before the heavy rain began.",
+    "optionC": "The paddy had harvested by the farmers before the heavy rain began.",
+    "optionD": "The paddy has been harvested by the farmers before the heavy rain began.",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) The paddy had been harvested by the farmers before the heavy rain began.\n\n• Active sentence-ലെ verb 'had harvested' — ഇത് Past Perfect Tense ആണ്.\n• Passive-ലേക്കു മാറ്റുമ്പോഴും tense മാറാൻ പാടില്ല. Past Perfect Passive = had been + V3.\n• അതുകൊണ്ട് had harvested → had been harvested. Object 'the paddy' subject ആകുന്നു, 'the farmers' by-ക്കു ശേഷം പോകുന്നു.\n• 'before the heavy rain began' എന്ന ഭാഗം മാറ്റമില്ലാതെ അവസാനം തന്നെ നിൽക്കും.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Past Perfect Passive = Object + had been + V3 + by + Subject\n• Active-ലെ tense തന്നെ Passive-ലും — ഇതാണ് Voice change-ന്റെ അടിസ്ഥാന നിയമം. Tense മാറിയാൽ ഉത്തരം തെറ്റ്.\n• Passive-ൽ Perfect tenses-ന് എപ്പോഴും 'been' വരും: has/have been + V3 (Present Perfect), had been + V3 (Past Perfect), will have been + V3 (Future Perfect).\n• ⭐ PSC ആവർത്തനം: Active and Passive Voice ചോദ്യങ്ങൾ മിക്കവാറും എല്ലാ PSC paper-ലും ഉണ്ടാകും. Perfect tense-ലെ 'been' ആണ് സ്ഥിരം കെണി.\n• ഉദാഹരണ sentences:\n  1. She had posted the letter. → The letter had been posted by her.\n  2. The workers had repaired the road before the festival. → The road had been repaired by the workers before the festival.\n  3. They had painted the house before Onam. → The house had been painted by them before Onam.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) The paddy was harvested by the farmers ...\n• ഇത് Simple Past Passive (was + V3) ആണ്. Active-ലെ Past Perfect (had harvested) ഇവിടെ Simple Past ആയി മാറിപ്പോയി.\n• 🪤 PSC Trap: അർത്ഥം ഏകദേശം ഒന്നുതന്നെ എന്നു തോന്നും — പക്ഷേ Voice change-ൽ tense മാറ്റുന്നത് തെറ്റ്.\n\n(C) The paddy had harvested by the farmers ...\n• 'been' ഇല്ല. 'had harvested' ഇപ്പോഴും active രൂപമാണ് — നെല്ല് തന്നെ കൊയ്തു എന്ന അർത്ഥം വരും.\n• 🪤 PSC Trap: 'by the farmers' കണ്ടാൽ passive ആണെന്നു തോന്നും; verb-ൽ 'been' ഉണ്ടോ എന്നു നോക്കണം.\n\n(D) The paddy has been harvested by the farmers ...\n• has been + V3 = Present Perfect Passive. Tense Past Perfect-ൽ നിന്ന് Present Perfect ആയി മാറി.\n• 🪤 PSC Trap: 'been' ഉള്ളതുകൊണ്ട് ശരിയെന്നു തോന്നും — പക്ഷേ 'had' വേണ്ടിടത്ത് 'has' വന്നു. 'began' എന്ന past സംഭവവുമായും ഇതു ചേരില്ല.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'HAD വന്നാൽ HAD BEEN' — Active-ൽ had ഉണ്ടെങ്കിൽ Passive-ൽ had been ഉറപ്പ്.\n• Perfect family: has harvested → has been harvested; had harvested → had been harvested; will have harvested → will have been harvested.\n• PSC exam strategy: ആദ്യം Active-ലെ tense കണ്ടുപിടിക്കുക. പിന്നെ ആ tense-ന്റെ Passive formula ഉള്ള option മാത്രം നോക്കുക — ബാക്കി മൂന്നെണ്ണം നിമിഷങ്ങൾക്കുള്ളിൽ വെട്ടാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-29-Q2",
+    "paperId": "HC-DAILY-2026-12-29",
+    "questionNumber": 2,
+    "topic": "Direct and Indirect Speech",
+    "difficulty": "medium",
+    "questionText": "Choose the correct indirect speech of the given sentence:\nThe grandmother said to the boy, \"How tall you have grown!\"",
+    "optionA": "The grandmother exclaimed that the boy has grown very tall.",
+    "optionB": "The grandmother asked the boy how tall he had grown.",
+    "optionC": "The grandmother exclaimed that the boy had grown very tall.",
+    "optionD": "The grandmother told the boy that how tall he had grown.",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) The grandmother exclaimed that the boy had grown very tall.\n\n• \"How tall you have grown!\" — ഇത് ഒരു Exclamatory sentence ആണ് (ആശ്ചര്യം).\n• Exclamation Indirect Speech-ലേക്കു മാറ്റുമ്പോൾ 'said to' → 'exclaimed' ആകും; 'How' എന്ന ആശ്ചര്യ വാക്ക് മാറ്റി 'very' ഉപയോഗിക്കും; വാക്യം 'that' വെച്ചുള്ള സാധാരണ statement ആകും.\n• Reporting verb past (said) ആയതുകൊണ്ട് tense പിന്നോട്ടു മാറും: have grown → had grown.\n• 'you' എന്നത് കേൾക്കുന്ന ആളെ (the boy) സൂചിപ്പിക്കുന്നു — അതുകൊണ്ട് 'the boy' എന്നു വരുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: said, \"What/How ...!\" → exclaimed (with joy/surprise/sorrow) + that + very/great + statement + backshift\n• Exclamatory word (What, How, Alas, Hurrah) Indirect-ൽ നിലനിൽക്കില്ല. What a / How → very / great ആകും.\n• Backshift: has/have + V3 → had + V3; is → was; am → was.\n• ⭐ PSC ആവർത്തനം: Exclamatory, Imperative, Interrogative — ഈ മൂന്നു തരം വാക്യങ്ങളുടെ Indirect Speech PSC-യിൽ പതിവായി ചോദിക്കാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. Meera said, \"What a lovely garden this is!\" → Meera exclaimed that it was a very lovely garden.\n  2. The coach said to the players, \"How well you have played!\" → The coach exclaimed that the players had played very well.\n  3. He said, \"Alas! I have lost my purse.\" → He exclaimed with sorrow that he had lost his purse.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) ... exclaimed that the boy has grown very tall.\n• 'exclaimed' ശരിയാണ്, പക്ഷേ tense മാറിയില്ല. Reporting verb past ആയതിനാൽ has grown → had grown ആകണം.\n• 🪤 PSC Trap: Reporting verb ശരിയായതുകൊണ്ട് മുഴുവനും ശരിയെന്നു കരുതി തിരഞ്ഞെടുക്കും — backshift നോക്കാൻ മറക്കരുത്.\n\n(B) ... asked the boy how tall he had grown.\n• 'asked' ചോദ്യങ്ങൾക്കു മാത്രം. മൂല വാക്യം ചോദ്യമല്ല, ആശ്ചര്യമാണ് (അവസാനം '!' ഉണ്ട്).\n• 🪤 PSC Trap: 'How' കണ്ടാൽ Wh-question ആണെന്നു തെറ്റിദ്ധരിക്കും. '?' ആണോ '!' ആണോ എന്നു നോക്കുക.\n\n(D) ... told the boy that how tall he had grown.\n• 'that' കഴിഞ്ഞ് 'how' എന്ന ആശ്ചര്യ വാക്ക് നിലനിർത്തി — ഇത് വ്യാകരണപരമായി തെറ്റാണ്. 'told' ആശ്ചര്യം കാണിക്കുന്നുമില്ല.\n• 🪤 PSC Trap: Backshift (had grown) ശരിയായതുകൊണ്ട് ശരിയെന്നു തോന്നാം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: '! കണ്ടാൽ EXCLAIMED, ? കണ്ടാൽ ASKED, . കണ്ടാൽ SAID/TOLD (Imperative-ന് ordered/requested)' — വാക്യത്തിന്റെ അവസാന ചിഹ്നമാണ് reporting verb തീരുമാനിക്കുന്നത്.\n• Rule family: How/What a → very/great; Alas → with sorrow; Hurrah → with joy; Bravo → applauded.\n• PSC exam strategy: രണ്ടു പരിശോധന മതി — (1) ശരിയായ reporting verb ഉണ്ടോ? (2) tense backshift ആയോ? സാധാരണ ഒരു option മാത്രമേ രണ്ടിലും ശരിയാകൂ."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-29-Q3",
+    "paperId": "HC-DAILY-2026-12-29",
+    "questionNumber": 3,
+    "topic": "Prepositions",
+    "difficulty": "medium",
+    "questionText": "Choose the correct preposition to complete the sentence.\nThe police found that someone had tampered ____________ the lock of the office cupboard.",
+    "optionA": "with",
+    "optionB": "on",
+    "optionC": "at",
+    "optionD": "in",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) with\n\n• 'Tamper with' = എന്തിലെങ്കിലും അനുവാദമില്ലാതെ കൈകടത്തി കേടുവരുത്തുക / മാറ്റം വരുത്തുക.\n• ആരോ ഓഫീസ് അലമാരയുടെ പൂട്ടിൽ കൃത്രിമം കാണിച്ചു എന്നാണ് വാക്യത്തിന്റെ അർത്ഥം.\n• 'tamper' എന്ന verb-നു ശേഷം സ്ഥിരമായി വരുന്ന preposition 'with' ആണ് — ഇതൊരു fixed collocation ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: tamper WITH + വസ്തു (lock, documents, evidence, meter, seal)\n• ചില verbs-നു ശേഷം ഒരു നിശ്ചിത preposition മാത്രമേ വരൂ — അവ ഒരുമിച്ചു പഠിക്കണം.\n• Same 'with' family: meddle with, interfere with, comply with, dispense with, part with.\n• ⭐ PSC ആവർത്തനം: Verb + preposition (fixed collocation) ചോദ്യങ്ങൾ PSC-യിലെ Prepositions വിഭാഗത്തിൽ ഏറ്റവും കൂടുതൽ വരുന്നവയാണ്.\n• ഉദാഹരണ sentences:\n  1. The officer was suspended for tampering with the evidence.\n  2. Do not tamper with the electricity meter.\n  3. The seal on the medicine bottle had been tampered with.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) on\n• 'tamper on' എന്ന പ്രയോഗം English-ൽ ഇല്ല.\n• 🪤 PSC Trap: പൂട്ടിന്റെ 'മേൽ' കൈവെച്ചു എന്ന മലയാള ചിന്ത 'on' ആണെന്നു തോന്നിപ്പിക്കും.\n\n(C) at\n• 'at' സ്ഥലം/സമയം കാണിക്കുന്ന preposition — 'tamper'-നോടൊപ്പം ചേരില്ല.\n• 🪤 PSC Trap: 'at the lock' (പൂട്ടിനടുത്ത്) എന്ന അർത്ഥത്തിൽ ശരിയെന്നു തോന്നാം; പക്ഷേ verb-ന്റെ collocation 'with' മാത്രം.\n\n(D) in\n• 'tamper in' സാധാരണ English-ൽ ഉപയോഗിക്കാറില്ല.\n• 🪤 PSC Trap: 'meddle in' (മറ്റുള്ളവരുടെ കാര്യത്തിൽ ഇടപെടുക) എന്ന പ്രയോഗം ഓർമ്മ വന്നാൽ 'in' തിരഞ്ഞെടുക്കും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'കള്ളൻ ഉപകരണവുമായി (WITH) പൂട്ടിൽ കൃത്രിമം കാട്ടി — tamper WITH!'\n• Word family: tamper with, fiddle with — വസ്തുക്കളിൽ കൈകടത്തലിന് 'with' (meddle/interfere-ന് കാര്യങ്ങളിൽ ഇടപെടുമ്പോൾ 'in'-ഉം വരാം: interfere in someone's affairs).\n• PSC exam strategy: Preposition ചോദ്യത്തിൽ blank-നു തൊട്ടുമുമ്പുള്ള verb/adjective ആണ് ഉത്തരം തീരുമാനിക്കുന്നത്. ആ വാക്കിന്റെ collocation ഓർത്താൽ guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-29-Q4",
+    "paperId": "HC-DAILY-2026-12-29",
+    "questionNumber": 4,
+    "topic": "Correlatives",
+    "difficulty": "medium",
+    "questionText": "Complete the sentence with the correct option.\nThe old farmer would rather lose his entire crop ____________ sell his land to the builders.",
+    "optionA": "then",
+    "optionB": "but",
+    "optionC": "instead",
+    "optionD": "than",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) than\n\n• 'would rather ... than' എന്നത് ഒരു ജോടിയായി (pair) വരുന്ന പ്രയോഗമാണ് — ഒന്നിനെക്കാൾ മറ്റൊന്ന് ഇഷ്ടപ്പെടുന്നു എന്ന് കാണിക്കാൻ.\n• കൃഷിക്കാരൻ ഭൂമി വിൽക്കുന്നതിനെക്കാൾ വിള മുഴുവൻ നഷ്ടപ്പെടുന്നതാണ് തിരഞ്ഞെടുക്കുന്നത് എന്നാണ് അർത്ഥം.\n• 'rather' വന്നാൽ രണ്ടാം ഭാഗം 'than' കൊണ്ടാണ് ചേർക്കേണ്ടത്. രണ്ടു ഭാഗത്തും bare infinitive (lose / sell).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: would rather + V1 + than + V1\n• Correlative pairs ഒരിക്കലും കൂട്ടിക്കലർത്താൻ പാടില്ല: rather–than, no sooner–than, hardly–when, either–or, neither–nor, both–and.\n• 'would rather'-നു ശേഷം 'to' ഇല്ലാത്ത verb (bare infinitive) മാത്രം — would rather lose (not 'to lose').\n• ⭐ PSC ആവർത്തനം: 'rather ... than' PSC-യിൽ Correlatives വിഭാഗത്തിൽ വന്നിട്ടുണ്ട്; then/than കെണിയും പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. I would rather walk than wait for the crowded bus.\n  2. She would rather stay at home than go to the noisy party.\n  3. They would rather starve than beg.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) then\n• 'then' = അതിനുശേഷം (സമയക്രമം). താരതമ്യത്തിനുള്ള വാക്കല്ല.\n• 🪤 PSC Trap: then / than എന്നിവയുടെ സ്പെല്ലിംഗ് സാമ്യം കൊണ്ടുള്ള ക്ലാസിക് കെണി.\n\n(B) but\n• 'but' വിപരീത ആശയം ചേർക്കുന്ന conjunction ആണ്; 'would rather'-നോടു ജോടി ചേരില്ല.\n• 🪤 PSC Trap: 'നഷ്ടപ്പെടുത്തും, പക്ഷേ വിൽക്കില്ല' എന്ന മലയാള ചിന്ത 'but' ആണെന്നു തോന്നിപ്പിക്കും.\n\n(C) instead\n• 'instead' ഒരു adverb ആണ്; രണ്ടു verb-കളെ ബന്ധിപ്പിക്കാൻ കഴിയില്ല — 'instead sell' തെറ്റ്. 'would rather'-നോടൊപ്പം 'than' തന്നെ വേണം.\n• 🪤 PSC Trap: അർത്ഥം (പകരം) ചേരുന്നതുകൊണ്ട് ശരിയെന്നു തോന്നാം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'rAther-ന്റെ കൂട്ടുകാരൻ thAn — രണ്ടിലും A; thEn-ൽ A ഇല്ല!'\n• Rule family: would rather ... than, would sooner ... than, prefer ... to, no sooner ... than.\n• PSC exam strategy: blank-നു മുമ്പ് 'rather' / 'no sooner' / താരതമ്യ രൂപം (more, better) കണ്ടാൽ ഉടനെ 'than' നോക്കുക; 'then' വെട്ടുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-29-Q5",
+    "paperId": "HC-DAILY-2026-12-29",
+    "questionNumber": 5,
+    "topic": "Auxiliary Verbs",
+    "difficulty": "easy",
+    "questionText": "Fill in the blank with the most suitable auxiliary.\nYou ____________ better leave now, or you will miss the last bus to Alappuzha.",
+    "optionA": "had",
+    "optionB": "would",
+    "optionC": "should",
+    "optionD": "have",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) had\n\n• 'had better' = ചെയ്യുന്നതാണ് നല്ലത് (ഉപദേശം / മുന്നറിയിപ്പ്).\n• 'had' എന്നു കണ്ടാലും ഇത് ഭൂതകാലമല്ല — ഇപ്പോഴത്തെയോ ഭാവിയിലെയോ കാര്യത്തിനുള്ള ഉപദേശമാണ്.\n• 'or you will miss the last bus' — ചെയ്തില്ലെങ്കിൽ ദോഷം ഉണ്ടാകും എന്ന മുന്നറിയിപ്പ്. ഇതാണ് 'had better'-ന്റെ സ്വഭാവം.\n• 'had better'-നു ശേഷം 'to' ഇല്ലാത്ത verb വരും: had better leave.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Subject + had better + V1 (without 'to')\n• Negative: had better not + V1 — You had better not be late.\n• Short form: You'd better = You had better ('d = had, would അല്ല).\n• ⭐ PSC ആവർത്തനം: 'had better' PSC-യിലെ Auxiliary Verbs ചോദ്യങ്ങളിൽ പലതവണ വന്നിട്ടുണ്ട് — ഒരു സ്ഥിരം ചോദ്യം.\n• ഉദാഹരണ sentences:\n  1. You had better consult a doctor about that cough.\n  2. We had better start early to avoid the traffic.\n  3. You had better not tell anyone about this.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) would\n• 'would better' എന്ന രൂപം English-ൽ ഇല്ല. 'would rather' (ഇഷ്ടപ്പെടുന്നു) എന്നത് മറ്റൊരു പ്രയോഗമാണ്.\n• 🪤 PSC Trap: You'd better-ലെ 'd കണ്ട് would ആണെന്നു തെറ്റിദ്ധരിക്കും — അത് had ആണ്.\n\n(C) should\n• 'should' തനിയെ ഉപദേശം കാണിക്കും (You should leave now), പക്ഷേ 'should better' തെറ്റായ രൂപമാണ്.\n• 🪤 PSC Trap: ഉപദേശം എന്ന അർത്ഥം ഒന്നായതുകൊണ്ട് should ശരിയെന്നു തോന്നും — blank-നു ശേഷം 'better' ഉണ്ടെന്നു ശ്രദ്ധിക്കുക.\n\n(D) have\n• 'have better' എന്ന പ്രയോഗം ഇല്ല. ഈ ഭാഗത്ത് എപ്പോഴും 'had' മാത്രം.\n• 🪤 PSC Trap: 'ഇപ്പോഴത്തെ കാര്യമല്ലേ, അപ്പോൾ present tense have' എന്നു ചിന്തിപ്പിക്കുന്ന കെണി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'HAD BETTER = HURRY BETTER — പോയില്ലെങ്കിൽ ബസ് പോകും!' — had കണ്ടാലും ഇത് ഇപ്പോഴത്തെ മുന്നറിയിപ്പാണ്.\n• Rule family: had better + V1, would rather + V1, need not + V1 — മൂന്നിനും ശേഷം 'to' ഇല്ല.\n• PSC exam strategy: blank-നു ശേഷം 'better + V1 (to ഇല്ലാതെ)' കണ്ടാൽ 'had' തിരഞ്ഞെടുക്കാം — guaranteed mark!"
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-29-Q6",
+    "paperId": "HC-DAILY-2026-12-29",
+    "questionNumber": 6,
+    "topic": "Idioms",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the idiom in italics.\nThe landlord __shed crocodile tears__ over the family's troubles while still demanding the full rent.",
+    "optionA": "felt deep and genuine sorrow",
+    "optionB": "showed false or insincere sorrow",
+    "optionC": "cried loudly out of fear",
+    "optionD": "laughed openly at their misfortune",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) showed false or insincere sorrow\n\n• 'Shed crocodile tears' = ഉള്ളിൽ ദുഃഖമില്ലാതെ പുറമേ മാത്രം ദുഃഖം അഭിനയിക്കുക — കപട സഹതാപം.\n• വീട്ടുടമസ്ഥൻ കുടുംബത്തിന്റെ കഷ്ടപ്പാടിൽ ദുഃഖം കാണിച്ചു, പക്ഷേ മുഴുവൻ വാടകയും ചോദിക്കുന്നത് നിർത്തിയില്ല.\n• 'while still demanding the full rent' എന്ന ഭാഗമാണ് ആ ദുഃഖം വ്യാജമാണെന്ന് തെളിയിക്കുന്നത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: crocodile tears = fake tears = insincere sorrow (കണ്ണീർ ഉണ്ട്, ദുഃഖമില്ല)\n• സാധാരണ രൂപം: shed / weep crocodile tears.\n• Idiom origin: മുതല ഇരയെ തിന്നുമ്പോൾ കണ്ണീർ ഒഴുക്കുന്നു എന്ന പഴയ ഒരു വിശ്വാസത്തിൽ (myth) നിന്നാണ് ഈ പ്രയോഗം — ഇരയോടു ദുഃഖമുള്ളതുകൊണ്ടല്ല!\n• ⭐ PSC ആവർത്തനം: Idioms PSC paper-കളിൽ ഏറ്റവും കൂടുതൽ വരുന്ന വിഭാഗങ്ങളിൽ ഒന്നാണ്; മൃഗങ്ങളുമായി ബന്ധപ്പെട്ട idioms പതിവായി ചോദിക്കാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The politician shed crocodile tears for the flood victims but did nothing to help them.\n  2. Don't weep crocodile tears; I know you are happy that he lost.\n  3. Her crocodile tears could not fool her parents.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) felt deep and genuine sorrow\n• ആത്മാർത്ഥമായ, ആഴമുള്ള ദുഃഖം — idiom-ന്റെ നേർ വിപരീതം.\n• 🪤 PSC Trap: 'tears' കണ്ട് യഥാർത്ഥ ദുഃഖം എന്ന് ഉടനെ ഉറപ്പിക്കും; 'crocodile' എന്ന വാക്കാണ് അർത്ഥം മാറ്റുന്നത്.\n\n(C) cried loudly out of fear\n• ഭയം കൊണ്ട് ഉറക്കെ കരയുക — idiom-ൽ ഭയം എന്ന ആശയമില്ല.\n• 🪤 PSC Trap: മുതല = ഭയപ്പെടുത്തുന്ന ജീവി എന്ന ചിന്ത ഈ option-ലേക്കു നയിക്കും.\n\n(D) laughed openly at their misfortune\n• പരസ്യമായി പരിഹസിക്കുക — crocodile tears-ൽ ദുഃഖം അഭിനയിക്കുകയാണ് ചെയ്യുന്നത്, ചിരിക്കുകയല്ല.\n• 🪤 PSC Trap: വീട്ടുടമസ്ഥൻ ക്രൂരനാണെന്ന സന്ദർഭം കണ്ട് ഈ option-ലേക്കു തിരിയാം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'മുതല ഇരയെ തിന്നും, കണ്ണീരും ഒഴുക്കും' — കണ്ണീർ കാണിക്കൽ മാത്രം, മനസ്സിൽ ദയയില്ല.\n• Idiom family (കപടത): crocodile tears (കപട ദുഃഖം), lip service (വാക്കിൽ മാത്രം പിന്തുണ), a wolf in sheep's clothing (സൗമ്യവേഷത്തിൽ അപകടകാരി).\n• PSC exam strategy: Idiom-ന്റെ അർത്ഥം ഉറപ്പില്ലെങ്കിൽ വാക്യത്തിലെ മറ്റു ഭാഗം (ഇവിടെ 'while still demanding the full rent') clue ആയി ഉപയോഗിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-29-Q7",
+    "paperId": "HC-DAILY-2026-12-29",
+    "questionNumber": 7,
+    "topic": "Words Often Confused",
+    "difficulty": "medium",
+    "questionText": "Choose the correct word to complete the sentence.\nThe 15th of August 1947 was a ____________ day that changed the lives of millions of Indians.",
+    "optionA": "momentary",
+    "optionB": "momentum",
+    "optionC": "momentous",
+    "optionD": "momentarily",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) momentous\n\n• Momentous = അതീവ പ്രാധാന്യമുള്ള, ചരിത്രപരമായ, ദൂരവ്യാപക ഫലങ്ങളുള്ള.\n• 1947 ആഗസ്റ്റ് 15 — ഇന്ത്യക്ക് സ്വാതന്ത്ര്യം ലഭിച്ച ദിവസം; കോടിക്കണക്കിന് ആളുകളുടെ ജീവിതം മാറ്റിയ ചരിത്ര ദിനം.\n• 'changed the lives of millions' എന്ന ഭാഗം ആ ദിവസത്തിന്റെ വലിയ പ്രാധാന്യം കാണിക്കുന്നു — അതുകൊണ്ട് momentous.\n• Blank-നു ശേഷം 'day' എന്ന noun ഉള്ളതിനാൽ ഒരു adjective വേണം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: momentOUS = imPORTANT (ചരിത്രപ്രധാനം) | momentARY = brief (ക്ഷണികം)\n• momentous (adjective) — a momentous decision / event / occasion.\n• momentary (adjective) — a momentary pause / silence (ഒരു നിമിഷം മാത്രം നീണ്ടത്).\n• momentarily (adverb) — ഒരു നിമിഷത്തേക്ക്; momentum (noun) — ആക്കം, വേഗത്തിന്റെ ശക്തി.\n• ⭐ PSC ആവർത്തനം: ഒരേ മൂലത്തിൽ നിന്നുള്ള, എന്നാൽ അർത്ഥം വ്യത്യസ്തമായ വാക്കുകൾ (momentous/momentary, continual/continuous) PSC-യിലെ സ്ഥിരം കെണിയാണ്.\n• ഉദാഹരണ sentences:\n  1. The moon landing was a momentous event in human history.\n  2. There was a momentary silence before the audience began to clap.\n  3. The campaign gained momentum in the last week.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) momentary\n• ക്ഷണികമായ, ഒരു നിമിഷം മാത്രം നീണ്ട. ഒരു ദിവസം മുഴുവൻ 'momentary' ആകില്ല; ജീവിതം മാറ്റിയ ദിനത്തിന് ഈ അർത്ഥം ചേരില്ല.\n• 🪤 PSC Trap: രണ്ടും adjective ആയതിനാൽ വ്യാകരണപരമായി ചേരുമെന്നു തോന്നും — അർത്ഥമാണ് വ്യത്യാസം.\n\n(B) momentum\n• Noun — ആക്കം, മുന്നോട്ടുള്ള ശക്തി. 'a momentum day' എന്നത് അർത്ഥമില്ലാത്ത പ്രയോഗം — ഇവിടെ adjective വേണം.\n• 🪤 PSC Trap: Physics-ൽ പരിചിതമായ വാക്ക് ആയതുകൊണ്ട് ശ്രദ്ധ തെറ്റാം.\n\n(D) momentarily\n• Adverb — ഒരു നിമിഷത്തേക്ക്. Noun-നു മുമ്പ് adverb വരില്ല.\n• 🪤 PSC Trap: -ly ഉള്ള രൂപം കണ്ട് വാക്ക് ശരിയെന്നു കരുതരുത്; noun-നു മുമ്പ് adjective വേണം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'momentOUS — OUS = enormOUS (വളരെ വലിയ പ്രാധാന്യം); momentARY — temporARY പോലെ, കുറച്ചു നേരം മാത്രം.'\n• Word family: moment, momentary, momentarily, momentous, momentum.\n• PSC exam strategy: Words Often Confused ചോദ്യത്തിൽ ആദ്യം blank-നു വേണ്ട word class (noun/adjective/adverb) നോക്കി രണ്ടെണ്ണം വെട്ടുക; പിന്നെ ബാക്കി രണ്ടിൽ സന്ദർഭത്തിന്റെ അർത്ഥം നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-29-Q8",
+    "paperId": "HC-DAILY-2026-12-29",
+    "questionNumber": 8,
+    "topic": "Word Formation",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank with the correct form of the word 'depend'.\nAnu is a very ____________ friend; she has never let anyone down.",
+    "optionA": "dependent",
+    "optionB": "dependence",
+    "optionC": "depending",
+    "optionD": "dependable",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) dependable\n\n• Dependable = ആശ്രയിക്കാവുന്ന, വിശ്വസിക്കാവുന്ന (reliable).\n• 'she has never let anyone down' — അനു ഒരിക്കലും ആരെയും നിരാശപ്പെടുത്തിയിട്ടില്ല; അതായത് എല്ലാവർക്കും ആശ്രയിക്കാവുന്ന സുഹൃത്ത്.\n• 'a very ____ friend' — noun 'friend'-നു മുമ്പ് adjective വേണം. depend + -able = dependable (ആശ്രയിക്കപ്പെടാൻ കഴിയുന്ന).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Verb + -able = 'ചെയ്യപ്പെടാൻ കഴിയുന്ന' എന്ന അർത്ഥമുള്ള adjective (depend → dependable, rely → reliable, read → readable)\n• depend എന്ന verb-ൽ നിന്നുള്ള word family: dependable (adj, വിശ്വസിക്കാവുന്ന), dependent (adj, മറ്റൊരാളെ ആശ്രയിക്കുന്ന), dependence (noun, ആശ്രയത്വം), dependant (noun, ആശ്രിതൻ — British spelling).\n• Suffix ആണ് word class തീരുമാനിക്കുന്നത്: -able/-ent → (സാധാരണയായി) adjective, -ence → noun, -ing → participle/gerund.\n• ⭐ PSC ആവർത്തനം: 'Fill in the blank with the correct form of the word' എന്ന Word Formation ചോദ്യം PSC-യിൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. Our old car is still very dependable.\n  2. Small children are dependent on their parents.\n  3. The country wants to reduce its dependence on imported oil.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) dependent\n• Adjective ആണ്, പക്ഷേ അർത്ഥം 'മറ്റുള്ളവരെ ആശ്രയിക്കുന്ന' എന്നാണ് — dependable-ന്റെ നേർ വിപരീത ദിശ.\n• 🪤 PSC Trap: രണ്ടും adjective, രണ്ടും depend-ൽ നിന്ന് — 'never let anyone down' എന്ന clue ആണ് dependable ഉറപ്പിക്കുന്നത്.\n\n(B) dependence\n• Noun (ആശ്രയത്വം). 'a very dependence friend' — 'very'-ക്കും 'friend'-നും ഇടയിൽ noun വരില്ല.\n• 🪤 PSC Trap: -ence ഉള്ളത് കണ്ട് 'independence' പോലെ പരിചിതമായ രൂപമെന്നു കരുതി തിരഞ്ഞെടുക്കാം.\n\n(C) depending\n• -ing രൂപം (participle). 'depending on' എന്ന പ്രയോഗത്തിലാണ് ഇതു വരുന്നത്; 'a very depending friend' തെറ്റാണ്.\n• 🪤 PSC Trap: -ing രൂപം adjective പോലെ പ്രവർത്തിക്കാമെന്ന ധാരണ (an interesting book) ഇവിടെ തെറ്റിക്കും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'depend-ABLE = നമുക്ക് ആശ്രയിക്കാൻ (depend on ചെയ്യാൻ) പറ്റുന്ന ആൾ'; depend-ENT = മറ്റൊരാളെ ആശ്രയിച്ചു നിൽക്കുന്ന ആൾ (dependent on parents).\n• Word family: dependable / reliable / trustworthy (വിശ്വസിക്കാവുന്നവ) ↔ dependent / reliant (ആശ്രയിക്കുന്നവ).\n• PSC exam strategy: Blank-ന്റെ സ്ഥാനം നോക്കി word class ഉറപ്പിക്കുക (ഇവിടെ adjective); പിന്നെ ഒരേ class-ൽ രണ്ടെണ്ണം ഉണ്ടെങ്കിൽ സന്ദർഭത്തിലെ clue നോക്കി അർത്ഥം തീരുമാനിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-29-Q9",
+    "paperId": "HC-DAILY-2026-12-29",
+    "questionNumber": 9,
+    "topic": "Compound Words",
+    "difficulty": "medium",
+    "questionText": "Choose the compound word that best completes the sentence.\nAfter two years out with injury, the fast bowler made a remarkable ____________ to the national team.",
+    "optionA": "setback",
+    "optionB": "feedback",
+    "optionC": "comeback",
+    "optionD": "drawback",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) comeback\n\n• Comeback (come + back) = ഒരു ഇടവേളയ്ക്കോ പരാജയത്തിനോ ശേഷം വിജയകരമായ തിരിച്ചുവരവ്.\n• പരിക്കു കാരണം രണ്ടു വർഷം പുറത്തായിരുന്ന ഫാസ്റ്റ് ബൗളർ ദേശീയ ടീമിലേക്ക് ശ്രദ്ധേയമായി തിരിച്ചെത്തി എന്നാണ് അർത്ഥം.\n• 'make a comeback' എന്നത് സ്ഥിരം പ്രയോഗമാണ് — 'made a remarkable comeback'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: come + back = comeback (തിരിച്ചുവരവ്) — verb + adverb ചേർന്ന compound noun\n• '-back' family-യിലെ ഓരോ വാക്കിനും വ്യത്യസ്ത അർത്ഥം: comeback (തിരിച്ചുവരവ്), setback (തിരിച്ചടി), drawback (പോരായ്മ), feedback (പ്രതികരണം / അഭിപ്രായം).\n• Compound word എഴുതുമ്പോൾ ഒറ്റ വാക്കായി (comeback) എഴുതും; verb ആയി ഉപയോഗിക്കുമ്പോൾ രണ്ടു വാക്കായി — 'He will come back soon.'\n• ⭐ PSC ആവർത്തനം: അർത്ഥം നൽകി ശരിയായ compound word കണ്ടെത്താൻ ആവശ്യപ്പെടുന്ന ചോദ്യങ്ങൾ PSC-യിൽ വരാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The old film star made a comeback after ten years.\n  2. The heavy rain was a setback to the road work.\n  3. The only drawback of this phone is its weak battery.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) setback\n• തിരിച്ചടി, പുരോഗതിക്ക് തടസ്സം. പരിക്ക് ഒരു setback ആയിരുന്നു — പക്ഷേ ടീമിലേക്കുള്ള മടങ്ങിവരവ് setback അല്ല.\n• 🪤 PSC Trap: വാക്യത്തിലെ 'injury' കണ്ട് negative വാക്ക് വേണമെന്നു തോന്നും; 'remarkable' എന്ന positive വാക്ക് ശ്രദ്ധിക്കുക.\n\n(B) feedback\n• പ്രതികരണം, അഭിപ്രായം. 'make a feedback' എന്ന പ്രയോഗം ഇല്ല; feedback നൽകുകയാണ് ചെയ്യുന്നത് (give feedback), അത് uncountable noun-ഉം ആണ്.\n• 🪤 PSC Trap: '-back' കൊണ്ട് അവസാനിക്കുന്ന പരിചിതമായ വാക്ക് എന്ന ഒറ്റ കാരണം കൊണ്ട് തിരഞ്ഞെടുക്കരുത്.\n\n(D) drawback\n• പോരായ്മ, ദോഷവശം (disadvantage). തിരിച്ചുവരവ് എന്ന അർത്ഥം ഇല്ല.\n• 🪤 PSC Trap: 'draw back' (പിൻവാങ്ങുക) എന്ന verb ഓർമ്മ വന്നാൽ ആശയക്കുഴപ്പം ഉണ്ടാകും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'COME BACK = തിരികെ COME ചെയ്തു — Comeback!'; 'SET BACK = പിന്നോട്ട് SET ചെയ്തു — Setback!'\n• Word family ഒന്നിച്ചു പഠിക്കാം: comeback, setback, drawback, feedback, flashback, fallback.\n• PSC exam strategy: ഒരേ ഭാഗം (-back) ഉള്ള compound options കണ്ടാൽ ആദ്യഭാഗത്തിന്റെ (come/set/draw/feed) അർത്ഥം ആലോചിക്കുക — ഉത്തരം അവിടെയുണ്ട്."
+    }
+  },
+  {
+    "id": "HC-DAILY-2026-12-29-Q10",
+    "paperId": "HC-DAILY-2026-12-29",
+    "questionNumber": 10,
+    "topic": "Abbreviations",
+    "difficulty": "easy",
+    "questionText": "The authority that issues Aadhaar numbers is known as UIDAI. 'UIDAI' stands for",
+    "optionA": "Universal Identification Agency of India",
+    "optionB": "Unique Identification Authority of India",
+    "optionC": "Unique Identity Administration of India",
+    "optionD": "Union Identity Authority of India",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) Unique Identification Authority of India\n\n• UIDAI = Unique Identification Authority of India — ഇന്ത്യയിലെ ഓരോ താമസക്കാരനും 12 അക്ക Aadhaar നമ്പർ നൽകുന്ന സ്ഥാപനം.\n• U = Unique (സവിശേഷമായ, ഒരാൾക്കു മാത്രം), ID = Identification (തിരിച്ചറിയൽ), A = Authority (അധികാരസ്ഥാപനം), I = India.\n• 'Unique' എന്ന വാക്കാണ് പ്രധാനം — ഓരോരുത്തർക്കും വ്യത്യസ്തമായ, ആവർത്തിക്കാത്ത ഒരു നമ്പർ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: U-ID-A-I = Unique + IDentification + Authority + India\n• ID എന്ന രണ്ടക്ഷരം ഒരുമിച്ച് 'Identification' എന്ന ഒറ്റ വാക്കിനെ സൂചിപ്പിക്കുന്നു (ID card പോലെ).\n• UIDAI Aadhaar Act, 2016 പ്രകാരമുള്ള statutory authority ആണ്; 2009-ലാണ് ഇത് ആദ്യം രൂപീകരിച്ചത്.\n• ⭐ PSC ആവർത്തനം: സർക്കാർ സ്ഥാപനങ്ങളുടെയും പദ്ധതികളുടെയും abbreviations PSC English വിഭാഗത്തിൽ ഇടയ്ക്കിടെ വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. UIDAI issues the Aadhaar number to residents of India.\n  2. You can update your address on the UIDAI website.\n  3. Aadhaar is a 12-digit number issued by UIDAI.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Universal Identification Agency of India\n• 'Universal' (സാർവത്രികം), 'Agency' — രണ്ടു വാക്കുകളും തെറ്റ്. ശരിയായ വാക്കുകൾ Unique, Authority.\n• 🪤 PSC Trap: U-യിൽ തുടങ്ങുന്ന പരിചിതമായ വാക്ക് (Universal) ഉപയോഗിച്ചുള്ള കെണി.\n\n(C) Unique Identity Administration of India\n• 'Identity', 'Administration' — ശരിയായ വാക്കുകൾ Identification, Authority.\n• 🪤 PSC Trap: Unique ശരിയായതുകൊണ്ട് മുഴുവനും ശരിയെന്നു തോന്നും; ഓരോ വാക്കും പരിശോധിക്കണം.\n\n(D) Union Identity Authority of India\n• 'Union', 'Identity' — ശരിയായ വാക്കുകൾ Unique, Identification.\n• 🪤 PSC Trap: Authority ശരിയായതുകൊണ്ടും 'Union Government' എന്ന പരിചിതത്വം കൊണ്ടും ഈ option ആകർഷിക്കും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Aadhaar = ഓരോരുത്തർക്കും UNIQUE നമ്പർ' — UIDAI-യിലെ U = Unique എന്ന് ഒരിക്കലും മറക്കില്ല.\n• Abbreviation family (ദൈനംദിന സർക്കാർ സേവനങ്ങൾ): PAN = Permanent Account Number, IFSC = Indian Financial System Code, PIN = Postal Index Number.\n• PSC exam strategy: Abbreviation options-ൽ ഓരോ വാക്കും അക്ഷരത്തോടൊപ്പം ചേർത്തുനോക്കുക — ഒരു വാക്കു തെറ്റിയാൽ ആ option മുഴുവനും തെറ്റ്."
+    }
   }
 ]
