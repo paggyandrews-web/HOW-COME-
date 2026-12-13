@@ -28819,5 +28819,205 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) correspondance\n• അവസാനം '-ance' എഴുതി — ശരി '-ence'.\n• 🪤 PSC Trap: ഉച്ചാരണത്തിൽ ance/ence ഒരുപോലെ കേൾക്കുന്നതിനാൽ ഏറ്റവും സാധാരണമായ തെറ്റ്.\n\n(B) corespondence\n• ഒരു 'r' മാത്രം — ശരി 'rr'.\n• 🪤 PSC Trap: 'co-' എന്ന prefix ആണെന്ന് തെറ്റിദ്ധരിക്കുന്നവരെ (co-operate പോലെ) പിടിക്കാൻ.\n\n(D) correspondense\n• അവസാനം 'c'-ക്ക് പകരം 's' — ശരി '-ence'.\n• 🪤 PSC Trap: 'സ്' ശബ്ദം കേട്ട് 's' എഴുതാനുള്ള പ്രലോഭനം (license/licence പോലുള്ള വാക്കുകളുടെ ഓർമ്മ).",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Correspondence-ൽ RR = Reply & Respond, ENCE = ENvelope കത്ത്!' — കത്തിന് മറുപടി നൽകുന്നത്.\n• Word family: correspond (verb), correspondent (ലേഖകൻ), correspondence (noun), corresponding (adj).\n• PSC exam strategy: Spelling ചോദ്യങ്ങളിൽ മൂന്ന് സ്ഥലം പരിശോധിക്കുക — ഇരട്ട അക്ഷരം (rr), suffix (ance/ence), അവസാനത്തെ c/s. ഇതിൽ ഏതെങ്കിലും ഒന്നിൽ തെറ്റുള്ളവ വെട്ടിയാൽ ഉത്തരം ബാക്കിയാകും."
     }
+  },
+  {
+    "id": "HC-DAILY-2027-01-05-Q1",
+    "paperId": "HC-DAILY-2027-01-05",
+    "questionNumber": 1,
+    "topic": "Active and Passive Voice",
+    "topicDetail": "passive to active: past perfect passive (had been + V3) becomes past perfect active (had + V3)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct active form of the sentence:\nThe tickets had been booked by my brother before the strike was announced.",
+    "optionA": "My brother has booked the tickets before the strike was announced.",
+    "optionB": "My brother had booked the tickets before the strike was announced.",
+    "optionC": "My brother had been booked the tickets before the strike was announced.",
+    "optionD": "The tickets had booked my brother before the strike was announced.",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) My brother had booked the tickets before the strike was announced.\n\n• ഇവിടെ ചോദ്യം Passive → Active ആണ്. 'by my brother' എന്ന ഭാഗത്തിലെ 'my brother' ആണ് യഥാർഥത്തിൽ ജോലി ചെയ്ത ആൾ (doer); Active-ൽ അയാൾ subject ആയി മുന്നിലേക്ക് വരും.\n• Passive-ലെ subject ആയ 'the tickets' Active-ൽ object ആയി verb-ന് ശേഷം പോകും.\n• 'had been booked' = Past Perfect Passive (had been + V3). Active-ൽ അതേ tense തന്നെ വേണം: Past Perfect Active = had + V3 → 'had booked'.\n• 'before the strike was announced' എന്ന ഭാഗം അങ്ങനെതന്നെ നിലനിൽക്കും; അതിൽ മാറ്റമില്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Passive 'had been + V3' ⇄ Active 'had + V3' — voice മാറുമ്പോൾ tense ഒരിക്കലും മാറില്ല.\n• Passive → Active മാറ്റുമ്പോൾ: (1) 'by' കഴിഞ്ഞുള്ള doer-നെ subject ആക്കുക, (2) 'be' രൂപം (been/was/is…) ഒഴിവാക്കി അതേ tense-ലെ active verb ഇടുക, (3) പഴയ subject-നെ object ആക്കുക.\n• പ്രധാന ജോഡികൾ: is/are + V3 → V1/V-s; was/were + V3 → V2; has/have been + V3 → has/have + V3; had been + V3 → had + V3; will be + V3 → will + V1.\n• ⭐ PSC ആവർത്തനം: Active → Passive ആണ് PSC കൂടുതലും ചോദിക്കുന്നത്, എന്നാൽ തിരിച്ചുള്ള (Passive → Active) ചോദ്യങ്ങളും ഇടയ്ക്കിടെ വരാറുണ്ട് — ഒരേ formula രണ്ട് ദിശയിലും ഉപയോഗിക്കാം.\n• ഉദാഹരണ sentences:\n  1. The thief had been caught by the villagers. → The villagers had caught the thief.\n  2. The letters were posted by Anu. → Anu posted the letters.\n  3. The road has been repaired by the panchayat. → The panchayat has repaired the road.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) My brother has booked the tickets before the strike was announced.\n• Past Perfect (had booked) ആയിരിക്കേണ്ടിടത്ത് Present Perfect (has booked) ആക്കി tense മാറ്റിയിരിക്കുന്നു. കൂടാതെ 'before the strike was announced' പോലൊരു past time clause-നൊപ്പം present perfect ശരിയാകില്ല.\n• 🪤 PSC Trap: 'has/had' ഒരുപോലെ തോന്നുന്നതിനാൽ ശ്രദ്ധിക്കാതെ tick ചെയ്യുന്നവരെ പിടിക്കാൻ.\n\n(C) My brother had been booked the tickets before the strike was announced.\n• Passive-ലെ 'been' ഒഴിവാക്കിയിട്ടില്ല. 'had been booked' ഉള്ളിടത്തോളം ഇത് passive തന്നെയാണ്, active form അല്ല; സഹോദരനു വേണ്ടി ആരോ ടിക്കറ്റ് book ചെയ്തു എന്ന വേറൊരു അർഥവും വരും.\n• 🪤 PSC Trap: subject മാത്രം മാറ്റി verb-ൽ മാറ്റം വരുത്താൻ മറക്കുന്നവരെ ലക്ഷ്യമിടുന്നു.\n\n(D) The tickets had booked my brother before the strike was announced.\n• Subject-ഉം object-ഉം സ്ഥാനം മാറ്റിയിട്ടില്ല; 'ടിക്കറ്റുകൾ സഹോദരനെ book ചെയ്തു' എന്ന അസംബന്ധ അർഥം.\n• 🪤 PSC Trap: 'been' മാത്രം വെട്ടിമാറ്റിയാൽ active ആകും എന്ന് കരുതുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'BY കഴിഞ്ഞ് ഇരിക്കുന്നവൻ ആണ് യഥാർഥ ഹീറോ' — Passive → Active-ൽ by-നു ശേഷമുള്ള ആളെ മുന്നിൽ കൊണ്ടുവരിക, 'been'-നെ പുറത്താക്കുക, tense തൊടരുത്.\n• Rule family: had been + V3 → had + V3; has been + V3 → has + V3; was being + V3 → was + V-ing.\n• PSC exam strategy: ആദ്യം option-ലെ tense ചോദ്യത്തിലേതുമായി ഒത്തുനോക്കുക (had ↔ had). Tense മാറിയ option-ഉം 'been' ബാക്കിയുള്ള option-ഉം ഉടനെ ഒഴിവാക്കിയാൽ ഉത്തരം വേഗം കിട്ടും."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-05-Q2",
+    "paperId": "HC-DAILY-2027-01-05",
+    "questionNumber": 2,
+    "topic": "Direct and Indirect Speech",
+    "topicDetail": "reporting a wh-question: asked + wh-word + subject + verb (statement order), will becomes would",
+    "difficulty": "medium",
+    "questionText": "Choose the correct indirect speech of the given sentence:\nThe officer said to the clerk, \"When will the files reach the Collectorate?\"",
+    "optionA": "The officer asked the clerk when the files will reach the Collectorate.",
+    "optionB": "The officer asked the clerk when would the files reach the Collectorate.",
+    "optionC": "The officer asked the clerk when the files would reach the Collectorate.",
+    "optionD": "The officer told the clerk that when the files would reach the Collectorate.",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) The officer asked the clerk when the files would reach the Collectorate.\n\n• ചോദ്യവാക്യം (interrogative) ആയതിനാൽ 'said to' → 'asked' ആകും.\n• 'When' പോലുള്ള wh-word തന്നെ രണ്ട് ഭാഗങ്ങളെയും ബന്ധിപ്പിക്കും; 'that' വേണ്ട.\n• Indirect speech-ൽ ചോദ്യരൂപം മാറി സാധാരണ വാക്യക്രമം (subject + verb) ആകും: 'the files would reach'.\n• Reporting verb past tense (said) ആയതിനാൽ 'will' → 'would' ആയി മാറും. ചോദ്യചിഹ്നം (?) പോകും, full stop വരും.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: said to → asked + wh-word + subject + verb (backshift) + full stop\n• Wh-question (what, when, where, why, how…) report ചെയ്യുമ്പോൾ wh-word തന്നെ connector; Yes/No ചോദ്യങ്ങൾക്ക് മാത്രം if/whether.\n• Backshift: will → would, can → could, is/are → was/were, do/does + V1 → V2.\n• ⭐ PSC ആവർത്തനം: Direct-Indirect ചോദ്യങ്ങളിൽ ഏറ്റവും കൂടുതൽ വരുന്ന കെണി ചോദ്യത്തിന്റെ word order മാറ്റാതെ വിടുന്നതാണ്.\n• ഉദാഹരണ sentences:\n  1. Anu said to me, \"Where do you live?\" → Anu asked me where I lived.\n  2. The teacher said to Ravi, \"Why are you late?\" → The teacher asked Ravi why he was late.\n  3. Father said to us, \"When will you come back?\" → Father asked us when we would come back.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) The officer asked the clerk when the files will reach the Collectorate.\n• Word order ശരിയാണ്, പക്ഷേ 'will' → 'would' എന്ന tense മാറ്റം (backshift) നടത്തിയിട്ടില്ല. Reporting verb past ആയതിനാൽ ഇവിടെ 'would' വേണം.\n• 🪤 PSC Trap: word order മാത്രം ശ്രദ്ധിച്ച് tense മറക്കുന്നവരെ പിടിക്കാൻ.\n\n(B) The officer asked the clerk when would the files reach the Collectorate.\n• Tense മാറ്റി, എന്നാൽ ചോദ്യക്രമം (would + subject) അങ്ങനെതന്നെ നിലനിർത്തി. Indirect speech-ൽ subject ആദ്യം, verb പിന്നെ.\n• 🪤 PSC Trap: tense ശരിയാക്കിയതിൽ തൃപ്തിപ്പെട്ട് word order നോക്കാത്തവരെ ലക്ഷ്യമിടുന്നു.\n\n(D) The officer told the clerk that when the files would reach the Collectorate.\n• ചോദ്യം report ചെയ്യുമ്പോൾ 'told' ഉം 'that' ഉം ഉപയോഗിക്കില്ല; wh-word-നു മുമ്പ് 'that' ചേർക്കുന്നത് തെറ്റാണ്.\n• 🪤 PSC Trap: Statement report ചെയ്യുന്ന 'told … that' ശീലം ചോദ്യത്തിലും പ്രയോഗിക്കുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ചോദ്യം റിപ്പോർട്ട് ആയാൽ ചോദ്യം അല്ലാതാകും' — Indirect-ൽ ചോദ്യചിഹ്നവും ചോദ്യക്രമവും രണ്ടും പോകും.\n• Rule family: asked/enquired/wanted to know + wh-word + subject + verb.\n• PSC exam strategy: മൂന്ന് പരിശോധന: (1) asked ഉണ്ടോ? (2) wh-word-നു ശേഷം subject ആദ്യം വരുന്നുണ്ടോ? (3) tense പിന്നോട്ട് മാറിയോ? മൂന്നും ശരിയായ option മാത്രമാണ് ഉത്തരം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-05-Q3",
+    "paperId": "HC-DAILY-2027-01-05",
+    "questionNumber": 3,
+    "topic": "Prepositions",
+    "topicDetail": "fixed collocation: abound in (= exist in large numbers)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct preposition to fill in the blank.\nThe forests of the Western Ghats abound ____________ rare medicinal plants.",
+    "optionA": "of",
+    "optionB": "on",
+    "optionC": "by",
+    "optionD": "in",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) in\n\n• 'Abound' എന്നാൽ ധാരാളമായി ഉണ്ടായിരിക്കുക, സമൃദ്ധമായിരിക്കുക എന്നർഥം.\n• ഒരു സ്ഥലത്ത് ഏതെങ്കിലും വസ്തു ധാരാളമുണ്ട് എന്ന് പറയാൻ 'abound in' ആണ് സ്ഥിരമായ പ്രയോഗം (fixed collocation).\n• അതുകൊണ്ട്: 'The forests of the Western Ghats abound in rare medicinal plants.' = പശ്ചിമഘട്ട വനങ്ങളിൽ അപൂർവ ഔഷധസസ്യങ്ങൾ ധാരാളമുണ്ട്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: place + abound IN / WITH + things (ധാരാളം ഉള്ളത്)\n• 'abound in' ഉം 'abound with' ഉം ഒരേ അർഥത്തിൽ ശരിയായ പ്രയോഗങ്ങളാണ്. ഈ ചോദ്യത്തിലെ options-ൽ 'with' ഇല്ലാത്തതിനാൽ 'in' മാത്രമാണ് ഉത്തരം.\n• ബന്ധപ്പെട്ട വാക്കുകൾ: abundant (adjective) = സമൃദ്ധമായ, abundance (noun) = സമൃദ്ധി.\n• ⭐ PSC ആവർത്തനം: verb + preposition ജോഡികൾ (rely on, abstain from, comply with…) PSC-യിൽ പതിവായി വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The rivers of Kerala abound in fish.\n  (മറ്റൊരു ഘടന: Fish abound in this river. = ഈ പുഴയിൽ മീൻ ധാരാളമുണ്ട്.)\n  2. This old library abounds in rare manuscripts.\n  3. The lake abounds with migratory birds in winter.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) of\n• 'abound of' എന്ന പ്രയോഗം ഇല്ല. 'full of' എന്നതിന്റെ സ്വാധീനത്തിൽ തോന്നുന്ന തെറ്റ്.\n• 🪤 PSC Trap: 'ധാരാളം ഉള്ളത്' എന്ന അർഥം കേട്ട് 'full of' ഓർത്ത് 'of' എടുക്കുന്നവരെ പിടിക്കാൻ.\n\n(B) on\n• 'on' സാധാരണയായി ഒരു പ്രതലത്തിന് മുകളിൽ എന്ന അർഥം നൽകുന്നു. 'ഒരു സ്ഥലം + abound ___ + വസ്തുക്കൾ' എന്ന ഈ ഘടനയിൽ 'on' ചേരില്ല; in അല്ലെങ്കിൽ with ആണ് വേണ്ടത്.\n• 🪤 PSC Trap: 'plants on the hills' പോലുള്ള ചിത്രം മനസ്സിൽ വരുമ്പോൾ 'on' ശരിയെന്ന് തോന്നിക്കാൻ.\n\n(C) by\n• 'by' സാധാരണയായി കർത്താവ്/മാർഗം (by bus, written by) കാണിക്കുന്നു; 'abound by' എന്നൊരു പ്രയോഗമില്ല.\n• 🪤 PSC Trap: Passive voice-ലെ 'by' പരിചയം കൊണ്ട് ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ABOUND-ന്റെ ഉള്ളിൽ (IN) നിധി നിറഞ്ഞിരിക്കുന്നു' — ധാരാളം ഉള്ളത് ഉള്ളിലാണ്, അതുകൊണ്ട് IN.\n• Collocation family: rich in, deficient in, abound in/with, full of, devoid of.\n• PSC exam strategy: അപരിചിതമായ verb കണ്ടാൽ അതിന്റെ adjective ഓർക്കുക — abundant → 'rich in' പോലെ 'abound in'. Options-ൽ 'with' ഉണ്ടെങ്കിൽ അതും ശരിയാകാമെന്ന് ഓർക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-05-Q4",
+    "paperId": "HC-DAILY-2027-01-05",
+    "questionNumber": 4,
+    "topic": "Correlatives",
+    "topicDetail": "so + adjective + as to + V1 (result shown as an action, often a foolish one)",
+    "difficulty": "medium",
+    "questionText": "Complete the sentence with the correct option.\nThe old man was so careless ____________ leave his front door open all night.",
+    "optionA": "that he",
+    "optionB": "as to",
+    "optionC": "than to",
+    "optionD": "so as",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) as to\n\n• 'so + adjective + as to + V1' എന്നത് ഒരു ഗുണം എത്രത്തോളം കൂടുതലായിരുന്നു എന്നും അതിന്റെ ഫലമായി എന്ത് ചെയ്തു എന്നും കാണിക്കുന്ന ഘടനയാണ്.\n• 'The old man was so careless as to leave his front door open all night.' = രാത്രി മുഴുവൻ മുൻവാതിൽ തുറന്നിടുന്ന തരത്തിൽ അത്രയ്ക്ക് അശ്രദ്ധനായിരുന്നു അയാൾ.\n• Blank-നു ശേഷം 'leave' എന്ന base form (V1) വരുന്നതിനാൽ, അതിനു മുമ്പ് 'to' ഉള്ള 'as to' മാത്രമേ ചേരൂ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: so + adjective + AS TO + V1 = so + adjective + THAT + subject + finite verb\n• ഒരേ ആശയം രണ്ടു വിധത്തിൽ: 'He was so careless as to leave the door open.' = 'He was so careless that he left the door open.'\n• 'that'-നു ശേഷം subject-ഉം ശരിയായ tense-ലുള്ള verb-ഉം (left) വേണം; 'as to'-നു ശേഷം V1 (leave) മാത്രം.\n• 'Would you be so kind as to…?' എന്ന വിനയപൂർവമായ അഭ്യർഥനയിലും ഇതേ ഘടന വരുന്നു.\n• ⭐ PSC ആവർത്തനം: so…that, such…that, so…as to ജോഡികൾ PSC-യിൽ correlatives-ന്റെ കീഴിൽ ആവർത്തിച്ച് ചോദിക്കാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. He was so foolish as to trust a complete stranger with his money.\n  2. Would you be so kind as to close the window?\n  3. She was so careless as to lose her hall ticket on the day of the exam.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) that he\n• 'so…that' ശരിയായ ജോഡിയാണ്, പക്ഷേ 'that he' കഴിഞ്ഞ് വരുന്നത് 'leave' എന്ന base form ആണ്. Past സന്ദർഭത്തിൽ 'that he left' എന്ന് വേണമായിരുന്നു; 'that he leave' തെറ്റാണ്.\n• 🪤 PSC Trap: 'so' കണ്ടാൽ ഉടനെ 'that' എന്ന് ചിന്തിക്കുന്നവരെ പിടിക്കാൻ — blank-നു ശേഷമുള്ള verb രൂപം നോക്കാതെ.\n\n(C) than to\n• 'than' comparative-നു ശേഷവും (taller than, rather than) 'no sooner … than' ജോഡിയിലുമാണ് വരുന്നത്; 'so'-യുമായി 'than' ചേരില്ല.\n• 🪤 PSC Trap: 'rather than' പോലുള്ള ജോഡികളുമായി ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.\n\n(D) so as\n• 'so as to' ഉദ്ദേശ്യം (in order to) കാണിക്കുന്ന പ്രയോഗമാണ്; ഇവിടെ 'to' ഇല്ല, വാക്യത്തിൽ 'so' ഇതിനകം ഉള്ളതിനാൽ ഘടനയും തെറ്റാകുന്നു.\n• 🪤 PSC Trap: 'so as to' എന്ന പരിചിത ശൈലി ഓർത്ത് തിരഞ്ഞെടുക്കുന്നവരെ ലക്ഷ്യമിടുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'AS TO കഴിഞ്ഞാൽ verb ഒറ്റയ്ക്ക്; THAT കഴിഞ്ഞാൽ subject കൂട്ടിന്' — as to + V1, that + subject + verb.\n• Rule family: so…that (ഫലം, clause), such…that (noun-നൊപ്പം), so…as to (ഫലം, infinitive), so as to (ഉദ്ദേശ്യം).\n• PSC exam strategy: blank-നു ശേഷം നോക്കുക — base verb (leave) ആണെങ്കിൽ 'as to'; subject + verb ആണെങ്കിൽ 'that'."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-05-Q5",
+    "paperId": "HC-DAILY-2027-01-05",
+    "questionNumber": 5,
+    "topic": "Auxiliary Verbs",
+    "topicDetail": "used to for a past state no longer true; would only for repeated past actions",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank with the most suitable option.\nThere ____________ be a small cinema theatre near the market, but it was pulled down last year.",
+    "optionA": "would",
+    "optionB": "was used to",
+    "optionC": "used to",
+    "optionD": "use to",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) used to\n\n• 'used to + V1' മുൻപ് ഉണ്ടായിരുന്നതും ഇപ്പോൾ ഇല്ലാത്തതുമായ അവസ്ഥകളെയും (states) ശീലങ്ങളെയും കാണിക്കുന്നു.\n• 'There used to be a small cinema theatre near the market' = മുൻപ് മാർക്കറ്റിനടുത്ത് ഒരു ചെറിയ സിനിമാ തിയേറ്റർ ഉണ്ടായിരുന്നു; 'but it was pulled down last year' — ഇപ്പോൾ ഇല്ല.\n• 'There … be' (ഉണ്ടായിരിക്കുക) ഒരു അവസ്ഥയാണ്, ഒരു പ്രവൃത്തിയല്ല. അവസ്ഥയ്ക്ക് 'used to' മാത്രമേ ചേരൂ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: (പഴയകാല ശീലം/അവസ്ഥ പറയുമ്പോൾ) used to + V1 = past habit OR past state (ഇപ്പോൾ ഇല്ല); would + V1 = past habit മാത്രം (state പറ്റില്ല)\n• ശ്രദ്ധിക്കുക: conditional വാക്യങ്ങളിലെ 'would be', 'would have + V3' (If I were rich, I would be happy) വേറൊരു പ്രയോഗമാണ്; അവിടെ ഈ നിയമം ബാധകമല്ല.\n• ശീലങ്ങൾക്ക് രണ്ടും ശരി: 'As a child, I used to / would swim in the river every evening.'\n• അവസ്ഥകൾക്ക് (be, have, live, know, like…) 'used to' മാത്രം: 'He used to live in Kollam.' — 'He would live in Kollam' എന്ന് past state-ന് പറയില്ല.\n• 'be used to + noun / V-ing' = പരിചിതമായിരിക്കുക (accustomed) — വേറൊരു ഘടന.\n• Negative/question-ൽ: didn't use to, Did you use to…?\n• ⭐ PSC ആവർത്തനം: used to / be used to / would എന്നിവയുടെ വ്യത്യാസം auxiliary, correction ചോദ്യങ്ങളിൽ ആവർത്തിച്ച് വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. There used to be a big banyan tree in front of our school.\n  2. My grandfather used to walk to the temple every morning.\n  3. I am used to waking up early now.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) would\n• 'would' past-ൽ ആവർത്തിച്ച് ചെയ്ത പ്രവൃത്തികൾക്ക് (actions) മാത്രം ഉപയോഗിക്കാം. 'There would be' എന്നാൽ past state-നു പകരം 'ഉണ്ടാകുമായിരുന്നു' എന്ന സാങ്കൽപ്പിക അർഥം വരും.\n• 🪤 PSC Trap: 'would = past habit' എന്ന് മാത്രം പഠിച്ചവരെ പിടിക്കാൻ — state-ഉം action-ഉം തമ്മിലുള്ള വ്യത്യാസം നോക്കണം.\n\n(B) was used to\n• 'be used to' = പരിചിതമായിരിക്കുക; ഇതിനു ശേഷം noun അല്ലെങ്കിൽ V-ing (was used to living) വേണം. 'was used to be' തെറ്റാണ്.\n• 🪤 PSC Trap: 'used to' എന്ന വാക്ക് ഉള്ളതിനാൽ ശരിയെന്ന് തോന്നിക്കാൻ.\n\n(D) use to\n• 'did' / 'didn't' കഴിഞ്ഞ് (Did you use to…? / didn't use to) മാത്രമാണ് 'use to'. Affirmative വാക്യത്തിൽ 'used to' തന്നെ വേണം.\n• 🪤 PSC Trap: ഉച്ചാരണം ഒന്നായതിനാൽ (യൂസ്റ്റു) എഴുത്തിൽ 'd' മറന്നുപോകുന്നവരെ ലക്ഷ്യമിടുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'WOULD ചെയ്യുമായിരുന്നു, USED TO ഉണ്ടായിരുന്നു' — പഴയകാലത്ത് ആവർത്തിച്ച പ്രവൃത്തികൾക്ക് would-ഉം used to-ഉം; ഉണ്ടായിരുന്ന അവസ്ഥകൾക്ക് (there was, he lived) USED TO മാത്രം.\n• Rule family: used to + V1 (പഴയ ശീലം/അവസ്ഥ), be/get used to + V-ing (പരിചയം), didn't use to (negative).\n• PSC exam strategy: if-clause ഇല്ലാത്ത, പഴയകാല ശീലം/അവസ്ഥ പറയുന്ന വാക്യത്തിൽ blank-നു ശേഷം 'be', 'have', 'live', 'know' പോലുള്ള state verb ഉണ്ടെങ്കിൽ 'would' വെട്ടുക; 'used to' തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-05-Q6",
+    "paperId": "HC-DAILY-2027-01-05",
+    "questionNumber": 6,
+    "topic": "Idioms",
+    "topicDetail": "put the cart before the horse = do things in the wrong order",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the idiom in italics.\nBooking the wedding hall before the two families had even met was __putting the cart before the horse__.",
+    "optionA": "doing things in the wrong order",
+    "optionB": "spending money on unnecessary things",
+    "optionC": "working hard without any reward",
+    "optionD": "following an old-fashioned custom",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) doing things in the wrong order\n\n• 'Put the cart before the horse' = ചെയ്യേണ്ട കാര്യങ്ങൾ തെറ്റായ ക്രമത്തിൽ ചെയ്യുക; ആദ്യം ചെയ്യേണ്ടത് പിന്നീടും പിന്നീട് ചെയ്യേണ്ടത് ആദ്യവും.\n• കുതിര മുന്നിൽ നിന്ന് വണ്ടി വലിക്കണം. വണ്ടിയെ കുതിരയ്ക്ക് മുന്നിൽ വെച്ചാൽ യാത്ര നടക്കില്ല — ആ ചിത്രമാണ് ഈ idiom.\n• വാക്യത്തിൽ: രണ്ടു കുടുംബങ്ങൾ പരസ്പരം കാണുന്നതിനു മുമ്പേ കല്യാണ ഹാൾ ബുക്ക് ചെയ്തു — ക്രമം തെറ്റി.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: cart before horse = wrong order (ക്രമം തെറ്റൽ)\n• Idiom-ന്റെ അർഥം വാക്കുകളുടെ നേർ അർഥത്തിൽ നിന്നല്ല, അത് സൃഷ്ടിക്കുന്ന ചിത്രത്തിൽ നിന്നാണ് മനസ്സിലാക്കേണ്ടത്.\n• ബന്ധപ്പെട്ട idioms: count one's chickens before they are hatched (ഫലം ഉറപ്പാകുന്നതിനു മുമ്പേ അതിൽ കണക്കുകൂട്ടുക), jump the gun (സമയമാകുന്നതിനു മുമ്പേ ചെയ്യുക).\n• ⭐ PSC ആവർത്തനം: Idioms-ന്റെ അർഥം ചോദിക്കുന്ന ചോദ്യങ്ങൾ PSC English-ൽ ഏറ്റവും കൂടുതൽ വരുന്ന വിഭാഗങ്ങളിൽ ഒന്നാണ്.\n• ഉദാഹരണ sentences:\n  1. Printing the invitations before fixing the date is putting the cart before the horse.\n  2. Buying the uniform before getting admission would be putting the cart before the horse.\n  3. Don't put the cart before the horse; learn the basics before you try the advanced lessons.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) spending money on unnecessary things\n• അനാവശ്യ കാര്യങ്ങൾക്ക് പണം ചെലവാക്കുക — ഈ idiom-ന്റെ അർഥമല്ല.\n• 🪤 PSC Trap: വാക്യത്തിൽ ഹാൾ ബുക്ക് ചെയ്യൽ (പണച്ചെലവ്) ഉള്ളതിനാൽ ഈ option ശരിയെന്ന് തോന്നിക്കാൻ.\n\n(C) working hard without any reward\n• പ്രതിഫലമില്ലാതെ കഠിനാധ്വാനം ചെയ്യുക — കുതിരയും വണ്ടിയും 'പണി' ഓർമിപ്പിക്കുന്നതുകൊണ്ട് തോന്നുന്ന തെറ്റായ ബന്ധം.\n• 🪤 PSC Trap: 'work like a horse' പോലുള്ള പ്രയോഗങ്ങൾ ഓർത്ത് തിരഞ്ഞെടുക്കുന്നവരെ പിടിക്കാൻ.\n\n(D) following an old-fashioned custom\n• പഴയ ആചാരം പിന്തുടരുക — കുതിരവണ്ടി പഴയകാലത്തെ ഓർമിപ്പിക്കുന്നുവെന്നു മാത്രം; idiom-ന്റെ അർഥം അതല്ല.\n• 🪤 PSC Trap: കല്യാണം (ആചാരം) + കുതിരവണ്ടി (പഴമ) എന്ന ബന്ധം കൊണ്ട് ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ചിത്രം മനസ്സിൽ കാണുക — കുതിര പിന്നിൽ, വണ്ടി മുന്നിൽ; വണ്ടി ഒരിഞ്ച് നീങ്ങില്ല. ക്രമം തെറ്റിയാൽ പണി നടക്കില്ല!\n• Idiom family (സമയം/ക്രമം): put the cart before the horse, jump the gun, count your chickens before they are hatched.\n• PSC exam strategy: വാക്യത്തിലെ 'before' പോലുള്ള ക്രമസൂചനകൾ ശ്രദ്ധിക്കുക. വാക്യത്തിലെ മറ്റ് വിശദാംശങ്ങൾ (പണം, കല്യാണം) ഉപയോഗിച്ചുള്ള options കെണികളാകാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-05-Q7",
+    "paperId": "HC-DAILY-2027-01-05",
+    "questionNumber": 7,
+    "topic": "Words Often Confused",
+    "topicDetail": "hoard (hidden store) vs horde (large crowd) vs hoarse (rough voice) vs heard (past of hear)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct word to complete the sentence.\nThe old miser kept a ____________ of gold coins hidden under the floor of his house.",
+    "optionA": "horde",
+    "optionB": "hoarse",
+    "optionC": "heard",
+    "optionD": "hoard",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) hoard\n\n• 'Hoard' (noun) = രഹസ്യമായി ശേഖരിച്ച് സൂക്ഷിച്ചുവെച്ചിരിക്കുന്ന പണം, ആഹാരം, വിലപിടിപ്പുള്ള വസ്തുക്കൾ.\n• പിശുക്കൻ (miser) തറയ്ക്കടിയിൽ ഒളിപ്പിച്ച സ്വർണനാണയങ്ങളുടെ ശേഖരം → 'a hoard of gold coins'.\n• 'Hoard' verb ആയും ഉപയോഗിക്കും: to hoard food = ആഹാരം പൂഴ്ത്തിവെക്കുക.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: hOArd = ഒളിപ്പിച്ച ശേഖരം; hORDE = വലിയ ആൾക്കൂട്ടം; hoaRSE = പരുക്കൻ ശബ്ദം; heard = hear-ന്റെ past\n• hoard, horde എന്നിവയ്ക്ക് ഒരേ ഉച്ചാരണമാണ് (ഹോർഡ്); hoarse-ന് (ഹോർസ്) അടുത്ത ഉച്ചാരണം; heard (ഹേർഡ്) 'herd'-നോടാണ് സാമ്യം. അർഥവും വാക്യത്തിലെ ധർമവും (part of speech) നോക്കിയാണ് വേർതിരിക്കേണ്ടത്.\n• ബന്ധപ്പെട്ട വാക്ക്: hoarder = പൂഴ്ത്തിവെപ്പുകാരൻ.\n• Etymology hint: hoard — പഴയ ഇംഗ്ലീഷിലെ 'hord' (നിധി); horde — തുർക്കിക് ഭാഷകളിലെ 'ordu' (സൈനികപ്പാളയം) എന്ന വാക്കിൽ നിന്ന്.\n• ⭐ PSC ആവർത്തനം: ഉച്ചാരണം ഒന്നായ വാക്കുകൾ (homophones) Words Often Confused വിഭാഗത്തിൽ സ്ഥിരം ചോദ്യങ്ങളാണ്.\n• ഉദാഹരണ sentences:\n  1. The police found a hoard of stolen jewellery in the old well.\n  2. A horde of tourists rushed into the museum.\n  3. After shouting at the match, his voice became hoarse.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) horde\n• Horde = വലിയ, പലപ്പോഴും നിയന്ത്രണമില്ലാത്ത ആൾക്കൂട്ടം (a horde of fans). നാണയങ്ങൾക്ക് ചേരില്ല.\n• 🪤 PSC Trap: hoard-ഉം horde-ഉം ഒരേ ഉച്ചാരണമുള്ളതിനാൽ ഏറ്റവും വലിയ കെണി ഇതാണ്.\n\n(B) hoarse\n• Hoarse (adjective) = ജലദോഷം, ഒച്ചവെക്കൽ എന്നിവ കൊണ്ട് പരുക്കനായ ശബ്ദം. 'a' കഴിഞ്ഞ് 'of'-നു മുമ്പ് noun വേണം; ഇത് adjective ആണ്.\n• 🪤 PSC Trap: hoard-നോട് അടുത്ത ഉച്ചാരണവും ഒരേ തുടക്കവും (hoar-) കൊണ്ട് ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.\n\n(C) heard\n• Heard = 'hear' (കേൾക്കുക) എന്ന verb-ന്റെ past/past participle. 'a heard of coins' തീർത്തും തെറ്റ്.\n• 🪤 PSC Trap: 'herd' (കന്നുകാലിക്കൂട്ടം) എന്ന collective noun-മായി തെറ്റിദ്ധരിക്കാൻ ഇടയുണ്ട് — herd-ഉം heard-ഉം രണ്ടും ഇവിടെ ചേരില്ല.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: hoArd-ൽ 'A' — Assets (സമ്പത്ത്) ഒളിപ്പിച്ചു വെക്കുന്നത്; hordE-ന്റെ അവസാനം 'E' — Everyone (എല്ലാവരും, ആൾക്കൂട്ടം); hoarSE-ൽ 'S' — Sore throat (തൊണ്ടവേദന, പരുക്കൻ ശബ്ദം).\n• Word family: hoard / hoarder / hoarding (പൂഴ്ത്തിവെപ്പ്), horde (ആൾക്കൂട്ടം), hoarse / hoarseness (ശബ്ദം).\n• PSC exam strategy: ആദ്യം blank-ലേക്ക് വേണ്ടത് noun ആണോ adjective ആണോ എന്ന് നോക്കുക; പിന്നെ അർഥം — വസ്തുക്കളുടെ ശേഖരമാണോ (hoard) ആളുകളുടെ കൂട്ടമാണോ (horde)."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-05-Q8",
+    "paperId": "HC-DAILY-2027-01-05",
+    "questionNumber": 8,
+    "topic": "Word Formation",
+    "topicDetail": "gender: masculine–feminine pairs formed by a different word (monk–nun)",
+    "difficulty": "easy",
+    "questionText": "Choose the feminine form of the word 'monk'.",
+    "optionA": "nun",
+    "optionB": "abbess",
+    "optionC": "priestess",
+    "optionD": "duchess",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) nun\n\n• 'Monk' (സന്യാസി) എന്നതിന്റെ സ്ത്രീലിംഗ രൂപം 'nun' (സന്യാസിനി, കന്യാസ്ത്രീ) ആണ്.\n• ഇത് -ess പോലുള്ള suffix ചേർത്ത് ഉണ്ടാക്കുന്ന രൂപമല്ല; പുല്ലിംഗത്തിനും സ്ത്രീലിംഗത്തിനും പൂർണമായും വ്യത്യസ്തമായ വാക്കുകളാണ്.\n• ഇതേ തരത്തിലുള്ള ജോഡികൾ: uncle – aunt, nephew – niece, bachelor – spinster (പഴയ ചില grammar books-ൽ maid).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Gender മൂന്ന് വഴികളിൽ — (1) വ്യത്യസ്ത വാക്ക് (monk–nun), (2) suffix ചേർക്കൽ (abbot–abbess, priest–priestess), (3) compound-ലെ ഒരു ഭാഗം മാറ്റൽ (landlord–landlady, he-goat–she-goat).\n• Suffix -ess ചേർക്കുമ്പോൾ ചിലപ്പോൾ വാക്കിന്റെ രൂപം മാറും: duke – duchess, emperor – empress.\n• ⭐ PSC ആവർത്തനം: masculine–feminine ജോഡികൾ PSC-യിൽ Word Formation, Parts of Speech വിഭാഗങ്ങളിലായി ആവർത്തിച്ച് വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The monk spent his days in prayer and silence.\n  2. The nun taught the children at the convent school.\n  3. The abbess welcomed the visitors to the abbey.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) abbess\n• Abbess = ഒരു സന്യാസിനീമഠത്തിന്റെ (abbey) മേധാവി; ഇതിന്റെ പുല്ലിംഗം 'abbot' ആണ്, 'monk' അല്ല.\n• 🪤 PSC Trap: മതജീവിതവുമായി ബന്ധമുള്ള വാക്കായതിനാൽ ശരിയെന്ന് തോന്നിക്കാൻ.\n\n(C) priestess\n• Priestess = 'priest'-ന്റെ സ്ത്രീലിംഗം (പൂജാരിണി). Monk-നുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: -ess suffix കണ്ട് 'feminine form' എന്ന് യാന്ത്രികമായി തിരഞ്ഞെടുക്കുന്നവരെ പിടിക്കാൻ.\n\n(D) duchess\n• Duchess = 'duke'-ന്റെ സ്ത്രീലിംഗം (പ്രഭ്വി). ഇതും -ess രൂപമാണ്, പക്ഷേ monk-നുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: -ess ജോഡികളുടെ പട്ടിക മാത്രം മനഃപാഠമാക്കിയവരെ ആശയക്കുഴപ്പത്തിലാക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'MONK-ന്റെ സ്ത്രീലിംഗം NUN' — രണ്ടിലും 'N' ഉണ്ട്: moNk – Nun.\n• Word family (religious titles): monk – nun, abbot – abbess, priest – priestess.\n• PSC exam strategy: എല്ലാ options-ഉം feminine രൂപങ്ങളാണെങ്കിൽ, ഓരോന്നിന്റെയും masculine എന്തെന്ന് മനസ്സിൽ പറഞ്ഞുനോക്കുക (abbess ← abbot, duchess ← duke). ചോദ്യത്തിലെ വാക്കിലേക്ക് തിരിച്ചെത്തുന്നത് ഏതോ അതാണ് ഉത്തരം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-05-Q9",
+    "paperId": "HC-DAILY-2027-01-05",
+    "questionNumber": 9,
+    "topic": "Compound Words",
+    "topicDetail": "compound noun formed from verb + noun (scare + crow)",
+    "difficulty": "easy",
+    "questionText": "Choose the compound word that best completes the sentence.\nThe farmers put up a ____________ in the paddy field to frighten away the birds.",
+    "optionA": "crowbar",
+    "optionB": "birdcage",
+    "optionC": "doorbell",
+    "optionD": "scarecrow",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) scarecrow\n\n• Scarecrow = scare (പേടിപ്പിക്കുക) + crow (കാക്ക) — പക്ഷികളെ പേടിപ്പിച്ച് ഓടിക്കാൻ വയലിൽ വെക്കുന്ന കോലം (നോക്കുകുത്തി).\n• വാക്യത്തിലെ 'to frighten away the birds' എന്ന സൂചന നേരിട്ട് scarecrow-ലേക്ക് വിരൽചൂണ്ടുന്നു.\n• രണ്ട് സ്വതന്ത്ര വാക്കുകൾ ചേർന്ന് പുതിയ അർഥമുള്ള ഒരു വാക്കുണ്ടാകുന്നതാണ് compound word.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Compound word = word + word → പുതിയ അർഥം (scare + crow = scarecrow)\n• പ്രധാന തരങ്ങൾ: noun + noun (doorbell, birdcage), verb + noun (scarecrow, pickpocket), adjective + noun (blackboard), verb + adverb (breakdown).\n• Compound words മൂന്ന് രീതിയിൽ എഴുതാം: ചേർത്ത് (scarecrow), hyphen ഉപയോഗിച്ച് (mother-in-law), വേറിട്ട് (bus stop).\n• ⭐ PSC ആവർത്തനം: Compound words-ൽ 'compound word തിരിച്ചറിയുക', 'ശരിയായ compound തിരഞ്ഞെടുക്കുക' എന്നീ രൂപങ്ങളിൽ PSC ചോദ്യങ്ങൾ വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The farmer dressed the scarecrow in an old shirt.\n  2. The thief broke the lock with a crowbar.\n  3. Someone rang the doorbell twice.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) crowbar\n• Crowbar = ഭാരമുള്ള വസ്തുക്കൾ ഉയർത്താനും പൊളിക്കാനും ഉപയോഗിക്കുന്ന ഇരുമ്പ് കമ്പി (പാര). ഇതും compound word ആണ്, പക്ഷേ പക്ഷികളെ ഓടിക്കാനുള്ളതല്ല.\n• 🪤 PSC Trap: 'crow' എന്ന ഭാഗം കണ്ട് പക്ഷിയുമായി ബന്ധമുണ്ടെന്ന് കരുതുന്നവരെ പിടിക്കാൻ.\n\n(B) birdcage\n• Birdcage = പക്ഷികളെ സൂക്ഷിക്കുന്ന കൂട്. പക്ഷികളെ പിടിച്ചുവെക്കാനാണ്, ഓടിക്കാനല്ല.\n• 🪤 PSC Trap: 'bird' എന്ന വാക്ക് വാക്യത്തിലെ 'birds'-മായി ചേരുന്നതിനാൽ ആകർഷിക്കാൻ.\n\n(C) doorbell\n• Doorbell = വാതിൽക്കലെ മണി. വയലുമായോ പക്ഷികളുമായോ ബന്ധമില്ല.\n• 🪤 PSC Trap: മറ്റ് options-ഉം compound ആയതിനാൽ, 'compound word' എന്നത് മാത്രം നോക്കി അർഥം ശ്രദ്ധിക്കാത്തവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: SCARE + CROW = 'കാക്കയെ പേടിപ്പിക്കുന്നവൻ' — പേരിൽത്തന്നെ ജോലി എഴുതിയിരിക്കുന്നു!\n• Word family (verb + noun compounds): scarecrow, pickpocket, breakwater, cutthroat.\n• PSC exam strategy: എല്ലാ options-ഉം compound words ആണെങ്കിൽ, ഓരോന്നിനെയും രണ്ടായി പിരിച്ച് അർഥം നോക്കുക; വാക്യത്തിലെ സൂചനയുമായി (frighten away the birds) ചേരുന്നത് തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-05-Q10",
+    "paperId": "HC-DAILY-2027-01-05",
+    "questionNumber": 10,
+    "topic": "Abbreviations",
+    "topicDetail": "GPS = Global Positioning System",
+    "difficulty": "easy",
+    "questionText": "In mobile map apps, 'GPS' stands for",
+    "optionA": "General Positioning Satellite",
+    "optionB": "Global Positioning System",
+    "optionC": "Global Position Signal",
+    "optionD": "Geographic Pointing System",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) Global Positioning System\n\n• GPS = Global Positioning System — ഉപഗ്രഹങ്ങളുടെ സഹായത്തോടെ ഭൂമിയിലെ ഏത് സ്ഥലത്തിന്റെയും കൃത്യമായ സ്ഥാനം (position) കണ്ടെത്താനുള്ള സംവിധാനം.\n• Global = ലോകം മുഴുവൻ; Positioning = സ്ഥാനം നിർണ്ണയിക്കൽ; System = സംവിധാനം.\n• മൊബൈൽ map apps, ടാക്സി apps, വാഹനങ്ങളിലെ navigation എന്നിവയെല്ലാം GPS ഉപയോഗിക്കുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: G-P-S = Global – Positioning – System\n• അമേരിക്ക വികസിപ്പിച്ച സംവിധാനമാണ് GPS. ഇന്ത്യയുടെ സ്വന്തം regional സംവിധാനം NavIC (Navigation with Indian Constellation; മുൻപ് IRNSS) — ISRO വികസിപ്പിച്ചത്.\n• Abbreviation ചോദ്യങ്ങളിൽ ഓരോ അക്ഷരത്തിനും ശരിയായ വാക്കും ശരിയായ രൂപവും (Positioning, Position അല്ല) ഉറപ്പാക്കണം.\n• ⭐ PSC ആവർത്തനം: സാങ്കേതികവിദ്യ, ബാങ്കിങ്, സർക്കാർ സ്ഥാപനങ്ങൾ എന്നിവയുമായി ബന്ധപ്പെട്ട abbreviations PSC-യിൽ ഇടയ്ക്കിടെ വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The delivery boy found our house easily with the help of GPS.\n  2. Many fishing boats now carry GPS devices for safety at sea.\n  3. Switch on GPS on your phone to share your live location.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) General Positioning Satellite\n• 'G' = General അല്ല, Global; 'S' = Satellite അല്ല, System. ഉപഗ്രഹങ്ങൾ ഉപയോഗിക്കുന്നുണ്ടെങ്കിലും പേരിൽ 'Satellite' ഇല്ല.\n• 🪤 PSC Trap: GPS ഉപഗ്രഹങ്ങൾ ഉപയോഗിക്കുന്നു എന്ന അറിവ് വെച്ച് 'Satellite' ശരിയെന്ന് കരുതുന്നവരെ പിടിക്കാൻ.\n\n(C) Global Position Signal\n• 'Position' അല്ല 'Positioning'; 'Signal' അല്ല 'System'. Global മാത്രം ശരി.\n• 🪤 PSC Trap: ആദ്യ വാക്ക് (Global) ശരിയായതിനാൽ ബാക്കി ശ്രദ്ധിക്കാതെ tick ചെയ്യുന്നവരെ ലക്ഷ്യമിടുന്നു.\n\n(D) Geographic Pointing System\n• 'Geographic', 'Pointing' — രണ്ടും തെറ്റ്; 'System' മാത്രം ശരി.\n• 🪤 PSC Trap: map-ഉം geography-യുമായുള്ള ബന്ധം കൊണ്ട് ശരിയെന്ന് തോന്നിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ഗ്ലോബ് (Global) കറക്കി സ്ഥാനം (Positioning) കണ്ടുപിടിക്കുന്ന സംവിധാനം (System)'.\n• Abbreviation family (technology): GPS (Global Positioning System), SIM (Subscriber Identity Module), OTP (One Time Password), QR (Quick Response).\n• PSC exam strategy: ഓരോ option-ലെയും മൂന്ന് വാക്കുകളും ഒന്നൊന്നായി പരിശോധിക്കുക; ഒരു വാക്ക് തെറ്റിയാൽ ആ option മുഴുവൻ തെറ്റാണ്. 'Position' vs 'Positioning' പോലുള്ള ചെറിയ വ്യത്യാസങ്ങൾ ശ്രദ്ധിക്കുക."
+    }
   }
 ]
