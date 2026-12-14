@@ -30219,5 +30219,205 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Comemmorate\n• ആദ്യത്തെ 'mm' ഒറ്റ m ആക്കി, രണ്ടാമത്തെ ഒറ്റ m ഇരട്ടിപ്പിച്ചു. ഇരട്ടിപ്പിന്റെ സ്ഥാനം മാറിപ്പോയി.\n• 🪤 PSC Trap: 'ഒരു mm ഉണ്ട്' എന്ന് മാത്രം ഓർക്കുന്നവരെ സ്ഥാനത്തിൽ കുടുക്കാൻ.\n\n(B) Commemmorate\n• രണ്ട് സ്ഥലത്തും mm ആക്കി. memory-യിലെ ഭാഗം 'memm' അല്ല, 'mem' ആണ്.\n• 🪤 PSC Trap: 'ഇരട്ടിച്ചാൽ സുരക്ഷിതം' എന്ന് കരുതുന്നവരെ കുടുക്കാൻ.\n\n(C) Comemorate\n• ആദ്യത്തെ 'com'-ന് ശേഷം വരുന്ന m ഒഴിവാക്കി. com + memor ചേരുമ്പോൾ mm ഉണ്ടാകണം.\n• 🪤 PSC Trap: ഉച്ചാരണത്തിൽ ഒരു m മാത്രം കേൾക്കുന്നതുകൊണ്ട് ഒറ്റ m എഴുതാൻ.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'COM + MEMORy + ATE'. com എഴുതുക, പിന്നെ memory എന്ന് എഴുതാൻ തുടങ്ങുക (memor), അവസാനം ate ചേർക്കുക: com-memor-ate.\n• Family: commemorate, commemoration, memorial, memorable, memorandum. ഇവയിലെല്ലാം 'memor' ഒരേ രീതിയിൽ.\n• PSC exam strategy: നീണ്ട spelling വാക്കുകൾ prefix + root + suffix ആയി മുറിക്കുക. ഓരോ ഭാഗവും ശരിയാണോ എന്ന് പ്രത്യേകം നോക്കുക."
     }
+  },
+  {
+    "id": "HC-DAILY-2027-01-12-Q1",
+    "paperId": "HC-DAILY-2027-01-12",
+    "questionNumber": 1,
+    "topic": "Active and Passive Voice",
+    "topicDetail": "Wh-question (simple past) → passive: Why + was/were + subject + V3 + by-agent?",
+    "difficulty": "medium",
+    "questionText": "Choose the correct passive form of the sentence:\nWhy did the manager dismiss the cashier?",
+    "optionA": "Why was the cashier being dismissed by the manager?",
+    "optionB": "Why has the cashier been dismissed by the manager?",
+    "optionC": "Why was the cashier dismissed by the manager?",
+    "optionD": "Why the cashier was dismissed by the manager?",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Why was the cashier dismissed by the manager?\n\n• Active വാക്യം 'Why did the manager dismiss the cashier?' simple past tense-ലുള്ള ഒരു ചോദ്യമാണ്. Passive-ലും അത് simple past ചോദ്യമായിത്തന്നെ നിൽക്കണം.\n• Object ആയ 'the cashier' passive-ൽ subject ആകുന്നു. 'did' പോയി 'was' വരുന്നു, 'dismiss' → 'dismissed' (V3).\n• ചോദ്യമായതുകൊണ്ട് 'Why' കഴിഞ്ഞ് ആദ്യം helping verb 'was', പിന്നെ subject 'the cashier'. ഈ ക്രമം തെറ്റാതെ വന്നിരിക്കുന്നത് (C)-യിൽ മാത്രം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Wh-word + did + subject + V1 + object? → Wh-word + was/were + object + V3 + by + subject?\n• by them / by you പോലുള്ള pronoun agent സാധാരണ ഒഴിവാക്കാം. ഇവിടെ 'the manager' പ്രധാനമായതുകൊണ്ട് നിലനിർത്തി.\n• Tense മാറാൻ പാടില്ല: active simple past ആണെങ്കിൽ passive-ഉം simple past (was/were + V3) തന്നെ.\n• ചോദ്യത്തിന്റെ ക്രമം (helping verb ആദ്യം, പിന്നെ subject) passive-ലും നിലനിർത്തണം.\n• Who → By whom, Why / When / Where / How → അതേ വാക്ക് തന്നെ മുന്നിൽ നിൽക്കും.\n• ⭐ PSC ആവർത്തനം: Active-Passive ചോദ്യങ്ങൾ മിക്കവാറും എല്ലാ PSC പേപ്പറിലും ഉണ്ടാകും; ചോദ്യരൂപത്തിലുള്ളവയും ഇടയ്ക്കിടെ വരാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. Where did they hide the money? → Where was the money hidden?\n  2. When did the panchayat repair the road? → When was the road repaired by the panchayat?\n  3. How did the thief open the lock? → How was the lock opened by the thief?",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Why was the cashier being dismissed by the manager?\n• 'was being + V3' past continuous passive ആണ്. Active വാക്യം simple past ആയതുകൊണ്ട് tense മാറിപ്പോയി.\n• 🪤 PSC Trap: 'was' കണ്ട് ശരിയാണെന്ന് തോന്നിക്കാൻ 'being' കൂടി ചേർത്തിരിക്കുന്നു.\n\n(B) Why has the cashier been dismissed by the manager?\n• 'has been + V3' present perfect passive ആണ്. Simple past ചോദ്യം present perfect ആകാൻ പാടില്ല.\n• 🪤 PSC Trap: passive-ന്റെ രൂപം ശരിയാണ്, tense മാത്രം തെറ്റ്. Tense നോക്കാതെ ഉത്തരം എഴുതുന്നവരെ പിടിക്കാൻ.\n\n(D) Why the cashier was dismissed by the manager?\n• Tense ശരിയാണ്, പക്ഷേ ക്രമം statement-ന്റേതാണ് (subject ആദ്യം, verb പിന്നെ). ഇത് ഒരു നേരിട്ടുള്ള ചോദ്യമാണ്, question mark-ഉം ഉണ്ട്. അതുകൊണ്ട് 'was' subject-ന് മുമ്പ് വരണം.\n• 🪤 PSC Trap: Indirect speech-ൽ ('He asked why the cashier was dismissed.') ഈ ക്രമം ശരിയാണ്. അത് ഓർത്ത് കുഴങ്ങുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Did പോയാൽ Was/Were വരും, V1 പോയാൽ V3 വരും, ചോദ്യം ചോദ്യമായിത്തന്നെ നിൽക്കും.'\n• Family: Why did...? → Why was/were...? | Did...? → Was/Were...? | Who...? → By whom...?\n• PSC exam strategy: ആദ്യം active-ന്റെ tense കണ്ടുപിടിക്കുക. പിന്നെ options-ൽ അതേ tense ഉള്ളവ മാത്രം നോക്കുക. അവസാനം question mark ഉണ്ടെങ്കിൽ helping verb subject-ന് മുമ്പ് ഉണ്ടോ എന്ന് ഉറപ്പാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-12-Q2",
+    "paperId": "HC-DAILY-2027-01-12",
+    "questionNumber": 2,
+    "topic": "Direct and Indirect Speech",
+    "topicDetail": "'Shall I...?' (offer / asking advice) → asked if/whether + he should",
+    "difficulty": "medium",
+    "questionText": "Change the following sentence into Indirect Speech:\nThe boy said to his mother, \"Shall I switch off the television?\"",
+    "optionA": "The boy asked his mother if he should switch off the television.",
+    "optionB": "The boy asked his mother if should he switch off the television.",
+    "optionC": "The boy told his mother that he shall switch off the television.",
+    "optionD": "The boy asked his mother if I should switch off the television.",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) The boy asked his mother if he should switch off the television.\n\n• 'Shall I switch off the television?' എന്നത് ടിവി ഓഫ് ചെയ്യട്ടെ എന്ന് അമ്മയോട് അനുവാദം / അഭിപ്രായം ചോദിക്കുന്ന ഒരു offer ആണ്.\n• ഇങ്ങനെ ഉപദേശമോ സമ്മതമോ ചോദിക്കുന്ന 'Shall I...?' indirect speech-ൽ 'should' ആയി മാറും.\n• Yes/No ചോദ്യമായതുകൊണ്ട് 'asked + if/whether', 'I' → 'he', ക്രമം statement-ന്റേത് (he should). എല്ലാം ശരിയായി വന്നത് (A)-യിൽ മാത്രം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: said to, \"Shall I + V1?\" (offer / advice ചോദിക്കൽ) → asked + if/whether + subject + should + V1.\n• ശ്രദ്ധിക്കുക: വെറും ഭാവികാലം പറയുന്ന 'shall' ('I shall finish it tomorrow.') indirect speech-ൽ 'would' ആകും ('She said that she would finish it the next day.'). ചോദ്യത്തിലെ 'Shall I...?' അനുവാദം / ഉപദേശം ചോദിക്കുമ്പോഴാണ് 'should'.\n• Yes/No question → if/whether, question mark പോകും, ക്രമം subject + verb.\n• Reporting verb: said to → asked.\n• ⭐ PSC ആവർത്തനം: Direct-Indirect Speech-ൽ ചോദ്യങ്ങളുടെ മാറ്റം PSC സ്ഥിരം ചോദിക്കുന്നതാണ്.\n• ഉദാഹരണ sentences:\n  1. She said to me, \"Shall I bring you some water?\" → She asked me if she should bring me some water.\n  2. The clerk said to the officer, \"Shall I send the file today?\" → The clerk asked the officer whether he should send the file that day.\n  3. Ravi said to his father, \"Shall I lock the gate?\" → Ravi asked his father if he should lock the gate.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) The boy asked his mother if should he switch off the television.\n• Indirect question-ൽ ചോദ്യക്രമം (should he) പാടില്ല. 'if he should' എന്ന statement ക്രമമാണ് വേണ്ടത്.\n• 🪤 PSC Trap: Direct question-ലെ ക്രമം അങ്ങനെ തന്നെ കൊണ്ടുവരുന്ന സാധാരണ തെറ്റ്.\n\n(C) The boy told his mother that he shall switch off the television.\n• ചോദ്യത്തിന് 'told...that' പറ്റില്ല, 'asked' വേണം. കൂടാതെ 'shall' മാറ്റാതെ വെച്ചിരിക്കുന്നു, ചോദ്യം ഒരു പ്രസ്താവനയായും മാറി.\n• 🪤 PSC Trap: 'said to' കണ്ടാൽ ഉടനെ 'told' എഴുതുന്ന ശീലം പിടിക്കാൻ.\n\n(D) The boy asked his mother if I should switch off the television.\n• 'I' (കുട്ടി തന്നെ) reported speech-ൽ 'he' ആകണം. 'I' അങ്ങനെ തന്നെ വെച്ചാൽ പറയുന്ന ആൾ (reporter) ആണ് ടിവി ഓഫ് ചെയ്യുന്നത് എന്ന് തോന്നും.\n• 🪤 PSC Trap: ബാക്കിയെല്ലാം ശരിയാക്കി pronoun മാത്രം തെറ്റിച്ചിരിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Shall I?' = 'ഞാൻ ചെയ്യട്ടെ?' എന്ന് ചോദിക്കുന്നു → indirect-ൽ 'should'. 'I shall' = 'ഞാൻ ചെയ്യും' എന്ന് പറയുന്നു → indirect-ൽ 'would'.\n• Family: Shall I...? → asked if he/she should | Shall we...? (suggestion) → suggested that they should... | I shall... → said that he/she would...\n• PSC exam strategy: ആദ്യം ചോദ്യമാണോ പ്രസ്താവനയാണോ എന്ന് നോക്കി 'told' ഉള്ള options ഒഴിവാക്കുക. പിന്നെ ക്രമവും (if he should) pronoun-ഉം പരിശോധിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-12-Q3",
+    "paperId": "HC-DAILY-2027-01-12",
+    "questionNumber": 3,
+    "topic": "Prepositions",
+    "topicDetail": "fixed preposition: engrossed in",
+    "difficulty": "medium",
+    "questionText": "Choose the correct preposition to fill in the blank.\nGrandfather was so engrossed ____________ the cricket commentary on the radio that his tea went cold.",
+    "optionA": "on",
+    "optionB": "at",
+    "optionC": "for",
+    "optionD": "in",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) in\n\n• 'engrossed in' എന്നാൽ 'ഒന്നിൽ പൂർണമായി മുഴുകിയിരിക്കുക'. ചുറ്റും നടക്കുന്നത് ഒന്നും ശ്രദ്ധിക്കാത്ത അത്ര ലയിച്ചിരിക്കുന്ന അവസ്ഥ.\n• ക്രിക്കറ്റ് കമന്ററിയിൽ മുഴുകിപ്പോയതുകൊണ്ട് മുത്തച്ഛൻ ചായ കുടിക്കാൻ മറന്നു, അത് തണുത്തുപോയി. ആ അർഥം കിട്ടാൻ 'engrossed in the commentary'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: engrossed IN + activity / thing (ലയിച്ചിരിക്കുന്ന കാര്യം)\n• 'engrossed'-ന് സാധാരണ 'in' ആണ്. absorbed / immersed / lost in എന്ന കൂട്ടത്തോടൊപ്പം ഇതിനെ ഒരു collocation ആയി പഠിക്കുക.\n• ഇതേ അർഥമുള്ള കൂട്ടുകാർക്കും 'in' തന്നെ: absorbed in, immersed in, lost in (thought).\n• Etymology hint: 'engross' പഴയ Anglo-French 'en gros' (മൊത്തമായി) എന്നതിൽ നിന്ന്. ആദ്യം 'മുഴുവനായി കൈവശപ്പെടുത്തുക' എന്നായിരുന്നു അർഥം → പിന്നീട് 'മനസ്സ് മുഴുവൻ കവരുക'.\n• ⭐ PSC ആവർത്തനം: Adjective + preposition collocations PSC Prepositions ചോദ്യങ്ങളിൽ ധാരാളമായി വരാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The students were engrossed in the science exhibition.\n  2. She was so engrossed in her novel that she missed her bus stop.\n  3. The workers were engrossed in repairing the old boat.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) on\n• 'engrossed on' ഇംഗ്ലീഷിൽ ഉപയോഗിക്കാറില്ല.\n• 🪤 PSC Trap: 'focused on', 'concentrate on' എന്നിവ ഓർമ വരുന്നവരെ കുടുക്കാൻ. അർഥം അടുത്താണെങ്കിലും preposition വേറെയാണ്.\n\n(B) at\n• 'engrossed at' എന്ന collocation ഇല്ല.\n• 🪤 PSC Trap: 'good at', 'surprised at' പോലുള്ള adjective + at ശീലം ഉള്ളവരെ പിടിക്കാൻ.\n\n(C) for\n• 'engrossed for' എന്ന collocation ഇല്ല. 'for' സാധാരണ ഉദ്ദേശ്യമോ കാലയളവോ കാണിക്കാനാണ്.\n• 🪤 PSC Trap: 'for hours' പോലുള്ള സമയസൂചകങ്ങൾ ഓർത്ത് 'for' തിരഞ്ഞെടുക്കുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'മുഴുകുന്നത് എന്തിന്റെയെങ്കിലും ഉള്ളിലേക്കാണ്, അതുകൊണ്ട് IN.' വെള്ളത്തിൽ മുങ്ങുന്നതുപോലെ: immersed IN, absorbed IN, engrossed IN, lost IN.\n• Family: engrossed in | absorbed in | immersed in | interested in | involved in.\n• PSC exam strategy: അർഥത്തിൽ 'ലയിച്ചിരിക്കുക' എന്ന ആശയം കണ്ടാൽ ആദ്യം 'in' പരിഗണിക്കുക. എന്നിട്ട് ആ adjective-ന്റെ fixed collocation ഓർമയിൽ ഉറപ്പാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-12-Q4",
+    "paperId": "HC-DAILY-2027-01-12",
+    "questionNumber": 4,
+    "topic": "Correlatives",
+    "topicDetail": "hardly...when with inversion: Hardly had + subject + V3 ... when + past simple",
+    "difficulty": "medium",
+    "questionText": "Complete the sentence with the correct option.\nHardly ____________ Ravi reached the bus stand when his mother called him back home.",
+    "optionA": "had",
+    "optionB": "did",
+    "optionC": "have",
+    "optionD": "were",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) had\n\n• 'Hardly...when' എന്ന correlative pair-ന്റെ അർഥം: 'ഒന്ന് സംഭവിച്ചതേയുള്ളൂ, ഉടനെ മറ്റൊന്ന് സംഭവിച്ചു'.\n• 'Hardly' വാക്യത്തിന്റെ തുടക്കത്തിൽ വരുമ്പോൾ subject-ന് മുമ്പ് helping verb വരും (inversion). ആദ്യം നടന്ന കാര്യം past perfect-ൽ: 'Hardly had Ravi reached...'.\n• രവി ബസ് സ്റ്റാൻഡിൽ എത്തിയതേയുള്ളൂ, ഉടനെ അമ്മ വീട്ടിലേക്ക് തിരികെ വിളിച്ചു. 'reached' (V3) ഉള്ളതുകൊണ്ട് 'had' മാത്രമേ ചേരൂ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Hardly + had + subject + V3 ... when + subject + V2 (past simple) / Hardly + did + subject + V1 ... when + ...\n• Hardly / Scarcely / Barely → when (ചിലപ്പോൾ before). No sooner → than. ഈ ജോഡികൾ ഒരിക്കലും മാറ്റി ഉപയോഗിക്കരുത്.\n• Negative ആശയമുള്ള വാക്ക് (hardly) വാക്യത്തിന്റെ മുന്നിൽ വന്നാൽ ചോദ്യത്തിലെന്നപോലെ helping verb subject-ന് മുമ്പ് വരും.\n• ⭐ PSC ആവർത്തനം: Hardly / Scarcely / No sooner ജോഡികൾ PSC Correlatives-ലെ ഏറ്റവും പ്രിയപ്പെട്ട ചോദ്യങ്ങളിൽ ഒന്നാണ്.\n• ഉദാഹരണ sentences:\n  1. Hardly had the teacher entered the class when the students stood up.\n  2. Scarcely had we sat down to eat when the doorbell rang.\n  3. No sooner had the rain stopped than the children ran out to play.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) did\n• 'did' വന്നാൽ അതിനു ശേഷം verb-ന്റെ base form (reach) വേണം. വാക്യത്തിൽ 'reached' ഉള്ളതുകൊണ്ട് 'Hardly did Ravi reached' വ്യാകരണപരമായി തെറ്റാണ്.\n• 'Hardly did Ravi reach the bus stand when...' എന്ന് base form വന്നിരുന്നെങ്കിൽ 'did' ശരിയാകുമായിരുന്നു. ഇവിടെ പ്രശ്നം 'reached' ആണ്.\n• 🪤 PSC Trap: 'Not only did...' പോലുള്ള inversion ഓർമ വരുന്നവരെ പിടിക്കാൻ.\n\n(C) have\n• 'have reached' present perfect ആണ്. 'called' എന്ന past simple-ഉമായി ചേരില്ല. കൂടാതെ subject 'Ravi' singular ആയതുകൊണ്ട് 'have' തെറ്റാണ്.\n• 🪤 PSC Trap: V3 കണ്ട് 'have' എന്ന് ചാടിക്കയറി എഴുതുന്നവരെ കുടുക്കാൻ.\n\n(D) were\n• 'were + V3' passive ആണ്, പക്ഷേ 'reached the bus stand'-ന് object ഉണ്ട്, രവിയാണ് എത്തുന്നത്. Passive അർഥം പറ്റില്ല. 'Ravi' singular ആയതുകൊണ്ട് 'were' ചേരുകയുമില്ല.\n• 🪤 PSC Trap: Helping verb ആയി എന്തെങ്കിലും ഇടാമെന്ന് കരുതുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Hardly-ക്ക് When, No sooner-ന് Than' → 'H-W, N-T' എന്ന് ഓർക്കുക. രണ്ടിലും സാധാരണ തുടക്കം 'had + subject + V3'; 'did + subject + V1'-ഉം ശരിയാണ് (No sooner did I reach the school than...).\n• Family: Hardly had...when | Scarcely had...when | Barely had...when | No sooner had...than.\n• PSC exam strategy: Blank helping verb-ന്റെ സ്ഥാനത്താണെങ്കിൽ പിന്നാലെ വരുന്ന verb നോക്കുക: V3 (reached) ആണെങ്കിൽ 'had', V1 (reach) ആണെങ്കിൽ 'did'. Blank രണ്ടാം ഭാഗത്താണെങ്കിൽ ആദ്യത്തെ വാക്ക് നോക്കി when / than തീരുമാനിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-12-Q5",
+    "paperId": "HC-DAILY-2027-01-12",
+    "questionNumber": 5,
+    "topic": "Auxiliary Verbs",
+    "topicDetail": "modal 'need' in questions: Need I + V1? (no 'to')",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank with the most suitable auxiliary.\n____________ I submit the application in person, or may I send it by post?",
+    "optionA": "Ought",
+    "optionB": "Used",
+    "optionC": "Need",
+    "optionD": "Have",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Need\n\n• 'Need I submit...?' എന്നാൽ 'ഞാൻ നേരിട്ട് സമർപ്പിക്കേണ്ടതുണ്ടോ?' അത് നിർബന്ധമാണോ എന്ന ചോദ്യം.\n• Questions-ലും negatives-ലും 'need' ഒരു modal auxiliary ആയി 'to' ഇല്ലാതെ verb-ന്റെ base form-നൊപ്പം വരാം: Need I go? / You need not go.\n• ചോദ്യത്തിന്റെ രണ്ടാം ഭാഗം ('or may I send it by post?') കാണിക്കുന്നത് നിർബന്ധമുണ്ടോ ഇല്ലയോ എന്നാണ് ചോദിക്കുന്നത് എന്ന്. അതിന് ചേരുന്നത് 'Need'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Need + subject + V1? (modal, 'to' ഇല്ല) | Do + subject + need + to + V1? (main verb)\n• Modal 'need' ആകുമ്പോൾ: 'needs' ഇല്ല, 'to' ഇല്ല, 'do' ഇല്ല. Questions-ലും negatives-ലുമാണ് ഈ രൂപം സാധാരണ കാണുന്നത്.\n• Main verb 'need': She needs to rest. Do I need to submit it?\n• ⭐ PSC ആവർത്തനം: need, dare, ought, used to എന്നീ semi-modals PSC Auxiliary Verbs ചോദ്യങ്ങളിൽ സ്ഥിരം വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Need I bring my own lunch tomorrow?\n  2. You need not wait for me; I will come by auto.\n  3. Do we need to carry our ID cards to the exam hall?",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Ought\n• 'ought'-ന് ശേഷം verb വരുമ്പോൾ 'to' നിർബന്ധമാണ്: 'Ought I to submit...?' (question tag 'oughtn't she?' പോലുള്ളവയിൽ മാത്രം verb ഇല്ലാത്തതുകൊണ്ട് to വരില്ല). വാക്യത്തിൽ 'to' ഇല്ലാത്തതുകൊണ്ട് 'Ought I submit' തെറ്റ്.\n• 🪤 PSC Trap: ought-ഉം കടമ / നിർബന്ധം കാണിക്കുന്നതുകൊണ്ട് അർഥം കണ്ട് തിരഞ്ഞെടുക്കുന്നവരെ പിടിക്കാൻ.\n\n(B) Used\n• 'used to' പഴയ ശീലത്തെ കാണിക്കുന്നു, ഇപ്പോഴത്തെ നിർബന്ധത്തെയല്ല. 'Used I submit' വ്യാകരണപരമായും ശരിയല്ല.\n• 🪤 PSC Trap: Semi-modals ഒന്നിച്ച് options-ൽ ഇട്ട് ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.\n\n(D) Have\n• 'have' നിർബന്ധം കാണിക്കുമ്പോൾ 'have to' വേണം; ഇന്നത്തെ ഇംഗ്ലീഷിൽ ചോദ്യം 'Do I have to submit...?' എന്നാണ്. 'Have I submit' തെറ്റാണ്.\n• 🪤 PSC Trap: 'have to = നിർബന്ധം' എന്നറിയാവുന്നവർ 'to' ഇല്ലെന്ന കാര്യം ശ്രദ്ധിക്കാതെ പോകാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Need I...? / need not → to വേണ്ട; Do...need...? → to വേണം; Ought + verb → to വേണം.'\n• Family: need (to ഇല്ലാതെ, ചോദ്യം / negative) | dare (to ഇല്ലാതെ, ചോദ്യം / negative) | ought to | used to | have to.\n• PSC exam strategy: Blank-ന് ശേഷം നേരിട്ട് subject + V1 ആണെങ്കിൽ, 'to' വേണ്ടാത്ത modal ഏതെന്ന് നോക്കുക. 'ought', 'have' പോലുള്ളവ 'to' ഇല്ലാതെ വന്നാൽ ഒഴിവാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-12-Q6",
+    "paperId": "HC-DAILY-2027-01-12",
+    "questionNumber": 6,
+    "topic": "Idioms",
+    "topicDetail": "Hobson's choice = no real alternative (take it or leave it)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the idiom in italics.\nWith only one bus running to the village after 8 p.m., it was __Hobson's choice__ for the late-shift workers.",
+    "optionA": "a choice between two equally attractive options",
+    "optionB": "a situation with no real alternative",
+    "optionC": "a decision taken by drawing lots",
+    "optionD": "the most expensive option available",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) a situation with no real alternative\n\n• 'Hobson's choice' എന്നാൽ 'തിരഞ്ഞെടുക്കാൻ മറ്റൊന്നും ഇല്ലാത്ത അവസ്ഥ'. കിട്ടുന്നത് എടുക്കുക, അല്ലെങ്കിൽ ഒന്നും ഇല്ല.\n• രാത്രി 8 മണിക്ക് ശേഷം ഗ്രാമത്തിലേക്ക് ഒരേയൊരു ബസ് മാത്രം. ലേറ്റ് ഷിഫ്റ്റ് കഴിഞ്ഞ് വരുന്നവർക്ക് ആ ബസ് പിടിക്കുക എന്നല്ലാതെ വേറെ വഴിയില്ല. അതാണ് Hobson's choice.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Hobson's choice = take it or leave it = 'choice' എന്ന് പേരേ ഉള്ളൂ, ശരിക്കും choice ഇല്ല.\n• ഉത്ഭവം: 16-17 നൂറ്റാണ്ടുകളിൽ (1544–1631) ഇംഗ്ലണ്ടിലെ Cambridge-ൽ കുതിരകളെ വാടകയ്ക്ക് കൊടുത്തിരുന്ന Thomas Hobson. വരുന്നവർക്ക് വാതിലിനടുത്തുള്ള കുതിരയെ മാത്രമേ അദ്ദേഹം കൊടുത്തിരുന്നുള്ളൂ; അത് വേണ്ടെങ്കിൽ ഒന്നും കിട്ടില്ല.\n• ഇതിനോട് ബന്ധമുള്ള idioms: 'between the devil and the deep sea' (രണ്ട് വഴിയും ആപത്ത്), 'a catch-22 situation' (ഏത് വഴിക്ക് പോയാലും കുരുക്ക്).\n• ⭐ PSC ആവർത്തനം: വ്യക്തികളുടെയോ കഥകളുടെയോ പേരിൽ നിന്നുണ്ടായ idioms (Hobson's choice, Achilles' heel, a Herculean task) PSC-ക്ക് ഇഷ്ടമുള്ളവയാണ്.\n• ഉദാഹരണ sentences:\n  1. The canteen served only rice and sambar, so lunch was Hobson's choice.\n  2. With just one hospital in the taluk, patients have Hobson's choice.\n  3. It was Hobson's choice: accept the transfer or resign.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) a choice between two equally attractive options\n• ഇത് ശരിക്കും ഉള്ള ഒരു തിരഞ്ഞെടുപ്പാണ്, രണ്ടും നല്ലതുമാണ്. Hobson's choice-ൽ തിരഞ്ഞെടുക്കാൻ ഒന്നുമില്ല. ഏകദേശം വിപരീത അർഥം.\n• 🪤 PSC Trap: 'choice' എന്ന വാക്ക് കണ്ട് ഏതെങ്കിലും തിരഞ്ഞെടുപ്പാണെന്ന് കരുതുന്നവരെ പിടിക്കാൻ.\n\n(C) a decision taken by drawing lots\n• നറുക്കെടുപ്പ് ഭാഗ്യത്തെ ആശ്രയിക്കുന്നതാണ്. ഇവിടെ നറുക്കെടുപ്പില്ല, ഒരു വഴി മാത്രമേയുള്ളൂ.\n• 🪤 PSC Trap: Idiom-ന്റെ ചരിത്രം അറിയാത്തവർക്ക് പഴയ ആചാരം പോലെ തോന്നിക്കാൻ.\n\n(D) the most expensive option available\n• വിലയുമായി ഈ idiom-ന് ബന്ധമില്ല.\n• 🪤 PSC Trap: വ്യക്തിയുടെ പേര് കണ്ട് ഏതോ ബ്രാൻഡോ വിലകൂടിയ സാധനമോ ആണെന്ന് ഊഹിക്കുന്നവരെ കുടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: Hobson-ന്റെ കുതിരലായം മനസ്സിൽ കാണുക: 'വാതിലിനടുത്തുള്ള കുതിര, അല്ലെങ്കിൽ നടന്നുപോ!' Hobson's choice = No choice.\n• Family: Hobson's choice | Achilles' heel | a Herculean task | a Pyrrhic victory. പേരുകളിൽ നിന്നുണ്ടായ idioms ഒന്നിച്ച് പഠിക്കുക.\n• PSC exam strategy: ഒരു പേരിൽ നിന്നുണ്ടായ idiom കണ്ടാൽ വാക്കുകൾ നോക്കി ഊഹിക്കരുത്. വാക്യത്തിലെ സാഹചര്യം (ഇവിടെ 'only one bus') ആണ് ഏറ്റവും വലിയ സൂചന."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-12-Q7",
+    "paperId": "HC-DAILY-2027-01-12",
+    "questionNumber": 7,
+    "topic": "Words Often Confused",
+    "topicDetail": "imaginative (creative) vs imaginary (unreal) vs imaginable vs imagined",
+    "difficulty": "medium",
+    "questionText": "Choose the correct word to complete the sentence.\nMy little niece is a highly ____________ child; she invents new games and stories every day.",
+    "optionA": "imaginary",
+    "optionB": "imagined",
+    "optionC": "imaginable",
+    "optionD": "imaginative",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) imaginative\n\n• 'imaginative' എന്നാൽ 'ഭാവനാശേഷിയുള്ള, പുതിയ കാര്യങ്ങൾ സങ്കൽപ്പിച്ചെടുക്കാൻ കഴിവുള്ള'.\n• ദിവസവും പുതിയ കളികളും കഥകളും ഉണ്ടാക്കുന്ന കുട്ടിയെ വിശേഷിപ്പിക്കാൻ ഏറ്റവും ചേരുന്ന വാക്ക് ഇതാണ്. ആ കുട്ടി യഥാർഥമാണ്, അവളുടെ കഴിവാണ് ഇവിടെ പറയുന്നത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: imaginative = ഭാവനയുള്ള (കഴിവ്) | imaginary = സാങ്കൽപ്പികം, യഥാർഥത്തിൽ ഇല്ലാത്തത് | imaginable = സങ്കൽപ്പിക്കാൻ പറ്റുന്ന | imagined = സങ്കൽപ്പിച്ചെടുത്ത, ഉണ്ടെന്ന് തെറ്റായി കരുതിയ\n• ഒരേ root 'imagine'-ൽ നിന്ന് suffix മാറുമ്പോൾ അർഥം മാറുന്നു: -ive (കഴിവ് / സ്വഭാവം), -ary (ആ തരത്തിലുള്ളത്), -able (ചെയ്യപ്പെടാൻ സാധിക്കുന്നത്).\n• Etymology hint: Latin 'imago' = ചിത്രം. മനസ്സിൽ ചിത്രം ഉണ്ടാക്കുന്നത് imagination.\n• ⭐ PSC ആവർത്തനം: ഒരേ root-ൽ നിന്നുള്ള confusable adjectives (economic / economical, respectful / respective) PSC ആവർത്തിച്ച് ചോദിക്കാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The imaginative teacher turned the maths lesson into a game.\n  2. The equator is an imaginary line around the earth.\n  3. The shop sells sweets in every imaginable colour.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) imaginary\n• 'imaginary' എന്നാൽ യഥാർഥത്തിൽ ഇല്ലാത്തത്. 'an imaginary child' എന്ന് പറഞ്ഞാൽ ആ കുട്ടി ഇല്ല എന്നാകും.\n• 🪤 PSC Trap: രണ്ടും 'ഭാവന'യുമായി ബന്ധപ്പെട്ടതാണ്. imaginative-ഉം imaginary-ഉം തമ്മിലുള്ള കുഴപ്പമാണ് ഈ ചോദ്യത്തിന്റെ കാതൽ.\n\n(B) imagined\n• 'imagined' എന്നാൽ മനസ്സിൽ മാത്രം കരുതിയത് ('an imagined insult' = അപമാനിച്ചു എന്ന് വെറുതെ തോന്നിയത്). കുട്ടിയുടെ കഴിവിനെ വിവരിക്കില്ല.\n• 🪤 PSC Trap: 'imagined' adjective ആയി വരാം, പക്ഷേ അർഥം 'സങ്കൽപ്പിക്കപ്പെട്ടത്' എന്നാണ്; 'ഭാവനയുള്ള' എന്നല്ല. ആ വ്യത്യാസം ശ്രദ്ധിക്കാത്തവരെ കുടുക്കാൻ.\n\n(C) imaginable\n• 'imaginable' എന്നാൽ സങ്കൽപ്പിക്കാൻ കഴിയുന്ന ('every imaginable problem'). ഇത് കാര്യങ്ങളെ വിവരിക്കുന്നു, കഴിവുള്ള ഒരാളെ അല്ല.\n• 🪤 PSC Trap: '-able' ഇവിടെ 'സങ്കൽപ്പിക്കപ്പെടാൻ കഴിയുന്ന' എന്ന passive അർഥമാണ് തരുന്നത്, ആളിന്റെ കഴിവല്ല. ഇത് തെറ്റിദ്ധരിക്കുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'imaginaTIVE = creaTIVE' (രണ്ടും -tive). 'imaginARY = ഇല്ലാത്തത് (unreal)'.\n• Family: imaginative / imaginary / imaginable / imagined | literary / literate / literal | historic / historical.\n• PSC exam strategy: Blank-ന് ശേഷം വരുന്ന noun (child) യഥാർഥമാണോ എന്ന് ആദ്യം നോക്കുക. യഥാർഥ ആളിന്റെ കഴിവാണ് പറയുന്നതെങ്കിൽ '-ive' രൂപം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-12-Q8",
+    "paperId": "HC-DAILY-2027-01-12",
+    "questionNumber": 8,
+    "topic": "Word Formation",
+    "topicDetail": "adverb from 'true' → truly (final -e dropped)",
+    "difficulty": "easy",
+    "questionText": "Choose the adverb form of the word 'true'.",
+    "optionA": "truly",
+    "optionB": "truth",
+    "optionC": "truthful",
+    "optionD": "untrue",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) truly\n\n• 'true' (സത്യമായ) ഒരു adjective ആണ്. അതിന്റെ adverb രൂപം 'truly' (സത്യമായി, ശരിക്കും).\n• '-ly' ചേർക്കുമ്പോൾ 'true'-ലെ അവസാനത്തെ 'e' പോകുന്നു: true → truly. ഇത് സാധാരണ നിയമത്തിന് ഒരു അപവാദമാണ് (സാധാരണ: complete → completely, 'e' നിലനിൽക്കും).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Adjective + -ly → Adverb (quick → quickly). അപവാദം: true → truly, due → duly, whole → wholly.\n• ഒരേ root-ൽ നിന്നുള്ള word family: true (adjective) | truth (noun) | truly (adverb) | truthful (adjective) | untrue (adjective, negative).\n• Suffix നോക്കി word class അറിയാം: -th → noun, -ful → adjective, -ly → സാധാരണ adverb.\n• ⭐ PSC ആവർത്തനം: Word Formation-ൽ noun / verb / adjective / adverb രൂപം ചോദിക്കുന്നത് PSC-യുടെ സ്ഥിരം രീതിയാണ്; ഇത്തരം spelling അപവാദങ്ങൾ Spelling ചോദ്യങ്ങളിലും വരാം.\n• ഉദാഹരണ sentences:\n  1. I am truly grateful for your help.\n  2. Letters often end with 'Yours truly'.\n  3. The form was duly signed by the officer.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) truth\n• 'truth' ഒരു noun ആണ് (സത്യം). '-th' suffix noun ഉണ്ടാക്കുന്നു (warm → warmth, wide → width).\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ രൂപം കണ്ട് പെട്ടെന്ന് തിരഞ്ഞെടുക്കുന്നവരെ പിടിക്കാൻ.\n\n(C) truthful\n• 'truthful' ഒരു adjective ആണ് (സത്യം പറയുന്ന: a truthful witness). '-ful' adjective suffix ആണ്.\n• 🪤 PSC Trap: വാക്ക് നീളം കൂടിയതുകൊണ്ട് adverb ആണെന്ന് തോന്നിക്കാൻ.\n\n(D) untrue\n• 'untrue' 'true'-ന്റെ negative adjective ആണ് (തെറ്റായ). Prefix 'un-' അർഥം മാറ്റുന്നു, word class അല്ല.\n• 🪤 PSC Trap: Prefix ചേർത്ത രൂപം ഇട്ട് 'form of the word' എന്ന ചോദ്യത്തിൽ കുഴപ്പമുണ്ടാക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'True, Due, Whole → E പോയി, LY വന്നു': truly, duly, wholly. ഈ മൂന്നെണ്ണം ഒന്നിച്ച് ഓർത്താൽ 'truely' എന്ന spelling തെറ്റും ഒഴിവാകും.\n• Family: true / truth / truly / truthful | wise / wisdom / wisely | strong / strength / strongly.\n• PSC exam strategy: ചോദിക്കുന്ന word class (adverb) ആദ്യം ഉറപ്പാക്കുക. എന്നിട്ട് ഓരോ option-ന്റെയും suffix നോക്കി noun / adjective രൂപങ്ങൾ ഒഴിവാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-12-Q9",
+    "paperId": "HC-DAILY-2027-01-12",
+    "questionNumber": 9,
+    "topic": "Compound Words",
+    "topicDetail": "compound noun: land + lord = landlord (owner who rents out property)",
+    "difficulty": "easy",
+    "questionText": "Which of the following compound words refers to a person who owns a house and rents it out to others?",
+    "optionA": "landmark",
+    "optionB": "landslide",
+    "optionC": "landlord",
+    "optionD": "landfall",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) landlord\n\n• 'landlord' എന്നാൽ വീടോ സ്ഥലമോ സ്വന്തമായുള്ളതും അത് മറ്റുള്ളവർക്ക് വാടകയ്ക്ക് കൊടുക്കുന്നതുമായ ആൾ (വീട്ടുടമ).\n• land (ഭൂമി) + lord (ഉടമ / അധിപൻ) എന്ന രണ്ട് സ്വതന്ത്ര വാക്കുകൾ ചേർന്ന compound noun ആണിത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Compound word = രണ്ട് സ്വതന്ത്ര വാക്കുകൾ ചേർന്ന് പുതിയ അർഥം (land + lord = landlord).\n• ഒരേ ആദ്യഭാഗം 'land' ഉള്ള വിവിധ compounds: landlord (വീട്ടുടമ), landmark (തിരിച്ചറിയാൻ സഹായിക്കുന്ന പ്രധാന അടയാളം / ചരിത്രപ്രധാന സംഭവം), landslide (മണ്ണിടിച്ചിൽ; തിരഞ്ഞെടുപ്പിലെ വൻവിജയം), landfall (കടലിൽ നിന്ന് കരയിലെത്തൽ; ചുഴലിക്കാറ്റ് കര തൊടുന്നത്).\n• Related words: landlady (സ്ത്രീ ഉടമ), tenant (വാടകക്കാരൻ).\n• ⭐ PSC ആവർത്തനം: Compound Words-ൽ 'അർഥം നോക്കി ശരിയായ compound തിരഞ്ഞെടുക്കുക' എന്ന രീതി PSC ഉപയോഗിക്കാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The landlord raised the rent from next month.\n  2. The old lighthouse is a famous landmark of Alappuzha.\n  3. The heavy rain caused a landslide near the ghat road.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) landmark\n• 'landmark' ഒരു സ്ഥലത്തെ തിരിച്ചറിയാൻ സഹായിക്കുന്ന കെട്ടിടമോ അടയാളമോ ആണ്, ഒരാളല്ല.\n• 🪤 PSC Trap: നാലും 'land' കൊണ്ട് തുടങ്ങുന്നതുകൊണ്ട് പെട്ടെന്ന് നോക്കുന്നവരെ കുഴപ്പിക്കാൻ.\n\n(B) landslide\n• 'landslide' മണ്ണിടിച്ചിലാണ് (തിരഞ്ഞെടുപ്പിലെ വലിയ വിജയത്തിനും പറയും). വ്യക്തിയല്ല.\n• 🪤 PSC Trap: Kerala-യിൽ വാർത്തകളിൽ കൂടുതൽ കേൾക്കുന്ന വാക്കായതുകൊണ്ട് ശ്രദ്ധ തെറ്റിക്കാൻ.\n\n(D) landfall\n• 'landfall' കപ്പലോ ചുഴലിക്കാറ്റോ കടലിൽ നിന്ന് കരയിലെത്തുന്നതാണ്. വ്യക്തിയല്ല.\n• 🪤 PSC Trap: അധികം പരിചയമില്ലാത്ത വാക്ക് ഇട്ട് സംശയം ജനിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'LORD = ഉടമ'. വീടിന്റെ ഉടമ landLORD, സ്ത്രീയാണ് ഉടമയെങ്കിൽ landLADY.\n• Family: landlord / landlady / landmark / landslide / landfall / landscape / landowner.\n• PSC exam strategy: എല്ലാ options-ഉം ഒരേ വാക്കിൽ തുടങ്ങുമ്പോൾ രണ്ടാം ഭാഗത്തിന്റെ (lord, mark, slide, fall) അർഥം നോക്കുക. ചോദ്യം 'person' ചോദിച്ചാൽ ആളെ സൂചിപ്പിക്കുന്ന ഭാഗം തിരയുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-12-Q10",
+    "paperId": "HC-DAILY-2027-01-12",
+    "questionNumber": 10,
+    "topic": "Abbreviations",
+    "topicDetail": "Latin abbreviation viz. (videlicet) = namely",
+    "difficulty": "medium",
+    "questionText": "In official writing, the Latin abbreviation 'viz.' is used to mean",
+    "optionA": "for example",
+    "optionB": "namely",
+    "optionC": "and so on",
+    "optionD": "note well",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) namely\n\n• 'viz.' Latin വാക്കായ 'videlicet'-ന്റെ ചുരുക്കമാണ്. അർഥം 'namely' (അതായത്, പേരെടുത്ത് പറഞ്ഞാൽ).\n• ഒരു കാര്യം പറഞ്ഞിട്ട് അത് ഏതൊക്കെയാണെന്ന് കൃത്യമായി എണ്ണിപ്പറയാനാണ് viz. ഉപയോഗിക്കുന്നത്. ഉദാ: 'Two documents are required, viz. the ration card and the Aadhaar card.'",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: viz. = namely | i.e. = that is | e.g. = for example | etc. = and so on | N.B. = note well\n• viz. → പറഞ്ഞ കാര്യങ്ങൾ മുഴുവനായി പേരെടുത്ത് പറയുന്നു. e.g. → ചില ഉദാഹരണങ്ങൾ മാത്രം. i.e. → പറഞ്ഞതിനെ മറ്റൊരു രീതിയിൽ വിശദീകരിക്കുന്നു.\n• Etymology hint: 'videlicet' = 'it is permitted to see'. 'viz.'-ലെ 'z' യഥാർഥത്തിൽ 'z' അല്ല; Latin-ൽ '-et' എന്ന ഭാഗം സൂചിപ്പിക്കാൻ പഴയ എഴുത്തുകാർ ഉപയോഗിച്ചിരുന്ന ഒരു ചിഹ്നം പിന്നീട് 'z' പോലെ എഴുതപ്പെട്ടതാണ്.\n• ⭐ PSC ആവർത്തനം: Latin abbreviations (i.e., e.g., etc., viz., N.B.) Abbreviations / Foreign Words ചോദ്യങ്ങളിൽ PSC ആവർത്തിച്ച് ചോദിക്കുന്നു.\n• ഉദാഹരണ sentences:\n  1. Kerala has three regions, viz. the highlands, the midlands and the lowlands.\n  2. Bring fruits, e.g. bananas or oranges, for the picnic.\n  3. Rani is a vegetarian, i.e. she does not eat meat, fish or eggs.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) for example\n• 'for example' എന്നതിന്റെ ചുരുക്കം 'e.g.' (exempli gratia) ആണ്. viz. എല്ലാം പേരെടുത്ത് പറയുന്നു; e.g. ചിലത് മാത്രം ഉദാഹരണമായി കാണിക്കുന്നു.\n• 🪤 PSC Trap: രണ്ടിനു ശേഷവും ഒരു പട്ടിക വരുന്നതുകൊണ്ട് ഏറ്റവും കൂടുതൽ കുഴപ്പം ഉണ്ടാക്കുന്ന option.\n\n(C) and so on\n• 'and so on' എന്നതിന്റെ ചുരുക്കം 'etc.' (et cetera) ആണ്. പട്ടികയുടെ അവസാനം വരുന്നു.\n• 🪤 PSC Trap: Latin abbreviations എല്ലാം ഒരുപോലെ തോന്നുന്നവരെ പിടിക്കാൻ.\n\n(D) note well\n• 'note well' എന്നതിന്റെ ചുരുക്കം 'N.B.' (nota bene) ആണ്. ശ്രദ്ധിക്കേണ്ട കാര്യം ഓർമിപ്പിക്കാൻ ഉപയോഗിക്കുന്നു.\n• 🪤 PSC Trap: ഔദ്യോഗിക എഴുത്തിൽ രണ്ടും കാണുന്നതുകൊണ്ട് കുഴപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'viz. = Very Important Zone-ലെ എല്ലാം പേരെടുത്ത് പറയും = namely'. e.g. = 'example given'. i.e. = 'in essence'.\n• Family: viz. (namely) | i.e. (that is) | e.g. (for example) | etc. (and so on) | N.B. (note well) | P.S. (postscript).\n• PSC exam strategy: Latin abbreviation ചോദ്യങ്ങളിൽ ഓരോ option-ഉം ഏത് abbreviation-ന്റേതാണെന്ന് ആദ്യം ഓർത്തെടുക്കുക. ബാക്കി വരുന്നതാണ് ഉത്തരം."
+    }
   }
 ]
