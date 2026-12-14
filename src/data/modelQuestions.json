@@ -29419,5 +29419,205 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) deny\n• Verb ആണ്. 'firm' എന്ന adjective-ന് ശേഷം verb വരില്ല — 'The company's firm deny' തെറ്റാണ്.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ തന്നെ നൽകിയ base word അതേപടി ഉപയോഗിക്കാൻ പ്രേരിപ്പിക്കുന്നു.\n\n(C) denied\n• Verb-ന്റെ past / past participle form. ഇവിടെ noun-ന്റെ സ്ഥാനത്ത് ഇത് ചേരില്ല.\n• 🪤 PSC Trap: വാക്യത്തിലെ 'did not convince' എന്ന past tense കണ്ട് past form തിരഞ്ഞെടുക്കാൻ പ്രേരിപ്പിക്കുന്നു.\n\n(D) deniable\n• Adjective — 'നിഷേധിക്കാവുന്ന'. 'firm' എന്ന adjective-ന് ശേഷം മറ്റൊരു adjective വന്നാലും അവയ്ക്ക് ശേഷം ഒരു noun ഇല്ലാതെ വാക്യം പൂർണമാകില്ല.\n• 🪤 PSC Trap: '-able' suffix കണ്ട് ഒരു 'വലിയ' word form ആണല്ലോ എന്ന് തോന്നിപ്പിക്കാൻ.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Adjective കഴിഞ്ഞാൽ Noun-ന്റെ ഊഴം' — a / the / possessive (The company's) + adjective (firm) + ___ + of എന്ന ചട്ടക്കൂട് കണ്ടാൽ ആ blank-ൽ ഒരു noun ഉറപ്പ്.\n• Suffix family to learn together: -al (denial, arrival), -ment (agreement, payment), -sion (decide → decision), -ance (acceptance) — എല്ലാം verb-നെ noun ആക്കുന്നവ.\n• PSC exam strategy: blank-ന് ചുറ്റുമുള്ള വാക്കുകൾ (The company's firm ___ of) നോക്കി ആദ്യം word class തീരുമാനിക്കുക; പിന്നെ options-ൽ നിന്ന് ആ class-ൽ പെട്ട വാക്ക് മാത്രം തിരഞ്ഞെടുക്കുക."
     }
+  },
+  {
+    "id": "HC-DAILY-2027-01-08-Q1",
+    "paperId": "HC-DAILY-2027-01-08",
+    "questionNumber": 1,
+    "topic": "Conditionals",
+    "topicDetail": "mixed conditional: present unreal condition (were) with a past result (would have + V3)",
+    "difficulty": "hard",
+    "questionText": "Choose the correct option to complete the sentence.\nIf Nithya were not so shy, she ____________ the elocution prize at yesterday's competition.",
+    "optionA": "would win",
+    "optionB": "will win",
+    "optionC": "would have won",
+    "optionD": "had won",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) would have won\n\n• വാക്യത്തിന്റെ ആശയം: നിത്യ ഇത്ര നാണംകുണുങ്ങി അല്ലായിരുന്നെങ്കിൽ, ഇന്നലത്തെ മത്സരത്തിൽ elocution prize അവൾ നേടുമായിരുന്നു.\n• 'were not so shy' — നിത്യയുടെ സ്വഭാവം ഇപ്പോഴും അങ്ങനെയാണ്; അതുകൊണ്ട് condition ഇപ്പോഴത്തെ ഒരു സാങ്കൽപ്പിക അവസ്ഥയാണ് (If + were).\n• പക്ഷേ result കഴിഞ്ഞുപോയ ഒരു സംഭവത്തെക്കുറിച്ചാണ് — 'yesterday's competition'. കഴിഞ്ഞുപോയ കാര്യത്തിന്റെ സാങ്കൽപ്പിക ഫലം പറയാൻ would have + V3 വേണം.\n• ഇങ്ങനെ condition ഒരു കാലത്തും result മറ്റൊരു കാലത്തും വരുന്നതിനെ Mixed Conditional എന്ന് പറയുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula (Mixed — ഇപ്പോഴത്തെ അവസ്ഥ → കഴിഞ്ഞുപോയ ഫലം): If + Past Simple (were), subject + would have + V3\n• ഓരോ clause-ന്റെയും സമയം വെവ്വേറെ നോക്കുക: condition ഏതു കാലത്തെ കാര്യം? result ഏതു കാലത്തെ കാര്യം?\n• Mixed Conditional-ന് രണ്ടു രൂപങ്ങളുണ്ട്:\n  – ഇപ്പോഴത്തെ അവസ്ഥ → കഴിഞ്ഞ ഫലം: If I were taller, I would have joined the police last year.\n  – കഴിഞ്ഞ കാര്യം → ഇപ്പോഴത്തെ ഫലം: If I had taken my medicine yesterday, I would be fine now.\n• Result-ൽ yesterday, last year, last week പോലുള്ള past time marker ഉണ്ടെങ്കിൽ would + V1 പോരാ; would have + V3 തന്നെ വേണം.\n• ⭐ PSC ആവർത്തനം: Conditionals-ൽ സാധാരണ First/Second/Third type ആണ് PSC ചോദിക്കാറ്; Mixed type ഉന്നത തലത്തിലെ ചോദ്യങ്ങളിൽ വരുന്നു. Time marker നോക്കിയാൽ ഉത്തരം ഉറപ്പാക്കാം.\n• ഉദാഹരണ sentences:\n  1. If Ravi were more careful, he would not have lost his phone last week.\n  2. If she knew Hindi, she would have understood yesterday's speech.\n  3. If the shop were closer, we would have bought the medicine last night.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) would win\n• would + V1 ഇപ്പോഴത്തെയോ ഭാവിയിലെയോ സാങ്കൽപ്പിക ഫലം പറയാനാണ്. 'yesterday's competition' കഴിഞ്ഞുപോയതുകൊണ്ട് ഇത് ചേരില്ല.\n• 🪤 PSC Trap: 'If ... were' കണ്ടാൽ ഉടനെ Second Conditional ആണെന്ന് കരുതി would + V1 എടുക്കുന്നവരെ കുടുക്കാൻ — പിന്നിലെ 'yesterday' ശ്രദ്ധിക്കാതെ പോകും.\n\n(B) will win\n• will + V1 First Conditional-ന്റേതാണ് — നടക്കാൻ സാധ്യതയുള്ള ഭാവി കാര്യത്തിന്. ഇവിടെ condition സാങ്കൽപ്പികവും result കഴിഞ്ഞുപോയതുമാണ്.\n• 🪤 PSC Trap: 'If' കണ്ടാൽ will എന്ന പരിചിതമായ ജോടി ഓർമ്മ വരുന്നവർക്കുള്ള option.\n\n(D) had won\n• Past Perfect മാത്രം — would ഇല്ലാത്തതുകൊണ്ട് ഇത് ഒരു സാങ്കൽപ്പിക result ആകുന്നില്ല; 'അവൾ ജയിച്ചിരുന്നു' എന്ന വസ്തുത പോലെ വായിക്കും. Unreal (Third/Mixed) conditional-ൽ had + V3 വരേണ്ടത് if-clause-ലാണ്, main clause-ൽ അല്ല.\n• 🪤 PSC Trap: Third Conditional-ലെ 'had' ഓർമ്മയിൽ വന്ന് main clause-ലേക്ക് മാറ്റി വെക്കാനുള്ള option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'രണ്ടു clause, രണ്ടു ക്ലോക്ക്' — if-clause-ന്റെ ക്ലോക്കും main clause-ന്റെ ക്ലോക്കും വെവ്വേറെ നോക്കുക. Main clause-ൽ 'yesterday' കണ്ടാൽ ഉടനെ would have + V3.\n• Rule family: If + V1 → will + V1 (First); If + V2/were → would + V1 (Second); If + had + V3 → would have + V3 (Third); If + were → would have + V3 (Mixed — result-ൽ past time marker ഉണ്ടെങ്കിൽ മാത്രം; ഇല്ലെങ്കിൽ If + were → would + V1).\n• PSC exam strategy: ആദ്യം blank-ന് ചുറ്റുമുള്ള time words (yesterday, now, tomorrow) കണ്ടെത്തുക. if-clause-ന്റെ രൂപം മാത്രം നോക്കി type തീരുമാനിക്കരുത് — result-ന്റെ സമയമാണ് verb തീരുമാനിക്കുന്നത്."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-08-Q2",
+    "paperId": "HC-DAILY-2027-01-08",
+    "questionNumber": 2,
+    "topic": "Direct and Indirect Speech",
+    "topicDetail": "mixed sentence: statement + wh-question; told...that / asked + wh-word + statement order; this -> that",
+    "difficulty": "medium",
+    "questionText": "Change the following sentence into Indirect Speech:\nThe stranger said to Ramu, \"I am new to this town. Which road leads to the railway station?\"",
+    "optionA": "The stranger told Ramu that he was new to that town and asked him which road led to the railway station.",
+    "optionB": "The stranger told Ramu that he was new to that town and asked him which road did lead to the railway station.",
+    "optionC": "The stranger told Ramu that he was new to that town and told him that which road led to the railway station.",
+    "optionD": "The stranger asked Ramu that he was new to that town and which road led to the railway station.",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) The stranger told Ramu that he was new to that town and asked him which road led to the railway station.\n\n• Direct speech-ൽ രണ്ടു ഭാഗങ്ങളുണ്ട്: ഒരു statement-ഉം ('I am new to this town') ഒരു question-ഉം ('Which road leads to the railway station?').\n• Statement-ന് reporting verb 'told + that'; question-ന് 'asked' — രണ്ടിനെയും 'and' കൊണ്ട് ചേർക്കുന്നു.\n• മാറ്റങ്ങൾ: I → he; am → was; this → that; leads → led (said past ആയതിനാൽ tense പിന്നോട്ട്).\n• 'Which road' തന്നെ subject ആയതിനാൽ word order മാറുന്നില്ല; verb backshift മാത്രം: 'which road led …'. Question mark ഒഴിവാകും; 'did' ചേർക്കേണ്ടതില്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Statement → told + object + that …; Wh-question → asked + object + wh-word + subject + verb (question order ഇല്ല, 'that' ഇല്ല)\n• ഒരേ direct speech-ൽ statement-ഉം question-ഉം ഉണ്ടെങ്കിൽ ഓരോന്നിനും അതിന്റെ reporting verb കൊടുത്ത് 'and' കൊണ്ട് യോജിപ്പിക്കുക.\n• Wh-word തന്നെ subject ആകുമ്പോൾ (Which road leads?) direct-ൽ പോലും do/does ഇല്ല; indirect-ൽ verb backshift മാത്രം: which road led.\n• Reporting verb past ആണെങ്കിൽ: am/is → was; this → that; here → there; now → then.\n• ⭐ PSC ആവർത്തനം: Wh-question indirect ആക്കുമ്പോൾ word order മാറ്റുന്നതും 'that' ചേർക്കാതിരിക്കുന്നതും PSC പതിവായി പരീക്ഷിക്കുന്ന കാര്യമാണ്.\n• ഉദാഹരണ sentences:\n  1. She said to me, \"I am tired. Where is the rest room?\" → She told me that she was tired and asked me where the rest room was.\n  2. He said, \"I have lost my ticket. What shall I do?\" → He said that he had lost his ticket and asked what he should do.\n  3. The boy said to the shopkeeper, \"I need a pen. How much does this one cost?\" → The boy told the shopkeeper that he needed a pen and asked him how much that one cost.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) … asked him which road did lead to the railway station.\n• Indirect question-ൽ അനാവശ്യമായി 'did' ചേർത്തിരിക്കുന്നു. Indirect speech-ൽ സാധാരണ statement രൂപം മതി: 'which road led'.\n• 🪤 PSC Trap: Past ആക്കാൻ 'did' വേണമെന്ന് കരുതുന്നവരെ കുടുക്കാൻ — direct-ൽ പോലും 'did' ഇല്ലാത്ത ചോദ്യത്തിൽ ഇത് കൂട്ടിച്ചേർക്കുന്നു.\n\n(C) … and told him that which road led to the railway station.\n• ചോദ്യത്തിന് reporting verb 'told' ആയി, കൂടാതെ wh-word-ന് മുന്നിൽ 'that' ചേർത്തു. Question ആണെങ്കിൽ asked/enquired വേണം; wh-word തന്നെ connector ആയതിനാൽ 'that' വേണ്ട.\n• 🪤 PSC Trap: Statement-ന്റെ 'told … that' pattern ചോദ്യഭാഗത്തേക്കും അതേപടി നീട്ടാനുള്ള പ്രലോഭനം.\n\n(D) The stranger asked Ramu that he was new to that town and which road led …\n• Statement ഭാഗത്തിനും 'asked' ഉപയോഗിച്ചു — 'asked … that he was new' തെറ്റാണ്. Statement-ന് told/said വേണം.\n• 🪤 PSC Trap: ഒറ്റ reporting verb കൊണ്ട് രണ്ടു ഭാഗവും ഒതുക്കി ചെറുതാക്കാൻ നോക്കുന്നവരെ കുടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'പറഞ്ഞതിന് TOLD, ചോദിച്ചതിന് ASKED — ഓരോ ഭാഗത്തിനും അതിന്റെ verb.' ചോദ്യം indirect ആയാൽ question mark-ഉം question order-ഉം രണ്ടും പോകും.\n• Rule family: Yes/No question → asked + if/whether; Wh-question → asked + wh-word; Command → told/ordered + to + V1; Request → requested + to + V1.\n• PSC exam strategy: ഇത്തരം നീണ്ട options-ൽ ഓരോന്നിലും മൂന്നു കാര്യം മാത്രം നോക്കുക — (1) statement-ന് told/said ഉണ്ടോ, (2) question-ന് asked ഉണ്ടോ, (3) wh-word-ന് ശേഷം subject + verb order ആണോ. മൂന്നും ശരിയായ option ആണ് ഉത്തരം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-08-Q3",
+    "paperId": "HC-DAILY-2027-01-08",
+    "questionNumber": 3,
+    "topic": "Subject-Verb Agreement",
+    "topicDetail": "gerund phrase as subject takes a singular verb (ignore the plural nouns inside the phrase)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct verb to complete the sentence.\nGrowing vegetables on the rooftops of city flats ____________ become very popular in Kochi.",
+    "optionA": "has",
+    "optionB": "have",
+    "optionC": "were",
+    "optionD": "are",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) has\n\n• വാക്യത്തിന്റെ subject 'Growing vegetables on the rooftops of city flats' എന്ന മുഴുവൻ gerund phrase ആണ് — 'ടെറസ്സിൽ പച്ചക്കറി വളർത്തൽ' എന്ന ഒരൊറ്റ പ്രവൃത്തി.\n• ഒരു gerund (V + ing noun) subject ആയി വന്നാൽ അത് singular ആണ്; അതുകൊണ്ട് verb singular: has become.\n• vegetables, rooftops, flats എന്നിവ plural ആണെങ്കിലും അവ phrase-നുള്ളിലെ വാക്കുകൾ മാത്രമാണ് — verb-നോട് യോജിക്കേണ്ടത് 'Growing' ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Gerund / Gerund phrase (subject) + singular verb (is / was / has)\n• Subject ഏതാണെന്ന് കണ്ടെത്താൻ phrase-നുള്ളിലെ 'of …', 'on …', 'from …' ഭാഗങ്ങൾ മനസ്സിൽ മാറ്റിവെക്കുക: Growing vegetables … has become.\n• രണ്ട് വ്യത്യസ്ത gerunds 'and' കൊണ്ട് ചേർന്ന് രണ്ട് പ്രവൃത്തികളെ സൂചിപ്പിക്കുമ്പോൾ സാധാരണ plural verb വരും: Reading and writing are important skills.\n• ⭐ PSC ആവർത്തനം: subject-നും verb-നും ഇടയിൽ plural nouns കുത്തിനിറച്ച് 'attraction' trap ഒരുക്കുന്നത് SVA ചോദ്യങ്ങളിൽ PSC-യുടെ പ്രിയപ്പെട്ട രീതിയാണ്.\n• ഉദാഹരണ sentences:\n  1. Swimming in the river during the monsoon is dangerous.\n  2. Planting trees along the highways has reduced the heat.\n  3. Watching too many reels on the phone wastes a lot of time.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) have\n• Plural verb ആണ്. Subject singular gerund phrase ആയതിനാൽ ചേരില്ല.\n• 🪤 PSC Trap: blank-ന് തൊട്ടുമുമ്പുള്ള 'city flats' (plural) കണ്ട് verb അതിനോട് യോജിപ്പിക്കുന്നവരെ കുടുക്കാൻ — ഇതാണ് പ്രധാന trap.\n\n(C) were\n• Plural ആണ്; കൂടാതെ 'were become' ഇന്നത്തെ English-ൽ ശരിയായ രൂപമല്ല. 'become'-ന്റെ V3 രൂപത്തിനൊപ്പം has/have ആണ് വേണ്ടത്.\n• 🪤 PSC Trap: 'vegetables' plural ആയതിനാൽ plural verb തേടുന്നവർക്ക്.\n\n(D) are\n• Plural verb ആണ്; 'are become' എന്ന രൂപവും ശരിയല്ല (are becoming ആകാമായിരുന്നു, പക്ഷേ അത് option-ൽ ഇല്ല).\n• 🪤 PSC Trap: 'ഇപ്പോൾ popular ആണ്' എന്ന അർഥം കണ്ട് present tense 'are' എടുപ്പിക്കാനുള്ള option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ഒറ്റ gerund / gerund phrase subject — ഒറ്റയാൾ!' ഒരു പ്രവൃത്തി, ഒരു singular verb. (രണ്ടു gerunds 'and' കൊണ്ട് ചേർന്നാൽ plural: Drinking and driving do not go together.)\n• Rule family: Gerund subject → singular (Smoking is harmful); Infinitive subject → singular (To err is human); Clause subject → singular (What he said is true).\n• PSC exam strategy: ആദ്യം verb-ന്റെ യഥാർഥ subject കണ്ടെത്തുക; ഇടയിലുള്ള prepositional phrase വെട്ടിക്കളഞ്ഞ് വായിക്കുക — 'Growing vegetables … has become very popular'. പിന്നെ singular/plural തീരുമാനിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-08-Q4",
+    "paperId": "HC-DAILY-2027-01-08",
+    "questionNumber": 4,
+    "topic": "Correlatives",
+    "topicDetail": "the same ... as (identity / likeness)",
+    "difficulty": "medium",
+    "questionText": "Complete the sentence with the correct option.\nAnu wore the same silk saree to the wedding ____________ she had worn at her sister's engagement.",
+    "optionA": "than",
+    "optionB": "as",
+    "optionC": "like",
+    "optionD": "but",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) as\n\n• വാക്യത്തിന്റെ ആശയം: സഹോദരിയുടെ engagement-ന് ഉടുത്ത അതേ പട്ടുസാരി തന്നെ അനു കല്യാണത്തിനും ഉടുത്തു.\n• 'the same' എന്നു വന്നാൽ താരതമ്യം ചെയ്യുന്ന ഭാഗത്തെ ചേർക്കാൻ 'as' ആണ് വേണ്ടത് — the same … as.\n• 'the same saree as she had worn' = 'അവൾ മുമ്പ് ഉടുത്ത അതേ സാരി'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: the same + noun + as + (subject + verb / noun)\n• 'Same' സാമ്യം അല്ലെങ്കിൽ ഐക്യം (ഒന്നുതന്നെ) കാണിക്കുന്നു; അതിന്റെ ജോടി 'as' ആണ്. 'than' വ്യത്യാസം (comparative) കാണിക്കുന്നു — രണ്ടും ഒരിക്കലും കൂട്ടിക്കലർത്തരുത്.\n• 'the same … that' എന്ന രൂപവും English-ൽ ശരിയാണ് (the same saree that she had worn); പക്ഷേ ഈ ചോദ്യത്തിന്റെ options-ൽ 'that' ഇല്ല, അതുകൊണ്ട് 'as' മാത്രമാണ് ഉത്തരം.\n• ബന്ധപ്പെട്ട ജോടികൾ: as … as (as tall as), such + noun + as (= ഇത്തരം: such books as will interest children), such … that (ഫലം: such a hot day that we stayed in), so … that (so tired that).\n• ⭐ PSC ആവർത്തനം: Correlatives-ൽ ഒരു വാക്ക് കണ്ടാൽ അതിന്റെ ജോടി തിരിച്ചറിയുന്നതാണ് PSC പരീക്ഷിക്കുന്നത് — same-ന്റെ ജോടി എപ്പോഴും as; such-ന് അർഥമനുസരിച്ച് as (such books as …) അല്ലെങ്കിൽ that (such a hot day that …).\n• ഉദാഹരണ sentences:\n  1. My answer is the same as yours.\n  2. He goes to the same school as his elder brother.\n  3. This bag costs the same as that one.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) than\n• 'than' സാധാരണ comparative-നോടൊപ്പമാണ് വരുന്നത് (more … than, better … than). 'same' comparative അല്ലാത്തതിനാൽ 'the same … than' തെറ്റാണ്.\n• 🪤 PSC Trap: രണ്ടു കാര്യങ്ങളെ താരതമ്യം ചെയ്യുന്നു എന്നു തോന്നുമ്പോൾ ഉടനെ 'than' എടുക്കുന്ന ശീലം.\n\n(C) like\n• 'the same like' സംസാരഭാഷയിൽ കേൾക്കാറുണ്ടെങ്കിലും standard English-ൽ ശരിയല്ല. 'like' ഒറ്റയ്ക്ക് വരാം (a saree like hers), പക്ഷേ 'the same'-ന് ശേഷം 'as' തന്നെ.\n• 🪤 PSC Trap: Malayalam-ലെ 'അതുപോലെ' എന്ന ചിന്തയിൽ നിന്ന് വരുന്ന 'same like' എന്ന പതിവ് തെറ്റ്.\n\n(D) but\n• 'but' വിപരീതം (contrast) കാണിക്കാനാണ്; ഇവിടെ സാമ്യമാണ് പറയുന്നത്. 'the same saree but she had worn' അർഥശൂന്യമാണ്.\n• 🪤 PSC Trap: 'not … but' എന്ന correlative ഓർമ്മ വന്ന് ഏതു blank-ലും 'but' ഇടാനുള്ള പ്രലോഭനം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'SAME-ന്റെ കൂട്ടുകാരൻ AS — Same As, S-A, S-A!' Same കണ്ടാൽ like-ഉം than-ഉം വാതിലിന് പുറത്ത്.\n• Rule family: the same … as; as … as; not so … as — ഇവയ്ക്ക് ജോടി 'as'. such-ന് ശേഷം 'ഇത്തരം' എന്ന അർഥത്തിൽ as, ഫലം പറയുമ്പോൾ that. more / less / -er കണ്ടാൽ 'than'.\n• PSC exam strategy: blank-ന് മുമ്പുള്ള സൂചക വാക്ക് (same / such / so / more / rather) ആദ്യം കണ്ടെത്തുക; ആ വാക്കാണ് ജോടി തീരുമാനിക്കുന്നത്, വാക്യത്തിന്റെ അർഥം മാത്രമല്ല."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-08-Q5",
+    "paperId": "HC-DAILY-2027-01-08",
+    "questionNumber": 5,
+    "topic": "Correction of Sentences",
+    "topicDetail": "order and case of pronouns in a compound subject: first person last, subject form 'I'",
+    "difficulty": "medium",
+    "questionText": "Choose the correct version of the section in italics.\n__I and my sister went to the temple__ early in the morning.",
+    "optionA": "I and my sister went to the temple",
+    "optionB": "My sister and me went to the temple",
+    "optionC": "Me and my sister went to the temple",
+    "optionD": "My sister and I went to the temple",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) My sister and I went to the temple\n\n• Subject-ൽ രണ്ടുപേർ ('my sister', 'I') ഒരുമിച്ച് വരുമ്പോൾ ആദ്യം മറ്റേയാളെയും അവസാനം 'I'-നെയും പറയണം — ഇതാണ് English-ലെ courtesy order (മര്യാദയുടെ ക്രമം).\n• Subject സ്ഥാനത്തായതിനാൽ pronoun subject form-ൽ ('I') ആയിരിക്കണം; 'me' object form ആണ്.\n• രണ്ടു നിയമവും പാലിക്കുന്നത് (D) മാത്രം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: (Second person) + (Third person) + I — '2-3-1' ക്രമം: You, he and I.\n• ആദ്യം കേൾക്കുന്നയാൾ (you), പിന്നെ മറ്റുള്ളവർ (he/she/my sister), അവസാനം സ്വയം (I).\n• Subject സ്ഥാനത്ത് I / he / she / we / they; object സ്ഥാനത്ത് me / him / her / us / them. 'My sister and me went' തെറ്റ്; 'He invited my sister and me' ശരി.\n• ഒരു അപവാദം ഓർക്കുക: കുറ്റം ഏറ്റുപറയുമ്പോൾ 'I' ആദ്യം വരാം (I and my brother broke the window — ഞങ്ങളാണ് തെറ്റ് ചെയ്തത്). സാധാരണ വാക്യങ്ങളിൽ 'I' അവസാനം.\n• ⭐ PSC ആവർത്തനം: pronoun-ന്റെ ക്രമവും case-ഉം Correction of Sentences-ലും Parts of Speech-ലും PSC ആവർത്തിച്ച് ചോദിക്കുന്നു.\n• ഉദാഹരണ sentences:\n  1. You and I must finish this project today.\n  2. My father and I watched the boat race at Alappuzha.\n  3. The teacher praised Anil and me for the project.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) I and my sister went to the temple\n• ഇത് ചോദ്യത്തിലെ രൂപം തന്നെയാണ്. 'I' subject form ശരിയാണ്, പക്ഷേ ക്രമം തെറ്റാണ് — 'I' ആദ്യം വന്നു. Courtesy order പ്രകാരം 'I' അവസാനം വരണം.\n• 🪤 PSC Trap: Malayalam-ൽ 'ഞാനും അനിയത്തിയും' എന്ന് സാധാരണ പറയുന്നതുകൊണ്ട് ഈ ക്രമം സ്വാഭാവികമായി തോന്നും.\n\n(B) My sister and me went to the temple\n• ക്രമം ശരിയാണ്, പക്ഷേ subject സ്ഥാനത്ത് object form 'me' ഉപയോഗിച്ചു. 'Me went' എന്ന് പറയാത്തതുപോലെ 'my sister and me went' എന്നും പറയില്ല.\n• 🪤 PSC Trap: ക്രമം മാത്രം ശരിയാക്കി case ശ്രദ്ധിക്കാത്തവരെ കുടുക്കാൻ.\n\n(C) Me and my sister went to the temple\n• രണ്ടു തെറ്റുകൾ: object form 'me' subject സ്ഥാനത്ത്, കൂടാതെ സ്വയം ആദ്യം.\n• 🪤 PSC Trap: സംസാരഭാഷയിലും സിനിമകളിലും കേൾക്കുന്ന informal രൂപം — exam-ൽ ശരിയല്ല.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'മര്യാദക്കാരൻ എപ്പോഴും ക്യൂവിൽ അവസാനം — I-യും അങ്ങനെ തന്നെ!' പിന്നെ ഒരു ചെറിയ ടെസ്റ്റ്: മറ്റേയാളെ മാറ്റി വായിക്കുക — 'I went' ശരി, 'Me went' തെറ്റ്.\n• Rule family: You and I (subject) / you and me (object); He and I / him and me; Her brother and I / her brother and me. Plural pronouns-ൽ ക്രമം 1-2-3: We, you and they.\n• PSC exam strategy: ആദ്യം case പരിശോധിക്കുക (subject → I), പിന്നെ ക്രമം (I അവസാനം). രണ്ടും ശരിയായ ഒരു option മാത്രമേ ഉണ്ടാകൂ."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-08-Q6",
+    "paperId": "HC-DAILY-2027-01-08",
+    "questionNumber": 6,
+    "topic": "One Word Substitutes",
+    "topicDetail": "infallible = incapable of making mistakes",
+    "difficulty": "medium",
+    "questionText": "Choose the most suitable one-word substitute for the phrase in italics.\nThe old astrologer claimed to be __incapable of making any mistake__ in his predictions.",
+    "optionA": "incorrigible",
+    "optionB": "impartial",
+    "optionC": "infallible",
+    "optionD": "illiterate",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) infallible\n\n• 'incapable of making any mistake' = ഒരിക്കലും തെറ്റു പറ്റാത്ത — ഇതിന്റെ ഒറ്റവാക്ക് 'infallible'.\n• വാക്യത്തിന്റെ ആശയം: തന്റെ പ്രവചനങ്ങളിൽ ഒരിക്കലും തെറ്റു പറ്റില്ലെന്ന് ആ പഴയ ജ്യോത്സ്യൻ അവകാശപ്പെട്ടു.\n• Root clue: Latin 'fallere' = തെറ്റിക്കുക, വഞ്ചിക്കുക → 'fallible' = തെറ്റു പറ്റാവുന്ന; 'in-' (not) ചേർത്താൽ 'infallible' = തെറ്റു പറ്റാത്ത.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: in- / im- / il- / ir- (not) + root + -ible / -able = '… ചെയ്യാൻ കഴിയാത്ത / … ആകാത്ത'\n• fallible ↔ infallible: Every human being is fallible (എല്ലാ മനുഷ്യർക്കും തെറ്റു പറ്റാം).\n• 'in- / il-' കുടുംബം: invincible (തോൽപ്പിക്കാൻ കഴിയാത്ത), incorrigible (തിരുത്താൻ കഴിയാത്ത), inaudible (കേൾക്കാൻ കഴിയാത്ത), illegible (വായിക്കാൻ കഴിയാത്ത).\n• ⭐ PSC ആവർത്തനം: 'in-/im-' ചേർന്ന ഒരുപോലെ തോന്നിക്കുന്ന വാക്കുകൾ ഒരുമിച്ച് options-ൽ നിരത്തുന്നത് One Word Substitutes-ൽ PSC-യുടെ പതിവ് രീതിയാണ്.\n• Etymology hint: Latin fallere → false, fault, fallacy — എല്ലാത്തിലും 'തെറ്റ്' എന്ന ആശയം.\n• ഉദാഹരണ sentences:\n  1. No doctor is infallible; even experts can make mistakes.\n  2. The old man believed his memory was infallible.\n  3. Even the best computer is not infallible.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) incorrigible\n• 'incorrigible' = തിരുത്താൻ / നന്നാക്കാൻ കഴിയാത്ത (an incorrigible liar — ഒരിക്കലും നന്നാകാത്ത നുണയൻ). തെറ്റു പറ്റാത്തയാൾ എന്നല്ല, തെറ്റിൽ നിന്ന് മാറാത്തയാൾ എന്നാണ് — ഏറെക്കുറെ വിപരീതം.\n• 🪤 PSC Trap: 'in-' തുടക്കവും 'mistake/correct' എന്ന ആശയവും ഒരുമിച്ച് വരുന്നതുകൊണ്ട് ഇതാണ് ഏറ്റവും അടുത്ത കെണി.\n\n(B) impartial\n• 'impartial' = പക്ഷപാതമില്ലാത്ത, നിഷ്പക്ഷനായ (an impartial judge). തെറ്റ് പറ്റാത്തയാൾ എന്നർഥമില്ല.\n• 🪤 PSC Trap: ജഡ്ജിമാരെയും വിദഗ്ധരെയും കുറിച്ചുള്ള നല്ല ഗുണം എന്ന നിലയിൽ 'ശരിയായി വിധിക്കുന്നയാൾ' എന്ന് കരുതിപ്പോകാം.\n\n(D) illiterate\n• 'illiterate' = എഴുത്തും വായനയും അറിയാത്ത. ചോദ്യത്തിലെ ആശയവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: 'il-' എന്ന negative prefix മാത്രം കണ്ട് ഊഹിക്കുന്നവർക്കുള്ള option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'തെറ്റിൽ FALL ചെയ്യാത്തവൻ (വീഴാത്തവൻ) — IN-FALL-IBLE!' ഒരിക്കലും തെറ്റിൽ വീഴാത്തയാൾ.\n• Word family ഒരുമിച്ച് പഠിക്കുക: infallible (തെറ്റു പറ്റാത്ത), invincible (തോൽക്കാത്ത), invulnerable (മുറിവേൽക്കാത്ത), incorrigible (നന്നാകാത്ത), indomitable (കീഴടക്കാനാകാത്ത).\n• PSC exam strategy: in-/im- വാക്കുകൾ നിരന്നു വരുമ്പോൾ prefix മാറ്റിവെച്ച് root-ന്റെ അർഥം മാത്രം നോക്കുക: fall (തെറ്റ്), vinc (ജയിക്കുക), correct (തിരുത്തുക), part (പക്ഷം) — phrase-ലെ ആശയവുമായി ചേരുന്ന root ഏത് എന്ന് കണ്ടെത്തുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-08-Q7",
+    "paperId": "HC-DAILY-2027-01-08",
+    "questionNumber": 7,
+    "topic": "Phrasal Verbs",
+    "topicDetail": "scrape through = pass (an exam) with difficulty",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the phrasal verb in italics.\nThough he had hardly studied, Vinu somehow __scraped through__ the plus-two examination.",
+    "optionA": "passed with difficulty",
+    "optionB": "failed narrowly",
+    "optionC": "passed with distinction",
+    "optionD": "did not attend",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) passed with difficulty\n\n• 'scrape through' = ഒരു പരീക്ഷയോ കടമ്പയോ കഷ്ടിച്ച് കടന്നുകൂടുക — തോൽവിയുടെ വക്കിൽ നിന്ന് ജയിച്ചുകയറുക.\n• വാക്യത്തിലെ സൂചനകൾ: 'hardly studied' (ഏതാണ്ട് പഠിച്ചില്ല), 'somehow' (എങ്ങനെയോ) — വിനു കഷ്ടിച്ച് plus-two ജയിച്ചു.\n• 'scrape' = ഉരസുക; ഇടുങ്ങിയ വിടവിലൂടെ ദേഹം ഉരസി കടന്നുപോകുന്ന ചിത്രം ഓർത്താൽ അർഥം എളുപ്പം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: scrape through (an exam / a test) = pass with difficulty, by a narrow margin\n• Phrasal verb-ന്റെ അർഥം അതിലെ വാക്കുകളുടെ നേർ അർഥത്തിൽ നിന്ന് വ്യത്യസ്തമാകാം; context ആണ് ഉറപ്പിക്കേണ്ടത്.\n• ബന്ധപ്പെട്ട രൂപങ്ങൾ: scrape by (കുറഞ്ഞ പണം കൊണ്ട് കഷ്ടിച്ച് ജീവിക്കുക), scrape together (പലയിടത്തു നിന്നും പണം കഷ്ടപ്പെട്ട് ഒരുക്കൂട്ടുക).\n• ⭐ PSC ആവർത്തനം: പരീക്ഷയുമായി ബന്ധപ്പെട്ട phrasal verbs (get through, fall behind, scrape through) വിദ്യാർഥി സന്ദർഭത്തിൽ PSC ചോദിക്കാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. Anu scraped through the driving test on her third attempt.\n  2. The team scraped through to the semi-final on goal difference.\n  3. Ravi scraped through the selection interview and got the job.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) failed narrowly\n• 'കഷ്ടിച്ച് തോറ്റു' — ഇത് നേരെ വിപരീതമാണ്. 'scrape through' എന്നാൽ കഷ്ടിച്ച് ജയിക്കുക; തോൽവി അല്ല.\n• 🪤 PSC Trap: 'hardly studied' വായിച്ച് തോറ്റിട്ടുണ്ടാകും എന്ന് ഊഹിക്കുന്നവരെ കുടുക്കാൻ — 'narrowly' എന്ന വാക്ക് ശരിയുത്തരത്തിന്റെ 'കഷ്ടിച്ച്' എന്ന ഭാവവുമായി സാമ്യമുള്ളതുകൊണ്ട് കൂടുതൽ കുഴപ്പിക്കും.\n\n(C) passed with distinction\n• ഉയർന്ന മാർക്കോടെ ജയിച്ചു — 'scrape through'-ന്റെ നേർ വിപരീത ഭാവം. 'hardly studied', 'somehow' എന്നിവയുമായി ചേരില്ല.\n• 🪤 PSC Trap: 'pass' എന്ന വാക്ക് കണ്ട് ഉടനെ തിരഞ്ഞെടുക്കുന്നവർക്ക്.\n\n(D) did not attend\n• പരീക്ഷ എഴുതിയില്ല എന്നർഥം; 'through the examination' എന്നതിൽ പരീക്ഷ കടന്നുപോയി എന്ന ആശയം തന്നെയുണ്ട്.\n• 🪤 PSC Trap: 'scrape' എന്ന അപരിചിത വാക്ക് കണ്ട് 'ഒഴിവാക്കി' എന്ന് ഊഹിക്കുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ഇടുങ്ങിയ വേലിയുടെ വിടവിലൂടെ ഷർട്ട് ഉരസി പുറത്തുകടക്കുന്ന കുട്ടിയെ ഓർക്കുക — ഉരസി (scrape) കടന്നു (through) = കഷ്ടിച്ച് ജയിച്ചു!\n• Word family: get through (ജയിക്കുക), scrape through (കഷ്ടിച്ച് ജയിക്കുക), sail through (അനായാസം ജയിക്കുക), fall through (പദ്ധതി നടക്കാതെ പോകുക).\n• PSC exam strategy: 'through' ഉള്ള phrasal verbs-ൽ through-ന് മുമ്പുള്ള verb ആണ് അർഥം തീരുമാനിക്കുന്നത്: get / scrape / sail through = കടന്നുകൂടുക (എങ്ങനെ എന്ന് verb പറയുന്നു), fall through = (പദ്ധതി) നടക്കാതെ പോകുക. ഓരോന്നും വെവ്വേറെ ഓർക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-08-Q8",
+    "paperId": "HC-DAILY-2027-01-08",
+    "questionNumber": 8,
+    "topic": "Compound Words",
+    "topicDetail": "open compound (two separate words) vs closed and hyphenated compounds",
+    "difficulty": "medium",
+    "questionText": "Which of the following is an open compound word (a compound written as two separate words)?",
+    "optionA": "notebook",
+    "optionB": "sunrise",
+    "optionC": "bus stop",
+    "optionD": "well-being",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) bus stop\n\n• 'bus' + 'stop' എന്ന രണ്ടു വാക്കുകൾ ചേർന്ന് 'ബസ് നിർത്തുന്ന സ്ഥലം' എന്ന ഒറ്റ ആശയം ഉണ്ടാകുന്നു — അതുകൊണ്ട് ഇതൊരു compound word ആണ്.\n• പക്ഷേ ഇത് രണ്ടു വേറിട്ട വാക്കുകളായാണ് എഴുതുന്നത് — ഇത്തരം compound-നെ open compound എന്ന് പറയുന്നു.\n• മറ്റു മൂന്ന് options-ഉം compound words തന്നെ, പക്ഷേ അവ ചേർത്തോ hyphen ഇട്ടോ എഴുതുന്നവയാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Compound words എഴുതുന്ന മൂന്നു രീതികൾ —\n  – Closed (ചേർത്തെഴുതുന്നത്): notebook, sunrise, classroom\n  – Hyphenated (hyphen ഇട്ട്): well-being, mother-in-law, twenty-one\n  – Open (വേറിട്ട് എഴുതുന്നത്): bus stop, ice cream, post office, high school\n• Open compound രണ്ടു വാക്കായി എഴുതിയാലും അർഥത്തിൽ ഒറ്റ unit ആണ്: a post office ഒരു 'ഓഫീസ്' മാത്രമല്ല, തപാൽ ഓഫീസ് എന്ന ഒരു പ്രത്യേക സ്ഥാപനം.\n• ചില compound words-ന്റെ എഴുത്തുരീതി dictionary-കൾ തമ്മിൽ വ്യത്യാസപ്പെടാം (wellbeing / well-being); സംശയം വന്നാൽ standard dictionary-യിലെ രൂപം സ്വീകരിക്കുക.\n• ⭐ PSC ആവർത്തനം: Compound Words-ൽ 'compound word തിരിച്ചറിയുക', 'ഏതു വാക്കുകൾ ചേർന്നു' എന്നിവയാണ് സാധാരണ ചോദ്യങ്ങൾ; എഴുത്തുരീതി (open / closed / hyphenated) അറിയുന്നത് ഇത്തരം എല്ലാ ചോദ്യങ്ങളിലും സഹായിക്കും.\n• ഉദാഹരണ sentences:\n  1. We waited at the bus stop for half an hour.\n  2. The children bought ice cream after school.\n  3. My uncle works at the head post office in Kottayam.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) notebook\n• note + book ചേർന്ന closed compound — ഒറ്റ വാക്കായി ചേർത്ത് എഴുതുന്നു. Open compound അല്ല.\n• 🪤 PSC Trap: രണ്ടു വാക്കുകൾ വ്യക്തമായി കാണാവുന്നതുകൊണ്ട് 'രണ്ടു വാക്ക്' എന്ന് തെറ്റിദ്ധരിക്കാം.\n\n(B) sunrise\n• sun + rise ചേർന്ന closed compound — ഇതും ഒറ്റ വാക്ക്.\n• 🪤 PSC Trap: notebook പോലെ തന്നെ — compound ആണെന്ന് ഉറപ്പുള്ളതുകൊണ്ട് എഴുത്തുരീതി നോക്കാതെ തിരഞ്ഞെടുക്കാം.\n\n(D) well-being\n• well + being, hyphen കൊണ്ട് ചേർത്ത hyphenated compound (ചില British എഴുത്തുകളിൽ 'wellbeing' എന്ന് ചേർത്തും കാണാം). രണ്ടു രീതിയിലും ഇത് open compound അല്ല.\n• 🪤 PSC Trap: Hyphen കണ്ട് 'വേറിട്ട് എഴുതിയതാണ്' എന്ന് കരുതുന്നവർക്ക് — hyphen വാക്കുകളെ ചേർക്കുകയാണ് ചെയ്യുന്നത്, വേർപെടുത്തുകയല്ല.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Open = ഇടയ്ക്ക് വാതിൽ തുറന്നിട്ടിരിക്കുന്നു (space); Closed = വാതിൽ അടച്ചു (ചേർത്ത്); Hyphenated = ഇടയ്ക്ക് ഒരു പാലം (-).'\n• Word family: open — ice cream, post office, living room; closed — football, toothbrush, rainbow; hyphenated — father-in-law, self-respect, merry-go-round.\n• PSC exam strategy: 'open / closed / hyphenated' ചോദ്യം വന്നാൽ ഓരോ option-ലും space, hyphen ഉണ്ടോ എന്ന് മാത്രം നോക്കുക — അർഥം ആലോചിച്ച് സമയം കളയേണ്ട."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-08-Q9",
+    "paperId": "HC-DAILY-2027-01-08",
+    "questionNumber": 9,
+    "topic": "Synonyms",
+    "topicDetail": "erratic = unpredictable, irregular",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of the word in italics.\nThe old generator's __erratic__ power supply made it hard for the shopkeeper to keep the freezer running.",
+    "optionA": "steady",
+    "optionB": "unpredictable",
+    "optionC": "costly",
+    "optionD": "noisy",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) unpredictable\n\n• 'erratic' = ക്രമമില്ലാത്ത, എപ്പോൾ എന്തു സംഭവിക്കുമെന്ന് പറയാൻ കഴിയാത്ത. ഇതിന്റെ synonym 'unpredictable'.\n• വാക്യത്തിന്റെ ആശയം: പഴയ generator-ൽ നിന്നുള്ള വൈദ്യുതി ഇടയ്ക്കിടെ വന്നും പോയും ഇരുന്നതുകൊണ്ട് freezer പ്രവർത്തിപ്പിക്കാൻ കടക്കാരൻ ബുദ്ധിമുട്ടി.\n• Etymology: Latin 'errare' = അലഞ്ഞുതിരിയുക, വഴിതെറ്റുക — err, error, erroneous, erratic എന്നിവ ഇതേ കുടുംബം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: erratic = unpredictable = irregular = inconsistent ↔ steady / regular / consistent\n• 'erratic' ആളുകളുടെ പെരുമാറ്റത്തിനും (erratic behaviour) യന്ത്രങ്ങളുടെ പ്രവർത്തനത്തിനും (erratic supply) ഒരുപോലെ ഉപയോഗിക്കാം.\n• Context clue: 'made it hard … to keep the freezer running' — വൈദ്യുതിയിലെ പ്രശ്നം അതിന്റെ സ്ഥിരതയില്ലായ്മയാണെന്ന് ഈ ഭാഗം വ്യക്തമാക്കുന്നു.\n• ⭐ PSC ആവർത്തനം: Synonym ചോദ്യങ്ങളിൽ antonym (ഇവിടെ steady) ഒരു option ആയി വരുന്നത് PSC-യുടെ സ്ഥിരം കെണിയാണ്.\n• ഉദാഹരണ sentences:\n  1. The patient's erratic heartbeat worried the doctors.\n  2. Erratic rainfall has affected the paddy harvest this year.\n  3. His erratic driving made the other passengers nervous.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) steady\n• 'steady' = സ്ഥിരതയുള്ള, മുടക്കമില്ലാത്ത — erratic-ന്റെ antonym ആണ്.\n• 🪤 PSC Trap: Synonym ചോദ്യത്തിൽ antonym വെച്ച് ധൃതിയിൽ വായിക്കുന്നവരെ കുടുക്കാൻ.\n\n(C) costly\n• 'costly' = ചെലവേറിയ. പഴയ generator ചെലവേറിയതാകാം, പക്ഷേ 'erratic' എന്ന വാക്കിന് ആ അർഥമില്ല; freezer പ്രവർത്തിക്കാത്തതിനുള്ള കാരണവും ചെലവല്ല.\n• 🪤 PSC Trap: പഴയ യന്ത്രത്തെക്കുറിച്ചുള്ള പൊതു അനുഭവം വെച്ച് ഊഹിക്കുന്നവർക്ക്.\n\n(D) noisy\n• 'noisy' = ശബ്ദമുണ്ടാക്കുന്ന. Generator ശബ്ദമുണ്ടാക്കുമെങ്കിലും അത് power supply-യുടെ സ്വഭാവമല്ല; freezer-ന്റെ പ്രശ്നവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: 'generator' എന്ന വാക്കുമായി മനസ്സിൽ ആദ്യം ചേരുന്ന ഗുണം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ERRatic = ERRor പോലെ വഴിതെറ്റി നടക്കുന്നത്' — എപ്പോൾ എങ്ങോട്ട് പോകുമെന്ന് പറയാനാവില്ല.\n• Word family: err (തെറ്റു പറ്റുക), error (തെറ്റ്), erroneous (തെറ്റായ), erratic (ക്രമമില്ലാത്ത), errant (വഴിതെറ്റിയ).\n• PSC exam strategy: ആദ്യം antonym ഏതാണെന്ന് കണ്ടെത്തി മാറ്റിവെക്കുക (steady); പിന്നെ വാക്യത്തിന്റെ context-ന് ചേരുന്ന option തിരഞ്ഞെടുക്കുക — 'freezer പ്രവർത്തിപ്പിക്കാൻ പ്രയാസം' = സ്ഥിരതയില്ലായ്മ."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-08-Q10",
+    "paperId": "HC-DAILY-2027-01-08",
+    "questionNumber": 10,
+    "topic": "Abbreviations",
+    "topicDetail": "KSEB - Kerala public utility",
+    "difficulty": "easy",
+    "questionText": "'KSEB' stands for",
+    "optionA": "Kerala State Energy Board",
+    "optionB": "Kerala State Electrical Bureau",
+    "optionC": "Kerala Supply and Electricity Board",
+    "optionD": "Kerala State Electricity Board",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) Kerala State Electricity Board\n\n• KSEB = Kerala State Electricity Board — കേരളത്തിൽ വൈദ്യുതി ഉത്പാദനവും വിതരണവും നടത്തുന്ന സംസ്ഥാന സ്ഥാപനം.\n• ഇപ്പോൾ ഇത് Kerala State Electricity Board Limited (KSEB Ltd) എന്ന സർക്കാർ കമ്പനിയാണ്; KSEB എന്ന ചുരുക്കെഴുത്തിന്റെ expansion ഇപ്പോഴും Kerala State Electricity Board തന്നെ.\n• Letter-by-letter: K – Kerala, S – State, E – Electricity, B – Board.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Abbreviation-ലെ ഓരോ അക്ഷരത്തിനും option-ലെ ഓരോ വാക്കും ഒത്തുനോക്കുക — ഒരു വാക്ക് പോലും മാറിയാൽ ഉത്തരം തെറ്റ്.\n• 'Electricity' (വൈദ്യുതി — noun) എന്നതാണ് ശരിയായ വാക്ക്; 'Electrical' (വൈദ്യുതിയുമായി ബന്ധപ്പെട്ട — adjective) അല്ല.\n• കേരളത്തിലെ സ്ഥാപനങ്ങളുടെ ചുരുക്കെഴുത്തുകൾ ഒരുമിച്ച് പഠിക്കുക: KSRTC – Kerala State Road Transport Corporation; KSFE – Kerala State Financial Enterprises; KIIFB – Kerala Infrastructure Investment Fund Board; KWA – Kerala Water Authority.\n• ⭐ PSC ആവർത്തനം: ദേശീയ ചുരുക്കെഴുത്തുകൾക്കൊപ്പം കേരളത്തിലെ സ്ഥാപനങ്ങളുടെ ചുരുക്കെഴുത്തുകളും PSC ചോദിക്കാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. KSEB announced a power cut in our area on Sunday.\n  2. You can pay the KSEB bill online.\n  3. The KSEB linemen restored the power supply after the storm.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Kerala State Energy Board\n• 'E' Energy അല്ല, Electricity ആണ്. KSEB-യുടെ expansion ഇതല്ല.\n• 🪤 PSC Trap: 'Energy'-യും 'Electricity'-യും അർഥത്തിൽ അടുത്തതായതുകൊണ്ട് ഏറ്റവും വിശ്വസനീയമായി തോന്നുന്ന കെണി.\n\n(B) Kerala State Electrical Bureau\n• രണ്ടു തെറ്റുകൾ: 'Electrical' (adjective) ശരിയായ വാക്കല്ല, 'B' Board ആണ്, Bureau അല്ല.\n• 🪤 PSC Trap: അക്ഷരങ്ങൾ ഒത്തുവരുന്നതുകൊണ്ട് വാക്കുകൾ സൂക്ഷിച്ച് നോക്കാത്തവരെ കുടുക്കാൻ.\n\n(C) Kerala Supply and Electricity Board\n• 'S' State ആണ്, Supply അല്ല; ഈ രൂപത്തിൽ 'and' കൂടി കയറിവന്നിരിക്കുന്നു.\n• 🪤 PSC Trap: വൈദ്യുതി 'supply' ചെയ്യുന്ന സ്ഥാപനമായതുകൊണ്ട് യുക്തിയോടെ തോന്നിക്കുന്ന option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'KSEB = കേരള (K) സംസ്ഥാന (S) വൈദ്യുതി (E) ബോർഡ് (B)' — കറന്റ് ബില്ലിൽ എന്നും കാണുന്ന പേര്!\n• Word family: 'Kerala State …' കൊണ്ട് തുടങ്ങുന്നവ — KSEB (Electricity Board), KSRTC (Road Transport Corporation), KSFE (Financial Enterprises).\n• PSC exam strategy: എല്ലാ options-ഉം 'Kerala State' എന്ന് തുടങ്ങുമ്പോൾ ബാക്കി ഓരോ വാക്കും അക്ഷരം അക്ഷരമായി ഒത്തുനോക്കുക; 'Energy / Electrical / Supply' പോലുള്ള അർഥം ചേരുന്ന കള്ള വാക്കുകളിൽ വീഴരുത്."
+    }
   }
 ]
