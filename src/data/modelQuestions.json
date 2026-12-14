@@ -33019,5 +33019,205 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Cinammon\n• Double letter സ്ഥാനം മാറിപ്പോയി — n ഒറ്റയും m ഇരട്ടയും ആയി.\n• 🪤 PSC Trap: ഉച്ചാരണത്തിൽ 'm' നീട്ടി കേൾക്കുന്നതുകൊണ്ട് mm എന്ന് എഴുതാൻ തോന്നും.\n\n(B) Cinnamom\n• അവസാനം '-mom' എന്നെഴുതി; ശരി '-mon' ആണ്.\n• 🪤 PSC Trap: 'Cardamom'-ന്റെ അവസാനം ഓർമയിൽ കലർന്നുപോകാൻ.\n\n(D) Cinamon\n• ഒരു 'n' വിട്ടുപോയി; നടുവിൽ 'nn' വേണം.\n• 🪤 PSC Trap: ഉച്ചരിക്കുമ്പോൾ ഒരു n മാത്രം കേൾക്കുന്നതുകൊണ്ട്.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"Cin-NN-a-MON\" — നടുവിൽ NN, പിന്നെ ഒറ്റ M, അവസാനം -ON.\n• Spice family spellings ഒന്നിച്ചു പഠിക്കുക: Cinnamon, Cardamom (അവസാനം -mom), Turmeric, Clove, Nutmeg, Pepper.\n• PSC exam strategy: Spelling options-ൽ ആദ്യം double letters ഏതൊക്കെ വ്യത്യസ്തമാണെന്ന് താരതമ്യം ചെയ്യുക; പിന്നെ അവസാന അക്ഷരങ്ങൾ (-mon / -mom) പരിശോധിക്കുക."
     }
+  },
+  {
+    "id": "HC-DAILY-2027-01-26-Q1",
+    "paperId": "HC-DAILY-2027-01-26",
+    "questionNumber": 1,
+    "topic": "Active and Passive Voice",
+    "topicDetail": "Passive of verb + object + to-infinitive (advised Anu to rest)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct passive form of the sentence:\nThe coach advised Anu to rest her injured ankle for a week.",
+    "optionA": "Anu is advised by the coach to rest her injured ankle for a week.",
+    "optionB": "The coach was advised by Anu to rest her injured ankle for a week.",
+    "optionC": "Anu was advised by the coach to rest her injured ankle for a week.",
+    "optionD": "Anu was advised by the coach resting her injured ankle for a week.",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Anu was advised by the coach to rest her injured ankle for a week.\n\n• Active വാക്യത്തിലെ 'advised' simple past ആണ്. Passive-ലും അതേ tense വേണം: was + V3 = 'was advised'.\n• Active-ലെ object 'Anu' passive-ൽ subject ആയി മുന്നിലേക്ക് വരുന്നു. ചെയ്തയാൾ (the coach) 'by the coach' ആയി മാറുന്നു.\n• 'to rest her injured ankle for a week' എന്ന to-infinitive ഭാഗത്തിന് ഒരു മാറ്റവുമില്ല. അത് അതേപടി പിന്നാലെ വരും.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Subject + advised / asked / told / ordered + Object + to-V1 → Object + was / were + V3 (+ by Agent) + to-V1\n• Active voice-ലെ tense തന്നെയാണ് passive-ലും. Simple past ആണെങ്കിൽ was / were + V3.\n• Advise, ask, tell, order, request, allow, warn തുടങ്ങിയ verbs-ന് ശേഷം 'object + to-infinitive' വരുന്ന വാക്യങ്ങളിൽ object ആണ് passive-ന്റെ subject ആകുന്നത്. To-infinitive ഭാഗം മാറില്ല.\n• ശ്രദ്ധിക്കുക: make, see, hear എന്നിവയ്ക്ക് ശേഷമുള്ള bare infinitive passive-ൽ to-infinitive ആകും (They made him wait → He was made to wait).\n• ⭐ PSC ആവർത്തനം: Active-Passive PSC paper-കളിൽ പതിവായി വരുന്ന topic ആണ്. Tense നിലനിർത്തുക, object-നെ subject ആക്കുക എന്നീ രണ്ട് കാര്യമാണ് ഓരോ ചോദ്യത്തിലും പരീക്ഷിക്കുന്നത്.\n• ഉദാഹരണ sentences:\n  1. The teacher asked the students to stand up. → The students were asked by the teacher to stand up.\n  2. The police ordered the driver to stop the car. → The driver was ordered by the police to stop the car.\n  3. Mother told me to lock the gate. → I was told by Mother to lock the gate.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Anu is advised by the coach to rest her injured ankle for a week.\n• 'is advised' present tense ആണ്. Active-ലെ 'advised' past ആയതിനാൽ passive-ലും 'was advised' വേണം.\n• 🪤 PSC Trap: Passive form ശരിയായി കണ്ടാൽ tense ശ്രദ്ധിക്കാതെ തിരഞ്ഞെടുക്കുന്നവരെ കുടുക്കാൻ.\n\n(B) The coach was advised by Anu to rest her injured ankle for a week.\n• ഇവിടെ ആര് ആരെ ഉപദേശിച്ചു എന്നത് തിരിഞ്ഞുപോയി. Coach അല്ല, Anu ആണ് ഉപദേശം കിട്ടിയ ആൾ. അർഥം തന്നെ മാറി.\n• 🪤 PSC Trap: 'was advised' എന്ന ശരിയായ verb കണ്ട് subject-നെ ശ്രദ്ധിക്കാത്തവരെ പിടിക്കാൻ.\n\n(D) Anu was advised by the coach resting her injured ankle for a week.\n• 'advise someone' എന്നതിന് പിന്നാലെ to-infinitive (advised to rest) അല്ലെങ്കിൽ 'against + V-ing' ആണ് ഇവിടെ ചേരുന്നത്. 'advised ... resting' വ്യാകരണപരമായി തെറ്റാണ്.\n• 🪤 PSC Trap: Passive ആക്കുമ്പോൾ to-infinitive-നും മാറ്റം വേണമെന്ന് കരുതുന്നവരെ കുടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"Object മുന്നോട്ട്, to-V1 അനങ്ങില്ല\" — ഉപദേശം കിട്ടിയ ആൾ മുന്നിൽ, ഉപദേശം (to rest) അതേപടി പിന്നിൽ.\n• Rule family: asked to, told to, ordered to, advised to, requested to, allowed to, warned to — എല്ലാം ഒരേ രീതി.\n• PSC exam strategy: മൂന്ന് check ചെയ്യുക: (1) tense active-ലേതു തന്നെയോ? (2) subject ശരിയായ ആളോ? (3) to-infinitive അതേപടി ഉണ്ടോ? മൂന്നും ശരിയായ option മാത്രം എടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-26-Q2",
+    "paperId": "HC-DAILY-2027-01-26",
+    "questionNumber": 2,
+    "topic": "Direct and Indirect Speech",
+    "topicDetail": "Indirect to direct: wh-question in past continuous",
+    "difficulty": "medium",
+    "questionText": "Choose the correct direct speech of the given sentence:\nThe new librarian asked Ammu which book she was looking for.",
+    "optionA": "The new librarian asked Ammu, \"Which book is you looking for?\"",
+    "optionB": "The new librarian asked Ammu, \"Which book you are looking for?\"",
+    "optionC": "The new librarian asked Ammu, \"Which book was I looking for?\"",
+    "optionD": "The new librarian asked Ammu, \"Which book are you looking for?\"",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) The new librarian asked Ammu, \"Which book are you looking for?\"\n\n• ഇവിടെ indirect speech-നെ direct speech ആക്കി മാറ്റണം — സാധാരണ ചോദിക്കുന്നതിന്റെ നേരെ തിരിച്ച്.\n• Librarian സംസാരിക്കുന്നത് Ammu-വിനോടാണ്. അതിനാൽ indirect-ലെ 'she' (Ammu) direct-ൽ 'you' ആകും.\n• Indirect-ലെ 'was looking' (past continuous) direct-ൽ ഒരു പടി മുന്നോട്ട് 'are looking' (present continuous) ആകും.\n• ചോദ്യമായതിനാൽ wh-word + auxiliary + subject എന്ന ക്രമം തിരികെ വരും: Which book ARE YOU looking for? ഒപ്പം question mark-ഉം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula (Indirect → Direct): inverted commas + capital letter → pronoun തിരിച്ചുമാറ്റുക → tense ഒരു പടി മുന്നോട്ട് → ചോദ്യമെങ്കിൽ question order + ?\n• Pronoun: കേൾക്കുന്ന ആളെക്കുറിച്ചുള്ള he / she → you. പറയുന്ന ആളെക്കുറിച്ചുള്ള he / she → I.\n• Tense: was / were + V-ing → am / is / are + V-ing; past simple → present simple; past perfect (had + V3) → past simple അല്ലെങ്കിൽ present perfect (അർഥം നോക്കി).\n• Word order: Indirect-ൽ ചോദ്യം statement രൂപത്തിലാണ് (which book she was looking for). Direct-ൽ auxiliary subject-ന് മുന്നിൽ വരണം (Which book are you looking for?).\n• ⭐ PSC ആവർത്തനം: Direct-Indirect PSC-യിൽ സ്ഥിരം topic ആണ്. Indirect → Direct രൂപത്തിലും ചോദ്യം വന്നിട്ടുണ്ട്. നിയമങ്ങൾ രണ്ട് ദിശയിലും അറിഞ്ഞിരിക്കണം.\n• ഉദാഹരണ sentences:\n  1. The doctor asked Ravi where he was going. → The doctor asked Ravi, \"Where are you going?\"\n  2. Ravi told me that he was busy. → Ravi said to me, \"I am busy.\"\n  3. Mother asked Anu why she was crying. → Mother asked Anu, \"Why are you crying?\"",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) \"Which book is you looking for?\"\n• 'you' എന്ന subject-നൊപ്പം 'are' ആണ് വരേണ്ടത്. 'is you' subject-verb agreement തെറ്റാണ്.\n• 🪤 PSC Trap: 'she' → 'you' എന്ന് മാറ്റിയെങ്കിലും verb മാറ്റാൻ മറന്നുപോകുന്നവരെ കുടുക്കാൻ.\n\n(B) \"Which book you are looking for?\"\n• ഇത് statement order ആണ് (you are). Direct speech-ലെ ചോദ്യത്തിൽ auxiliary subject-ന് മുന്നിൽ വേണം: are you.\n• 🪤 PSC Trap: Indirect-ലെ word order അതേപടി ചോദ്യചിഹ്നത്തിനുള്ളിലേക്ക് കൊണ്ടുപോകുന്ന തെറ്റ്.\n\n(C) \"Which book was I looking for?\"\n• 'I' എന്നാൽ ചോദിക്കുന്ന librarian തന്നെ. Librarian ചോദിക്കുന്നത് Ammu-വിനോടാണ്; അതിനാൽ pronoun 'you' ആകണം. Tense-ഉം ('was') direct-ലേക്ക് മുന്നോട്ട് മാറ്റിയിട്ടില്ല.\n• 🪤 PSC Trap: Indirect-ലെ tense അതേപടി നിലനിർത്തുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: Indirect → Direct = \"Fast-forward button\". Tense ഒരു പടി മുന്നോട്ട് (was → is / are), pronoun സംസാരിക്കുന്നവരുടെ കണ്ണിലൂടെ (she → you), ചോദ്യം വീണ്ടും ചോദ്യമാകുന്നു (are you ...?).\n• Rule family: was → is / are, had + V3 → V2 അല്ലെങ്കിൽ has / have + V3 (അർഥം നോക്കി), could → can, would → will, that → this, there → here.\n• PSC exam strategy: ആദ്യം word order നോക്കി statement രൂപമുള്ള option വെട്ടുക. പിന്നെ subject-verb agreement നോക്കുക. അവസാനം pronoun ശരിയാണോ എന്ന് ഉറപ്പാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-26-Q3",
+    "paperId": "HC-DAILY-2027-01-26",
+    "questionNumber": 3,
+    "topic": "Prepositions",
+    "topicDetail": "Fixed collocation: dote on",
+    "difficulty": "medium",
+    "questionText": "Choose the correct preposition to fill in the blank.\nAmmini's grandparents dote ____________ her and buy her a new toy every week.",
+    "optionA": "on",
+    "optionB": "with",
+    "optionC": "for",
+    "optionD": "at",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) on\n\n• 'dote on someone' = ഒരാളെ അമിതമായി സ്നേഹിക്കുക, ലാളിക്കുക.\n• 'Ammini's grandparents dote on her' = അമ്മിണിയെ മുത്തശ്ശനും മുത്തശ്ശിയും അതിരറ്റ് ലാളിക്കുന്നു. ആഴ്ചതോറും പുതിയ കളിപ്പാട്ടം വാങ്ങുന്നതും ആ സ്നേഹത്തിന്റെ തെളിവാണ്.\n• 'dote' എന്ന verb-നൊപ്പം വരുന്ന fixed preposition 'on' ആണ്. കുറച്ചുകൂടി formal ആയി 'dote upon' എന്നും പറയാം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: dote ON someone = അമിതമായി സ്നേഹിക്കുക\n• ചില verbs ഒരു നിശ്ചിത preposition-നൊപ്പം മാത്രമേ വരൂ (fixed collocation). അർഥം നോക്കി ഊഹിക്കാൻ പറ്റില്ല, ജോഡിയായി തന്നെ പഠിക്കണം.\n• 'on' എടുക്കുന്ന മറ്റ് verbs: depend on, rely on, insist on, dwell on, congratulate on.\n• ⭐ PSC ആവർത്തനം: Verb + preposition collocations PSC preposition ചോദ്യങ്ങളിൽ പതിവായി വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The old fisherman dotes on his only granddaughter.\n  2. She dotes on her twin sons and never refuses them anything.\n  3. Grandfather doted on his pet parrot for years.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) with\n• 'in love with', 'pleased with' എന്നിവയിൽ 'with' വരും. 'dote with' ഇംഗ്ലീഷിൽ ഇല്ല.\n• 🪤 PSC Trap: സ്നേഹം എന്ന ആശയം കണ്ട് 'in love with' ഓർമ്മിക്കുന്നവരെ കുടുക്കാൻ.\n\n(C) for\n• 'love for', 'affection for' എന്ന noun ഘടനയിൽ 'for' വരും. പക്ഷേ 'dote' എന്ന verb 'for' എടുക്കില്ല.\n• 🪤 PSC Trap: noun-ന്റെ preposition (affection for) verb-ലേക്ക് കൊണ്ടുവരുന്ന തെറ്റ്.\n\n(D) at\n• 'smile at', 'look at' എന്നിവയിൽ 'at' വരും. 'dote at' തെറ്റാണ്.\n• 🪤 PSC Trap: 'smile at a child' പോലെയുള്ള പരിചിത പ്രയോഗം ഓർമ്മിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: മുത്തശ്ശി കുഞ്ഞിനെ മടിയിൽ ON വെച്ച് ലാളിക്കുന്നത് ഓർക്കുക. Dote = ലാളന = ON.\n• Word family: dote on, depend on, rely on, insist on / fond of, proud of / in love with.\n• PSC exam strategy: Preposition ചോദ്യത്തിൽ blank-ന് തൊട്ടുമുന്നിലുള്ള വാക്ക് (ഇവിടെ 'dote') നോക്കുക. ആ വാക്കിന്റെ സ്വന്തം preposition ഏതെന്ന് ഓർക്കുക; വാക്യത്തിന്റെ മൊത്തം അർഥം കണ്ട് ഊഹിക്കരുത്."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-26-Q4",
+    "paperId": "HC-DAILY-2027-01-26",
+    "questionNumber": 4,
+    "topic": "Correlatives",
+    "topicDetail": "Paired comparison: no less ... than",
+    "difficulty": "medium",
+    "questionText": "Complete the sentence with the correct option.\nAs a dancer, Sheela is no less talented ____________ her famous elder sister.",
+    "optionA": "as",
+    "optionB": "to",
+    "optionC": "than",
+    "optionD": "from",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) than\n\n• 'no less + adjective + than' = ഒട്ടും കുറവല്ല, അതായത് തുല്യമോ അതിലേറെയോ.\n• 'Sheela is no less talented than her famous elder sister' = കഴിവിന്റെ കാര്യത്തിൽ ഷീല പ്രശസ്തയായ ചേച്ചിയേക്കാൾ ഒട്ടും പിന്നിലല്ല.\n• 'less' ഒരു comparative ആണ്. രണ്ട് കാര്യങ്ങളെ (ഷീല, ചേച്ചി) താരതമ്യം ചെയ്യുന്ന ഇത്തരം comparative-ന് ശേഷം ജോഡിയായി വരുന്നത് 'than' ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: no less / no more + adjective + THAN\n• 'than' ജോഡിയായി വരുന്ന മറ്റ് ഘടനകൾ: no sooner ... than, rather ... than, other ... than, more / less ... than.\n• 'no less'-നോടൊപ്പം 'as' വരില്ല. 'as' ജോഡിയാകുന്നത് as ... as, not so ... as, the same ... as, such ... as എന്നീ ഘടനകളിലാണ്.\n• ശ്രദ്ധിക്കുക: 'the + comparative + of the two' (the taller of the two), 'The + comparative ..., the + comparative ...' (The more you practise, the better you become), -ior വാക്കുകൾ + to (superior to, senior to), elder to (He is elder to Raju) — ഇവയിൽ than വരില്ല.\n• ശ്രദ്ധിക്കുക: എണ്ണാവുന്ന nouns-നോടൊപ്പം (packets, people) formal English-ൽ 'no fewer than' ആണ് ശരി.\n• ⭐ PSC ആവർത്തനം: Correlative / paired words (no sooner ... than, hardly ... when, either ... or) PSC-യിൽ പതിവായി വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The new bridge is no less sturdy than the old one.\n  2. A good teacher is no less important than a good doctor.\n  3. This sofa is no more comfortable than a wooden bench.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) as\n• 'as' വരേണ്ടത് 'as talented as' എന്ന ഘടനയിലാണ്. 'no less talented as' എന്നത് രണ്ട് ഘടനകൾ കൂട്ടിക്കലർത്തിയ തെറ്റാണ്.\n• 🪤 PSC Trap: 'തുല്യം' എന്ന അർഥം കണ്ട് 'as ... as' ഓർമ്മിക്കുന്നവരെ കുടുക്കാൻ.\n\n(B) to\n• 'superior to', 'inferior to', 'equal to' എന്നിവയിൽ 'to' വരും. പക്ഷേ 'less' എന്ന comparative 'to' എടുക്കില്ല.\n• 🪤 PSC Trap: 'superior to' പോലുള്ള -ior comparatives ഓർമ്മിപ്പിക്കാൻ.\n\n(D) from\n• 'different from' എന്നതിലാണ് 'from' വരുന്നത്. Comparison വാക്യത്തിൽ 'no less ... from' ഇല്ല.\n• 🪤 PSC Trap: 'ചേച്ചിയിൽ നിന്ന് വ്യത്യസ്ത' എന്ന ചിന്തയിൽ 'different from' ഓർമ്മ വരുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"LESS കണ്ടാൽ THAN\" — രണ്ട് കാര്യങ്ങളെ താരതമ്യം ചെയ്യുന്ന -er / more / less വാക്കിന് ശേഷം blank വന്നാൽ കൂട്ടുകാരൻ than ആണ് (the ... of the two, the ..., the ..., elder to എന്നിവ ഒഴികെ).\n• Rule family: no less ... than, no more ... than, no sooner ... than, rather ... than / as ... as / superior to, senior to.\n• PSC exam strategy: Blank-ന് മുന്നിൽ comparative വാക്ക് ഉണ്ടോ എന്ന് ആദ്യം നോക്കുക. ഉണ്ടെങ്കിൽ 'than'. -ior വാക്കുകൾ (superior, senior ...) ആണെങ്കിലും PSC key പ്രകാരം 'elder' ആണെങ്കിലും 'to'."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-26-Q5",
+    "paperId": "HC-DAILY-2027-01-26",
+    "questionNumber": 5,
+    "topic": "Auxiliary Verbs",
+    "topicDetail": "Modal expression: might as well",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank with the most suitable auxiliary.\nNobody else has turned up yet, so we ____________ as well start the meeting.",
+    "optionA": "shall",
+    "optionB": "might",
+    "optionC": "would",
+    "optionD": "need",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) might\n\n• 'might as well + V1' = വേറെ നല്ല വഴി ഇല്ലാത്തതിനാൽ ഇത് ചെയ്യുന്നതാണ് ഉചിതം.\n• 'Nobody else has turned up yet, so we might as well start the meeting' = ഇനിയാരും വന്നിട്ടില്ല; വെറുതെ കാത്തിരിക്കുന്നതിനേക്കാൾ നല്ലത് മീറ്റിംഗ് തുടങ്ങുന്നതാണ്.\n• ഇതൊരു fixed modal expression ആണ്. 'may as well' എന്നും ഇതേ അർഥത്തിൽ പറയാം; പക്ഷേ option-ൽ 'might' മാത്രമേ ഉള്ളൂ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: might / may + as well + V1 = \"വേറെ വഴിയില്ല, അതുകൊണ്ട് ഇതാണ് നല്ലത്\"\n• 'as well' കഴിഞ്ഞ് verb-ന്റെ base form (V1) തന്നെ വരും: start, go, walk.\n• 'would rather + V1' (ഇഷ്ടം കാണിക്കാൻ), 'had better + V1' (ഉപദേശം) എന്നിവയും ഇതുപോലെയുള്ള modal expressions ആണ്. ഓരോന്നിനും അതിന്റേതായ modal ഉണ്ട്; പരസ്പരം മാറ്റാൻ പറ്റില്ല.\n• ⭐ PSC ആവർത്തനം: Auxiliary / modal ചോദ്യങ്ങളിൽ would rather, had better, used to തുടങ്ങിയ fixed expressions പതിവായി വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The shop is closed today, so we might as well go home.\n  2. It's raining heavily; you may as well stay for dinner.\n  3. The film has already started, so we might as well wait for the next show.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) shall\n• 'shall' future / offer കാണിക്കാൻ ഉപയോഗിക്കുന്നു (Shall we start?). 'shall as well' എന്നൊരു expression ഇല്ല.\n• 🪤 PSC Trap: 'we' കണ്ട് 'shall' ഓർമ്മ വരുന്നവരെ കുടുക്കാൻ.\n\n(C) would\n• 'would rather' എന്ന expression ആണ് പരിചിതം. 'would as well' standard English അല്ല.\n• 🪤 PSC Trap: 'would rather' എന്ന ഓർമ്മ കാരണം 'would' തിരഞ്ഞെടുക്കുന്നവരെ പിടിക്കാൻ.\n\n(D) need\n• Modal ആയ 'need' സാധാരണ negative-ലും ചോദ്യത്തിലും മാത്രം വരുന്നു (You needn't wait). 'need as well' എന്നൊരു expression ഇല്ല.\n• 🪤 PSC Trap: 'കാത്തിരിക്കേണ്ട ആവശ്യമില്ല' എന്ന അർഥം മനസ്സിൽ വെച്ച് 'need' എടുക്കുന്നവരെ കുടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"MIGHT AS WELL = മടിച്ചിരിക്കേണ്ട, തുടങ്ങിക്കോ!\" വേറെ option ഇല്ലാതെ തോളുകുലുക്കി തീരുമാനിക്കുന്ന ഒരാളെ ഓർക്കുക.\n• Expression family: might / may as well (വേറെ വഴിയില്ല), would rather (ഇഷ്ടം), had better (ഉപദേശം / മുന്നറിയിപ്പ്), used to (പഴയ ശീലം).\n• PSC exam strategy: Blank കഴിഞ്ഞ് 'as well', 'rather', 'better' പോലുള്ള വാക്ക് വരുന്നുണ്ടോ എന്ന് നോക്കുക. ആ വാക്കിന്റെ സ്ഥിരം കൂട്ടുകാരനായ modal തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-26-Q6",
+    "paperId": "HC-DAILY-2027-01-26",
+    "questionNumber": 6,
+    "topic": "Idioms",
+    "topicDetail": "Idiom: Achilles' heel",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the idiom in italics.\nOur new manager is brilliant with numbers, but his poor memory for names is his __Achilles' heel__.",
+    "optionA": "a weak point that can lead to his failure",
+    "optionB": "a habit he has recently given up",
+    "optionC": "his greatest strength at work",
+    "optionD": "an old injury that still troubles him",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) a weak point that can lead to his failure\n\n• 'Achilles' heel' = ശക്തനായ ഒരാളിലെ ദുർബലമായ ഒരിടം; അത് അയാളുടെ പരാജയത്തിന് കാരണമാകാം.\n• 'his poor memory for names is his Achilles' heel' = കണക്കിൽ മിടുക്കനാണെങ്കിലും പേരുകൾ ഓർക്കാനുള്ള കഴിവില്ലായ്മയാണ് മാനേജരുടെ ദുർബല പോയിന്റ്.\n• വാക്യത്തിലെ 'brilliant ..., but ...' എന്ന ഘടന തന്നെ സൂചന തരുന്നു: ഒരു ശക്തി, പിന്നെ ഒരു ദൗർബല്യം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Achilles' heel = weak point / vulnerable spot\n• ഉത്ഭവം (Greek myth): വീരനായ Achilles-നെ കുഞ്ഞായിരിക്കുമ്പോൾ അമ്മ Thetis, Styx നദിയിൽ മുക്കിയെടുത്തു. ശരീരം മുഴുവൻ മുറിവേൽക്കാത്തതായി, പിടിച്ചിരുന്ന ഉപ്പൂറ്റി (heel) മാത്രം ഒഴികെ. ഒടുവിൽ ഉപ്പൂറ്റിയിൽ അമ്പേറ്റാണ് അദ്ദേഹം മരിച്ചത്.\n• Idioms അക്ഷരാർഥത്തിൽ എടുക്കരുത്. ഇവിടെ 'heel' ശരീരഭാഗത്തെയല്ല, ദൗർബല്യത്തെയാണ് കാണിക്കുന്നത്.\n• ⭐ PSC ആവർത്തനം: 'Herculean task' (ഭീമമായ ജോലി) പോലുള്ള mythology idioms PSC ചോദിച്ചിട്ടുണ്ട്. Idiom-ന്റെ പിന്നിലെ കഥ അറിഞ്ഞാൽ അർഥം മറക്കില്ല.\n• ഉദാഹരണ sentences:\n  1. Spelling has always been my Achilles' heel in English exams.\n  2. The team's defence is strong, but its slow goalkeeper is its Achilles' heel.\n  3. Lack of rain is the Achilles' heel of farming in this district.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) a habit he has recently given up\n• ഉപേക്ഷിച്ച ശീലത്തെക്കുറിച്ച് ഈ idiom-ൽ ഒന്നുമില്ല. വാക്യവും അത്തരമൊരു സൂചന തരുന്നില്ല.\n• 🪤 PSC Trap: വാക്യവുമായി ബന്ധമില്ലാത്ത ഒരു അർഥം കൊണ്ട് ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.\n\n(C) his greatest strength at work\n• ഇത് നേരെ വിപരീത അർഥമാണ്. Achilles' heel ശക്തിയല്ല, ദൗർബല്യമാണ്.\n• 🪤 PSC Trap: Achilles മഹാവീരനായതിനാൽ 'ശക്തി' എന്ന് ഊഹിക്കുന്നവരെ കുടുക്കാൻ.\n\n(D) an old injury that still troubles him\n• 'heel' എന്ന വാക്കിനെ അക്ഷരാർഥത്തിൽ എടുത്ത് ഉണ്ടാക്കിയ option ആണ്. ഇവിടെ പരിക്കിനെക്കുറിച്ചല്ല പറയുന്നത്.\n• 🪤 PSC Trap: Idiom-നെ literal ആയി വായിക്കുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ആർക്കും മുറിവേൽപ്പിക്കാൻ കഴിയാത്ത Achilles-നെ വീഴ്ത്തിയത് ഉപ്പൂറ്റിയിലെ ഒരു അമ്പ്. \"ശക്തന്റെ ഉപ്പൂറ്റി = ദുർബലമായ ഇടം.\"\n• Idiom family (mythology): Achilles' heel (ദൗർബല്യം), Herculean task (ഭീമമായ ജോലി), Pandora's box (കുഴപ്പങ്ങളുടെ ഉറവിടം), Trojan horse (ഉള്ളിൽ കടന്ന ശത്രു).\n• PSC exam strategy: Idiom ചോദ്യത്തിൽ ആദ്യം literal option (പരിക്ക്, ശരീരഭാഗം) വെട്ടുക. പിന്നെ വാക്യത്തിലെ 'but', 'although' പോലുള്ള സൂചനകൾ നോക്കി അർഥം ഉറപ്പിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-26-Q7",
+    "paperId": "HC-DAILY-2027-01-26",
+    "questionNumber": 7,
+    "topic": "Words Often Confused",
+    "topicDetail": "Confusables: feint / faint / feign / fain",
+    "difficulty": "hard",
+    "questionText": "Choose the correct word to complete the sentence.\nThe footballer made a ____________ to the left and then shot the ball into the right corner of the goal.",
+    "optionA": "faint",
+    "optionB": "feint",
+    "optionC": "feign",
+    "optionD": "fain",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) feint\n\n• 'feint' (noun) = എതിരാളിയെ കബളിപ്പിക്കാനുള്ള കള്ളനീക്കം; ഒരു വശത്തേക്ക് പോകുന്നതായി ഭാവിച്ച് മറുവശത്തേക്ക് നീങ്ങുന്നത്.\n• Footballer ഇടത്തോട്ട് പോകുന്നതായി കാണിച്ച് പന്ത് വലത് മൂലയിലേക്ക് അടിച്ചു. ഇതാണ് 'feint'.\n• 'a' കഴിഞ്ഞ് ഒരു noun വേണം; കള്ളനീക്കം എന്ന അർഥവും വേണം. രണ്ടും ചേരുന്നത് 'feint'-ന് മാത്രം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: feint = കളിയിലെ കള്ളനീക്കം | faint = തളർന്നുവീഴുക / മങ്ങിയ | feign = അഭിനയിക്കുക (verb) | fain = സന്തോഷത്തോടെ (പഴയ പ്രയോഗം)\n• 'faint'-ഉം 'feint'-ഉം ഒരേ ഉച്ചാരണമുള്ള വാക്കുകളാണ് (homophones). 'feign'-ഉം 'fain'-ഉം അതുപോലെ. അതുകൊണ്ട് spelling-ഉം അർഥവും ഒന്നിച്ച് പഠിക്കണം.\n• 'feint' boxing, football, fencing തുടങ്ങിയ കളികളിൽ ഉപയോഗിക്കുന്ന വാക്കാണ്.\n• ⭐ PSC ആവർത്തനം: ഒരേ ഉച്ചാരണമുള്ള വാക്കുകളുടെ ചോദ്യം (cite / sight / site) PSC ചോദിച്ചിട്ടുണ്ട്. dye / die പോലുള്ള ജോഡികളും ഒപ്പം പഠിക്കുക.\n• ഉദാഹരണ sentences:\n  1. The boxer made a quick feint with his left hand.\n  2. The old man felt faint in the hot sun.\n  3. The boy feigned illness to avoid the exam.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) faint\n• 'faint' = തലകറങ്ങി വീഴുക (verb), ക്ഷീണിച്ച / മങ്ങിയ (adjective), ബോധക്ഷയം (noun: fell into a faint). ഒന്നും ഇവിടെ ചേരില്ല; 'made a faint to the left' എന്നതിന് അർഥമില്ല.\n• 🪤 PSC Trap: ഒരേ ഉച്ചാരണം കൊണ്ട് കുഴപ്പിക്കാൻ; ഏറ്റവും പരിചിതമായ spelling ഇതായതിനാൽ പലരും ഇത് എടുക്കും.\n\n(C) feign\n• 'feign' ഒരു verb ആണ്: അഭിനയിക്കുക, ഇല്ലാത്തത് ഉണ്ടെന്ന് ഭാവിക്കുക (feign sleep). 'a' കഴിഞ്ഞ് noun വേണ്ടിടത്ത് verb ചേരില്ല.\n• 🪤 PSC Trap: 'ഭാവിക്കുക' എന്ന അർഥം feint-നോട് അടുത്തായതിനാൽ കുഴപ്പിക്കാൻ.\n\n(D) fain\n• 'fain' = സന്തോഷത്തോടെ, മനസ്സോടെ; ഇന്ന് ഉപയോഗത്തിലില്ലാത്ത പഴയ adverb / adjective. ഇവിടെ ചേരില്ല.\n• 🪤 PSC Trap: ഉച്ചാരണത്തിൽ സാമ്യമുള്ള അപരിചിത വാക്ക് കൊണ്ട് സംശയം ഉണ്ടാക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: fEInt-ലെ 'EI' = \"Escape Illusion\" — കളിക്കാരന്റെ കള്ളനീക്കം. fAInt-ലെ 'AI' = \"Ayyo, I fell!\" — തളർന്നുവീഴൽ.\n• Word family: feint (കള്ളനീക്കം) / faint (തളർച്ച) / feign (അഭിനയം) / fain (സന്തോഷത്തോടെ).\n• PSC exam strategy: 'a + blank + preposition' (a ____ to the left) എന്ന രീതിയിൽ വന്നാൽ blank-ൽ noun വേണം. ആദ്യം verb മാത്രമായ വാക്കുകൾ വെട്ടുക, പിന്നെ സന്ദർഭം (ഇവിടെ കളി) നോക്കി അർഥം ഉറപ്പിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-26-Q8",
+    "paperId": "HC-DAILY-2027-01-26",
+    "questionNumber": 8,
+    "topic": "Word Formation",
+    "topicDetail": "Noun form with spelling change: pronounce -> pronunciation",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank with the correct form of the word 'pronounce'.\nThe new English teacher's ____________ of difficult words is very clear.",
+    "optionA": "pronouncement",
+    "optionB": "pronounce",
+    "optionC": "pronunciation",
+    "optionD": "pronounced",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) pronunciation\n\n• Blank-ന് മുന്നിൽ \"teacher's\" (possessive) ഉണ്ട്, പിന്നാലെ 'of difficult words' വരുന്നു. ഈ സ്ഥാനത്ത് ഒരു noun വേണം.\n• 'pronunciation' = ഉച്ചാരണം, വാക്കുകൾ ഉച്ചരിക്കുന്ന രീതി. Teacher-ന്റെ ഉച്ചാരണം വ്യക്തമാണ് എന്ന അർഥം കൃത്യമായി ചേരുന്നു.\n• ശ്രദ്ധിക്കുക: verb 'pronounce'-ൽ 'ou' ഉണ്ട്; noun 'pronunciation'-ൽ ആ 'ou' വെറും 'u' ആകുന്നു: pro-NUN-ci-a-tion.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: possessive ('s) + ____ + of → NOUN\n• Word Formation-ൽ ശരിയായ word class (noun / verb / adjective) കണ്ടെത്തിയാൽ മാത്രം പോരാ; ശരിയായ അർഥമുള്ള noun-ഉം വേണം.\n• Spelling മാറുന്ന ജോഡികൾ: pronounce → pronunciation, renounce → renunciation, maintain → maintenance, explain → explanation, exclaim → exclamation. എന്നാൽ announce → announcement.\n• ⭐ PSC ആവർത്തനം: 'pronunciation' എന്ന വാക്കിന്റെ spelling PSC നേരിട്ട് ചോദിച്ചിട്ടുണ്ട്. Word Formation-ലും Spelling-ലും ഒരുപോലെ ഉപകാരപ്പെടുന്ന വാക്കാണ്.\n• ഉദാഹരണ sentences:\n  1. His pronunciation of Malayalam words is perfect.\n  2. The dictionary shows the correct pronunciation of every word.\n  3. Children learn pronunciation by listening carefully.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) pronouncement\n• ഇതും ഒരു noun ആണ്, പക്ഷേ അർഥം വേറെയാണ്: ഔദ്യോഗികമായ പ്രഖ്യാപനം (the court's pronouncement). വാക്കുകൾ ഉച്ചരിക്കുന്ന രീതിയെ ഇത് കാണിക്കില്ല.\n• 🪤 PSC Trap: 'pronounce + -ment' = ഉച്ചാരണം എന്ന് കരുതുന്നവരെ കുടുക്കാൻ.\n\n(B) pronounce\n• ഇത് verb ആണ് (ഉച്ചരിക്കുക). \"teacher's pronounce\" വ്യാകരണപരമായി തെറ്റാണ്.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ തന്നിരിക്കുന്ന base word തന്നെ option-ൽ ഇട്ട് ശ്രദ്ധയില്ലാത്തവരെ പിടിക്കാൻ.\n\n(D) pronounced\n• 'pronounced' verb-ന്റെ past form ആണ്; adjective ആയി 'വ്യക്തമായ, പ്രകടമായ' എന്നും അർഥമുണ്ട് (a pronounced limp). Possessive-ന് ശേഷം noun വേണ്ടിടത്ത് ഇത് ചേരില്ല.\n• 🪤 PSC Trap: '-ed' രൂപം കണ്ട് ശരിയാണെന്ന് തോന്നിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"PronOUnce-ൽ OU ഉണ്ട്, pronUNciation-ൽ ഒരു NUN മാത്രം!\" — noun ആകുമ്പോൾ 'ou'-യിലെ 'o' പോകും.\n• Word family: pronounce → pronunciation, renounce → renunciation, denounce → denunciation / announce → announcement.\n• PSC exam strategy: ആദ്യം blank-ന് മുന്നിലും പിന്നിലുമുള്ള വാക്കുകൾ നോക്കി ഏത് word class വേണമെന്ന് തീരുമാനിക്കുക. ഒന്നിലധികം noun ഉണ്ടെങ്കിൽ വാക്യത്തിന്റെ അർഥവുമായി ചേരുന്നത് തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-26-Q9",
+    "paperId": "HC-DAILY-2027-01-26",
+    "questionNumber": 9,
+    "topic": "Compound Words",
+    "topicDetail": "Identify the compound word: goldsmith",
+    "difficulty": "easy",
+    "questionText": "Identify the compound word in the following sentence.\nThe goldsmith carefully weighed the bangles before the wedding.",
+    "optionA": "carefully",
+    "optionB": "bangles",
+    "optionC": "wedding",
+    "optionD": "goldsmith",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) goldsmith\n\n• goldsmith = gold + smith. രണ്ടും സ്വതന്ത്രമായി നിൽക്കാൻ കഴിയുന്ന വാക്കുകൾ. ചേർന്നപ്പോൾ 'സ്വർണ്ണപ്പണിക്കാരൻ' എന്ന പുതിയ അർഥം.\n• 'smith' = ലോഹത്തിൽ പണിയെടുക്കുന്നയാൾ. Blacksmith, locksmith എന്നീ വാക്കുകളിലും ഇത് കാണാം.\n• രണ്ട് സ്വതന്ത്ര വാക്കുകൾ ചേർന്ന് ഉണ്ടാകുന്നതാണ് compound word.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Compound = Word + Word (gold + smith). Derived word = Word + prefix / suffix (care + ful + ly).\n• ഒരു base word + suffix മാത്രമുള്ള വാക്കുകൾ (care + ful + ly, wed + ing, bangle + s) compound അല്ല; suffix തനിയെ ഒരു വാക്കായി നിൽക്കില്ല. എന്നാൽ suffix-ഉം plural -s-ഉം മാറ്റിയ ശേഷവും രണ്ട് സ്വതന്ത്ര വാക്കുകൾ ബാക്കിയുണ്ടെങ്കിൽ (fire + work + s, sight + seeing, straw + berries) അത് compound തന്നെ.\n• ശ്രദ്ധിക്കുക: രണ്ട് ഭാഗത്തിനും പുതിയ വാക്കിന്റെ അർഥത്തിൽ പങ്കുണ്ടാകണം. forget (for + get), warden (war + den) എന്നിവ യാദൃച്ഛികമായി രണ്ടായി മുറിയുന്നു എന്നേയുള്ളൂ; അവ compound അല്ല.\n• Compound words മൂന്ന് രീതിയിൽ എഴുതാം: closed (goldsmith), hyphenated (mother-in-law), open (bus stop).\n• ⭐ PSC ആവർത്തനം: 'Identify the compound word' എന്ന ചോദ്യം PSC-യിൽ പല രൂപത്തിൽ വരുന്നു. ഒരു derived word കൂടെ ഇട്ട് കുഴപ്പിക്കുന്നത് പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. The blacksmith repaired the farmer's sickle.\n  2. We called a locksmith when the key broke inside the lock.\n  3. The silversmith made a silver anklet for the bride.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) carefully\n• care + -ful + -ly. രണ്ട് suffix ചേർന്ന derived word ആണ്, compound അല്ല.\n• 🪤 PSC Trap: '-ful' എന്നത് 'full' പോലെ തോന്നുന്നതിനാൽ രണ്ട് വാക്കെന്ന് തെറ്റിദ്ധരിക്കാൻ.\n\n(B) bangles\n• bangle + -s. ഇത് plural form മാത്രമാണ്.\n• 🪤 PSC Trap: ഒരു നീണ്ട വാക്ക് കണ്ടാൽ compound ആണെന്ന് ഊഹിക്കുന്നവരെ കുടുക്കാൻ.\n\n(C) wedding\n• wed + -ing (d ഇരട്ടിച്ചു). Verb-ൽ നിന്ന് suffix ചേർത്ത് ഉണ്ടാക്കിയ noun ആണ്, compound അല്ല.\n• 🪤 PSC Trap: 'wed' + 'ding' എന്ന് രണ്ടായി തോന്നിപ്പിക്കാൻ; 'ding' ഇവിടെ ഒരു വാക്കല്ല.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"രണ്ടായി മുറിച്ചുനോക്കൂ\" — gold | smith: രണ്ടും dictionary-യിലെ വാക്കുകൾ ✔. care | fully: 'fully' വാക്കാണെങ്കിലും ഇവിടെ -ful, -ly എന്നീ suffix-കളാണ് ✘.\n• Word family: goldsmith, blacksmith, locksmith, silversmith, wordsmith.\n• PSC exam strategy: ഓരോ option-ഉം രണ്ടായി മുറിക്കുക. രണ്ട് ഭാഗവും സ്വതന്ത്ര വാക്കുകളും, രണ്ടിനും പുതിയ വാക്കിന്റെ അർഥത്തിൽ പങ്കും (gold + smith = സ്വർണ്ണപ്പണിക്കാരൻ) ഉണ്ടെങ്കിൽ മാത്രം compound; forget, warden പോലുള്ളവ അല്ല. -ing, -ly, -ful, -s എന്നിവ മാറ്റിയാൽ ഒരു വാക്ക് മാത്രം ബാക്കിയാകുന്നവ (carefully, bangles, wedding) ആദ്യം വെട്ടുക; fireworks പോലെ രണ്ട് വാക്ക് ബാക്കിയാകുന്നവ compound തന്നെ."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-26-Q10",
+    "paperId": "HC-DAILY-2027-01-26",
+    "questionNumber": 10,
+    "topic": "Abbreviations",
+    "topicDetail": "Abbreviation: P.T.O.",
+    "difficulty": "easy",
+    "questionText": "'P.T.O.', written at the bottom of a page, stands for",
+    "optionA": "Please Turn Over",
+    "optionB": "Page To Open",
+    "optionC": "Please Take Over",
+    "optionD": "Print The Other",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) Please Turn Over\n\n• P.T.O. = Please Turn Over = \"ദയവായി പേജ് മറിക്കുക; ബാക്കി അടുത്ത വശത്തുണ്ട്.\"\n• കത്തുകൾ, ഫോമുകൾ, ചോദ്യപേപ്പറുകൾ എന്നിവയുടെ ഒരു വശത്തിന്റെ താഴെ ഇത് എഴുതും. തുടർച്ച മറുവശത്താണെന്ന് വായനക്കാരനെ അറിയിക്കാനാണിത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: P.T.O. = Please Turn Over\n• കത്തുകളിലും എഴുത്തിലും സാധാരണ കാണുന്ന ചുരുക്കെഴുത്തുകൾ: P.S. = Postscript (കത്തിന്റെ അവസാനം ചേർക്കുന്ന കുറിപ്പ്), N.B. = Nota bene (ശ്രദ്ധിക്കുക), R.S.V.P. = Répondez s'il vous plaît (മറുപടി അയയ്ക്കുക).\n• ⭐ PSC ആവർത്തനം: Abbreviation ചോദ്യങ്ങൾ PSC-യിൽ ഇടയ്ക്കിടെ വരുന്നു. ദിവസവും കാണുന്ന ചുരുക്കെഴുത്തുകൾ ആദ്യം പഠിക്കുക.\n• ഉദാഹരണ sentences:\n  1. The question paper had 'P.T.O.' printed at the bottom of the first page.\n  2. She wrote 'P.T.O.' because her letter continued on the back.\n  3. Check every page for 'P.T.O.' so that you do not miss any questions.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) Page To Open\n• അങ്ങനെയൊരു expansion ഇല്ല. 'Page' എന്ന വാക്ക് സന്ദർഭവുമായി ചേരുമെന്ന് തോന്നിപ്പിക്കാൻ മാത്രം ഉണ്ടാക്കിയതാണ്.\n• 🪤 PSC Trap: പേജുമായി ബന്ധമുണ്ടെന്ന് തോന്നുന്ന വാക്ക് ചേർത്ത് കുഴപ്പിക്കാൻ.\n\n(C) Please Take Over\n• 'Please' ശരിയാണ്, പക്ഷേ 'Take Over' (ചുമതല ഏറ്റെടുക്കുക) തെറ്റാണ്. 'Turn' ആണ് ശരിയായ വാക്ക്.\n• 🪤 PSC Trap: ആദ്യ വാക്ക് ശരിയാക്കി ബാക്കി മാറ്റിയ പകുതി-ശരി option.\n\n(D) Print The Other\n• അർഥമില്ലാത്ത ഒരു expansion ആണ്.\n• 🪤 PSC Trap: P, T, O എന്ന അക്ഷരങ്ങൾക്ക് ചേരുന്ന വാക്കുകൾ മാത്രം നിരത്തി ഊഹിക്കുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: പരീക്ഷാഹാളിൽ ചോദ്യപേപ്പറിന്റെ താഴെ P.T.O. കണ്ടാൽ എന്ത് ചെയ്യും? പേപ്പർ TURN ചെയ്യും! Please TURN Over.\n• Abbreviation family (letters): P.T.O., P.S., N.B., R.S.V.P., Encl. (Enclosure).\n• PSC exam strategy: Abbreviation ചോദ്യത്തിൽ ആ ചുരുക്കെഴുത്ത് എവിടെ ഉപയോഗിക്കുന്നു എന്ന് ആലോചിക്കുക. ഉപയോഗവുമായി ചേരുന്ന അർഥമുള്ള expansion തന്നെയാകും ശരി."
+    }
   }
 ]
