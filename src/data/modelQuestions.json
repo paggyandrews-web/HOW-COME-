@@ -31619,5 +31619,205 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Idiosyncracy\n• ഒടുക്കം '-cracy' ആയി, 'democracy' പോലെ. ഇത് ഏറ്റവും സാധാരണമായ തെറ്റാണ്; standard spelling അല്ല.\n• 🪤 PSC Trap: '-cracy' ഉള്ള പരിചിത വാക്കുകളുമായി (democracy) കൂട്ടിക്കലർത്താൻ ഉള്ള പ്രധാന കെണി.\n\n(B) Ideosyncrasy\n• തുടക്കം 'ideo' ആയി, 'idea' / 'ideology' പോലെ. ശരി 'idio' ആണ്.\n• 🪤 PSC Trap: 'idea' എന്ന വാക്കിന്റെ ഓർമ കൊണ്ട് 'e' ചേർക്കാൻ പ്രേരിപ്പിക്കുന്നു.\n\n(C) Idiosyncrasie\n• ഒടുക്കം French രീതിയിൽ '-sie' ആയി. English-ൽ ഇത് '-sy' ആണ്.\n• 🪤 PSC Trap: അവസാന അക്ഷരം മാത്രം മാറ്റി, ഒറ്റനോട്ടത്തിൽ ശരിയാണെന്ന് തോന്നിപ്പിക്കാൻ.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'IDIO-SYN-CRASY: ഒരു IDIOT-ന്റെ CRAZY ശീലം!' idiot എന്നതിലെ 'idio'; crazy-യിലെ 'z'-ന് പകരം 's' ഇട്ടാൽ 'crasy'. (ഓർമിക്കാനുള്ള ഒരു തമാശ മാത്രം; idiosyncrasy എന്നാൽ ഭ്രാന്ത് എന്നല്ല.)\n• Word family: -sy ഒടുക്കം: ecstasy, hypocrisy, idiosyncrasy, controversy | -cy ഒടുക്കം: democracy, bureaucracy, privacy.\n• PSC exam strategy: നീളമുള്ള spelling വാക്ക് ഭാഗങ്ങളായി മുറിക്കുക (IDIO / SYN / CRASY). ഓരോ ഭാഗവും വെവ്വേറെ ഒത്തുനോക്കിയാൽ ഒരക്ഷരത്തിന്റെ കെണി പോലും പിടികിട്ടും."
     }
+  },
+  {
+    "id": "HC-DAILY-2027-01-19-Q1",
+    "paperId": "HC-DAILY-2027-01-19",
+    "questionNumber": 1,
+    "topic": "Active and Passive Voice",
+    "topicDetail": "Simple present negative active -> are not + V3",
+    "difficulty": "easy",
+    "questionText": "Choose the correct passive form of the sentence:\nThis shop does not accept torn currency notes.",
+    "optionA": "Torn currency notes were not accepted by this shop.",
+    "optionB": "Torn currency notes are not accepted by this shop.",
+    "optionC": "Torn currency notes do not accepted by this shop.",
+    "optionD": "Torn currency notes are not being accepted by this shop.",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) Torn currency notes are not accepted by this shop.\n\n• Active വാക്യം 'This shop does not accept torn currency notes.' Simple present tense-ലുള്ള negative വാക്യമാണ്.\n• Passive ആക്കുമ്പോൾ object 'torn currency notes' subject ആയി മുന്നിൽ വരും. Plural ആയതിനാൽ 'are' വേണം.\n• Simple present passive = am / is / are + V3. Negative ആകുമ്പോൾ 'not' be verb-നു ശേഷം വരും: are not accepted.\n• Active-ലെ 'does not' passive-ൽ അപ്രത്യക്ഷമാകും. 'does'-ന്റെ ജോലി ഇനി 'are' ചെയ്യും.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: do / does not + V1 (active) → am / is / are + not + V3 (passive)\n• Active-ലെ tense തന്നെയാണ് passive-ലും. Simple present active → simple present passive.\n• Passive-ൽ 'do / does / did' ഒരിക്കലും V3-നൊപ്പം വരില്ല. Be verb ആണ് പകരം വരുന്നത്.\n• Past ആണെങ്കിൽ: did not + V1 → was / were + not + V3.\n• ⭐ PSC ആവർത്തനം: Active-Passive ചോദ്യങ്ങളിൽ tense മാറ്റിയ options (past, continuous) കെണിയായി PSC സ്ഥിരം നൽകാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The bank does not open the locker on Sundays. → The locker is not opened by the bank on Sundays.\n  2. Our teacher does not allow mobile phones in class. → Mobile phones are not allowed in class by our teacher.\n  3. The workers did not finish the road. → The road was not finished by the workers.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Torn currency notes were not accepted by this shop.\n• 'were not accepted' simple past passive ആണ്. Active വാക്യം simple present ('does not accept') ആയതിനാൽ tense മാറ്റാൻ പാടില്ല.\n• 🪤 PSC Trap: Passive-ൽ എല്ലാം ശരിയാണെന്നു തോന്നും, tense മാത്രം മാറ്റിയാണ് കെണി.\n\n(C) Torn currency notes do not accepted by this shop.\n• 'do not' + V3 (accepted) എന്ന ഘടന ഇംഗ്ലീഷിൽ ഇല്ല. Passive-ന് be verb നിർബന്ധമാണ്.\n• 🪤 PSC Trap: Active-ലെ 'does not' അതേപടി നിലനിർത്തി verb മാത്രം V3 ആക്കിയ തെറ്റ്.\n\n(D) Torn currency notes are not being accepted by this shop.\n• 'are not being accepted' present continuous passive ആണ്. ഇതിന്റെ active 'This shop is not accepting...' ആയിരിക്കും.\n• 🪤 PSC Trap: 'are not' കണ്ട് ശരിയെന്നു കരുതും. പക്ഷേ 'being' ചേർന്നാൽ continuous ആകും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'DO / DOES പോയി, BE വന്നു!' Passive-ലേക്ക് മാറുമ്പോൾ do / does / did വീട്ടിൽ ഇരിക്കും; is / are / was / were ആണ് ജോലിക്ക് വരുന്നത്.\n• Tense family: does not → is / are not + V3, did not → was / were not + V3, is not + V-ing → is not being + V3.\n• PSC exam strategy: ആദ്യം active വാക്യത്തിന്റെ tense കണ്ടെത്തുക. എന്നിട്ട് ആ tense-ലുള്ള passive option മാത്രം നോക്കുക. 'being' ഉള്ളത് continuous, 'been' ഉള്ളത് perfect."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-19-Q2",
+    "paperId": "HC-DAILY-2027-01-19",
+    "questionNumber": 2,
+    "topic": "Direct and Indirect Speech",
+    "topicDetail": "'must' (obligation) -> 'had to' in reported speech",
+    "difficulty": "medium",
+    "questionText": "Change the following sentence into Indirect Speech:\nThe pharmacist said to the old man, \"You must take this tablet after every meal.\"",
+    "optionA": "The pharmacist told to the old man that he had to take that tablet after every meal.",
+    "optionB": "The pharmacist said the old man that he had to take that tablet after every meal.",
+    "optionC": "The pharmacist told the old man that he had taken that tablet after every meal.",
+    "optionD": "The pharmacist told the old man that he had to take that tablet after every meal.",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) The pharmacist told the old man that he had to take that tablet after every meal.\n\n• 'said to' + object → 'told' + object (ഇടയിൽ 'to' ഇല്ല).\n• 'You must take' → 'he had to take'. ഇവിടെ 'must' ഒരു നിർബന്ധം (obligation) ആണ്. Reported speech-ൽ ഇത് സാധാരണ 'had to' ആയി മാറുന്നു.\n• 'this tablet' → 'that tablet'. അടുത്തുള്ളതിനെ കാണിക്കുന്ന 'this' റിപ്പോർട്ട് ചെയ്യുമ്പോൾ 'that' ആകും.\n• Pronoun: 'You' (old man) → 'he'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: said to + obj, \"You must V1\" → told + obj + that + he / she had to + V1\n• Reporting verb past ആണെങ്കിൽ backshift നടക്കും: can → could, will → would, may → might, must (obligation) → had to.\n• ശ്രദ്ധിക്കുക: 'must' മാറ്റാതെ 'must' ആയിത്തന്നെ നിലനിർത്തുന്നതും grammar books അനുവദിക്കുന്നുണ്ട്. ഊഹം (deduction) അർഥത്തിലുള്ള must സാധാരണ മാറാറില്ല. ഈ ചോദ്യത്തിൽ 'must' ഉള്ള option ഇല്ലാത്തതിനാൽ 'had to' ആണ് ഉത്തരം.\n• 'said to' → 'told' (to ഒഴിവാക്കും). 'said'-നു ശേഷം ആളെ നേരിട്ട് (to ഇല്ലാതെ) ചേർക്കരുത്: said the man ✗, said to the man ✓, told the man ✓.\n• ⭐ PSC ആവർത്തനം: 'told to', 'said the' എന്നീ തെറ്റുകൾ reported speech options-ൽ PSC പതിവായി നൽകുന്നു.\n• ഉദാഹരണ sentences:\n  1. The coach said to us, \"You must practise every day.\" → The coach told us that we had to practise every day.\n  2. Mother said to me, \"You must come home before dark.\" → Mother told me that I had to come home before dark.\n  3. The officer said to the girl, \"You must sign this form.\" → The officer told the girl that she had to sign that form.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) The pharmacist told to the old man that he had to take that tablet...\n• 'told'-നു ശേഷം നേരിട്ട് object വരണം: told the old man. 'told to the old man' തെറ്റാണ്.\n• 🪤 PSC Trap: Direct speech-ലെ 'said to' കണ്ട് 'to' അതേപടി കൊണ്ടുവന്ന തെറ്റ്.\n\n(B) The pharmacist said the old man that he had to take that tablet...\n• 'said'-നു ശേഷം ആളെ നേരിട്ട് പറയാൻ പറ്റില്ല. 'said to the old man' അല്ലെങ്കിൽ 'told the old man' വേണം.\n• 🪤 PSC Trap: ബാക്കി എല്ലാം ശരിയാണ്; reporting verb-ലെ ചെറിയ തെറ്റ് മാത്രം.\n\n(C) The pharmacist told the old man that he had taken that tablet...\n• 'had taken' എന്നാൽ 'കഴിച്ചിരുന്നു' എന്ന കഴിഞ്ഞ കാര്യമാണ്. Pharmacist പറഞ്ഞത് 'കഴിക്കണം' എന്ന നിർബന്ധമാണ്. അർഥം മാറിപ്പോയി.\n• 🪤 PSC Trap: 'Backshift = past perfect' എന്ന് യാന്ത്രികമായി ചിന്തിക്കുന്നവരെ കുടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'MUST-ന്റെ കഴിഞ്ഞകാലം HAD TO.' Must-ന് സ്വന്തമായി past form ഇല്ല, അതുകൊണ്ട് 'had to' കടം വാങ്ങുന്നു.\n• Modal family: can → could, will → would, shall → should, may → might, must → had to (അല്ലെങ്കിൽ must).\n• PSC exam strategy: ആദ്യം reporting verb നോക്കുക (told + obj / said to + obj). പിന്നെ modal, പിന്നെ this / here / now മാറ്റങ്ങൾ. ഒന്നൊന്നായി options വെട്ടിക്കളയുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-19-Q3",
+    "paperId": "HC-DAILY-2027-01-19",
+    "questionNumber": 3,
+    "topic": "Prepositions",
+    "topicDetail": "Fixed collocation: steeped in",
+    "difficulty": "medium",
+    "questionText": "Choose the correct preposition to fill in the blank.\nThe Theyyam performances of North Malabar are steeped ____________ myth and legend.",
+    "optionA": "with",
+    "optionB": "on",
+    "optionC": "in",
+    "optionD": "of",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) in\n\n• 'steeped in' = ഒന്നിൽ ആഴത്തിൽ മുങ്ങിക്കിടക്കുക, നിറഞ്ഞിരിക്കുക.\n• 'The Theyyam performances are steeped in myth and legend' = തെയ്യം മിത്തുകളിലും ഐതിഹ്യങ്ങളിലും ആഴത്തിൽ വേരൂന്നിയതാണ്.\n• അക്ഷരാർഥത്തിൽ 'steep' എന്നാൽ ഒരു വസ്തു ദ്രാവകത്തിൽ മുക്കിവയ്ക്കുക (ഉദാ: tea leaves steeped in hot water). ആ ചിത്രത്തിൽ നിന്നാണ് 'in' വരുന്നത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: steeped IN history / tradition / myth / culture\n• ചില വാക്കുകൾ ഒരു പ്രത്യേക preposition-നൊപ്പം മാത്രം വരും (fixed collocation). ഇവ അർഥം നോക്കി ഊഹിക്കാതെ ജോഡിയായി പഠിക്കണം.\n• 'മുങ്ങിയിരിക്കുക' എന്ന ആശയമുള്ള ഈ വാക്കുകൾക്കൊപ്പവും 'in' വരും: immersed in, absorbed in.\n• ⭐ PSC ആവർത്തനം: Adjective + preposition collocations PSC-യിൽ പതിവായി വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The old tharavad is steeped in tradition.\n  2. Fort Kochi is a town steeped in history.\n  3. Let the tea leaves steep in hot water for three minutes.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) with\n• 'filled with', 'replete with' എന്നിവയിൽ 'with' വരും. പക്ഷേ 'steeped' 'with'-നൊപ്പം standard ആയി ഉപയോഗിക്കാറില്ല.\n• 🪤 PSC Trap: 'നിറഞ്ഞിരിക്കുക' എന്ന അർഥം കണ്ട് 'filled with' ഓർമ്മ വരുന്നവരെ കുടുക്കാൻ.\n\n(B) on\n• 'based on', 'depend on' എന്നിവയുമായി കൂടിക്കലർത്താൻ ഇട്ടതാണ്. 'steeped on' തെറ്റാണ്.\n• 🪤 PSC Trap: 'myth-നെ ആധാരമാക്കി' (based on) എന്ന ചിന്ത.\n\n(D) of\n• 'full of' എന്നതിൽ 'of' വരും. 'steeped of' ഇംഗ്ലീഷിൽ ഇല്ല.\n• 🪤 PSC Trap: 'full of history' എന്ന പരിചിതമായ പ്രയോഗം ഓർമ്മിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ചായപ്പൊടി ചൂടുവെള്ളത്തിനുള്ളിൽ (IN) മുങ്ങിക്കിടക്കുന്നത് ഓർക്കുക. തെയ്യവും അതുപോലെ ഐതിഹ്യത്തിനുള്ളിൽ (IN) മുങ്ങിക്കിടക്കുന്നു. STEEP = മുക്കിവയ്ക്കുക = IN.\n• Word family: steeped in, immersed in, absorbed in, rooted in / filled with, replete with / full of.\n• PSC exam strategy: അർഥം പറയുന്ന preposition (with / of) തിരഞ്ഞെടുക്കാതെ, ആ വാക്ക് യഥാർഥത്തിൽ ഏത് preposition-നൊപ്പമാണ് വരുന്നതെന്ന് ഓർക്കുക. Collocation ലിസ്റ്റ് ഉണ്ടാക്കി ദിവസവും നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-19-Q4",
+    "paperId": "HC-DAILY-2027-01-19",
+    "questionNumber": 4,
+    "topic": "Correlatives",
+    "topicDetail": "both ... and (never both ... as well as / nor); plural verb",
+    "difficulty": "easy",
+    "questionText": "Choose the grammatically correct sentence.",
+    "optionA": "Both Meera and her sister sing in the parish choir.",
+    "optionB": "Both Meera as well as her sister sing in the parish choir.",
+    "optionC": "Both Meera and her sister sings in the parish choir.",
+    "optionD": "Both Meera nor her sister sing in the parish choir.",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) Both Meera and her sister sing in the parish choir.\n\n• 'Both' എന്ന correlative-ന്റെ ജോഡി 'and' മാത്രമാണ്: Both ... and.\n• 'Both Meera and her sister' = രണ്ടുപേർ. അതുകൊണ്ട് verb plural: 'sing' (sings അല്ല).\n• വാക്യം സ്വാഭാവികവും വ്യാകരണപരമായി പൂർണ്ണവുമാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Both A and B + plural verb\n• Correlative ജോഡികൾ മാറ്റിക്കലർത്താൻ പാടില്ല: both – and, either – or, neither – nor, not only – but also.\n• 'as well as' തനിയെ ഉപയോഗിക്കാം. അപ്പോൾ verb ആദ്യ subject-നെ അനുസരിക്കും: Meera, as well as her sister, sings in the choir. പക്ഷേ 'both'-നൊപ്പം 'as well as' ചേർക്കരുത്.\n• ⭐ PSC ആവർത്തനം: 'Both ... as well as' എന്ന തെറ്റ് Correction of Sentences, Correlatives ചോദ്യങ്ങളിൽ സ്ഥിരം കെണിയാണ്.\n• ഉദാഹരണ sentences:\n  1. Both the doctor and the nurse were praised for their service.\n  2. Both rice and fish are cheap in this market.\n  3. The principal, as well as the teachers, was present at the meeting.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) Both Meera as well as her sister sing...\n• 'both'-ന്റെ ജോഡി 'and' ആണ്. 'as well as' ചേർത്താൽ correlative തെറ്റും.\n• 🪤 PSC Trap: രണ്ടും 'കൂടെ' എന്ന അർഥം തരുന്നതിനാൽ ശരിയെന്നു തോന്നും. ഏറ്റവും വലിയ കെണി ഇതാണ്.\n\n(C) Both Meera and her sister sings...\n• ജോഡി ശരിയാണ്. പക്ഷേ subject രണ്ടുപേരായതിനാൽ singular verb 'sings' തെറ്റാണ്.\n• 🪤 PSC Trap: 'her sister' തൊട്ടടുത്ത് ഉള്ളതുകൊണ്ട് singular verb എടുക്കാൻ തോന്നും.\n\n(D) Both Meera nor her sister sing...\n• 'nor' വരുന്നത് 'neither'-നൊപ്പം മാത്രം. 'Both ... nor' എന്ന ജോഡി ഇല്ല.\n• 🪤 PSC Trap: Correlative ജോഡികൾ കൂട്ടിക്കുഴയ്ക്കുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'BOTH-ന് AND-നോടാണ് കല്യാണം!' Both – and, Either – or, Neither – nor, Not only – but also. ഈ ദമ്പതികളെ ഒരിക്കലും പിരിക്കരുത്.\n• Rule family: Both A and B → plural verb. A as well as B → A-ക്ക് അനുസരിച്ച് verb. Neither A nor B / Either A or B → B-ക്ക് അനുസരിച്ച് verb.\n• PSC exam strategy: 'Choose the correct sentence' ചോദ്യങ്ങളിൽ ആദ്യം correlative ജോഡി നോക്കി തെറ്റായവ വെട്ടുക. പിന്നെ verb agreement നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-19-Q5",
+    "paperId": "HC-DAILY-2027-01-19",
+    "questionNumber": 5,
+    "topic": "Auxiliary Verbs",
+    "topicDetail": "'wouldn't' = refusal / failure to work in the past",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank with the most suitable auxiliary.\nThe old jeep ____________ start this morning, however hard Father tried, so we went to the wedding by bus.",
+    "optionA": "wouldn't",
+    "optionB": "shouldn't",
+    "optionC": "mustn't",
+    "optionD": "needn't",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) wouldn't\n\n• 'The old jeep wouldn't start' = എത്ര ശ്രമിച്ചിട്ടും ജീപ്പ് സ്റ്റാർട്ട് ആയില്ല.\n• കഴിഞ്ഞ കാലത്ത് ഒരാളോ ഒരു യന്ത്രമോ ഒരു കാര്യം ചെയ്യാൻ 'വഴങ്ങിയില്ല' എന്ന് പറയാൻ 'would not / wouldn't' ഉപയോഗിക്കുന്നു.\n• 'however hard Father tried' (എത്ര ശ്രമിച്ചിട്ടും), 'so we went by bus' എന്നിവ ഈ അർഥം ഉറപ്പിക്കുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: wouldn't + V1 = past-ൽ ചെയ്യാൻ വിസമ്മതിച്ചു / പ്രവർത്തിച്ചില്ല\n• ആളുകൾക്കും (refusal) യന്ത്രങ്ങൾ, വാതിലുകൾ പോലുള്ള വസ്തുക്കൾക്കും (പ്രവർത്തിക്കാതിരിക്കൽ) ഇത് ഉപയോഗിക്കാം.\n• Present-ൽ ഇതേ അർഥത്തിന് 'won't': The door won't open.\n• 'couldn't' (കഴിവില്ലായ്മ) എന്നതിനും ഇവിടെ അർഥം ചേരും, പക്ഷേ ആ option ഇല്ല.\n• ⭐ PSC ആവർത്തനം: would / should / must / need എന്നിവയുടെ അർഥവ്യത്യാസം Auxiliary Verbs ചോദ്യങ്ങളിൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. The door wouldn't open, so we called a carpenter.\n  2. The baby wouldn't stop crying all night.\n  3. He wouldn't listen to anyone's advice.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) shouldn't\n• 'shouldn't' = ചെയ്യരുതെന്ന ഉപദേശം അല്ലെങ്കിൽ അത് പ്രതീക്ഷിക്കുന്നില്ല എന്നത്. ജീപ്പ് സ്റ്റാർട്ട് ആകരുത് എന്നു പറയുന്നതിൽ അർഥമില്ല.\n• 🪤 PSC Trap: 'should / would' ഒരുപോലെ തോന്നിപ്പിക്കാൻ.\n\n(C) mustn't\n• 'mustn't' = വിലക്ക് (prohibition). ജീപ്പിനോട് സ്റ്റാർട്ട് ആകരുത് എന്ന് വിലക്കുന്ന സന്ദർഭമല്ല ഇത്.\n• 🪤 PSC Trap: 'start ചെയ്തില്ല' എന്ന നെഗറ്റീവ് അർഥം കണ്ട് ഏതു negative modal-ഉം ചേരുമെന്ന് കരുതുന്നവരെ കുടുക്കാൻ.\n\n(D) needn't\n• 'needn't' = ആവശ്യമില്ല. 'The jeep needn't start' അർഥശൂന്യമാണ്; ബസിൽ പോകേണ്ടി വന്നത് ജീപ്പ് പ്രവർത്തിക്കാത്തതുകൊണ്ടാണ്.\n• 🪤 PSC Trap: 'need' ഒരു auxiliary ആയി പഠിച്ചവർ അർഥം നോക്കാതെ എടുക്കും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'WOULDN'T = വാശിപിടിച്ച് NO!' പിണങ്ങിയ കുട്ടിയെപ്പോലെ ജീപ്പ് 'ഞാൻ സ്റ്റാർട്ട് ആവില്ല' എന്നു വാശി പിടിച്ചു.\n• Modal family (negative): wouldn't = വഴങ്ങിയില്ല, shouldn't = ചെയ്യരുത് (ഉപദേശം), mustn't = പാടില്ല (വിലക്ക്), needn't = ആവശ്യമില്ല, couldn't = കഴിഞ്ഞില്ല.\n• PSC exam strategy: Modal ചോദ്യങ്ങളിൽ വാക്യത്തിലെ സൂചനകൾ (however hard ... tried, so ...) നോക്കി അർഥം ഉറപ്പിക്കുക. Grammar മാത്രം നോക്കിയാൽ എല്ലാ options-ഉം ശരിയെന്നു തോന്നും."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-19-Q6",
+    "paperId": "HC-DAILY-2027-01-19",
+    "questionNumber": 6,
+    "topic": "Idioms",
+    "topicDetail": "Idiom: a fly in the ointment",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the idiom in italics.\nThe new flat suited the family well; the only __fly in the ointment__ was the long drive to the children's school.",
+    "optionA": "a hidden danger that threatens everyone",
+    "optionB": "a lucky chance that makes things easier",
+    "optionC": "a person who interferes in others' affairs",
+    "optionD": "a small problem that spoils an otherwise good situation",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) a small problem that spoils an otherwise good situation\n\n• 'a fly in the ointment' = മറ്റെല്ലാം നല്ലതായിരിക്കെ, എല്ലാത്തിന്റെയും രസം കളയുന്ന ഒരു ചെറിയ പ്രശ്നം.\n• വാക്യത്തിൽ: പുതിയ ഫ്ലാറ്റ് കുടുംബത്തിന് എല്ലാ രീതിയിലും നന്നായിരുന്നു. ഒരേയൊരു പ്രശ്നം കുട്ടികളുടെ സ്കൂളിലേക്കുള്ള നീണ്ട യാത്ര മാത്രം.\n• 'the only' എന്ന വാക്ക് 'ഒരു ചെറിയ കുറവ്' എന്ന അർഥത്തിന് സൂചനയാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: fly in the ointment = good thing + one small spoiler\n• ഉത്ഭവം: വിലകൂടിയ സുഗന്ധതൈലത്തിൽ (ointment) ചത്ത ഈച്ച വീണാൽ മുഴുവൻ തൈലവും ദുർഗന്ധമാകും എന്ന ആശയം ബൈബിളിലെ Ecclesiastes 10:1-ൽ നിന്നാണ്.\n• Idiom-ന്റെ അർഥം വാക്കുകളുടെ അക്ഷരാർഥത്തിൽ നിന്നല്ല, ആ ചിത്രത്തിൽ നിന്നാണ് മനസ്സിലാക്കേണ്ടത്.\n• ⭐ PSC ആവർത്തനം: Idioms ഏറ്റവും കൂടുതൽ ചോദിക്കുന്ന vocabulary topics-ൽ ഒന്നാണ്; 'meaning of the idiom in italics' രീതിയാണ് സാധാരണം.\n• ഉദാഹരണ sentences:\n  1. The trip was wonderful; the only fly in the ointment was the rain on the last day.\n  2. The new job pays well, but the night shifts are a fly in the ointment.\n  3. Everything was ready for the wedding; the one fly in the ointment was the power cut.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) a hidden danger that threatens everyone\n• ഒളിഞ്ഞിരിക്കുന്ന വഞ്ചകനായ ഒരു വ്യക്തിക്ക് 'a snake in the grass' എന്ന idiom ആണ്. 'Fly in the ointment' ഒരു ചെറിയ ശല്യമാണ്, എല്ലാവരെയും ഭീഷണിപ്പെടുത്തുന്ന അപകടമല്ല.\n• 🪤 PSC Trap: 'ഈച്ച' ഒളിഞ്ഞിരിക്കുന്നു എന്ന ചിന്ത.\n\n(B) a lucky chance that makes things easier\n• ഇത് നേർവിപരീത അർഥമാണ്. ഭാഗ്യത്തിന് 'a stroke of luck' എന്നാണ് പറയുക.\n• 🪤 PSC Trap: വിപരീതാർഥം ഒരു option ആയി നൽകുന്നത് PSC-യുടെ സ്ഥിരം രീതിയാണ്.\n\n(C) a person who interferes in others' affairs\n• മറ്റുള്ളവരുടെ കാര്യത്തിൽ ഇടപെടുന്നയാൾ 'busybody' ആണ്. Idiom ഒരു സാഹചര്യത്തിലെ പ്രശ്നത്തെക്കുറിച്ചാണ്, ഒരു വ്യക്തിയെക്കുറിച്ചല്ല.\n• 🪤 PSC Trap: ഈച്ച 'ഇടയ്ക്കു കയറി ശല്യം ചെയ്യുന്നു' എന്ന ചിന്ത.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ഒരു കുപ്പി നല്ല സുഗന്ധതൈലത്തിൽ ഒരു ഈച്ച! തൈലം മുഴുവൻ നല്ലതാണ്, പക്ഷേ ആ ഒരു ഈച്ച എല്ലാം കേടാക്കി. നല്ലതിലെ ഒരു ചെറിയ കുറവ് = FLY IN THE OINTMENT.\n• Idiom family: a fly in the ointment (നല്ലതിലെ കുറവ്), a snake in the grass (ഒളിഞ്ഞിരിക്കുന്ന വഞ്ചകൻ), a stroke of luck (ഭാഗ്യം), a blessing in disguise (മറഞ്ഞിരിക്കുന്ന അനുഗ്രഹം).\n• PSC exam strategy: വാക്യത്തിലെ സൂചനാവാക്കുകൾ (the only, but, otherwise) നോക്കുക. 'the only ...' എന്നു വന്നാൽ ചെറിയ ഒരു കുറവിനെക്കുറിച്ചാണ് idiom എന്ന് ഊഹിക്കാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-19-Q7",
+    "paperId": "HC-DAILY-2027-01-19",
+    "questionNumber": 7,
+    "topic": "Words Often Confused",
+    "topicDetail": "comprehensive (all-covering) vs comprehensible (understandable)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct word to complete the sentence.\nThe new textbook is so ____________ that it covers every topic in the syllabus, leaving nothing out.",
+    "optionA": "comprehensible",
+    "optionB": "comprehension",
+    "optionC": "comprehensive",
+    "optionD": "comprehending",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) comprehensive\n\n• 'comprehensive' = എല്ലാം ഉൾക്കൊള്ളുന്ന, സമഗ്രമായ.\n• 'covers every topic in the syllabus, leaving nothing out' (ഒന്നും വിട്ടുപോകാതെ എല്ലാ topics-ഉം) എന്ന ഭാഗം 'സമഗ്രം' എന്ന അർഥം ഉറപ്പിക്കുന്നു.\n• 'so' (adverb)-നു ശേഷം ഒരു adjective വേണം. 'comprehensive' adjective ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: comprehensIVE = covers everything | comprehensIBLE = can be understood\n• രണ്ടും ലാറ്റിൻ 'comprehendere' (ഉൾക്കൊള്ളുക, ഗ്രഹിക്കുക) എന്ന വാക്കിൽ നിന്നാണ്. പക്ഷേ അർഥം വ്യത്യസ്തമാണ്.\n• comprehensible = മനസ്സിലാക്കാൻ കഴിയുന്ന. അതിന്റെ വിപരീതം incomprehensible.\n• comprehension = മനസ്സിലാക്കൽ (noun). ഉദാ: reading comprehension.\n• ⭐ PSC ആവർത്തനം: ഒരേ root-ൽ നിന്ന് വ്യത്യസ്ത suffix-കൾ കൊണ്ട് ഉണ്ടാകുന്ന വാക്കുകളുടെ അർഥവ്യത്യാസം Words Often Confused-ൽ സ്ഥിരം വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The patient underwent a comprehensive health check-up.\n  2. The teacher explained the lesson in simple, comprehensible language.\n  3. The passage was followed by five comprehension questions.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) comprehensible\n• 'comprehensible' = മനസ്സിലാക്കാൻ കഴിയുന്ന. 'മനസ്സിലാകുന്നതുകൊണ്ട് എല്ലാ topics-ഉം ഉൾക്കൊള്ളുന്നു' എന്ന് പറയുന്നതിൽ യുക്തിയില്ല.\n• 🪤 PSC Trap: ഏറ്റവും വലിയ കെണി. രണ്ട് വാക്കുകളും 'comprehens-' എന്നു തുടങ്ങുന്നതുകൊണ്ട് ഒരുപോലെ തോന്നും.\n\n(B) comprehension\n• 'comprehension' ഒരു noun ആണ്. 'so'-നു ശേഷം adjective വേണം. 'so comprehension' വ്യാകരണപരമായി തെറ്റാണ്.\n• 🪤 PSC Trap: പരിചിതമായ വാക്ക് (reading comprehension) ആയതിനാൽ കണ്ണിൽ പെട്ടെന്നു പതിയും.\n\n(D) comprehending\n• 'comprehending' = മനസ്സിലാക്കിക്കൊണ്ടിരിക്കുന്ന (participle). ഒരു പുസ്തകം 'മനസ്സിലാക്കുന്നില്ല'. അർഥം ചേരില്ല.\n• 🪤 PSC Trap: -ing രൂപം കൊണ്ട് adjective പോലെ തോന്നിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: comprehenSIVE-ൽ (-SIVE ഭാഗം ഓർമ്മസഹായി മാത്രമാണ്, suffix-ന്റെ അർഥമല്ല) ഉള്ള -SIVE ശബ്ദം 'extenSIVE' (വിശാലമായ), 'incluSIVE' (ഉൾക്കൊള്ളുന്ന) എന്നിവയെ ഓർമ്മിപ്പിക്കും = എല്ലാം ഉൾക്കൊള്ളുന്നത്. comprehenSIBLE-ലെ -IBLE 'visible, audible' പോലെ 'സാധിക്കുന്ന' = മനസ്സിലാക്കാൻ സാധിക്കുന്നത്.\n• Word family: comprehend (verb), comprehension (noun), comprehensible / incomprehensible, comprehensive.\n• PSC exam strategy: ആദ്യം blank-ൽ ഏത് word class (noun / adjective) വേണമെന്ന് നോക്കി ചിലത് വെട്ടുക. പിന്നെ ബാക്കിയുള്ളവയിൽ വാക്യത്തിന്റെ അർഥത്തിന് ചേരുന്നത് തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-19-Q8",
+    "paperId": "HC-DAILY-2027-01-19",
+    "questionNumber": 8,
+    "topic": "Word Formation",
+    "topicDetail": "Diminutive suffix -ette (statue -> statuette)",
+    "difficulty": "medium",
+    "questionText": "Choose the diminutive form of the word 'statue' (a small statue).",
+    "optionA": "statuette",
+    "optionB": "statuary",
+    "optionC": "stature",
+    "optionD": "statute",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) statuette\n\n• 'statuette' = ഒരു ചെറിയ പ്രതിമ.\n• 'statue' + '-ette' (ചെറുത് എന്ന അർഥം തരുന്ന suffix) = statuette.\n• സിനിമ അവാർഡുകളിൽ നൽകുന്ന ചെറിയ പ്രതിമകളെ 'statuettes' എന്നു വിളിക്കാറുണ്ട്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: noun + diminutive suffix = ചെറിയ രൂപം\n• Diminutive suffixes: -ette (statuette, kitchenette, novelette), -let (booklet, piglet, droplet), -ling (duckling, gosling), -kin (lambkin).\n• ശ്രദ്ധിക്കുക: -ette എല്ലായ്പ്പോഴും 'ചെറുത്' എന്നല്ല അർഥം. 'leatherette' (കൃത്രിമ തുകൽ) പോലുള്ളവയിൽ 'അനുകരണം' എന്നും 'usherette' പോലുള്ളവയിൽ സ്ത്രീലിംഗം എന്നും ആണ് അർഥം.\n• ⭐ PSC ആവർത്തനം: Suffix ചേർത്ത് പുതിയ വാക്കുണ്ടാക്കൽ Word Formation-ലെ പ്രധാന ഭാഗമാണ്.\n• ഉദാഹരണ sentences:\n  1. A small bronze statuette of Gandhiji stood on the table.\n  2. Our flat has only a tiny kitchenette.\n  3. The duckling followed its mother into the pond.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) statuary\n• 'statuary' = പ്രതിമകൾ ആകെ (ഒരു ശേഖരം), അല്ലെങ്കിൽ പ്രതിമ നിർമ്മാണ കല. ഒരു ചെറിയ പ്രതിമയല്ല.\n• 🪤 PSC Trap: 'statue'-നോട് ഏറ്റവും അടുത്ത രൂപമായി തോന്നും.\n\n(C) stature\n• 'stature' = ഉയരം, അല്ലെങ്കിൽ സമൂഹത്തിലുള്ള പദവി / ഔന്നത്യം. ഉദാ: a leader of great stature.\n• 🪤 PSC Trap: അക്ഷരങ്ങൾ statue-നോട് സാമ്യമുള്ള confusable word.\n\n(D) statute\n• 'statute' = നിയമസഭ പാസാക്കിയ നിയമം. ഇതിൽ നിന്നാണ് 'statutory body' വരുന്നത്.\n• 🪤 PSC Trap: Spelling-ൽ ഒരു അക്ഷരം മാത്രം വ്യത്യാസം. PSC ഈ മൂന്ന് വാക്കുകളെ (statue / stature / statute) കൂട്ടിക്കുഴയ്ക്കാറുണ്ട്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: '-ETTE = സാധാരണയായി കുട്ടിപ്പതിപ്പ്!' statue (വലുത്) → statuette (കുഞ്ഞൻ), kitchen → kitchenette (കുഞ്ഞൻ അടുക്കള).\n• Confusable trio: STATUE = പ്രതിമ, STATURE = ഉയരം / പദവി, STATUTE = നിയമം. 'statuTE-ലെ T = Text of law' എന്ന് ഓർക്കാം.\n• PSC exam strategy: Word Formation-ൽ suffix-ന്റെ അർഥം (ചെറുത്, ആൾ, അവസ്ഥ) ആദ്യം ഓർക്കുക. പിന്നെ spelling സാമ്യമുള്ള distractors ഓരോന്നിന്റെയും യഥാർഥ അർഥം കൊണ്ട് വെട്ടുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-19-Q9",
+    "paperId": "HC-DAILY-2027-01-19",
+    "questionNumber": 9,
+    "topic": "Compound Words",
+    "topicDetail": "Compound noun: down + pour = downpour",
+    "difficulty": "easy",
+    "questionText": "Choose the compound word that means 'a sudden, heavy fall of rain'.",
+    "optionA": "downturn",
+    "optionB": "outbreak",
+    "optionC": "downpour",
+    "optionD": "waterfall",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) downpour\n\n• 'downpour' = പെട്ടെന്നുണ്ടാകുന്ന കനത്ത മഴ.\n• 'down' (താഴേക്ക്) + 'pour' (ചൊരിയുക) = താഴേക്ക് ചൊരിയുന്നത് → പെരുമഴ.\n• രണ്ട് സ്വതന്ത്ര വാക്കുകൾ ചേർന്ന് ഒരു പുതിയ noun ഉണ്ടായതിനാൽ ഇത് compound word ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: word + word = compound word (പുതിയ അർഥം)\n• Compound-ന്റെ അർഥം പലപ്പോഴും രണ്ട് ഭാഗങ്ങളുടെ അർഥം ചേർത്താൽ ഊഹിക്കാം (down + pour). ചിലപ്പോൾ പുതിയ അർഥമായിരിക്കും.\n• മഴയുമായി ബന്ധപ്പെട്ട വാക്കുകൾ: drizzle (ചാറ്റൽമഴ), shower (ചെറിയ മഴ), downpour (കനത്ത മഴ), cloudburst (മേഘവിസ്ഫോടനം, പെട്ടെന്നുള്ള അതിശക്തമായ മഴ).\n• ⭐ PSC ആവർത്തനം: Compound word-ന്റെ അർഥം ചോദിക്കുന്നതും വാക്യത്തിൽ ചേർക്കാൻ പറയുന്നതും PSC-യിൽ വരുന്ന രീതികളാണ്.\n• ഉദാഹരണ sentences:\n  1. The sudden downpour flooded the streets of Kochi.\n  2. We waited under the bus shelter until the downpour stopped.\n  3. The match was abandoned after a heavy downpour.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) downturn\n• 'downturn' = കുറവ്, ഇടിവ് (പ്രത്യേകിച്ച് സാമ്പത്തിക രംഗത്ത്). ഉദാ: an economic downturn.\n• 🪤 PSC Trap: 'down' എന്ന് തുടങ്ങുന്നതുകൊണ്ട് downpour-നോട് സാമ്യം തോന്നിപ്പിക്കാൻ.\n\n(B) outbreak\n• 'outbreak' = രോഗം, യുദ്ധം, അക്രമം തുടങ്ങിയവ പെട്ടെന്ന് പൊട്ടിപ്പുറപ്പെടൽ. ഉദാ: an outbreak of cholera.\n• 🪤 PSC Trap: 'sudden' (പെട്ടെന്ന്) എന്ന അർഥം കാരണം ശരിയെന്നു തോന്നും.\n\n(D) waterfall\n• 'waterfall' = വെള്ളച്ചാട്ടം (ഉദാ: Athirappilly waterfall). മഴയല്ല.\n• 🪤 PSC Trap: 'water + fall' എന്നതിനാൽ മഴയുടെ 'വീഴ്ച' എന്ന് തോന്നിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ബക്കറ്റിൽ നിന്ന് വെള്ളം താഴേക്ക് (DOWN) ഒഴിക്കുന്നത് (POUR) പോലെ മഴ = DOWNPOUR.\n• Word family (down-): downpour (പെരുമഴ), downturn (ഇടിവ്), downfall (പതനം), downhill (ഇറക്കം).\n• PSC exam strategy: Compound word ചോദ്യങ്ങളിൽ വാക്ക് രണ്ടായി പിരിച്ച് ഓരോ ഭാഗത്തിന്റെയും അർഥം നോക്കുക. 'down + pour' പോലെ അർഥം തനിയെ തെളിയും."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-19-Q10",
+    "paperId": "HC-DAILY-2027-01-19",
+    "questionNumber": 10,
+    "topic": "Abbreviations",
+    "topicDetail": "EVM = Electronic Voting Machine",
+    "difficulty": "easy",
+    "questionText": "Choose the correct expansion of 'EVM'.",
+    "optionA": "Electoral Voting Mechanism",
+    "optionB": "Electronic Voting Machine",
+    "optionC": "Electronic Vote Monitor",
+    "optionD": "Election Verification Machine",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) Electronic Voting Machine\n\n• EVM = Electronic Voting Machine (ഇലക്ട്രോണിക് വോട്ടിംഗ് യന്ത്രം).\n• ബാലറ്റ് പേപ്പറിനു പകരം ബട്ടൺ അമർത്തി വോട്ട് ചെയ്യാനും വോട്ടുകൾ എണ്ണാനും ഉപയോഗിക്കുന്ന യന്ത്രം.\n• ഇന്ത്യയിൽ EVM ആദ്യമായി ഉപയോഗിച്ചത് 1982-ൽ കേരളത്തിലെ പറവൂർ നിയമസഭാ മണ്ഡലത്തിലെ ചില പോളിംഗ് സ്റ്റേഷനുകളിലാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: E = Electronic, V = Voting, M = Machine\n• Abbreviation ചോദ്യങ്ങളിൽ ഓരോ അക്ഷരവും ഏത് വാക്കിനെ സൂചിപ്പിക്കുന്നു എന്ന് കൃത്യമായി അറിയണം. ഒരു വാക്ക് മാറിയാൽ ഉത്തരം തെറ്റും.\n• തിരഞ്ഞെടുപ്പുമായി ബന്ധപ്പെട്ടവ: VVPAT = Voter Verifiable Paper Audit Trail, NOTA = None Of The Above, ECI = Election Commission of India.\n• ⭐ PSC ആവർത്തനം: സർക്കാർ സംവിധാനങ്ങളുമായി ബന്ധപ്പെട്ട abbreviations PSC English-ലും GK-ലും ചോദിക്കാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. Voters pressed the button on the EVM next to their candidate's symbol.\n  2. The VVPAT slip lets the voter check the vote that was cast.\n  3. Many voters chose NOTA in the last election.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Electoral Voting Mechanism\n• 'Electronic' എന്നതിനു പകരം 'Electoral', 'Machine' എന്നതിനു പകരം 'Mechanism'. രണ്ടും തെറ്റാണ്.\n• 🪤 PSC Trap: തിരഞ്ഞെടുപ്പുമായി ബന്ധമുള്ള 'Electoral' എന്ന വാക്ക് ശരിയെന്നു തോന്നിപ്പിക്കും.\n\n(C) Electronic Vote Monitor\n• യന്ത്രം വോട്ട് നിരീക്ഷിക്കുകയല്ല (monitor), രേഖപ്പെടുത്തുകയാണ്. 'M' = Machine.\n• 🪤 PSC Trap: ആദ്യത്തെ വാക്ക് ശരിയായതിനാൽ ബാക്കി ശ്രദ്ധിക്കാതെ എടുക്കും.\n\n(D) Election Verification Machine\n• 'E' = Electronic ആണ്, Election അല്ല. 'V' = Voting ആണ്, Verification അല്ല. Verification-മായി ബന്ധമുള്ളത് VVPAT ആണ്.\n• 🪤 PSC Trap: VVPAT-ലെ 'Verifiable' എന്ന വാക്കുമായി കൂട്ടിക്കുഴയ്ക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Every Vote Matters' എന്ന് EVM-ന്റെ അക്ഷരങ്ങൾ ഓർക്കാം; പക്ഷേ exam-ൽ ശരിയായ രൂപം Electronic Voting Machine തന്നെ എഴുതണം.\n• Abbreviation family: EVM, VVPAT, NOTA, ECI, MLA (Member of Legislative Assembly), MP (Member of Parliament).\n• PSC exam strategy: എല്ലാ options-ഉം ഒരുപോലെ തോന്നുമ്പോൾ ഓരോ വാക്കും ഒന്നൊന്നായി പരിശോധിക്കുക. ഒരു വാക്കെങ്കിലും തെറ്റായ option ഉടനെ വെട്ടുക."
+    }
   }
 ]
