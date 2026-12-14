@@ -32819,5 +32819,205 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) proudly\n• Adverb ആണ് — ഒരു verb-നെ വിവരിക്കാൻ: 'watched proudly'.\n• 'with proudly' എന്ന് പറയില്ല; 'with'-നു ശേഷം noun തന്നെ വേണം.\n• 🪤 PSC Trap: 'watched proudly' ശരിയായ പ്രയോഗമായതുകൊണ്ട്, blank-നു മുമ്പുള്ള 'with' ശ്രദ്ധിക്കാത്തവർ ഇത് ടിക്ക് ചെയ്യും.\n\n(C) prouder\n• Comparative adjective (കൂടുതൽ അഭിമാനമുള്ള). Noun അല്ല.\n• 🪤 PSC Trap: അതേ root-ൽ നിന്നുള്ള രൂപം.\n\n(D) proudest\n• Superlative adjective. ഇതും noun അല്ല.\n• 🪤 PSC Trap: Degrees of comparison രൂപങ്ങൾ നൽകി ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"PROUD ആയ ആൾക്ക് ഉള്ളത് PRIDE\" — ou മാറി i ആകുന്നു, അവസാനം e ചേരുന്നു: proud → pride.\n• Word family: proud, prouder, proudest (adj.) | pride (noun) | proudly (adv.) | pride oneself on (verb phrase).\n• PSC exam strategy: Word Formation fill-in-ൽ blank-നു തൊട്ടുമുമ്പുള്ള വാക്ക് നോക്കുക. Preposition (with, of, in) ആണെങ്കിൽ noun; 'a/the' + blank + noun ആണെങ്കിൽ adjective; verb-നു ശേഷം വിവരണമാണെങ്കിൽ adverb."
     }
+  },
+  {
+    "id": "HC-DAILY-2027-01-25-Q1",
+    "paperId": "HC-DAILY-2027-01-25",
+    "questionNumber": 1,
+    "topic": "Tenses",
+    "topicDetail": "present perfect continuous with 'since' + a point of time, action still going on",
+    "difficulty": "medium",
+    "questionText": "Choose the correct option to complete the sentence.\nGrandmother ____________ for the wedding feast since five o'clock this morning, so let her rest for a while now.",
+    "optionA": "is cooking",
+    "optionB": "cooks",
+    "optionC": "has been cooking",
+    "optionD": "had been cooking",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) has been cooking\n\n• 'since five o'clock this morning' — രാവിലെ അഞ്ചു മണിക്ക് തുടങ്ങിയ പാചകം ഇപ്പോഴും (now) തുടരുകയാണ്.\n• ഭൂതകാലത്ത് തുടങ്ങി ഇപ്പോഴും നടന്നുകൊണ്ടിരിക്കുന്ന പ്രവൃത്തിക്ക് Present Perfect Continuous (has/have + been + V-ing) വേണം.\n• 'so let her rest for a while now' എന്ന ഭാഗം വാക്യം ഇപ്പോഴത്തെ സമയത്തിലാണ് (present) എന്ന് ഉറപ്പിക്കുന്നു. അതുകൊണ്ട് 'has been cooking' മാത്രം ചേരും.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Past-ൽ തുടങ്ങി + ഇപ്പോഴും തുടരുന്നു + since/for → has/have been + V-ing\n• 'since' കഴിഞ്ഞ് ഒരു തുടക്ക സമയം (since Monday, since 2020, since five o'clock) വരും; 'for' കഴിഞ്ഞ് ഒരു കാലയളവ് (for two hours, for ten years) വരും.\n• പ്രവൃത്തി ഇപ്പോഴും (up to now) തുടരുന്നുണ്ടെങ്കിൽ main verb perfect / perfect continuous ആകും: has been cooking, has lived, haven't met.\n• 'for' മറ്റു tenses-ലും വരും: 'We were in Bengaluru for three years' (ഇപ്പോൾ അവിടെ ഇല്ല) — അപ്പോൾ Simple Past.\n• പ്രത്യേക രൂപം: It is / It has been + കാലയളവ് + since + Simple Past → 'It is ten years since my grandfather died.'\n• Singular subject (he/she/Grandmother) → has been; Plural / I / you / we / they → have been.\n• know, like, own പോലുള്ള stative verbs-ന് സാധാരണ continuous രൂപം വരില്ല — അവയ്ക്ക് Present Perfect: 'I have known him since childhood.'\n• ⭐ PSC ആവർത്തനം: since/for + perfect tense PSC-യിൽ പലതവണ ചോദിച്ചിട്ടുള്ള രീതിയാണ്.\n• ഉദാഹരണ sentences:\n  1. It has been raining since last night.\n  2. The students have been practising for the Kalolsavam for three weeks.\n  3. My father has been working in Muscat since 2015.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) is cooking\n• Present Continuous ഇപ്പോൾ നടക്കുന്ന കാര്യം മാത്രം പറയുന്നു; എപ്പോൾ തുടങ്ങി എന്ന് ('since') കാണിക്കാൻ കഴിയില്ല.\n• 🪤 PSC Trap: സംസാരത്തിൽ 'She is cooking since morning' എന്ന് പലരും പറയാറുണ്ട് — പക്ഷേ standard English-ൽ ഇത് തെറ്റാണ്.\n\n(B) cooks\n• Simple Present പതിവായി ചെയ്യുന്ന കാര്യത്തിനാണ് (habit); 'since' ഉള്ള വാക്യത്തിൽ ചേരില്ല.\n• 🪤 PSC Trap: 'Grandmother' singular ആയതുകൊണ്ട് -s ചേർത്ത verb കണ്ട് ശരിയാണെന്ന് തോന്നിപ്പിക്കാൻ.\n\n(D) had been cooking\n• Past Perfect Continuous-ന് ഭൂതകാലത്തിലെ മറ്റൊരു സമയം/സംഭവം (reference point) വേണം — 'when we arrived' പോലെ.\n• ഇവിടെ 'now' എന്ന present സൂചനയാണ് ഉള്ളത്.\n• 🪤 PSC Trap: 'since' കണ്ടാൽ ഏതെങ്കിലും perfect continuous മതി എന്ന് കരുതുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"SINCE + ഇപ്പോഴും തുടരുന്നു = HAS BEEN + V-ing\" — പക്ഷേ 'has lived', 'haven't met' പോലെ Present Perfect-ഉം since-നൊപ്പം ശരിയാണ്; options-ൽ ഏതാണ് ഉള്ളതെന്ന് നോക്കുക.\n• Rule family: since/for + ഇപ്പോഴും തുടരുന്നു → has been V-ing | since/for + past-ലെ മറ്റൊരു സംഭവം വരെ → had been V-ing | stative verb → has known / has had.\n• PSC exam strategy: ആദ്യം time marker (since/for/now/when he came) കണ്ടെത്തുക; 'now' ആണെങ്കിൽ has/have, past സംഭവം ആണെങ്കിൽ had. പിന്നെ subject singular-ആണോ എന്ന് നോക്കി has/have ഉറപ്പിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-25-Q2",
+    "paperId": "HC-DAILY-2027-01-25",
+    "questionNumber": 2,
+    "topic": "Conditionals",
+    "topicDetail": "'Supposing' = 'If'; hypothetical (second) conditional with 'would' takes simple past",
+    "difficulty": "medium",
+    "questionText": "Choose the correct option to complete the sentence.\nSupposing your scooter ____________ down on the way to the exam centre, what would you do?",
+    "optionA": "breaks",
+    "optionB": "broke",
+    "optionC": "had broken",
+    "optionD": "will break",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) broke\n\n• 'Supposing' എന്നാൽ 'If' (ഒരുവേള ... എങ്കിൽ) എന്ന അർഥം തന്നെ.\n• രണ്ടാം ഭാഗത്ത് 'what would you do?' ഉണ്ട് — 'would + V1' ഒരു സാങ്കൽപിക (imaginary) സാഹചര്യം കാണിക്കുന്നു. അതായത് Second Conditional.\n• Second Conditional-ൽ if/supposing clause-ൽ Simple Past വേണം: 'Supposing your scooter broke down…, what would you do?'\n• ഇവിടെ 'broke' past time അല്ല കാണിക്കുന്നത്; ഇപ്പോഴോ ഭാവിയിലോ നടക്കാവുന്ന ഒരു സാങ്കൽപിക കാര്യമാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: If / Supposing + Simple Past → would + V1 (Second Conditional)\n• Second Conditional-ൽ 'be' verb എല്ലാ subject-നും 'were' ആണ് standard: 'If I were you…', 'Supposing she were the manager…'\n• First Conditional: If / Supposing + Simple Present → will + V1 (ശരിക്കും നടക്കാൻ സാധ്യതയുള്ളത്)\n• Third Conditional: If / Supposing + had + V3 → would have + V3 (നടക്കാതെ പോയ past കാര്യം)\n• Supposing, Suppose, Provided (that), As long as, Unless — ഇവയെല്ലാം 'if'-ന്റെ ജോലി ചെയ്യുന്ന conditional words ആണ്. ഏത് word വന്നാലും main clause-ലെ verb നോക്കി tense തീരുമാനിക്കുക.\n• ⭐ PSC ആവർത്തനം: If-clause / main clause tense പൊരുത്തം (sequence) PSC-യുടെ സ്ഥിരം ചോദ്യമാണ്.\n• ഉദാഹരണ sentences:\n  1. Supposing you lost your hall ticket, what would you do?\n  2. Suppose it rains tomorrow, will the match be cancelled?\n  3. Supposing he had left earlier, would he have caught the train?",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) breaks\n• Simple Present First Conditional-ലാണ് വരുക; അപ്പോൾ ചോദ്യം 'what will you do?' എന്നാകണം.\n• 'would' ഉള്ളതുകൊണ്ട് ഇവിടെ ചേരില്ല.\n• 🪤 PSC Trap: സംഭവം ഭാവിയിൽ ആണെന്ന് കരുതി present തിരഞ്ഞെടുക്കാൻ പ്രേരിപ്പിക്കുന്നു.\n\n(C) had broken\n• Past Perfect Third Conditional-ലാണ്; അതിന് main clause-ൽ 'would have + V3' വേണം ('what would you have done?').\n• 🪤 PSC Trap: 'would' കണ്ടാൽ ഉടനെ 'had + V3' എന്ന് ഓർക്കുന്നവർക്ക്.\n\n(D) will break\n• If/Supposing clause-ൽ സാധാരണ 'will' ഉപയോഗിക്കാറില്ല; 'would'-മായി ചേരുകയുമില്ല.\n• 🪤 PSC Trap: ഭാവികാലം എന്ന് തോന്നുമ്പോൾ 'will' ചേർക്കാനുള്ള പ്രവണത.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"WILL-ന് Present, WOULD-ന് Past, WOULD HAVE-ന് HAD\" — main clause നോക്കി if-clause പൂരിപ്പിക്കുക.\n• Rule family: supposing, suppose, provided, as long as — ഇവയെല്ലാം 'if' പോലെ condition അവതരിപ്പിക്കുന്നു (അർഥത്തിൽ ചെറിയ വ്യത്യാസം ഉണ്ട്) | unless = if … not.\n• PSC exam strategy: ബ്ലാങ്ക് if/supposing ഭാഗത്താണെങ്കിൽ ആദ്യം മറുഭാഗത്തെ verb (will / would / would have) കണ്ടുപിടിക്കുക; ആ ഒറ്റ നോട്ടത്തിൽ ഉത്തരം ഉറപ്പിക്കാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-25-Q3",
+    "paperId": "HC-DAILY-2027-01-25",
+    "questionNumber": 3,
+    "topic": "Question Tags",
+    "topicDetail": "'has got' (= has obtained, present perfect) takes the auxiliary 'has' in the tag",
+    "difficulty": "medium",
+    "questionText": "Choose the correct Question Tag to complete the sentence.\nYour sister has got a new job in Bengaluru, ____________",
+    "optionA": "doesn't she?",
+    "optionB": "isn't she?",
+    "optionC": "didn't she?",
+    "optionD": "hasn't she?",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) hasn't she?\n\n• 'has got a new job' = പുതിയ ജോലി കിട്ടിയിട്ടുണ്ട് (has obtained). ഇവിടെ 'has' ഒരു auxiliary ആണ്, 'got' main verb (get-ന്റെ V3).\n• Auxiliary ഉള്ള വാക്യത്തിൽ അതേ auxiliary തന്നെ tag-ൽ വരും.\n• Positive statement → negative tag: 'has' → 'hasn't'. Subject 'Your sister' → 'she'. അതിനാൽ 'hasn't she?'",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Positive statement + auxiliary → negative tag (same auxiliary + n't + pronoun)\n• has + V3 (has got, has finished, has gone) → hasn't he/she/it?\n• have + V3 → haven't I/you/we/they?\n• Auxiliary ഇല്ലാത്ത Simple Present/Past വാക്യത്തിന് മാത്രമേ do/does/did വേണ്ടൂ: 'She works in Bengaluru, doesn't she?'\n• 'have' action അർഥത്തിൽ ('had breakfast') വന്നാൽ do-tag വേണം: 'You had breakfast, didn't you?' — പക്ഷേ have + V3 ആണെങ്കിൽ have-tag തന്നെ.\n• ⭐ PSC ആവർത്തനം: has/have/had ഉള്ള tag ചോദ്യങ്ങൾ PSC പല രൂപത്തിൽ ചോദിച്ചിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. Your brother has got his driving licence, hasn't he?\n  2. The guests have arrived, haven't they?\n  3. Anu works at the post office, doesn't she?",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) doesn't she?\n• 'does' auxiliary ഇല്ലാത്ത Simple Present വാക്യത്തിനുള്ളതാണ്; ഇവിടെ 'has' എന്ന auxiliary ഉണ്ട്.\n• 🪤 PSC Trap: 'has' കണ്ട് 'Simple Present ആണ്, does വേണം' എന്ന് തെറ്റിദ്ധരിപ്പിക്കാൻ.\n\n(B) isn't she?\n• 'is' വാക്യത്തിൽ ഇല്ല; tag-ലെ auxiliary വാക്യത്തിലേതുമായി ചേരണം.\n• 🪤 PSC Trap: 'She's got' എന്ന ചുരുക്കരൂപത്തിലെ 's' 'is' ആണെന്ന് കരുതുന്നവർക്ക്.\n\n(C) didn't she?\n• 'got' get-ന്റെ past രൂപമാണെന്ന് കരുതി past tag ചേർക്കുന്നത് തെറ്റാണ്; വാക്യം Present Perfect ആണ് ('has got').\n• 🪤 PSC Trap: 'got' എന്ന വാക്ക് കണ്ട് tense മാറിപ്പോകാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"HAS പിന്നിൽ V3 ഉണ്ടോ? എങ്കിൽ HASN'T\" — has + got / gone / done → hasn't.\n• Rule family: has + V3 / has got → hasn't | has to → doesn't | has (കഴിക്കുക/എടുക്കുക) → doesn't | had better → hadn't.\n• PSC exam strategy: tag ചോദ്യത്തിൽ ആദ്യം വാക്യത്തിലെ auxiliary കണ്ടെത്തുക (is/are/can/will/has + V3/has got…). auxiliary ഉണ്ടെങ്കിൽ അതുതന്നെ tag-ൽ; ഇല്ലെങ്കിൽ do/does/did. 'has/have' ഒറ്റയ്ക്ക് (V3 ഇല്ലാതെ) ഉടമസ്ഥത കാണിക്കുമ്പോൾ PSC keys രണ്ടു രീതിയിലും കണ്ടിട്ടുണ്ട് — അപ്പോൾ options ശ്രദ്ധിച്ചു നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-25-Q4",
+    "paperId": "HC-DAILY-2027-01-25",
+    "questionNumber": 4,
+    "topic": "Subject-Verb Agreement",
+    "topicDetail": "two titles with one article ('The secretary and treasurer') = one person -> singular verb",
+    "difficulty": "medium",
+    "questionText": "Choose the correct verb to complete the sentence.\nThe secretary and treasurer of our residents' association ____________ resigned from the post.",
+    "optionA": "have",
+    "optionB": "are",
+    "optionC": "has",
+    "optionD": "were",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) has\n\n• 'The secretary and treasurer' — രണ്ടു പദവികൾക്കും കൂടി ഒരു 'The' മാത്രം. അതിനർഥം ഒരേ വ്യക്തിയാണ് secretary-യും treasurer-ഉം.\n• ഒരു വ്യക്തി → singular subject → singular verb 'has'.\n• 'resigned from the post' (ഒരു post) എന്ന ഭാഗവും ഒരാളെയാണ് സൂചിപ്പിക്കുന്നത്.\n• 'has resigned' = Present Perfect, singular.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: The + Title1 + and + Title2 (ഒരു article; രണ്ടും singular പദവികൾ) = ഒരാൾ → singular verb | The + Title1 + and + the + Title2 (രണ്ട് article) = രണ്ടുപേർ → plural verb\n• 'and' കൊണ്ട് ചേർത്ത മറ്റു subjects സാധാരണ plural: 'Mangoes and oranges are…', 'Ravi and Anu are…'\n• The poet and novelist is coming. (ഒരാൾ — കവിയും നോവലിസ്റ്റും)\n• The poet and the novelist are coming. (രണ്ടുപേർ)\n• ഇതേ രീതി: The principal and manager, The editor and publisher, My friend and guide.\n• ⭐ PSC ആവർത്തനം: 'and' കൊണ്ട് ചേർത്ത subject-ന്റെ agreement — ഒരാളാണോ രണ്ടുപേരാണോ — PSC-യുടെ ഇഷ്ട ചോദ്യമാണ്.\n• ഉദാഹരണ sentences:\n  1. The editor and publisher of the magazine has announced a new issue.\n  2. The editor and the publisher have signed the agreement.\n  3. My teacher and guide has always supported me.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) have\n• Plural verb; രണ്ടുപേരായിരുന്നെങ്കിൽ ('The secretary and the treasurer') മാത്രമേ ശരിയാകൂ.\n• 🪤 PSC Trap: 'and' കണ്ടാൽ ഉടനെ plural എന്ന ശീലം മുതലെടുക്കുന്ന കെണി.\n\n(B) are\n• Plural ആണ്; കൂടാതെ 'are resigned' active voice-ൽ 'രാജിവെച്ചു' എന്ന അർഥം നൽകില്ല.\n• 🪤 PSC Trap: 'and' + plural ശീലം.\n\n(D) were\n• Plural past form; ഒരാളായ subject-മായി ചേരില്ല, 'were resigned' എന്ന ഘടനയും ഇവിടെ ചേരില്ല.\n• 🪤 PSC Trap: 'resigned' past ആയതുകൊണ്ട് past auxiliary തിരഞ്ഞെടുക്കാൻ തോന്നിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"രണ്ടു പദവി, ഒരു THE = ഒരു ആൾ; രണ്ടു പദവി, രണ്ടു THE = രണ്ടു പേർ\" (secretary, treasurer, poet, editor പോലുള്ള singular titles-ന് മാത്രം).\n• Rule family: ഒരു ആശയമായ ജോഡികളും singular — Bread and butter is…, Slow and steady wins the race.\n• PSC exam strategy: 'and' കൊണ്ട് ചേർത്ത subject സാധാരണ plural ആണ് ('Mangoes and oranges are…'). ഒരാളാകാൻ കഴിയുന്ന രണ്ടു singular titles ('The secretary and treasurer') വന്നാൽ മാത്രം രണ്ടാമത്തെ title-ന് മുൻപ് 'the' ഉണ്ടോ എന്ന് നോക്കുക — ഇല്ലെങ്കിൽ ഒരാൾ, singular verb; ഉണ്ടെങ്കിൽ രണ്ടുപേർ, plural verb. ഒരൊറ്റ ആശയമായ ജോഡികൾ (Bread and butter) singular."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-25-Q5",
+    "paperId": "HC-DAILY-2027-01-25",
+    "questionNumber": 5,
+    "topic": "Articles",
+    "topicDetail": "'a few' (some, positive) vs 'few' (hardly any, negative) — context decides",
+    "difficulty": "medium",
+    "questionText": "Choose the correct article to fill in the blank.\nDon't worry about finding a room in Delhi; I have ____________ few friends there.",
+    "optionA": "the",
+    "optionB": "a",
+    "optionC": "an",
+    "optionD": "no article is needed",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) a\n\n• 'Don't worry' — വിഷമിക്കേണ്ട എന്ന് പറയുന്നത് ഡൽഹിയിൽ സഹായിക്കാൻ കുറച്ചു സുഹൃത്തുക്കൾ ഉണ്ട് എന്നതുകൊണ്ടാണ്.\n• 'a few' = കുറച്ചു പേർ ഉണ്ട് (some) — positive അർഥം.\n• 'few' (article ഇല്ലാതെ) = മിക്കവാറും ആരുമില്ല (hardly any) — negative അർഥം; അത് 'Don't worry'-യുമായി ചേരില്ല.\n• അതിനാൽ 'I have a few friends there.'",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: a few / a little = കുറച്ചുണ്ട് (positive) | few / little = മിക്കവാറും ഇല്ല (negative) | the few / the little = ഉള്ള കുറച്ചെല്ലാം (specific)\n• few, a few → countable nouns (friends, books)\n• little, a little → uncountable nouns (time, milk, money)\n• 'the few' സാധാരണ പിന്നാലെ ഒരു വിശദീകരണം (who…, that…) വരുമ്പോൾ: 'The few friends I have there are very helpful.'\n• ⭐ PSC ആവർത്തനം: few / a few / the few — little / a little / the little വ്യത്യാസം PSC determiner ചോദ്യങ്ങളിൽ വരാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. There is a little milk in the fridge; you can make tea.\n  2. Few people attended the meeting, so it was postponed.\n  3. He spent the little money he had on books.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) the\n• 'the few' ഒരു പ്രത്യേക (already known) കൂട്ടത്തെ സൂചിപ്പിക്കും; ഇവിടെ അങ്ങനെ ഒരു സൂചനയോ പിന്നാലെ വിശദീകരണമോ ഇല്ല.\n• 🪤 PSC Trap: 'the' എപ്പോഴും സുരക്ഷിതം എന്ന് കരുതുന്നവർക്ക്.\n\n(C) an\n• 'an' vowel sound-ൽ തുടങ്ങുന്ന വാക്കിന് മുൻപ് മാത്രം; 'few' consonant sound (/f/) ൽ തുടങ്ങുന്നു.\n• 🪤 PSC Trap: a/an option ഒന്നിച്ചുനിർത്തി ശ്രദ്ധ തെറ്റിക്കാൻ.\n\n(D) no article is needed\n• 'I have few friends there' = അവിടെ മിക്കവാറും സുഹൃത്തുക്കളില്ല — വ്യാകരണപരമായി ശരിയാണെങ്കിലും 'Don't worry' എന്ന അർഥത്തിന് നേർവിപരീതം.\n• 🪤 PSC Trap: വാക്യം grammar-ൽ ശരിയാണെന്ന് മാത്രം നോക്കി അർഥം ശ്രദ്ധിക്കാത്തവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"A ഉണ്ടെങ്കിൽ 'ഉണ്ട്', A ഇല്ലെങ്കിൽ 'ഇല്ലെന്നുതന്നെ'\" — a few = കുറച്ചുണ്ട്, few = മിക്കവാറും ഇല്ല.\n• Word family: few / a few / the few (countable) | little / a little / the little (uncountable).\n• PSC exam strategy: ഇത്തരം ചോദ്യങ്ങളിൽ grammar മാത്രം പോരാ, അർഥം നോക്കുക — 'കുറച്ചെങ്കിലും ഉണ്ട്' (some, even if not many) ആണെങ്കിൽ a few / a little / only a few; 'മിക്കവാറും ഇല്ല' (almost none) ആണെങ്കിൽ few / little. 'but not enough' പോലെയുള്ള ഭാഗം വന്നാലും 'കുറച്ചുണ്ട്' എന്നാണ് അർഥമെങ്കിൽ 'a' തന്നെ."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-25-Q6",
+    "paperId": "HC-DAILY-2027-01-25",
+    "questionNumber": 6,
+    "topic": "Phrasal Verbs",
+    "topicDetail": "set in = begin and continue (of a season, weather, illness)",
+    "difficulty": "medium",
+    "questionText": "Complete the sentence with the right phrasal verb.\nThe farmers are hurrying to harvest the paddy before the monsoon ____________.",
+    "optionA": "sets in",
+    "optionB": "sets off",
+    "optionC": "sets about",
+    "optionD": "sets aside",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) sets in\n\n• 'set in' = (മഴക്കാലം, തണുപ്പ്, രോഗം പോലെയുള്ളവ) ആരംഭിച്ച് കുറേക്കാലം തുടരുക.\n• 'before the monsoon sets in' = കാലവർഷം തുടങ്ങുന്നതിന് മുൻപ് — കർഷകർ നെല്ല് കൊയ്യാൻ ധൃതി കൂട്ടുന്നത് അതുകൊണ്ടാണ്.\n• 'The monsoon sets in', 'Winter has set in' എന്നിങ്ങനെ കാലാവസ്ഥയോടൊപ്പം സ്ഥിരം വരുന്ന phrasal verb ആണിത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: set in = ആരംഭിച്ച് തുടരുക (season / weather / illness / a bad feeling)\n• set + particle മാറുമ്പോൾ അർഥം പൂർണമായി മാറും:\n  – set in → ആരംഭിച്ച് തുടരുക\n  – set off → യാത്ര പുറപ്പെടുക; (ഒന്നിനെ) പൊട്ടിത്തെറിപ്പിക്കുക/തുടക്കമിടുക\n  – set about → (ഒരു ജോലി) ചെയ്യാൻ തുടങ്ങുക\n  – set aside → മാറ്റിവെക്കുക, കരുതിവെക്കുക\n  – set out → യാത്ര പുറപ്പെടുക\n• ⭐ PSC ആവർത്തനം: ഒരേ base verb-ന്റെ പല particles options ആയി നൽകുന്നത് PSC-യുടെ സ്ഥിരം രീതിയാണ്.\n• ഉദാഹരണ sentences:\n  1. The monsoon usually sets in over Kerala in the first week of June.\n  2. After the long walk, tiredness began to set in.\n  3. Winter has set in early in the hills this year.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) sets off\n• set off = യാത്ര പുറപ്പെടുക / പൊട്ടിത്തെറിപ്പിക്കുക (ഉദാ: We set off at dawn).\n• കാലവർഷം 'യാത്ര പുറപ്പെടുന്നില്ല' — അർഥം ചേരില്ല.\n• 🪤 PSC Trap: 'start' എന്ന അർഥം പൊതുവായി ഉള്ളതുകൊണ്ട് ആശയക്കുഴപ്പമുണ്ടാക്കാൻ.\n\n(C) sets about\n• set about = ഒരു ജോലി ചെയ്യാൻ തുടങ്ങുക; പിന്നാലെ object/V-ing വേണം (set about cleaning the house).\n• 🪤 PSC Trap: 'തുടങ്ങുക' എന്ന പൊതു അർഥം വീണ്ടും.\n\n(D) sets aside\n• set aside = മാറ്റിവെക്കുക / കരുതിവെക്കുക (set aside some money).\n• 🪤 PSC Trap: പരിചിതമായ phrasal verb ആയതുകൊണ്ട് ധൃതിയിൽ തിരഞ്ഞെടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"മഴ IN ആയി — പിന്നെ പോകില്ല\" — set IN = വന്ന് ഇരിപ്പുറപ്പിക്കുക.\n• Word family: set in / set off / set out / set about / set aside / set up (സ്ഥാപിക്കുക).\n• PSC exam strategy: ബ്ലാങ്കിന് മുൻപുള്ള subject നോക്കുക — monsoon, winter, rain, darkness, fatigue പോലുള്ളവ subject ആണെങ്കിൽ 'set in' ആദ്യം പരിഗണിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-25-Q7",
+    "paperId": "HC-DAILY-2027-01-25",
+    "questionNumber": 7,
+    "topic": "Synonyms",
+    "topicDetail": "terse = brief and abrupt; synonym curt",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of the word in italics.\nWhen the reporters asked about the delay, the officer gave a __terse__ reply and walked away.",
+    "optionA": "lengthy",
+    "optionB": "polite",
+    "optionC": "confused",
+    "optionD": "curt",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) curt\n\n• 'terse' = വളരെ ചുരുക്കി, പലപ്പോഴും മയമില്ലാതെ പറഞ്ഞ (brief and abrupt) — അൽപ്പം പരുക്കൻ മറുപടി.\n• 'curt' എന്നതിനും ഇതേ അർഥം: ചുരുക്കവും തണുത്തതുമായ മറുപടി.\n• റിപ്പോർട്ടർമാരുടെ ചോദ്യത്തിന് വളരെ ചുരുക്കി മറുപടി പറഞ്ഞ് ഓഫീസർ പോയി — അതാണ് 'terse reply'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: terse = curt = short and sharp (ചുരുക്കവും മയമില്ലാത്തതും)\n• Related words: brusque, abrupt, laconic (കുറച്ചു വാക്കുകൾ മാത്രം ഉപയോഗിക്കുന്ന).\n• Opposite family: verbose, wordy, long-winded (വളരെയധികം വാക്കുകൾ).\n• Etymology hint: 'terse' ലാറ്റിൻ 'tersus' (തുടച്ച് വൃത്തിയാക്കിയ) എന്നതിൽ നിന്ന് — അനാവശ്യ വാക്കുകൾ തുടച്ചുമാറ്റിയ സംസാരം.\n• ⭐ PSC ആവർത്തനം: സംസാര രീതി (manner of speaking) കാണിക്കുന്ന adjectives synonym/antonym ചോദ്യങ്ങളിൽ വരാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The manager sent a terse email: 'Report by ten.'\n  2. She gave a curt nod and closed the door.\n  3. His answers in the interview were terse but accurate.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) lengthy\n• lengthy = നീണ്ട, ദീർഘമായ — terse-ന്റെ വിപരീതം (antonym).\n• 🪤 PSC Trap: Synonym ചോദ്യത്തിൽ antonym ഒളിപ്പിക്കുന്ന പതിവ് കെണി.\n\n(B) polite\n• polite = മര്യാദയുള്ള; terse reply-ൽ മയമോ മര്യാദയോ ഇല്ല എന്നതാണ് സൂചന.\n• 🪤 PSC Trap: 'reply' എന്ന വാക്കിനൊപ്പം സ്വാഭാവികമായി ചേരുന്ന ഒരു adjective നൽകി വഴിതെറ്റിക്കാൻ.\n\n(C) confused\n• confused = ആശയക്കുഴപ്പമുള്ള; terse മറുപടി വ്യക്തവും ചുരുക്കവുമാണ്.\n• 🪤 PSC Trap: 'delay'-യെക്കുറിച്ചുള്ള ചോദ്യം കണ്ട് ഓഫീസർ ആശയക്കുഴപ്പത്തിലായിരുന്നു എന്ന് ഊഹിക്കുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"TERSE = TEXT message\" — ടെക്സ്റ്റ് മെസേജ് പോലെ ചുരുക്കവും നേരിട്ടും.\n• Word family: terse, curt, brusque, laconic ↔ verbose, wordy, garrulous.\n• PSC exam strategy: Synonym ചോദ്യത്തിൽ ആദ്യം വ്യക്തമായ antonym (ഇവിടെ lengthy) വെട്ടിക്കളയുക; പിന്നെ വാക്യത്തിലെ സന്ദർഭം (walked away) നോക്കി ബാക്കിയുള്ളതിൽനിന്ന് തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-25-Q8",
+    "paperId": "HC-DAILY-2027-01-25",
+    "questionNumber": 8,
+    "topic": "Antonyms",
+    "topicDetail": "lethal (deadly) vs harmless",
+    "difficulty": "easy",
+    "questionText": "Choose the antonym of the word in italics.\nThe bite of a king cobra can be __lethal__ if the victim does not get anti-venom in time.",
+    "optionA": "deadly",
+    "optionB": "harmless",
+    "optionC": "painful",
+    "optionD": "sudden",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) harmless\n\n• 'lethal' = മരണത്തിന് കാരണമാകുന്ന, മാരകമായ (deadly / fatal).\n• അതിന്റെ വിപരീതം 'harmless' = യാതൊരു ദോഷവും വരുത്താത്ത.\n• രാജവെമ്പാലയുടെ കടി കൃത്യസമയത്ത് anti-venom കിട്ടിയില്ലെങ്കിൽ മാരകമാകാം (lethal); വിഷമില്ലാത്ത ഒരു പാമ്പിന്റെ കടി സാധാരണ harmless ആയിരിക്കും.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: lethal = deadly = fatal = mortal ↔ harmless = innocuous = safe\n• Etymology hint: ലാറ്റിൻ 'letum' (മരണം) — lethal = മരണം കൊണ്ടുവരുന്ന.\n• Collocations: a lethal dose (മാരകമായ അളവ്), a lethal weapon, lethal injection.\n• ⭐ PSC ആവർത്തനം: Antonym ചോദ്യങ്ങളിൽ synonym (deadly) തന്നെ option ആയി വരുന്നത് PSC-യിൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. A lethal dose of the pesticide can kill a cow.\n  2. Most spiders in our gardens are harmless.\n  3. Carbon monoxide can be lethal even in small amounts.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) deadly\n• deadly = മാരകമായ — lethal-ന്റെ synonym ആണ്, antonym അല്ല.\n• 🪤 PSC Trap: Antonym ചോദ്യത്തിൽ synonym നൽകുന്ന ഏറ്റവും സാധാരണ കെണി.\n\n(C) painful\n• painful = വേദനയുണ്ടാക്കുന്ന; ഒരു കടി painful-ഉം lethal-ഉം ആകാം. വിപരീത അർഥമല്ല.\n• 🪤 PSC Trap: പാമ്പുകടിയുമായി ബന്ധമുള്ള വാക്ക് നൽകി ആശയക്കുഴപ്പമുണ്ടാക്കാൻ.\n\n(D) sudden\n• sudden = പെട്ടെന്നുള്ള; സമയത്തെക്കുറിച്ചുള്ള വാക്ക്, അപകടത്തിന്റെ അളവിനെക്കുറിച്ചല്ല.\n• 🪤 PSC Trap: 'in time' എന്ന ഭാഗം കണ്ട് സമയവുമായി ബന്ധിപ്പിക്കുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"LETHAL = LET-HELL\" — നരകത്തിലേക്ക് (മരണത്തിലേക്ക്) കൊണ്ടുപോകുന്നത്!\n• Word family: lethal, fatal, mortal, deadly ↔ harmless, innocuous, benign, non-toxic.\n• PSC exam strategy: Antonym ചോദ്യത്തിൽ ആദ്യം synonym ഏതെന്ന് കണ്ടെത്തി ഒഴിവാക്കുക; പിന്നെ ബാക്കി options-ൽ നേർ വിപരീതം ഏതെന്ന് നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-25-Q9",
+    "paperId": "HC-DAILY-2027-01-25",
+    "questionNumber": 9,
+    "topic": "One Word Substitutes",
+    "topicDetail": "invigilator = a person who supervises candidates during an examination",
+    "difficulty": "medium",
+    "questionText": "Choose the most suitable one-word substitute for the phrase in italics.\nBefore the exam began, __the person who watches over the candidates in the hall__ checked our hall tickets.",
+    "optionA": "the invigilator",
+    "optionB": "the examinee",
+    "optionC": "the evaluator",
+    "optionD": "the registrar",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) the invigilator\n\n• Invigilator = പരീക്ഷാഹാളിൽ ഉദ്യോഗാർഥികളെ നിരീക്ഷിക്കുന്ന (കോപ്പിയടി തടയുന്ന, ഹാൾ ടിക്കറ്റ് പരിശോധിക്കുന്ന) വ്യക്തി.\n• PSC പരീക്ഷയിൽ ഹാൾ ടിക്കറ്റ് പരിശോധിച്ച് ഒപ്പിടുന്നതും OMR ഷീറ്റ് വിതരണം ചെയ്യുന്നതും invigilator ആണ്.\n• Etymology: ലാറ്റിൻ 'vigilare' (ഉണർന്നിരിക്കുക, ശ്രദ്ധിക്കുക) — vigilant എന്ന വാക്കിന്റെ അതേ വേര്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: invigilator = exam hall-ൽ നിരീക്ഷിക്കുന്നയാൾ | examinee = പരീക്ഷ എഴുതുന്നയാൾ | evaluator = ഉത്തരക്കടലാസ് പരിശോധിക്കുന്നയാൾ | examiner = പരീക്ഷ നടത്തുന്ന/ചോദ്യം തയ്യാറാക്കുന്ന/മൂല്യനിർണയം ചെയ്യുന്നയാൾ\n• Verb: invigilate (പരീക്ഷ നിരീക്ഷിക്കുക); Noun: invigilation.\n• Related root (vigil = ഉണർവ്): vigilant (ജാഗ്രതയുള്ള), vigilance (ജാഗ്രത), vigil (രാത്രി മുഴുവൻ ഉണർന്നിരിക്കൽ).\n• ⭐ PSC ആവർത്തനം: തൊഴിൽ/വ്യക്തിയെ സൂചിപ്പിക്കുന്ന one-word substitutes PSC-യിൽ വളരെ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. The invigilator asked us to keep our mobile phones outside the hall.\n  2. Each examinee must sign the attendance sheet.\n  3. Two teachers were appointed to invigilate the board exam.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) the examinee\n• examinee = പരീക്ഷ എഴുതുന്നയാൾ (candidate) — നിരീക്ഷിക്കുന്നയാളല്ല, നിരീക്ഷിക്കപ്പെടുന്നയാളാണ്.\n• 🪤 PSC Trap: -ee (ലഭിക്കുന്നയാൾ: employee, trainee) എന്ന suffix ശ്രദ്ധിക്കാത്തവർക്ക്.\n\n(C) the evaluator\n• evaluator = ഉത്തരക്കടലാസ് മൂല്യനിർണയം ചെയ്യുന്നയാൾ; പരീക്ഷ കഴിഞ്ഞാണ് ജോലി.\n• 🪤 PSC Trap: പരീക്ഷയുമായി ബന്ധമുള്ള മറ്റൊരു പദവി നൽകി ആശയക്കുഴപ്പമുണ്ടാക്കാൻ.\n\n(D) the registrar\n• registrar = സർവകലാശാലയിലോ ഓഫീസിലോ രേഖകൾ സൂക്ഷിക്കുന്ന ഭരണ ഉദ്യോഗസ്ഥൻ.\n• 🪤 PSC Trap: ഔദ്യോഗികമായി തോന്നുന്ന പദവി ആയതുകൊണ്ട് തിരഞ്ഞെടുക്കാൻ തോന്നിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"In-VIGIL-ator = VIGILANCE ഓഫീസർ ഹാളിൽ\" — ജാഗ്രതയോടെ നിരീക്ഷിക്കുന്നയാൾ.\n• Word family: -er/-or = ചെയ്യുന്നയാൾ (examiner, invigilator) | -ee = സാധാരണ സ്വീകരിക്കുന്നയാൾ / വിധേയനാകുന്നയാൾ (examinee, employee, nominee) — refugee, devotee പോലെ ചില അപവാദങ്ങളുമുണ്ട്.\n• PSC exam strategy: വ്യക്തിയെക്കുറിച്ചുള്ള OWS-ൽ phrase-ലെ ക്രിയ (watches over / evaluates / writes) കൃത്യമായി കണ്ടെത്തി, ആ ജോലി ചെയ്യുന്ന വാക്ക് തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-25-Q10",
+    "paperId": "HC-DAILY-2027-01-25",
+    "questionNumber": 10,
+    "topic": "Spelling",
+    "topicDetail": "Cinnamon: double n, single m, ends in -on",
+    "difficulty": "medium",
+    "questionText": "Choose the correctly spelt word.",
+    "optionA": "Cinammon",
+    "optionB": "Cinnamom",
+    "optionC": "Cinnamon",
+    "optionD": "Cinamon",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Cinnamon\n\n• Cinnamon = കറുവപ്പട്ട — നമ്മുടെ അടുക്കളയിലെ പരിചിതമായ സുഗന്ധവ്യഞ്ജനം.\n• ശരിയായ spelling: C-I-N-N-A-M-O-N — നടുവിൽ 'nn' (രണ്ട് n), പിന്നെ ഒറ്റ 'm', അവസാനം '-on'.\n• Cin-na-mon എന്ന് മൂന്നായി പിരിച്ചാൽ എളുപ്പം ഓർക്കാം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: CIN + NA + MON → Cinnamon (NN ആദ്യം, M ഒറ്റയ്ക്ക്)\n• Etymology hint: ഗ്രീക്ക് 'kinnamōmon' വഴി ലാറ്റിനിലൂടെ ഇംഗ്ലീഷിലെത്തി.\n• Double letter എവിടെ എന്നതാണ് ഇത്തരം spelling ചോദ്യങ്ങളുടെ കാതൽ — ഇരട്ടിക്കേണ്ടത് n ആണ്, m അല്ല.\n• ⭐ PSC ആവർത്തനം: Double consonant എവിടെ വരും എന്ന് ചോദിക്കുന്ന spelling ചോദ്യങ്ങൾ PSC-യിൽ സ്ഥിരമാണ്.\n• ഉദാഹരണ sentences:\n  1. Farmers in Kerala grow pepper, cardamom and cinnamon.\n  2. Grandmother adds a stick of cinnamon to the biriyani.\n  3. Cinnamon is made from the dried bark of a tree.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Cinammon\n• Double letter സ്ഥാനം മാറിപ്പോയി — n ഒറ്റയും m ഇരട്ടയും ആയി.\n• 🪤 PSC Trap: ഉച്ചാരണത്തിൽ 'm' നീട്ടി കേൾക്കുന്നതുകൊണ്ട് mm എന്ന് എഴുതാൻ തോന്നും.\n\n(B) Cinnamom\n• അവസാനം '-mom' എന്നെഴുതി; ശരി '-mon' ആണ്.\n• 🪤 PSC Trap: 'Cardamom'-ന്റെ അവസാനം ഓർമയിൽ കലർന്നുപോകാൻ.\n\n(D) Cinamon\n• ഒരു 'n' വിട്ടുപോയി; നടുവിൽ 'nn' വേണം.\n• 🪤 PSC Trap: ഉച്ചരിക്കുമ്പോൾ ഒരു n മാത്രം കേൾക്കുന്നതുകൊണ്ട്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"Cin-NN-a-MON\" — നടുവിൽ NN, പിന്നെ ഒറ്റ M, അവസാനം -ON.\n• Spice family spellings ഒന്നിച്ചു പഠിക്കുക: Cinnamon, Cardamom (അവസാനം -mom), Turmeric, Clove, Nutmeg, Pepper.\n• PSC exam strategy: Spelling options-ൽ ആദ്യം double letters ഏതൊക്കെ വ്യത്യസ്തമാണെന്ന് താരതമ്യം ചെയ്യുക; പിന്നെ അവസാന അക്ഷരങ്ങൾ (-mon / -mom) പരിശോധിക്കുക."
+    }
   }
 ]
