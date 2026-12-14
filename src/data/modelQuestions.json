@@ -32419,5 +32419,205 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Minimum Retail Price\n• 'Minimum' (ഏറ്റവും കുറഞ്ഞ) അല്ല, 'Maximum' (പരമാവധി) ആണ്. കടക്കാരന് കുറച്ച് വിൽക്കാം, കൂടുതൽ വിൽക്കാൻ പാടില്ല. അതുകൊണ്ട് ഇത് പരമാവധി വിലയാണ്.\n• 🪤 PSC Trap: ബാക്കി രണ്ട് വാക്കും ശരിയായതുകൊണ്ട് ഏറ്റവും അപകടകരമായ option. M = Maximum എന്ന് ഉറപ്പിക്കുക.\n\n(C) Market Rate Price\n• ഇങ്ങനെ ഒരു ഔദ്യോഗിക പേര് ഇല്ല. 'Retail' എന്ന വാക്ക് ഇതിലില്ല.\n• 🪤 PSC Trap: M-R-P അക്ഷരങ്ങൾ ഒത്തുവരുന്ന, കേൾക്കാൻ ശരിയെന്ന് തോന്നുന്ന ഒരു രൂപം.\n\n(D) Maximum Rate of Purchase\n• 'Maximum' ശരിയാണ്, പക്ഷേ ബാക്കി തെറ്റാണ്. MRP-യിൽ 'Retail', 'Price' എന്നീ വാക്കുകളാണ് ഉള്ളത്.\n• 🪤 PSC Trap: ആദ്യത്തെ വാക്ക് മാത്രം ഓർമ്മയുള്ളവരെ പിടിക്കാൻ.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"MRP = കടക്കാരന്റെ MAXIMUM ലിമിറ്റ്!\" അതിന് മുകളിൽ ഒരു രൂപ പോലും വാങ്ങാൻ പാടില്ല.\n• Abbreviation family (വാങ്ങൽ / ബാങ്കിങ്): MRP, GST, UPI, ATM, OTP, PIN, EMI.\n• PSC exam strategy: Abbreviation ചോദ്യത്തിൽ ഓരോ അക്ഷരവും ഒത്തുനോക്കുക. ഒരേ അക്ഷരത്തിൽ തുടങ്ങുന്ന രണ്ട് വാക്കുകൾ (Maximum / Minimum) കണ്ടാൽ അർഥം വെച്ച് തീരുമാനിക്കുക."
     }
+  },
+  {
+    "id": "HC-DAILY-2027-01-23-Q1",
+    "paperId": "HC-DAILY-2027-01-23",
+    "questionNumber": 1,
+    "topic": "Auxiliary Verbs",
+    "topicDetail": "'so + auxiliary + subject' (positive agreement), auxiliary matching the simple past",
+    "difficulty": "medium",
+    "questionText": "Choose the correct auxiliary to complete the sentence.\nMeera passed the LDC examination last year, and so __________ her younger brother.",
+    "optionA": "was",
+    "optionB": "did",
+    "optionC": "has",
+    "optionD": "had",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) did\n\n• 'X ചെയ്തു, Y-ഉം അതുപോലെ ചെയ്തു' എന്ന് പറയാൻ English-ൽ 'so + auxiliary + subject' എന്ന ചെറിയ രൂപം ഉപയോഗിക്കുന്നു.\n• ആദ്യ ഭാഗത്തെ verb 'passed' ആണ്. ഇത് simple past tense ആണ്, കൂടെ ഒരു auxiliary-യും ഇല്ല.\n• Simple past-ലെ ഇത്തരം verb-നെ തിരിച്ച് പറയുമ്പോൾ 'did' വരും: Meera passed ..., and so did her younger brother. (= her brother also passed)\n• 'so'-ക്ക് ശേഷം auxiliary ആദ്യം, subject പിന്നെ എന്ന ക്രമവും (inversion) ശ്രദ്ധിക്കുക.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Positive → and so + aux + subject  |  Negative → and neither / nor + aux + subject\n• ആദ്യ clause-ൽ ഉള്ള auxiliary തന്നെ രണ്ടാം ഭാഗത്ത് ആവർത്തിക്കണം:\n  – be (is/am/are/was/were) ഉണ്ടെങ്കിൽ അതുതന്നെ: Anu was tired, and so was I.\n  – have/has/had ഉണ്ടെങ്കിൽ അതുതന്നെ: They have finished, and so have we.\n  – Modal (can, will, should...) ഉണ്ടെങ്കിൽ അതുതന്നെ: She can swim, and so can her sister.\n  – Auxiliary ഇല്ലാത്ത simple present / simple past ആണെങ്കിൽ do / does / did: Ravi likes cricket, and so do I.\n• Negative വാക്യത്തിന് 'neither / nor': I don't like tea, and neither does my wife.\n• ⭐ PSC ആവർത്തനം: So / Neither + auxiliary ചോദ്യങ്ങളിൽ tense പൊരുത്തമാണ് പ്രധാനമായി പരീക്ഷിക്കുന്നത്.\n• ഉദാഹരണ sentences:\n  1. My father reads the newspaper every morning, and so does my mother.\n  2. The bus was late, and so was the train.\n  3. Arun had already left, and so had his friends.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) was\n• ആദ്യ ഭാഗത്ത് 'be' verb ഉണ്ടെങ്കിൽ മാത്രമേ 'so was' വരൂ (Meera was happy, and so was her brother).\n• ഇവിടെ 'passed' എന്ന action verb ആണ്, 'was' ഇല്ല.\n• 🪤 PSC Trap: 'last year' എന്ന past സൂചന കണ്ട് ഏതെങ്കിലും past form മതി എന്ന് കരുതുന്നവരെ പിടിക്കാൻ.\n\n(C) has\n• 'has' present perfect കാണിക്കുന്നു (Meera has passed ..., and so has her brother).\n• 'last year' പോലെ കഴിഞ്ഞുപോയ ഒരു നിശ്ചിത സമയം ഉള്ളതിനാൽ ഇവിടെ simple past ആണ് വേണ്ടത്.\n• 🪤 PSC Trap: 'passed' എന്നതിനെ 'has passed' ആയി മനസ്സിൽ വായിച്ചാൽ തെറ്റും.\n\n(D) had\n• 'so had' വരണമെങ്കിൽ ആദ്യ ഭാഗം past perfect ആകണം (Meera had passed ...).\n• ഇവിടെ simple past ആയതിനാൽ 'had' ചേരില്ല.\n• 🪤 PSC Trap: 'did'-ഉം 'had'-ഉം രണ്ടും past ആയതിനാൽ ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"കണ്ണാടി നിയമം\" — ആദ്യ ഭാഗത്തെ auxiliary കണ്ണാടിയിൽ എന്നപോലെ രണ്ടാം ഭാഗത്ത് തെളിയണം. Auxiliary കാണാനില്ലെങ്കിൽ do / does / did വിളിക്കുക!\n• Rule family: so do I / so did I / so was I / so have I / so can I | neither do I / nor did he.\n• PSC exam strategy: ആദ്യം ആദ്യ clause-ലെ verb നോക്കുക. auxiliary ആയി be / have / modal ഉണ്ടോ? ഉണ്ടെങ്കിൽ അതുതന്നെ. ഇല്ലെങ്കിൽ tense നോക്കി do / does / did തിരഞ്ഞെടുക്കുക. ഇത് ഓർത്തിരുന്നാൽ ഈ ചോദ്യം ഒരിക്കലും miss ആകില്ല."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-23-Q2",
+    "paperId": "HC-DAILY-2027-01-23",
+    "questionNumber": 2,
+    "topic": "Infinitive and Gerunds",
+    "topicDetail": "perfect infinitive (to have + V3) after 'seem' for an earlier action",
+    "difficulty": "hard",
+    "questionText": "Choose the correct option to complete the sentence.\nAnu looks worried; she seems __________ her purse on the bus this morning.",
+    "optionA": "to have lost",
+    "optionB": "losing",
+    "optionC": "to lose",
+    "optionD": "have lost",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) to have lost\n\n• 'seems' ഇപ്പോഴത്തെ കാര്യം കാണിക്കുന്നു (ഇപ്പോൾ Anu വിഷമത്തിൽ കാണപ്പെടുന്നു).\n• പക്ഷേ പേഴ്സ് നഷ്ടപ്പെട്ടത് 'this morning' — അതായത് seem-നെക്കാൾ മുൻപ് നടന്ന കാര്യം.\n• 'seem'-ന് മുൻപ് നടന്ന പ്രവൃത്തി കാണിക്കാൻ perfect infinitive (to have + V3) വേണം: she seems to have lost her purse.\n• അർഥം: 'രാവിലെ ബസ്സിൽ വെച്ച് അവൾക്ക് പേഴ്സ് നഷ്ടപ്പെട്ടതുപോലെ തോന്നുന്നു.'",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: seem / appear + to + V1 → അതേ സമയം  |  seem / appear + to have + V3 → അതിനു മുൻപ്\n• Simple infinitive (to + V1): പ്രധാന verb-ന്റെ അതേ സമയത്തെയോ, പതിവായി നടക്കുന്നതിനെയോ, പിന്നീടുള്ളതിനെയോ കാണിക്കുന്നു: He seems to be ill. (ഇപ്പോൾ)\n• Perfect infinitive (to have + V3): പ്രധാന verb-നെക്കാൾ മുൻപ് നടന്നതിനെ കാണിക്കുന്നു: He seems to have been ill last week.\n• 'seem', 'appear' എന്നിവയ്ക്ക് ശേഷം 'seems losing' പോലുള്ള '-ing' verb രൂപമോ 'to' ഇല്ലാത്ത 'have lost'-ഓ വരില്ല.\n• ⭐ PSC ആവർത്തനം: 'seemed to have disliked' പോലുള്ള perfect infinitive രൂപം PSC-യുടെ ചോദ്യപേപ്പറിൽ (047/2024) വന്നിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The guests seem to have enjoyed the dinner last night.\n  2. The old man appears to have forgotten his glasses at home.\n  3. Rahul seems to know the answer. (ഇപ്പോൾ — simple infinitive)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) losing\n• 'seem'-ന് ശേഷം '-ing' verb രൂപം വരില്ല ('seems interesting' പോലുള്ള -ing adjectives വരാം). 'She seems losing' എന്നത് വ്യാകരണപരമായി തെറ്റാണ്.\n• 🪤 PSC Trap: 'keeps losing', 'stopped losing' പോലുള്ള -ing പ്രയോഗങ്ങൾ ഓർമ്മ വരുന്നവരെ കുടുക്കാൻ.\n\n(C) to lose\n• 'to lose' ഇപ്പോഴോ പതിവായോ നടക്കുന്നതിനെ കാണിക്കുന്നു (She seems to lose her temper easily = പതിവായി).\n• 'this morning' എന്ന് കഴിഞ്ഞ സമയം പറഞ്ഞിരിക്കുന്നതിനാൽ ഇവിടെ ചേരില്ല.\n• 🪤 PSC Trap: വ്യാകരണ രൂപം ശരിയായി തോന്നുന്നതാണ് ഇതിലെ കെണി. സമയം (time reference) നോക്കിയാലേ തെറ്റ് മനസ്സിലാകൂ.\n\n(D) have lost\n• 'seem'-ന് ശേഷം infinitive-ന്റെ 'to' നിർബന്ധമാണ്. 'seems have lost' എന്നത് തെറ്റാണ്.\n• 🪤 PSC Trap: 'She has lost' എന്ന present perfect മനസ്സിൽ വെച്ച് 'to' വിട്ടുപോകുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"seem ഇപ്പോൾ, സംഭവം നേരത്തെ? → to HAVE + V3.\" നേരത്തെ നടന്നതിനെ 'have' പിന്നിലേക്ക് വലിച്ചുകൊണ്ടുപോകുന്നു എന്ന് ചിത്രീകരിക്കുക.\n• Rule family: seem / appear / happen / be said / be believed + to have + V3 (He is said to have built this temple).\n• PSC exam strategy: blank-ന് മുമ്പ് 'seem/appear' കണ്ടാൽ ആദ്യം വാക്യത്തിലെ സമയ സൂചന (yesterday, this morning, last week) നോക്കുക. കഴിഞ്ഞ സമയം ഉണ്ടെങ്കിൽ 'to have + V3' ആണ് ശരിയുത്തരം ആകാൻ സാധ്യത."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-23-Q3",
+    "paperId": "HC-DAILY-2027-01-23",
+    "questionNumber": 3,
+    "topic": "Degrees of Comparison",
+    "topicDetail": "comparing two qualities of the same person: 'more + positive' (more brave than wise)",
+    "difficulty": "hard",
+    "questionText": "Choose the correct option to complete the sentence.\nThe young soldier was __________ than wise; he rushed into the enemy camp all alone.",
+    "optionA": "more brave",
+    "optionB": "braver",
+    "optionC": "bravest",
+    "optionD": "most brave",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) more brave\n\n• ഇവിടെ രണ്ടു വ്യക്തികളെ താരതമ്യം ചെയ്യുകയല്ല. ഒരേ സൈനികന്റെ രണ്ടു ഗുണങ്ങളെയാണ് (ധൈര്യം, വിവേകം) താരതമ്യം ചെയ്യുന്നത്.\n• ഒരാളുടെ രണ്ടു ഗുണങ്ങൾ താരതമ്യം ചെയ്യുമ്പോൾ '-er' ചേർക്കില്ല. പകരം 'more + positive degree' ഉപയോഗിക്കുന്നു: more brave than wise.\n• അർഥം: 'അവന് വിവേകത്തെക്കാൾ കൂടുതൽ ധൈര്യമാണ് ഉണ്ടായിരുന്നത്' — അതുകൊണ്ടാണ് ഒറ്റയ്ക്ക് ശത്രുപാളയത്തിലേക്ക് ഓടിക്കയറിയത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: രണ്ടു പേർ / രണ്ടു വസ്തുക്കൾ → braver than  |  ഒരാളുടെ രണ്ടു ഗുണങ്ങൾ → more brave than wise\n• സാധാരണ നിയമം: ഒറ്റ syllable ഉള്ള adjective-ന് comparative '-er' ചേർത്താണ് (brave → braver, wise → wiser).\n• Exception: ഒരേ ആളുടെയോ വസ്തുവിന്റെയോ രണ്ടു ഗുണങ്ങൾ തമ്മിൽ താരതമ്യം ചെയ്യുമ്പോൾ ഏത് adjective ആയാലും 'more' ചേർക്കുന്നു (Wren & Martin പോലുള്ള വ്യാകരണ ഗ്രന്ഥങ്ങൾ പഠിപ്പിക്കുന്ന നിയമം).\n• 'more braver' പോലെ 'more'-ഉം '-er'-ഉം ഒരുമിച്ച് ഒരിക്കലും വരില്ല (double comparative).\n• ⭐ PSC ആവർത്തനം: Degrees of Comparison PSC-യിലെ സ്ഥിരം topic ആണ്. ഈ exception അറിയാവുന്നവർ കുറവായതിനാൽ ഇത് വ്യത്യാസം ഉണ്ടാക്കുന്ന ചോദ്യമാണ്.\n• ഉദാഹരണ sentences:\n  1. Ravi is braver than his brother. (രണ്ടു പേർ)\n  2. The new manager is more strict than kind. (ഒരാളുടെ രണ്ടു ഗുണങ്ങൾ)\n  3. The little boy was more shy than rude. (ഒരു കുട്ടിയുടെ രണ്ടു ഗുണങ്ങൾ)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) braver\n• രണ്ടു വ്യക്തികളെ താരതമ്യം ചെയ്യുമ്പോഴാണ് 'braver' ശരി (He was braver than his friend).\n• ഇവിടെ ഒരാളുടെ രണ്ടു ഗുണങ്ങൾ ആയതിനാൽ 'braver than wise' എന്ന് പറയില്ല.\n• 🪤 PSC Trap: 'brave' ഒറ്റ syllable ആയതിനാൽ '-er' ചേർക്കണം എന്ന സാധാരണ നിയമം ഓർക്കുന്നവരെ കുടുക്കാൻ. ഇതാണ് ഏറ്റവും വലിയ കെണി.\n\n(C) bravest\n• Superlative degree ആണ്. Superlative-നൊപ്പം 'than' വരില്ല.\n• 🪤 PSC Trap: 'ഏറ്റവും ധൈര്യശാലി' എന്ന അർഥം തോന്നിപ്പിക്കാൻ.\n\n(D) most brave\n• ഇതും superlative രൂപമാണ്. 'than'-നൊപ്പം ചേരില്ല.\n• 🪤 PSC Trap: ശരിയുത്തരമായ 'more brave'-നോട് സാമ്യമുള്ള രൂപം നൽകി ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"ഒരാൾ, രണ്ട് ഗുണം → MORE.\" ഒരു ത്രാസിന്റെ രണ്ടു തട്ടിലും ഒരേ ആളിന്റെ ഗുണങ്ങൾ വെച്ചാൽ 'more' കൊണ്ട് തൂക്കുക!\n• Rule family: more brave than wise | more sad than angry | more lucky than clever.\n• PSC exam strategy: 'than'-ന് ശേഷം ഒരു വ്യക്തിയുടെ പേരാണോ, മറ്റൊരു adjective ആണോ എന്ന് നോക്കുക. Adjective ആണെങ്കിൽ (than wise, than clever) 'more + positive' ഉത്തരം തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-23-Q4",
+    "paperId": "HC-DAILY-2027-01-23",
+    "questionNumber": 4,
+    "topic": "Types of Sentences",
+    "topicDetail": "compound to simple: 'Besides + being' replaces 'and also'",
+    "difficulty": "medium",
+    "questionText": "Change the following compound sentence into a simple sentence:\nDr. Mathew is a well-known heart surgeon, and he also writes short stories.",
+    "optionA": "Dr. Mathew, who is a well-known heart surgeon, writes short stories.",
+    "optionB": "Though Dr. Mathew is a well-known heart surgeon, he writes short stories.",
+    "optionC": "Besides being a well-known heart surgeon, Dr. Mathew writes short stories.",
+    "optionD": "Dr. Mathew is a well-known heart surgeon, so he writes short stories.",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Besides being a well-known heart surgeon, Dr. Mathew writes short stories.\n\n• നൽകിയ വാക്യത്തിൽ 'and' കൊണ്ട് ചേർത്ത രണ്ട് independent clause-കൾ ഉണ്ട് — അതുകൊണ്ട് അത് compound sentence ആണ്.\n• Simple sentence-ൽ ഒരൊറ്റ clause മാത്രമേ ഉണ്ടാകാവൂ.\n• 'and ... also' എന്ന ആശയം 'Besides + V-ing' എന്ന phrase ആക്കി മാറ്റിയാൽ ഒരു clause മാത്രം ബാക്കിയാകും: Dr. Mathew writes short stories.\n• അർഥവും മാറുന്നില്ല: അദ്ദേഹം surgeon-ഉം ആണ്, കഥാകൃത്തും ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Compound (A and also B) → Simple: Besides / In addition to + V-ing (A), B.\n• Simple sentence = ഒരു clause മാത്രം (ഒരു subject–predicate ഘടന).\n• Compound sentence = and, but, or, so പോലുള്ള coordinating conjunction കൊണ്ട് ചേർത്ത രണ്ടോ അതിലധികമോ main clauses.\n• Complex sentence = ഒരു main clause + ഒന്നോ അതിലധികമോ subordinate clauses (who, which, though, because, if ...).\n• ⭐ PSC ആവർത്തനം: Simple ↔ Compound ↔ Complex മാറ്റങ്ങൾ PSC-യിൽ വീണ്ടും വീണ്ടും വരുന്ന ചോദ്യ രീതിയാണ്.\n• ഉദാഹരണ sentences:\n  1. She is a singer, and she also dances well. → Besides being a singer, she dances well.\n  2. Mr. Varghese teaches maths, and he also runs a dairy farm. → Besides teaching maths, Mr. Varghese runs a dairy farm.\n  3. The club helps the poor, and it also plants trees. → In addition to helping the poor, the club plants trees.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Dr. Mathew, who is a well-known heart surgeon, writes short stories.\n• 'who is a well-known heart surgeon' ഒരു adjective clause (subordinate clause) ആണ്. Main clause-ഉം subordinate clause-ഉം ഉള്ളതിനാൽ ഇത് complex sentence ആണ്.\n• 🪤 PSC Trap: അർഥം ശരിയായതിനാൽ ഇതുതന്നെ ഉത്തരം എന്ന് തോന്നും. പക്ഷേ ചോദിച്ചത് simple sentence ആണ്.\n\n(B) Though Dr. Mathew is a well-known heart surgeon, he writes short stories.\n• 'Though' കൊണ്ട് തുടങ്ങുന്ന subordinate clause ഉള്ളതിനാൽ ഇതും complex sentence ആണ്.\n• അതിനു പുറമെ, 'though' ഒരു വൈരുദ്ധ്യം (contrast) കാണിക്കുന്നു. മൂല വാക്യത്തിൽ അങ്ങനെയൊരു വൈരുദ്ധ്യമില്ല, അതിനാൽ അർഥവും മാറുന്നു.\n• 🪤 PSC Trap: 'Though' വാക്യങ്ങൾ മാറ്റ ചോദ്യങ്ങളിൽ സ്ഥിരം ആയതിനാൽ പെട്ടെന്ന് തിരഞ്ഞെടുക്കാൻ തോന്നും.\n\n(D) Dr. Mathew is a well-known heart surgeon, so he writes short stories.\n• 'so' ഒരു coordinating conjunction ആണ്. അതിനാൽ ഇത് ഇപ്പോഴും compound sentence ആണ്.\n• 'surgeon ആയതുകൊണ്ട് കഥ എഴുതുന്നു' എന്ന തെറ്റായ കാരണ-ഫല ബന്ധവും ഇതിൽ ഉണ്ട്.\n• 🪤 PSC Trap: വാക്കുകൾ കുറച്ചു മാത്രം മാറ്റിയ രൂപം കണ്ട് 'മാറ്റം വരുത്തി' എന്ന് തെറ്റിദ്ധരിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"Simple = ഒറ്റ clause, ഒറ്റ ഹൃദയം.\" രണ്ടു clause-കളെ ചേർക്കുന്ന and / so കണ്ടാൽ compound, who / though / because കണ്ടാൽ complex. Besides + -ing കണ്ടാൽ simple!\n• Rule family: Besides + V-ing | In addition to + V-ing | Apart from + V-ing — മൂന്നും ഒരു clause-നെ phrase ആക്കി മാറ്റുന്നു.\n• PSC exam strategy: 'Change into simple' എന്ന് കണ്ടാൽ ഓരോ option-ലും സ്വന്തം subject + verb ഉള്ള രണ്ടാമതൊരു clause ഉണ്ടോ എന്ന് നോക്കുക. ഉണ്ടെങ്കിൽ വെട്ടുക. ശ്രദ്ധിക്കുക: ഒരേ subject-ന്റെ രണ്ടു verb-കളെ ചേർക്കുന്ന 'and' (walked slowly and bought some fruit) simple sentence-ലും വരാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-23-Q5",
+    "paperId": "HC-DAILY-2027-01-23",
+    "questionNumber": 5,
+    "topic": "Parts of Speech",
+    "topicDetail": "'one' as an indefinite pronoun (a person in general)",
+    "difficulty": "medium",
+    "questionText": "Identify the part of speech of the word in italics.\n__One__ should never lose hope, even in the most difficult times.",
+    "optionA": "Adjective",
+    "optionB": "Noun",
+    "optionC": "Adverb",
+    "optionD": "Pronoun",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) Pronoun\n\n• ഈ വാക്യത്തിൽ 'One' ഒരു പ്രത്യേക വ്യക്തിയെ അല്ല, 'ആരായാലും / ഏതൊരാളും' (any person in general) എന്ന അർഥത്തിലാണ്.\n• അത് verb-ന്റെ ('should ... lose') subject ആയി ഒരു noun-ന്റെ സ്ഥാനത്ത് നിൽക്കുന്നു.\n• ഇങ്ങനെ പൊതുവായി ആളുകളെ സൂചിപ്പിക്കുന്ന 'one' ഒരു indefinite pronoun ആണ്.\n• അർഥം: 'എത്ര പ്രയാസമുള്ള സമയത്തും ഒരാൾ പ്രതീക്ഷ കൈവിടരുത്.'",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: One + verb (one should, one must) → Pronoun  |  One + noun (one book) → Adjective\n• Part of speech തീരുമാനിക്കുന്നത് വാക്കിനെ നോക്കിയല്ല, വാക്യത്തിലെ അതിന്റെ ജോലി നോക്കിയാണ്.\n• 'one' പല രൂപത്തിൽ:\n  – Pronoun: One must respect one's parents.\n  – Adjective (numeral): Only one student was absent.\n  – Noun (number എന്ന നിലയിൽ): Count from one to ten.\n• Pronoun 'one'-ന്റെ possessive 'one's', reflexive 'oneself' എന്നിവയാണ്.\n• ⭐ PSC ആവർത്തനം: 'one's', 'oneself' എന്നിവ PSC ചോദ്യങ്ങളിൽ വന്നിട്ടുണ്ട്. ഒരേ വാക്ക് പല part of speech ആയി വരുന്നതും സ്ഥിരം ചോദ്യ രീതിയാണ്.\n• ഉദാഹരണ sentences:\n  1. One should keep one's promises. (Pronoun)\n  2. I have only one pen. (Adjective)\n  3. This shirt is too small; please show me a bigger one. (Pronoun — 'shirt'-ന് പകരം)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Adjective\n• 'one' adjective ആകണമെങ്കിൽ അതിന് ശേഷം ഒരു noun വരണം (one boy, one day).\n• ഇവിടെ 'One'-ന് ശേഷം noun ഇല്ല, നേരെ 'should' എന്ന verb ആണ്.\n• 🪤 PSC Trap: 'one' എന്നാൽ എണ്ണം (ഒന്ന്) എന്ന് മാത്രം ഓർക്കുന്നവരെ പിടിക്കാൻ.\n\n(B) Noun\n• '1' എന്ന സംഖ്യയുടെ പേരായി ഉപയോഗിക്കുമ്പോഴാണ് 'one' noun ആകുന്നത് (One comes before two).\n• ഇവിടെ അർഥം 'ഏതൊരാളും' ആണ്, സംഖ്യയല്ല.\n• 🪤 PSC Trap: Subject സ്ഥാനത്ത് നിൽക്കുന്നതെല്ലാം noun ആണെന്ന് കരുതുന്നവരെ കുടുക്കാൻ. Pronoun-ഉം subject ആകും!\n\n(C) Adverb\n• Adverb verb-നെയോ adjective-നെയോ മറ്റൊരു adverb-നെയോ ആണ് വിശേഷിപ്പിക്കുന്നത്. 'One' ഇവിടെ അങ്ങനെ ഒന്നും ചെയ്യുന്നില്ല.\n• 🪤 PSC Trap: വാക്യത്തിലെ 'never' എന്ന adverb കണ്ട് ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"One-ന് ശേഷം ആര്? Noun വന്നാൽ Adjective, Verb വന്നാൽ Pronoun!\" (one of the boys, a bigger one → ഇവയും Pronoun)\n• Word family: one / one's / oneself (indefinite pronoun) | someone / anyone / everyone ഇവയും indefinite pronouns തന്നെ.\n• PSC exam strategy: Part of speech ചോദ്യങ്ങളിൽ italics-ലുള്ള വാക്കിന്റെ തൊട്ടടുത്ത വാക്ക് നോക്കുക. 'വാക്ക് എന്ത് ചെയ്യുന്നു' എന്ന് ചോദിച്ചാൽ ഉത്തരം ഒരിക്കലും miss ആകില്ല."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-23-Q6",
+    "paperId": "HC-DAILY-2027-01-23",
+    "questionNumber": 6,
+    "topic": "Foreign Words and Phrases",
+    "topicDetail": "savoir-faire (French): social tact and confidence",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the foreign phrase in italics.\nThe new receptionist calmed the angry customers with remarkable __savoir-faire__.",
+    "optionA": "a good knowledge of many languages",
+    "optionB": "the ability to act correctly and confidently in social situations",
+    "optionC": "a strict and unfriendly manner",
+    "optionD": "a feeling of nervousness and fear",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) the ability to act correctly and confidently in social situations\n\n• 'savoir-faire' ഒരു French phrase ആണ്. ഏത് സാഹചര്യത്തിലും എന്ത് പറയണം, എങ്ങനെ പെരുമാറണം എന്ന് അറിയുന്ന കഴിവിനെയും ആത്മവിശ്വാസത്തെയും ആണ് ഇത് സൂചിപ്പിക്കുന്നത്.\n• ദേഷ്യത്തിലായ customers-നെ ശാന്തരാക്കാൻ receptionist-ന് കഴിഞ്ഞത് ഈ സാമർത്ഥ്യം (tact) കൊണ്ടാണ്.\n• ഉച്ചാരണം ഏകദേശം: 'സാവ്‌വാർ-ഫെയർ'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: savoir (അറിയുക) + faire (ചെയ്യുക) = 'എങ്ങനെ ചെയ്യണം എന്ന് അറിയുക' → social tact.\n• Etymology hint: French ഭാഷയിൽ 'savoir' = to know, 'faire' = to do.\n• Synonyms: tact, poise, finesse, social grace.\n• വിപരീത ആശയം: 'faux pas' (സാമൂഹിക സാഹചര്യങ്ങളിൽ സംഭവിക്കുന്ന നാണക്കേടുണ്ടാക്കുന്ന പെരുമാറ്റ പിഴവ്) — ഇതും ഒരു French phrase ആണ്.\n• ⭐ PSC ആവർത്തനം: Foreign Words and Phrases-ൽ French വാക്കുകൾ (faux pas, carte blanche) PSC ചോദ്യപേപ്പറുകളിൽ സ്ഥിരം വരാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The diplomat handled the awkward question with great savoir-faire.\n  2. It takes savoir-faire to host a wedding for five hundred guests.\n  3. Lacking savoir-faire, the young officer offended the visitors without meaning to.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) a good knowledge of many languages\n• പല ഭാഷകൾ അറിയുന്ന കഴിവിനെ 'multilingualism' എന്നോ ആ വ്യക്തിയെ 'polyglot' എന്നോ പറയും.\n• 'savoir-faire' ഭാഷാജ്ഞാനമല്ല, പെരുമാറ്റത്തിലെ സാമർത്ഥ്യമാണ്.\n• 🪤 PSC Trap: 'savoir' = to know എന്ന് അറിയാവുന്നവരെ 'അറിവ്' എന്ന അർഥത്തിലേക്ക് വഴിതെറ്റിക്കാൻ.\n\n(C) a strict and unfriendly manner\n• കർശനവും സൗഹൃദമില്ലാത്തതുമായ പെരുമാറ്റം കൊണ്ട് ദേഷ്യത്തിലായ ആളുകളെ ശാന്തരാക്കാൻ കഴിയില്ല.\n• ഇത് savoir-faire-ന്റെ ഏറെക്കുറെ വിപരീതമാണ്.\n• 🪤 PSC Trap: അപരിചിതമായ വിദേശ വാക്കിന് ഗൗരവമുള്ള അർഥമാകാം എന്ന് ഊഹിക്കുന്നവരെ കുടുക്കാൻ.\n\n(D) a feeling of nervousness and fear\n• പരിഭ്രമവും ഭയവും savoir-faire-ൽ ഉള്ള ആത്മവിശ്വാസത്തിന്റെ നേർ വിപരീതമാണ്.\n• 🪤 PSC Trap: വാക്യം വായിക്കാതെ ഊഹിച്ച് ഉത്തരം എഴുതുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"SAVOIR-FAIRE = Social-ൽ FAIR ആയി പെരുമാറാൻ അറിയാം!\"\n• Word family (French social phrases): savoir-faire (സാമർത്ഥ്യം) | faux pas (പിഴവ്) | tête-à-tête (സ്വകാര്യ സംഭാഷണം) | joie de vivre (ജീവിതാനന്ദം).\n• PSC exam strategy: വിദേശ phrase-ന്റെ അർഥം അറിയില്ലെങ്കിൽ വാക്യത്തിലെ സന്ദർഭം (ഇവിടെ 'calmed the angry customers') ഉപയോഗിച്ച് പോസിറ്റീവ് / നെഗറ്റീവ് അർഥം കണ്ടെത്തുക. ഇത് മിക്ക options-നെയും വെട്ടിക്കളയും."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-23-Q7",
+    "paperId": "HC-DAILY-2027-01-23",
+    "questionNumber": 7,
+    "topic": "Singular and Plural",
+    "topicDetail": "plural of the title 'Mr.' — Messrs.",
+    "difficulty": "medium",
+    "questionText": "Choose the correct plural form of the title 'Mr.'",
+    "optionA": "Mrs.",
+    "optionB": "Mesdames",
+    "optionC": "Messrs.",
+    "optionD": "Masters",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Messrs.\n\n• 'Mr.' എന്ന title-ന്റെ plural രൂപമാണ് 'Messrs.'.\n• ഇത് French വാക്കായ 'Messieurs'-ന്റെ ചുരുക്കമാണ് ('Monsieur'-ന്റെ plural).\n• ഒന്നിലധികം പുരുഷന്മാരെ ഒരുമിച്ച് സംബോധന ചെയ്യുമ്പോഴും, പുരുഷന്മാരുടെ പേരിലുള്ള സ്ഥാപനങ്ങളുടെ പേരിന് മുമ്പും ഇത് ഉപയോഗിക്കുന്നു: Messrs. Joseph and Thomas | Messrs. Varghese & Sons.\n• ഉച്ചാരണം ഏകദേശം: 'മെസ്സേഴ്സ്'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Mr. → Messrs.  |  Mrs. / Madam → Mesdames  |  Miss → Misses (the Misses Nair)\n• Mr., Mrs. / Madam എന്നിവയുടെ plural French-ൽ നിന്നാണ്. Miss → Misses, Master → Masters സാധാരണ നിയമം പാലിക്കുന്നു.\n• Business letters, legal notices, company names എന്നിവയിലാണ് 'Messrs.' കൂടുതലായി കാണുന്നത്.\n• ⭐ PSC ആവർത്തനം: Singular and Plural-ൽ അസാധാരണ plural രൂപങ്ങൾ (oxen, criteria, sons-in-law) PSC സ്ഥിരം ചോദിക്കാറുണ്ട്. Titles-ന്റെ plural അധികം പേർ ശ്രദ്ധിക്കാത്ത ഭാഗമാണ്.\n• ഉദാഹരണ sentences:\n  1. The contract was signed by Messrs. Kurian and Nair.\n  2. The goods were supplied by Messrs. Abraham & Co.\n  3. Mesdames Thomas and Menon will judge the cooking competition.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Mrs.\n• 'Mrs.' വിവാഹിതയായ ഒരു സ്ത്രീയുടെ singular title ആണ്. ഇത് 'Mr.'-ന്റെ plural അല്ല.\n• 🪤 PSC Trap: 'Mr.'-ന് ശേഷം ഒരക്ഷരം ചേർത്ത് plural ആക്കിയതാണെന്ന് തോന്നിപ്പിക്കാൻ.\n\n(B) Mesdames\n• 'Mesdames' എന്നത് 'Mrs.' / 'Madam'-ന്റെ plural ആണ് — സ്ത്രീകൾക്കുള്ളത്.\n• 🪤 PSC Trap: ശരിയുത്തരമായ 'Messrs.'-നോട് ശബ്ദത്തിലും രൂപത്തിലും സാമ്യമുള്ളതിനാൽ ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.\n\n(D) Masters\n• 'Masters' എന്നത് 'Master'-ന്റെ plural ആണ് (ആൺകുട്ടികളെ സംബോധന ചെയ്യുന്ന പഴയ title: Master Arjun).\n• 'Mr.' ചരിത്രപരമായി 'Master'-ൽ നിന്ന് വന്നതാണെങ്കിലും ഇന്ന് അത് 'Mister' എന്നാണ് വായിക്കുന്നത്. 'Masters' ആൺകുട്ടികൾക്കുള്ള 'Master' എന്ന title-ന്റെ plural ആണ്, 'Mr.'-ന്റേതല്ല.\n• 🪤 PSC Trap: 'Mr.'-ഉം 'Master'-ഉം ഒന്നാണെന്ന് കരുതുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"Mr. + Mr. = MeSSRS — S-കൾ ഇരട്ടിച്ചു, ആളുകളും ഇരട്ടിച്ചു!\" Mesdames-ൽ 'dames' (സ്ത്രീകൾ) ഉണ്ട് എന്ന് ഓർക്കുക.\n• Word family: Mr. → Messrs. | Mrs. / Madam → Mesdames | Miss → Misses | Master → Masters.\n• PSC exam strategy: Title-ന്റെ plural ചോദിച്ചാൽ ആദ്യം ആ title പുരുഷനാണോ സ്ത്രീയാണോ എന്ന് നോക്കി options പകുതിയായി കുറയ്ക്കുക. പിന്നെ French രൂപം തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-23-Q8",
+    "paperId": "HC-DAILY-2027-01-23",
+    "questionNumber": 8,
+    "topic": "Idioms",
+    "topicDetail": "cool one's heels = be kept waiting",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the idiom in italics.\nThe applicants were made to __cool their heels__ in the corridor for three hours before the interview began.",
+    "optionA": "wait for a long time",
+    "optionB": "calm down after an argument",
+    "optionC": "rest their tired feet",
+    "optionD": "walk up and down impatiently",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) wait for a long time\n\n• 'cool one's heels' എന്നാൽ ഒരാൾ ഏറെ നേരം വെറുതെ കാത്തിരിക്കേണ്ടി വരിക എന്നാണ് അർഥം.\n• പലപ്പോഴും അധികാരമുള്ള ഒരാൾ നമ്മളെ കാത്തുനിർത്തുമ്പോഴാണ് ഇത് ഉപയോഗിക്കുന്നത് — ഇവിടെ interview തുടങ്ങാൻ മൂന്നു മണിക്കൂർ applicants-നെ corridor-ൽ കാത്തുനിർത്തി.\n• ഇതൊരു idiom ആണ് — 'കുതികാൽ തണുപ്പിക്കുക' എന്ന വാക്കർഥം അല്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: cool one's heels = be kept waiting (വെറുതെ കാത്തിരിക്കുക)\n• Idioms-ന്റെ അർഥം വാക്കുകളുടെ നേർ അർഥത്തിൽ നിന്ന് കണ്ടെത്താൻ പറ്റില്ല. മുഴുവൻ phrase-ന്റെ അർഥം പഠിക്കണം.\n• ഓർമ്മിക്കാൻ ഒരു ചിത്രം: നടന്നു ചൂടായ കാലുകൾ തണുക്കുവോളം ഒരിടത്ത് ഇരിക്കേണ്ടി വരുന്ന ആൾ.\n• Related idiom (British English): 'kick one's heels' — ഇതും വെറുതെ കാത്തിരിക്കുക എന്ന അർഥത്തിൽ ഉപയോഗിക്കുന്നു.\n• ⭐ PSC ആവർത്തനം: ശരീരഭാഗങ്ങൾ ഉള്ള idioms PSC-ക്ക് പ്രിയപ്പെട്ടവയാണ് — 'head over heels' പോലുള്ളവ മുൻ ചോദ്യപേപ്പറുകളിൽ വന്നിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The patients cooled their heels in the waiting room until the doctor arrived.\n  2. We had to cool our heels at the airport for six hours because of the fog.\n  3. The minister kept the reporters cooling their heels outside the hall.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) calm down after an argument\n• ദേഷ്യം കുറഞ്ഞ് ശാന്തമാകുക എന്ന അർഥത്തിന് 'cool down' / 'cool off' എന്നാണ് പറയുന്നത്.\n• 'cool one's heels' ദേഷ്യവുമായി ബന്ധപ്പെട്ടതല്ല, കാത്തിരിപ്പുമായി ബന്ധപ്പെട്ടതാണ്.\n• 🪤 PSC Trap: 'cool' എന്ന വാക്ക് കണ്ട് 'cool down' എന്ന അർഥം ഓർമ്മ വരുന്നവരെ കുടുക്കാൻ.\n\n(C) rest their tired feet\n• ഇത് idiom-ന്റെ വാക്കർഥം (literal meaning) മാത്രമാണ്.\n• 🪤 PSC Trap: 'heels' = കാൽ, 'cool' = തണുപ്പിക്കുക എന്ന് വാക്കുകൾ മാത്രം നോക്കി ഉത്തരം എഴുതുന്നവരെ പിടിക്കാൻ.\n\n(D) walk up and down impatiently\n• അക്ഷമയോടെ അങ്ങോട്ടും ഇങ്ങോട്ടും നടക്കുന്നതിനെ 'pace up and down' എന്നാണ് പറയുക.\n• കാത്തിരിക്കുന്ന ഒരാൾ അങ്ങനെ നടന്നേക്കാം, പക്ഷേ idiom-ന്റെ അർഥം 'നടക്കുക' അല്ല, 'കാത്തിരിക്കുക' ആണ്.\n• 🪤 PSC Trap: സന്ദർഭവുമായി ചേർന്നുപോകുന്ന ഒരു ചിത്രം നൽകി വഴിതെറ്റിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"Office-ലെ ബെഞ്ചിൽ മണിക്കൂറുകൾ ഇരുന്ന് കാലു തണുത്തു — cool one's heels!\" ഓരോ സർക്കാർ ഓഫീസ് അനുഭവവും ഈ idiom ഓർമ്മിപ്പിക്കും.\n• Idiom family (waiting): cool one's heels | kick one's heels | hold one's horses (തിടുക്കം കാട്ടാതെ അൽപം കാത്തിരിക്കുക).\n• PSC exam strategy: Idiom ചോദ്യത്തിൽ വാക്കർഥം (literal) തോന്നിക്കുന്ന option ആദ്യം വെട്ടുക. പിന്നെ വാക്യത്തിലെ സൂചന ('for three hours', 'before the interview began') ഉപയോഗിച്ച് ശരിയുത്തരം ഉറപ്പിക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-23-Q9",
+    "paperId": "HC-DAILY-2027-01-23",
+    "questionNumber": 9,
+    "topic": "Words Often Confused",
+    "topicDetail": "luxuriant (growing thickly) vs luxurious (comfortable and expensive)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct word to complete the sentence.\nAfter the rains, the paddy field was choked by a thick, __________ growth of weeds.",
+    "optionA": "luxurious",
+    "optionB": "luxuriant",
+    "optionC": "luxury",
+    "optionD": "luxuriate",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) luxuriant\n\n• 'luxuriant' എന്നാൽ ചെടികളോ മുടിയോ ഇടതൂർന്ന് സമൃദ്ധമായി വളരുന്ന എന്നാണ് അർഥം.\n• മഴയ്ക്ക് ശേഷം വയലിൽ കള ഇടതൂർന്ന് വളർന്ന് നെൽച്ചെടികളെ ശ്വാസം മുട്ടിച്ചു — ഇത് വളർച്ചയെക്കുറിച്ചുള്ള വിവരണമാണ്.\n• അതിനാൽ 'a thick, luxuriant growth of weeds' ആണ് ശരി.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: luxuriANT → ചെടികൾ, മുടി (thick growth)  |  luxurIOUS → സൗകര്യവും ആഡംബരവും (comfort, expense)\n• luxuriant (adjective): growing thickly and plentifully — luxuriant hair, luxuriant forests.\n• luxurious (adjective): very comfortable and expensive — a luxurious hotel, a luxurious car.\n• luxury (noun): ആഡംബരം — They live in luxury. (മറ്റൊരു noun-ന് മുൻപ് വിശേഷണമായും വരും: a luxury bus)\n• luxuriate (verb): സുഖം ആസ്വദിച്ച് കഴിയുക — She luxuriated in a hot bath.\n• ⭐ PSC ആവർത്തനം: ഒരേ root-ൽ നിന്നുള്ള, എന്നാൽ അർഥം വ്യത്യസ്തമായ വാക്കുകൾ (Words Often Confused) PSC-യിൽ സ്ഥിരം വരുന്ന ചോദ്യ രീതിയാണ്.\n• ഉദാഹരണ sentences:\n  1. The bride had long, luxuriant hair.\n  2. The film star lives in a luxurious villa in Kochi.\n  3. The Silent Valley is famous for its luxuriant rainforest.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) luxurious\n• 'luxurious' ആഡംബരവും സുഖസൗകര്യവും ആണ് കാണിക്കുന്നത് (luxurious furniture).\n• വയലിൽ നിറഞ്ഞ കളകളെ 'ആഡംബരമുള്ളത്' എന്ന് വിശേഷിപ്പിക്കാനാകില്ല.\n• 🪤 PSC Trap: ഇതാണ് പ്രധാന കെണി. luxuriant-ഉം luxurious-ഉം ഒരേ root-ൽ നിന്നായതിനാൽ ഒന്നായി തോന്നും.\n\n(C) luxury\n• 'luxury' ഒരു noun ആണ്. Noun-ന് മുൻപ് വിശേഷണമായി വരുമ്പോൾ 'വിലകൂടിയ / ആഡംബരത്തിനുള്ള' എന്നാണ് അർഥം (a luxury bus).\n• 'a luxury growth of weeds' എന്നതിന് അർഥമില്ല.\n• 🪤 PSC Trap: 'luxury' എന്ന പരിചിതമായ വാക്ക് കണ്ട് പെട്ടെന്ന് തിരഞ്ഞെടുക്കാൻ.\n\n(D) luxuriate\n• 'luxuriate' ഒരു verb ആണ്. 'thick' എന്ന adjective-നൊപ്പം 'growth' എന്ന noun-നെ വിശേഷിപ്പിക്കാൻ ഇവിടെ ഒരു adjective ആണ് വേണ്ടത്.\n• 🪤 PSC Trap: അതേ word family-യിലെ മറ്റൊരു part of speech നൽകി ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"luxuriANT → plANT!\" ANT ഉള്ള വാക്ക് ചെടികൾക്ക്. 'IOUS' ഉള്ള വാക്ക് വീടിനും കാറിനും ഹോട്ടലിനും.\n• Word family: luxury (noun) | luxurious (adj. – comfort) | luxuriant (adj. – growth) | luxuriate (verb).\n• PSC exam strategy: Words Often Confused ചോദ്യത്തിൽ ആദ്യം blank-ൽ ഏത് part of speech വേണമെന്ന് നോക്കി noun / verb options വെട്ടുക. പിന്നെ ബാക്കിയുള്ള രണ്ടെണ്ണത്തിൽ നിന്ന് അർഥം നോക്കി തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-23-Q10",
+    "paperId": "HC-DAILY-2027-01-23",
+    "questionNumber": 10,
+    "topic": "Antonyms",
+    "topicDetail": "chaotic x orderly",
+    "difficulty": "easy",
+    "questionText": "Choose the antonym of the word in italics.\nThe traffic at the Vyttila junction becomes __chaotic__ during the evening rush hour.",
+    "optionA": "crowded",
+    "optionB": "confused",
+    "optionC": "noisy",
+    "optionD": "orderly",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) orderly\n\n• 'chaotic' എന്നാൽ ഒരു ക്രമവും ഇല്ലാതെ ആകെ അലങ്കോലമായ അവസ്ഥ എന്നാണ് അർഥം.\n• വൈകുന്നേരത്തെ തിരക്കുള്ള സമയത്ത് Vyttila junction-ലെ ഗതാഗതം ആകെ താറുമാറാകുന്നു എന്നാണ് വാക്യം പറയുന്നത്.\n• ഇതിന്റെ വിപരീതം 'orderly' — കൃത്യമായ ക്രമത്തിലും അച്ചടക്കത്തിലും നടക്കുന്നത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: chaotic (ക്രമമില്ലാത്ത) ✗ orderly (ക്രമമുള്ള)\n• Etymology hint: 'chaotic' വരുന്നത് 'chaos' എന്ന Greek വാക്കിൽ നിന്നാണ് — ലോകം രൂപപ്പെടുന്നതിന് മുൻപുള്ള ക്രമരഹിതമായ അവസ്ഥ.\n• Synonyms of chaotic: disorderly, confused, haphazard.\n• Antonyms of chaotic: orderly, organised, systematic.\n• ⭐ PSC ആവർത്തനം: Antonym ചോദ്യങ്ങളിൽ PSC പലപ്പോഴും synonym-നെ തന്നെ ഒരു option ആയി നൽകാറുണ്ട് — ഇവിടെയും 'confused' അങ്ങനെയാണ്.\n• ഉദാഹരണ sentences:\n  1. The meeting became chaotic when the power went off.\n  2. The students left the hall in an orderly manner.\n  3. After the traffic police arrived, the chaotic junction became orderly again.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) crowded\n• 'crowded' എന്നാൽ ആളുകളോ വാഹനങ്ങളോ നിറഞ്ഞ എന്നാണ്. ഇത് എണ്ണത്തെക്കുറിച്ചാണ്, ക്രമത്തെക്കുറിച്ചല്ല.\n• ഒരു സ്ഥലം crowded ആയിരിക്കുമ്പോഴും orderly ആകാം. അതിനാൽ ഇത് chaotic-ന്റെ വിപരീതമല്ല.\n• 🪤 PSC Trap: വാക്യത്തിലെ 'rush hour' കണ്ട് ബന്ധമുള്ള ഒരു വാക്ക് തിരഞ്ഞെടുക്കാൻ പ്രലോഭിപ്പിക്കുന്നു.\n\n(B) confused\n• 'confused' (ആശയക്കുഴപ്പമുള്ള, ക്രമമില്ലാത്ത) chaotic-നോട് അടുത്ത അർഥമുള്ള വാക്കാണ് — ഏകദേശം synonym.\n• 🪤 PSC Trap: Antonym ചോദിക്കുമ്പോൾ synonym നൽകുന്നത് PSC-യുടെ പതിവ് കെണികളിൽ ഒന്നാണ്.\n\n(C) noisy\n• 'noisy' ശബ്ദത്തെക്കുറിച്ചുള്ള വാക്കാണ്. ശബ്ദമുള്ളതാണോ എന്നതും ക്രമമുള്ളതാണോ എന്നതും രണ്ട് വ്യത്യസ്ത കാര്യങ്ങളാണ്.\n• 🪤 PSC Trap: Junction-ലെ ഹോൺ ശബ്ദം ഓർമ്മിപ്പിച്ച് ബന്ധമുള്ള വാക്കിലേക്ക് ആകർഷിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"CHAOS = ആകെ കുഴപ്പം; ORDER = എല്ലാം വരിയിൽ.\" Chaotic-ന്റെ വിപരീതം 'ക്രമം' എന്ന അർഥമുള്ള വാക്കാണ് (orderly, organised). 'dis-' ഉള്ള disorderly synonym ആണ്, ശ്രദ്ധിക്കുക!\n• Word family: chaos → chaotic | order → orderly / disorderly | organise → organised / disorganised.\n• PSC exam strategy: Antonym ചോദ്യത്തിൽ ആദ്യം synonym-നെ വെട്ടുക (confused). പിന്നെ വെറും 'ബന്ധമുള്ള' വാക്കുകൾ (crowded, noisy) വെട്ടുക. ബാക്കിയുള്ളതാണ് നേർ വിപരീതം."
+    }
   }
 ]
