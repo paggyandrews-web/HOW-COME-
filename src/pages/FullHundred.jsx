@@ -4,6 +4,7 @@ import { Link, useSearchParams, useLocation } from 'react-router-dom'
 import fullPapers from '../data/fullPapers.json'
 import fullQuestions from '../data/fullQuestions.json'
 import Confetti from '../components/Confetti'
+import QuestionTools from '../components/QuestionTools'
 import StatusTabs from '../components/StatusTabs'
 import ShareLinkButton, { paperShareUrl } from '../components/ShareLinkButton'
 import { useAuth } from '../contexts/AuthContext'
@@ -691,6 +692,8 @@ function ExamScreen({ paper, questions, onSubmit, initial }) {
           <span className="text-xs font-semibold" style={{ color: 'var(--text2)' }}>
             Question {current + 1} of {total}
           </span>
+          <div className="flex items-center gap-2">
+          <QuestionTools question={q} />
           <button
             onClick={() => setMarked(m => ({ ...m, [current]: !m[current] }))}
             className="text-xs rounded-full px-3 py-1 cursor-pointer"
@@ -701,6 +704,7 @@ function ExamScreen({ paper, questions, onSubmit, initial }) {
             }}>
             {marked[current] ? '★ Marked' : '☆ Mark for review'}
           </button>
+          </div>
         </div>
 
         <QuestionText num={current + 1} text={q.questionText} />
@@ -912,6 +916,7 @@ function ResultScreen({ paper, questions, answers, timeTaken, onRetake, onExit }
         const isDeleted = q.status === 'deleted'
         return (
           <div key={q.id} className="rounded-xl p-4 mb-3" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
+            <div className="flex justify-end mb-1"><QuestionTools question={q} /></div>
             <QuestionText num={i + 1} text={q.questionText} />
             {isDeleted && (
               <div className="text-xs rounded-lg px-3 py-2 mt-2 mb-1" style={{ background: 'var(--bg2)', border: '1px dashed var(--border)', color: 'var(--text2)' }}>

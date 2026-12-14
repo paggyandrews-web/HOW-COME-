@@ -10,6 +10,8 @@ import Dropdown from '../components/Dropdown'
 import { useResults } from '../hooks/useResults'
 import { useAuth } from '../contexts/AuthContext'
 import { useBookmarks } from '../hooks/useBookmarks'
+import { useExtraQuestions, loadExtraQuestions } from '../utils/extraQuestions'
+import ReportQuestionButton from '../components/ReportQuestionButton'
 import { useStreak, isStreakMilestone } from '../hooks/useStreak'
 import { unlockAudio, playChime } from '../utils/sound'
 import { tap } from '../utils/haptics'
@@ -18,6 +20,9 @@ import { tap } from '../utils/haptics'
 // or a mock-test (model paper) question — same as the /quiz?questionId=
 // deep link, the 'Saved' and 'Mistakes' pools below search both banks.
 const ALL_QUESTIONS = [...questions, ...modelQuestions]
+const BASE_IDS = new Set(ALL_QUESTIONS.map(q => q.id))
+// Bookmarks from the Malayalam and subject (Full 100) sections live in other
+// banks, loaded on demand (utils/extraQuestions.js).
 
 function formatQuestion(text) {
   if (!text) return text
@@ -405,9 +410,12 @@ function QuizSetup({ onStart, needsSignup }) {
   // except when drilling one exact paper. Track the *usable* counts
   // separately so the mode cards never promise more than Start Quiz can
   // actually deliver.
+  const needExtra = useMemo(() => bookmarks.some(id => !BASE_IDS.has(id)), [bookmarks])
+  const { extra } = useExtraQuestions(needExtra)
+  const savedBank = useMemo(() => extra.length ? [...ALL_QUESTIONS, ...extra] : ALL_QUESTIONS, [extra])
   const usableBookmarkCount = useMemo(
-    () => ALL_QUESTIONS.filter(q => bookmarks.includes(q.id) && !isDeletedByPsc(q)).length,
-    [bookmarks]
+    () => savedBank.filter(q => bookmarks.includes(q.id) && !isDeletedByPsc(q)).length,
+    [bookmarks, savedBank]
   )
   const usableMistakeCount = useMemo(
     () => ALL_QUESTIONS.filter(q => mistakeIds.includes(q.id) && !isDeletedByPsc(q)).length,
@@ -429,7 +437,7 @@ function QuizSetup({ onStart, needsSignup }) {
     const stripDeleted = qs => isExactPaperOnly ? qs : qs.filter(q => !isDeletedByPsc(q))
 
     if (mode === 'saved') {
-      return stripDeleted(ALL_QUESTIONS.filter(q => bookmarks.includes(q.id)))
+      return stripDeleted(savedBank.filter(q => bookmarks.includes(q.id)))
     }
     if (mode === 'mistakes') {
       return stripDeleted(ALL_QUESTIONS.filter(q => mistakeIds.includes(q.id)))
@@ -438,7 +446,7 @@ function QuizSetup({ onStart, needsSignup }) {
       (!paperId || q.paperId === paperId) &&
       (!topicId || q.topic === topicId)
     ))
-  }, [paperId, topicId, mode, bookmarks, mistakeIds])
+  }, [paperId, topicId, mode, bookmarks, mistakeIds, savedBank])
 
   // When a topic is pre-selected, default count to all questions in that topic
   useEffect(() => {
@@ -956,8 +964,14 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
     const qid = searchParams.get('questionId')
     if (!qid) return
     const found = questions.find(q => q.id === qid) || modelQuestions.find(q => q.id === qid)
-    if (!found) return
-    handleStart({ questions: [found], mode: 'browse', secsPerQ: 30 })
+    if (found) { handleStart({ questions: [found], mode: 'browse', secsPerQ: 30 }); return }
+    // Malayalam / subject (Full 100) question — e.g. opened from Saved
+    let alive = true
+    loadExtraQuestions().then(list => {
+      const q = alive && list.find(x => x.id === qid)
+      if (q) handleStart({ questions: [q], mode: 'browse', secsPerQ: 30 })
+    })
+    return () => { alive = false }
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
@@ -1184,13 +1198,16 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
               {q.questionNumber || (current + 1)} • {q.topic}
             </div>
           )}
-          <button
-            onClick={() => toggleBookmark(q.id)}
-            title={isBookmarked(q.id) ? 'Remove bookmark' : 'Bookmark this question'}
-            className="shrink-0 text-lg transition-transform active:scale-125"
-            style={{ lineHeight: 1, marginLeft: 'auto' }}>
-            {isBookmarked(q.id) ? '🔖' : '🏷️'}
-          </button>
+          <div className="flex items-center gap-2 shrink-0" style={{ marginLeft: 'auto' }}>
+            <ReportQuestionButton key={q.id} question={q} />
+            <button
+              onClick={() => toggleBookmark(q.id)}
+              title={isBookmarked(q.id) ? 'Remove bookmark' : 'Bookmark this question'}
+              className="shrink-0 text-lg transition-transform active:scale-125"
+              style={{ lineHeight: 1 }}>
+              {isBookmarked(q.id) ? '🔖' : '🏷️'}
+            </button>
+          </div>
         </div>
         <QuestionText num={!q.topic ? (q.questionNumber || current + 1) : null} text={q.questionText} />
       </div>

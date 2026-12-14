@@ -10,7 +10,7 @@ import StatusTabs from '../components/StatusTabs'
 import RevisionDots from '../components/RevisionDots'
 import ShareLinkButton, { paperShareUrl } from '../components/ShareLinkButton'
 import { useResults } from '../hooks/useResults'
-import { useBookmarks } from '../hooks/useBookmarks'
+import QuestionTools from '../components/QuestionTools'
 import { useStreak } from '../hooks/useStreak'
 import { usePaperProgress } from '../hooks/usePaperProgress'
 import { STATUS_META, DUE_COLOR, DUE_BG, daysAgo, matchesRevisionBucket, revisionBucket, statusBadgeText } from '../utils/paperStatus'
@@ -393,7 +393,6 @@ function ExamScreen({ paper, questions, onSubmit, practice = false }) {
   const [confirmSubmit, setConfirmSubmit] = useState(false)
   const [showConfetti, setShowConfetti] = useState(false)
   const submittedRef = useRef(false)
-  const { toggle: toggleBookmark, isBookmarked } = useBookmarks()
 
   const doSubmit = useCallback(() => {
     if (submittedRef.current) return
@@ -481,13 +480,7 @@ function ExamScreen({ paper, questions, onSubmit, practice = false }) {
             Question {current + 1} of {total}
           </span>
           <div className="flex items-center gap-2">
-            <button
-              onClick={() => toggleBookmark(q.id)}
-              title={isBookmarked(q.id) ? 'Remove bookmark' : 'Bookmark this question'}
-              className="shrink-0 text-base transition-transform active:scale-125 cursor-pointer"
-              style={{ lineHeight: 1 }}>
-              {isBookmarked(q.id) ? '🔖' : '🏷️'}
-            </button>
+            <QuestionTools question={q} />
             <button
               onClick={() => setMarked(m => ({ ...m, [current]: !m[current] }))}
               className="text-xs rounded-full px-3 py-1 cursor-pointer"
@@ -751,7 +744,6 @@ function TelegramCTA({ paper, score, total }) {
 function ResultScreen({ paper, questions, answers, timeTaken, onRetake, onExit, practice = false }) {
   const [filter, setFilter] = useState('all')  // all | wrong | skipped
   const [showConfetti, setShowConfetti] = useState(false)
-  const { toggle: toggleBookmark, isBookmarked } = useBookmarks()
 
   const stats = useMemo(() => {
     let correct = 0, wrong = 0, skipped = 0
@@ -867,13 +859,7 @@ function ResultScreen({ paper, questions, answers, timeTaken, onRetake, onExit, 
           <div key={q.id} className="rounded-xl p-4 mb-3" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
             <div className="flex items-center justify-between gap-2 mb-2">
               <div className="text-xs" style={{ color: 'var(--text2)' }}>{q.topic} · {q.difficulty}</div>
-              <button
-                onClick={() => toggleBookmark(q.id)}
-                title={isBookmarked(q.id) ? 'Remove bookmark' : 'Bookmark this question'}
-                className="shrink-0 text-base transition-transform active:scale-125 cursor-pointer"
-                style={{ lineHeight: 1 }}>
-                {isBookmarked(q.id) ? '🔖' : '🏷️'}
-              </button>
+              <QuestionTools question={q} />
             </div>
             <QuestionText num={i + 1} text={q.questionText} />
             <div className="flex flex-col gap-1.5 mt-3">

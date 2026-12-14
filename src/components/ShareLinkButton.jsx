@@ -38,7 +38,7 @@ async function copyText(text) {
  * public deep link; the chain icon flips to a green tick with a "Link copied"
  * bubble for a moment so the person knows it worked.
  */
-export default function ShareLinkButton({ url, label = 'Copy link to this paper', size = 30 }) {
+export default function ShareLinkButton({ url, label = 'Copy link to this paper', size = 24 }) {
   const [state, setState] = useState('idle') // idle | copied | failed
   const timer = useRef(null)
   useEffect(() => () => clearTimeout(timer.current), [])
@@ -66,15 +66,16 @@ export default function ShareLinkButton({ url, label = 'Copy link to this paper'
         style={{ width: size, height: size }}
       >
         {copied ? (
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <polyline points="20 6 9 17 4 12" />
           </svg>
         ) : (
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
-            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M9 17H7A5 5 0 0 1 7 7h2" />
+            <path d="M15 7h2a5 5 0 1 1 0 10h-2" />
+            <line x1="8" y1="12" x2="16" y2="12" />
           </svg>
         )}
       </button>

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import ListControls, { matchesQuery } from '../components/ListControls'
 import mlQuestions from '../data/mlQuestions.json'
 import SignupGate from '../components/SignupGate'
 import { useAuth } from '../contexts/AuthContext'
@@ -13,6 +14,8 @@ export default function MalayalamTopics() {
   const { user } = useAuth()
   const { getAllResults, getLastOutcomes } = useResults()
   const [practiced, setPracticed] = useState({})
+  const [query, setQuery] = useState('')
+  const [sort, setSort] = useState('')
 
   useEffect(() => {
     let alive = true
@@ -31,7 +34,12 @@ export default function MalayalamTopics() {
     return <SignupGate title="Sign up to practise Malayalam by topic" subtitle="Malayalam questions grouped by the PSC Regional Language syllabus need an account." />
   }
 
-  const withQs = ML_TOPICS.filter(t => COUNT[t.id])
+  const withQs = ML_TOPICS.filter(t => COUNT[t.id] && matchesQuery(query, t.name, t.id))
+  const doneShare = t => (practiced[t.id] || 0) / COUNT[t.id]
+  if (sort === 'az') withQs.sort((a, b) => a.name.localeCompare(b.name))
+  else if (sort === 'most') withQs.sort((a, b) => COUNT[b.id] - COUNT[a.id])
+  else if (sort === 'least') withQs.sort((a, b) => COUNT[a.id] - COUNT[b.id])
+  else if (sort === 'todo') withQs.sort((a, b) => doneShare(a) - doneShare(b))
   const empty = ML_TOPICS.filter(t => !COUNT[t.id])
 
   return (
@@ -40,6 +48,17 @@ export default function MalayalamTopics() {
       <p className="text-sm mb-5" style={{ color: 'var(--text2)' }}>
         {ML_TOPICS.length} topics · {mlQuestions.length} questions · Kerala PSC Regional Language syllabus
       </p>
+      <ListControls query={query} setQuery={setQuery} placeholder="Search topics..."
+        sort={sort} setSort={setSort} sortOptions={[
+          { value: '', label: 'Syllabus order' },
+          { value: 'az', label: 'Name A–Z' },
+          { value: 'most', label: 'Most questions' },
+          { value: 'least', label: 'Fewest questions' },
+          { value: 'todo', label: 'Least practised' },
+        ]} />
+      {withQs.length === 0 && (
+        <p className="text-sm text-center py-10" style={{ color: 'var(--text2)' }}>No topics match "{query.trim()}"</p>
+      )}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {withQs.map(t => {
           const n = COUNT[t.id]
@@ -65,7 +84,7 @@ export default function MalayalamTopics() {
           )
         })}
       </div>
-      {empty.length > 0 && (
+      {empty.length > 0 && !query.trim() && (
         <>
           <p className="text-xs font-semibold mt-7 mb-2" style={{ color: 'var(--text2)' }}>COMING AS MORE PAPERS ARE ADDED</p>
           <div className="flex flex-wrap gap-2">

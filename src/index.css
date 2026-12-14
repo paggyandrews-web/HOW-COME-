@@ -480,22 +480,43 @@ select option {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 9999px;
-  background: rgba(26, 157, 142, 0.10);
-  border: 1px solid rgba(26, 157, 142, 0.35);
-  color: var(--accent);
+  border-radius: 9px;
+  border: none;
+  color: #fff;
+  background: linear-gradient(135deg, #22c3b0 0%, #1a9d8e 45%, #3b82f6 100%);
+  box-shadow: 0 2px 8px rgba(26, 157, 142, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.25);
   cursor: pointer;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
-  transition: background 0.15s ease, transform 0.12s ease, color 0.15s ease, border-color 0.15s ease;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
 }
-.share-link-btn:hover { background: rgba(26, 157, 142, 0.20); }
-.share-link-btn:active { transform: scale(0.9); }
+.share-link-btn svg { transition: transform 0.2s ease; }
+.share-link-btn:hover { filter: brightness(1.08); box-shadow: 0 3px 12px rgba(26, 157, 142, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.3); }
+.share-link-btn:hover svg { transform: rotate(-12deg) scale(1.08); }
+.share-link-btn:active { transform: scale(0.88); }
 .share-link-btn.is-copied {
-  color: var(--accent-green, #22c55e);
-  background: rgba(34, 197, 94, 0.14);
-  border-color: rgba(34, 197, 94, 0.45);
+  background: linear-gradient(135deg, #34d399 0%, #16a34a 100%);
+  box-shadow: 0 2px 8px rgba(34, 197, 94, 0.4);
 }
+
+/* ── Report-a-question flag (components/ReportQuestionButton.jsx) ── */
+.report-q-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text2);
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease, transform 0.12s ease;
+}
+.report-q-btn:hover { color: #f97316; border-color: #f97316; background: rgba(249, 115, 22, 0.1); }
+.report-q-btn:active { transform: scale(0.88); }
 .share-link-bubble {
   position: absolute;
   bottom: calc(100% + 6px);

@@ -32,6 +32,7 @@ export function paperTime(paperId) {
 }
 
 const COUNT_OPTIONS = [10, 20, 50]
+const SECS_OPTIONS = [15, 20, 30, 45]
 
 export default function PracticeSet({ pool, title, subtitle, backTo, backLabel, exitLabel, wholeSet, fullRounds = false, footer }) {
   const { user } = useAuth()
@@ -41,6 +42,8 @@ export default function PracticeSet({ pool, title, subtitle, backTo, backLabel, 
   const [tab, setTab] = useState('new')           // 'new' | 'done'
   const [doneFilter, setDoneFilter] = useState('all') // 'all' | 'wrong' | 'right'
   const [count, setCount] = useState(10)
+  const [playMode, setPlayMode] = useState('practice') // 'practice' | 'timed'
+  const [secsPerQ, setSecsPerQ] = useState(30)
   const [session, setSession] = useState(null)    // { questions, mode, secsPerQ } while practicing
 
   function loadOutcomes() {
@@ -72,7 +75,7 @@ export default function PracticeSet({ pool, title, subtitle, backTo, backLabel, 
   function start(list) {
     if (!list.length) return
     window.scrollTo(0, 0)
-    setSession({ questions: list, mode: 'practice', secsPerQ: 30 })
+    setSession({ questions: list, mode: playMode, secsPerQ })
   }
 
   function endSession() {
@@ -160,6 +163,55 @@ export default function PracticeSet({ pool, title, subtitle, backTo, backLabel, 
         </div>
       )}
 
+      {/* ── Practice or timed quiz ────────────────────────────── */}
+      {!loading && pool.length > 0 && (
+        <div className="mt-4">
+          <div role="radiogroup" aria-label="How to play" className="grid grid-cols-2 gap-2">
+            {[['practice', 'Practice', 'See the answer after each question'], ['timed', 'Quiz', 'Timer on every question']].map(([key, label, sub]) => {
+              const active = playMode === key
+              return (
+                <button key={key} role="radio" aria-checked={active} onClick={() => setPlayMode(key)}
+                  className="rounded-2xl px-3 py-2.5 text-left"
+                  style={{
+                    background: active ? 'var(--accent-soft)' : 'var(--card)',
+                    border: `1.5px solid ${active ? 'var(--accent)' : 'var(--border)'}`,
+                    color: 'var(--text)',
+                  }}>
+                  <span className="flex items-center gap-1.5 text-sm font-semibold" style={{ color: active ? 'var(--accent)' : 'var(--text)' }}>
+                    {key === 'practice' ? (
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                    ) : (
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M10 2h4"/></svg>
+                    )}
+                    {label}
+                  </span>
+                  <span className="block text-[11px] mt-0.5" style={{ color: 'var(--text2)' }}>{sub}</span>
+                </button>
+              )
+            })}
+          </div>
+          {playMode === 'timed' && (
+            <div className="flex items-center gap-2 mt-2.5 flex-wrap">
+              <span className="text-xs" style={{ color: 'var(--text2)' }}>Seconds per question</span>
+              {SECS_OPTIONS.map(n => {
+                const active = secsPerQ === n
+                return (
+                  <button key={n} onClick={() => setSecsPerQ(n)} aria-pressed={active}
+                    className="h-7 px-2.5 rounded-full text-xs font-semibold"
+                    style={{
+                      background: active ? 'var(--accent-soft)' : 'transparent',
+                      color: active ? 'var(--accent)' : 'var(--text2)',
+                      border: `1px solid ${active ? 'var(--accent)' : 'var(--border)'}`,
+                    }}>
+                    {n}s
+                  </button>
+                )
+              })}
+            </div>
+          )}
+        </div>
+      )}
+
       {/* ── Actions ──────────────────────────────────────────── */}
       {!loading && tab === 'new' && fresh.length > 0 && (
         <div className="mt-4">
@@ -182,7 +234,7 @@ export default function PracticeSet({ pool, title, subtitle, backTo, backLabel, 
           </div>}
           <button onClick={() => start(fresh.slice(0, takeN))}
             className="btn-solid w-full h-12 rounded-full font-semibold text-[15px]">
-            Practice {takeN} new {takeN === 1 ? 'question' : 'questions'}
+            {playMode === 'timed' ? 'Start quiz:' : 'Practice'} {takeN} new {takeN === 1 ? 'question' : 'questions'}
           </button>
         </div>
       )}
@@ -205,7 +257,7 @@ export default function PracticeSet({ pool, title, subtitle, backTo, backLabel, 
       {!loading && wholeSet && fresh.length < pool.length && (
         <button onClick={() => start(pool)}
           className="btn-ghost w-full h-11 rounded-full text-sm font-semibold mt-2.5">
-          {wholeSet} ({pool.length})
+          {playMode === 'timed' ? wholeSet.replace(/^Practi[cs]e/, 'Quiz on') : wholeSet} ({pool.length})
         </button>
       )}
 

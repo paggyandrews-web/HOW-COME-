@@ -5,6 +5,7 @@ import fullQuestions from '../data/fullQuestions.json'
 import fullPapers from '../data/fullPapers.json'
 import SignupGate from '../components/SignupGate'
 import PracticeSet from '../components/PracticeSet'
+import ListControls, { matchesQuery } from '../components/ListControls'
 import { useAuth } from '../contexts/AuthContext'
 import { useResults } from '../hooks/useResults'
 
@@ -162,32 +163,59 @@ function BackLink({ to, label }) {
   )
 }
 
+const TOPIC_SORTS = [
+  { value: '', label: 'Default order' },
+  { value: 'az', label: 'Name A–Z' },
+  { value: 'most', label: 'Most questions' },
+  { value: 'least', label: 'Fewest questions' },
+  { value: 'todo', label: 'Least practised' },
+  { value: 'wrong', label: 'Most mistakes' },
+]
+
 function SubjectPage({ subject }) {
   const allIds = useMemo(() => [...new Set(subject.chapters.flatMap(chapterIds))], [subject])
   const { medium, setMedium, counts } = useMedium(allIds)
   const outcomes = useOutcomes()
+  const [query, setQuery] = useState('')
+  const [sort, setSort] = useState('')
   const keep = inMedium(medium)
-  const rows = subject.chapters
+  const allRows = subject.chapters
     .map(ch => ({ ch, ids: chapterIds(ch).filter(keep) }))
     .filter(r => r.ids.length)
-  const total = new Set(rows.flatMap(r => r.ids)).size
+  const total = new Set(allRows.flatMap(r => r.ids)).size
+  const stat = (ids, wantWrong) => ids.reduce((n, id) => {
+    const r = outcomes?.[id]
+    return n + (wantWrong ? (r && !r.correct ? 1 : 0) : (r ? 1 : 0))
+  }, 0)
+  const rows = allRows.filter(r => matchesQuery(query, r.ch.name, r.ch.desc, ...r.ch.subs.map(s => s.name)))
+  if (sort === 'az') rows.sort((a, b) => a.ch.name.localeCompare(b.ch.name))
+  else if (sort === 'most') rows.sort((a, b) => b.ids.length - a.ids.length)
+  else if (sort === 'least') rows.sort((a, b) => a.ids.length - b.ids.length)
+  else if (sort === 'todo') rows.sort((a, b) => stat(a.ids) / a.ids.length - stat(b.ids) / b.ids.length)
+  else if (sort === 'wrong') rows.sort((a, b) => stat(b.ids, true) - stat(a.ids, true))
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-5">
       <BackLink to="/subjects" label="All subjects" />
       <h1 className="display" style={{ fontSize: '1.6rem', lineHeight: 1.2 }}>{subject.name}</h1>
       <p className="text-sm mt-1.5" style={{ color: 'var(--text2)' }}>
-        {rows.length} topics · {total} PSC questions from Full 100 papers · answer key only
+        {allRows.length} topics · {total} PSC questions from Full 100 papers · answer key only
       </p>
       <MediumPicker medium={medium} setMedium={setMedium} counts={counts} />
-      <ul className="card rounded-2xl overflow-hidden mt-4">
+      <div className="mt-4">
+        <ListControls query={query} setQuery={setQuery} placeholder="Search topics..."
+          sort={sort} setSort={setSort} sortOptions={TOPIC_SORTS} />
+      </div>
+      {rows.length > 0 && <ul className="card rounded-2xl overflow-hidden">
         {rows.map((r, i) => (
           <ProgressRow key={r.ch.id} index={i} to={`/subjects/${subject.slug}/${lc(r.ch.id)}`}
             name={r.ch.name} desc={r.ch.subs.length ? `${r.ch.subs.length} ${r.ch.subs.length === 1 ? 'subtopic' : 'subtopics'}` : null} ids={r.ids} outcomes={outcomes} />
         ))}
-      </ul>
+      </ul>}
       {!rows.length && (
-        <p className="text-sm mt-6 text-center" style={{ color: 'var(--text2)' }}>No questions in this medium yet.</p>
+        <p className="text-sm mt-6 text-center" style={{ color: 'var(--text2)' }}>
+          {allRows.length ? `No topics match "${query.trim()}"` : 'No questions in this medium yet.'}
+        </p>
       )}
     </div>
   )
