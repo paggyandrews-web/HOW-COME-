@@ -33219,5 +33219,205 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) Page To Open\n• അങ്ങനെയൊരു expansion ഇല്ല. 'Page' എന്ന വാക്ക് സന്ദർഭവുമായി ചേരുമെന്ന് തോന്നിപ്പിക്കാൻ മാത്രം ഉണ്ടാക്കിയതാണ്.\n• 🪤 PSC Trap: പേജുമായി ബന്ധമുണ്ടെന്ന് തോന്നുന്ന വാക്ക് ചേർത്ത് കുഴപ്പിക്കാൻ.\n\n(C) Please Take Over\n• 'Please' ശരിയാണ്, പക്ഷേ 'Take Over' (ചുമതല ഏറ്റെടുക്കുക) തെറ്റാണ്. 'Turn' ആണ് ശരിയായ വാക്ക്.\n• 🪤 PSC Trap: ആദ്യ വാക്ക് ശരിയാക്കി ബാക്കി മാറ്റിയ പകുതി-ശരി option.\n\n(D) Print The Other\n• അർഥമില്ലാത്ത ഒരു expansion ആണ്.\n• 🪤 PSC Trap: P, T, O എന്ന അക്ഷരങ്ങൾക്ക് ചേരുന്ന വാക്കുകൾ മാത്രം നിരത്തി ഊഹിക്കുന്നവരെ പിടിക്കാൻ.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: പരീക്ഷാഹാളിൽ ചോദ്യപേപ്പറിന്റെ താഴെ P.T.O. കണ്ടാൽ എന്ത് ചെയ്യും? പേപ്പർ TURN ചെയ്യും! Please TURN Over.\n• Abbreviation family (letters): P.T.O., P.S., N.B., R.S.V.P., Encl. (Enclosure).\n• PSC exam strategy: Abbreviation ചോദ്യത്തിൽ ആ ചുരുക്കെഴുത്ത് എവിടെ ഉപയോഗിക്കുന്നു എന്ന് ആലോചിക്കുക. ഉപയോഗവുമായി ചേരുന്ന അർഥമുള്ള expansion തന്നെയാകും ശരി."
     }
+  },
+  {
+    "id": "HC-DAILY-2027-01-27-Q1",
+    "paperId": "HC-DAILY-2027-01-27",
+    "questionNumber": 1,
+    "topic": "Correction of Sentences",
+    "topicDetail": "Double negative: not ... nothing -> not ... anything",
+    "difficulty": "medium",
+    "questionText": "Spot the error in the section in italics and choose the correct option.\nThe shopkeeper said that he __did not know nothing__ about the missing parcel.",
+    "optionA": "did not knew anything",
+    "optionB": "did not know anything",
+    "optionC": "did not knowing anything",
+    "optionD": "do not know nothing",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) did not know anything\n\n• 'did not' എന്നതിൽ തന്നെ ഒരു negative (not) ഉണ്ട്. അതിനോടൊപ്പം 'nothing' കൂടി വന്നാൽ ഒരേ clause-ൽ രണ്ട് negative ആകും. ഇതിനെ double negative എന്ന് പറയുന്നു. Standard English-ൽ ഇത് തെറ്റാണ്.\n• 'not' നിലനിർത്തുമ്പോൾ 'nothing' എന്നതിന് പകരം 'anything' വേണം: He did not know anything about the missing parcel = കാണാതായ പാഴ്സലിനെക്കുറിച്ച് അയാൾക്ക് ഒന്നും അറിയില്ലായിരുന്നു.\n• 'did'-ന് ശേഷം verb-ന്റെ base form (V1) ആണ് വരേണ്ടത്: did not know. ഈ option-ൽ ഇത് രണ്ടും ശരിയാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: not + any- word (anything / anybody / anywhere / any) = ശരി | not + no- word (nothing / nobody / nowhere / no) = double negative, തെറ്റ്\n• ഒരു clause-ൽ ഒരു negative മതി. 'not' വേണ്ടെങ്കിൽ 'nothing' നിലനിർത്താം: He knew nothing about it. 'not' നിലനിർത്തുമ്പോൾ 'anything' വേണം: He did not know anything about it. രണ്ടിനും ഒരേ അർഥം.\n• hardly, scarcely, never എന്നിവയും negative അർഥമുള്ള വാക്കുകളാണ്. അവയോടൊപ്പവും 'any' വരണം: There is hardly anything in the fridge (hardly nothing തെറ്റ്).\n• did / does / do auxiliary ആയി വരുമ്പോൾ പിന്നാലെ എപ്പോഴും V1: did not know, does not know.\n• ⭐ PSC ആവർത്തനം: 'hardly anything / hardly nothing' പോലുള്ള negative ചോദ്യങ്ങൾ PSC Correction of Sentences-ൽ വന്നിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. I did not see anybody at the bus stop.\n  2. We could not find the keys anywhere.\n  3. She knew nothing about the surprise party.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) did not knew anything\n• double negative മാറ്റി, പക്ഷേ 'did'-ന് ശേഷം past form 'knew' ഉപയോഗിച്ചു. 'did' തന്നെ past tense കാണിക്കുന്നതുകൊണ്ട് പിന്നാലെ V1 'know' മതി.\n• 🪤 PSC Trap: വാക്യം past ആയതുകൊണ്ട് verb-ഉം past ആക്കണം എന്ന് തോന്നിപ്പിക്കാൻ.\n\n(C) did not knowing anything\n• 'did'-ന് ശേഷം -ing form വരില്ല. did + V1 എന്നതാണ് നിയമം.\n• 🪤 PSC Trap: -ing form കണ്ട് continuous tense ആണെന്ന് തെറ്റിദ്ധരിപ്പിക്കാൻ.\n\n(D) do not know nothing\n• double negative (not + nothing) അതുപോലെ തന്നെ ബാക്കിയുണ്ട്. കൂടാതെ subject 'he' ആയതുകൊണ്ട് 'do' തെറ്റാണ്, 'said' എന്ന past verb-ന് ശേഷം tense-ഉം ചേരുന്നില്ല.\n• 🪤 PSC Trap: tense മാത്രം മാറ്റി യഥാർഥ തെറ്റ് (double negative) അതേപടി വെച്ചിരിക്കുന്നു.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"NOT-ഉം NO-യും ഒരുമിച്ച് താമസിക്കില്ല\" — not ഉണ്ടെങ്കിൽ any, not ഇല്ലെങ്കിൽ no.\n• Word family: nothing ↔ anything, nobody ↔ anybody, nowhere ↔ anywhere, no ↔ any.\n• PSC exam strategy: Italics ഭാഗത്ത് not, never, hardly, scarcely എന്നിവ കണ്ടാൽ അതേ clause-ൽ nothing / nobody / no ഉണ്ടോ എന്ന് നോക്കുക. ഉണ്ടെങ്കിൽ double negative ആണ് തെറ്റ്. പിന്നെ did / does-ന് ശേഷം V1 ഉള്ള option തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-27-Q2",
+    "paperId": "HC-DAILY-2027-01-27",
+    "questionNumber": 2,
+    "topic": "Degrees of Comparison",
+    "topicDetail": "Modifier before 'more': many more + plural countable noun",
+    "difficulty": "medium",
+    "questionText": "Choose the correct option to complete the sentence.\nAfter the landslide, the relief camp needed ____________ volunteers than it had on the first day.",
+    "optionA": "much more",
+    "optionB": "more many",
+    "optionC": "many more",
+    "optionD": "most more",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) many more\n\n• 'volunteers' എണ്ണാവുന്ന (countable) ഒരു plural noun ആണ്.\n• Countable plural noun-ന് മുൻപിൽ 'more'-നെ ശക്തിപ്പെടുത്താൻ 'many' ആണ് ഉപയോഗിക്കുന്നത്: many more volunteers = ഇനിയും ഏറെ സന്നദ്ധ പ്രവർത്തകർ.\n• 'than it had on the first day' എന്ന ഭാഗം രണ്ട് ദിവസങ്ങളെ താരതമ്യം ചെയ്യുന്നു. അതുകൊണ്ട് comparative 'more' തന്നെ വേണം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: many more + countable plural (many more books) | much more + uncountable noun (much more water)\n• Adjective-ന്റെ comparative-ന് മുൻപിൽ 'much' വരും: much longer, much better. അത് noun-ന്റെ എണ്ണത്തെ കുറിക്കുന്നില്ല.\n• 'a lot more', 'far more' എന്നിവ countable-നോടും uncountable-നോടും ചേരും: a lot more volunteers, far more water.\n• Word order: many / much ആദ്യം, പിന്നെ more. 'more many', 'more much' എന്നിവ ഇല്ല.\n• ⭐ PSC ആവർത്തനം: more / much / most എന്നിവ തമ്മിലുള്ള തിരഞ്ഞെടുപ്പ് PSC Degrees of Comparison ചോദ്യങ്ങളിൽ വന്നിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. We need many more chairs for the meeting.\n  2. The farmers need much more water this summer.\n  3. This route is much shorter than the old one.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) much more\n• 'much more' വരേണ്ടത് uncountable noun-നോടൊപ്പമാണ് (much more time, much more rice). 'volunteers' എണ്ണാവുന്നതാണ്.\n• 🪤 PSC Trap: 'much longer', 'much better' എന്നിവ ശരിയായതുകൊണ്ട് 'much more volunteers'-ഉം ശരിയാണെന്ന് തോന്നിപ്പിക്കാൻ.\n\n(B) more many\n• Word order തെറ്റാണ്. 'many' ആദ്യം വരണം, പിന്നെ 'more'.\n• 🪤 PSC Trap: ശരിയായ രണ്ട് വാക്കുകൾ തന്നെ, പക്ഷേ ക്രമം മാറ്റിയിരിക്കുന്നു.\n\n(D) most more\n• 'most' superlative ആണ്, 'more' comparative ആണ്. രണ്ട് comparison വാക്കുകൾ ഒരുമിച്ച് വരില്ല.\n• 🪤 PSC Trap: 'more' കണ്ടാൽ കൂടെ എന്തെങ്കിലും വേണം എന്ന് കരുതി ഊഹിക്കുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"എണ്ണാമെങ്കിൽ MANY, അളക്കണമെങ്കിൽ MUCH\" — volunteers എണ്ണാം → many more; water അളക്കണം → much more.\n• Rule family: many / few / fewer → countable | much / little / less → uncountable.\n• PSC exam strategy: Blank-ന് ശേഷം വരുന്ന noun ആദ്യം നോക്കുക. Plural countable ആണെങ്കിൽ 'many', uncountable ആണെങ്കിൽ 'much'. Blank-ന് ശേഷം adjective (longer, better) ആണെങ്കിൽ 'much'."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-27-Q3",
+    "paperId": "HC-DAILY-2027-01-27",
+    "questionNumber": 3,
+    "topic": "Types of Sentences",
+    "topicDetail": "Assertive to Interrogative (rhetorical question): Everybody ... -> Who does not ...?",
+    "difficulty": "medium",
+    "questionText": "Change the following Assertive sentence into an Interrogative sentence without changing its meaning:\nEverybody wants to live in peace.",
+    "optionA": "Does everybody wants to live in peace?",
+    "optionB": "Who wants to live in peace?",
+    "optionC": "Whom does not want to live in peace?",
+    "optionD": "Who does not want to live in peace?",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) Who does not want to live in peace?\n\n• 'Everybody wants to live in peace' = എല്ലാവരും സമാധാനത്തോടെ ജീവിക്കാൻ ആഗ്രഹിക്കുന്നു.\n• 'Who does not want to live in peace?' = സമാധാനത്തോടെ ജീവിക്കാൻ ആഗ്രഹിക്കാത്തവർ ആരുണ്ട്? ഉത്തരം പ്രതീക്ഷിക്കാത്ത ഈ ചോദ്യം (rhetorical question) അതേ അർഥം തന്നെ ശക്തമായി പറയുന്നു.\n• Positive assertive വാക്യം interrogative ആക്കുമ്പോൾ negative ചോദ്യം ആകും. അർഥം മാറുന്നില്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula (rhetorical form-ൽ): Positive assertive → Negative interrogative | Negative assertive → Positive interrogative\n• Everybody / Everyone + verb → Who does not + V1 ...?\n• Nobody / No one + verb → Who + verb ...? (Nobody can do it → Who can do it?)\n• No one can ... → Can anyone ...? \n• 'does' വന്നാൽ പിന്നാലെ V1: Who does not want (wants അല്ല).\n• ശ്രദ്ധിക്കുക: ചില PSC ചോദ്യങ്ങളിൽ ലളിതമായ yes/no ചോദ്യവും interrogative form ആയി key ചെയ്തിട്ടുണ്ട്. 'without changing its meaning' എന്ന് ചോദിച്ചാൽ rhetorical form ആണ് ഏറ്റവും അനുയോജ്യം.\n• ⭐ PSC ആവർത്തനം: Assertive → Interrogative transformation PSC-യിൽ വന്നിട്ടുണ്ട് (No one can live without hope → Can anyone live without hope?).\n• ഉദാഹരണ sentences:\n  1. Everyone loves a good story. → Who does not love a good story?\n  2. Nobody can trust a liar. → Who can trust a liar?\n  3. No one can live without water. → Can anyone live without water?",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Does everybody wants to live in peace?\n• 'Does'-ന് ശേഷം V1 'want' ആണ് വരേണ്ടത്, 'wants' അല്ല. അതുകൊണ്ട് ഈ വാക്യം grammatically തെറ്റാണ്.\n• 🪤 PSC Trap: yes/no ചോദ്യം പോലെ തോന്നിക്കുന്ന രൂപം, പക്ഷേ verb form-ൽ തെറ്റ് ഒളിപ്പിച്ചിരിക്കുന്നു.\n\n(B) Who wants to live in peace?\n• 'not' ഇല്ലാത്ത ഈ rhetorical ചോദ്യത്തിന്റെ അർഥം 'ആരും ആഗ്രഹിക്കുന്നില്ല' എന്നാണ്. ഇത് യഥാർഥ വാക്യത്തിന് വിപരീതമാണ്.\n• 🪤 PSC Trap: ചോദ്യം ശരിയായ രൂപത്തിലാണ്, പക്ഷേ അർഥം നേരെ മാറിപ്പോയി.\n\n(C) Whom does not want to live in peace?\n• 'Whom' object form ആണ്. ഇവിടെ 'want' എന്ന verb-ന്റെ subject ആയതുകൊണ്ട് 'Who' വേണം.\n• 🪤 PSC Trap: Who / Whom ആശയക്കുഴപ്പം മുതലെടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"Everybody → Who does NOT; Nobody → Who\" — positive ആണെങ്കിൽ 'not' ചേർക്കുക, negative ആണെങ്കിൽ 'not' എടുത്തുകളയുക.\n• Rule family: Assertive ↔ Interrogative ↔ Exclamatory transformations (Types of Sentences).\n• PSC exam strategy: ആദ്യം ഓരോ option-ന്റെയും grammar (does + V1, Who / Whom) പരിശോധിക്കുക. പിന്നെ അർഥം മാറിയോ എന്ന് നോക്കുക: 'Who ... ?' എന്നാൽ 'ആരുമില്ല', 'Who does not ... ?' എന്നാൽ 'എല്ലാവരും'."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-27-Q4",
+    "paperId": "HC-DAILY-2027-01-27",
+    "questionNumber": 4,
+    "topic": "Parts of Speech",
+    "topicDetail": "'home' after a verb of motion = adverb of place",
+    "difficulty": "medium",
+    "questionText": "Identify the part of speech of the word in italics.\nAfter the night shift, Ramesh went straight __home__ and slept till noon.",
+    "optionA": "Adverb",
+    "optionB": "Noun",
+    "optionC": "Adjective",
+    "optionD": "Preposition",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) Adverb\n\n• 'went straight home' — ഇവിടെ 'home' എന്ന വാക്ക് 'went' എന്ന verb-നെ വിശേഷിപ്പിക്കുന്നു. എവിടേക്ക് പോയി? → home (വീട്ടിലേക്ക്).\n• 'where?' എന്ന ചോദ്യത്തിന് ഉത്തരം നൽകി verb-നെ വിശേഷിപ്പിക്കുന്ന വാക്ക് adverb of place ആണ്.\n• ശ്രദ്ധിക്കുക: 'home'-ന് മുൻപ് 'to' എന്ന preposition ഇല്ല (went to home എന്ന് പറയില്ല). അതാണ് ഇവിടെ adverb ആകുന്നതിന്റെ സൂചന.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: go / come / return / reach / get + home (preposition ഇല്ലാതെ) = Adverb | at / from / my / the + home = Noun\n• ഒരു വാക്കിന്റെ part of speech അത് വാക്യത്തിൽ ചെയ്യുന്ന ജോലി നോക്കിയാണ് തീരുമാനിക്കുന്നത്.\n• Noun ആയി: She stayed at home. My home is near the temple.\n• Adjective ആയി (മറ്റൊരു noun-നെ വിശേഷിപ്പിക്കുമ്പോൾ): my home town, the Home Minister.\n• ⭐ PSC ആവർത്തനം: ഒരേ വാക്ക് പല part of speech ആയി വരുന്ന ചോദ്യങ്ങൾ PSC-യിൽ സ്ഥിരമാണ്.\n• ഉദാഹരണ sentences:\n  1. The children ran home after school. (Adverb)\n  2. Grandfather prefers to rest at home. (Noun)\n  3. Kottayam is my home town. (Adjective)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) Noun\n• 'home' സാധാരണ ഒരു noun ആണ്, പക്ഷേ ഇവിടെ അതിന് മുൻപിൽ article, possessive (my) അല്ലെങ്കിൽ preposition (at / from) ഒന്നുമില്ല. അത് verb-നെ വിശേഷിപ്പിക്കുന്നു.\n• 🪤 PSC Trap: 'വീട്' എന്ന അർഥം കണ്ട് ഉടനെ noun എന്ന് ഉത്തരം എഴുതുന്നവരെ പിടിക്കാൻ.\n\n(C) Adjective\n• Adjective ആകണമെങ്കിൽ 'home'-ന് ശേഷം ഒരു noun വേണം (home town, home ground). ഇവിടെ അങ്ങനെ ഒന്നില്ല.\n• 🪤 PSC Trap: 'home town' പോലുള്ള പ്രയോഗങ്ങൾ ഓർമ്മിപ്പിക്കാൻ.\n\n(D) Preposition\n• Preposition-ന് ശേഷം ഒരു object (noun / pronoun) വരും. 'home'-ന് ശേഷം object ഇല്ല, 'and slept' എന്ന് വാക്യം തുടരുന്നു.\n• 🪤 PSC Trap: സ്ഥലത്തെ കുറിക്കുന്ന വാക്കായതുകൊണ്ട് preposition ആണെന്ന് തോന്നിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"TO ഇല്ലാത്ത HOME = Adverb\" — went home, came home, reached home.\n• Word family: home, abroad, upstairs, downstairs, outside — 'go / come' കഴിഞ്ഞ് preposition ഇല്ലാതെ വരുമ്പോൾ adverb of place.\n• PSC exam strategy: Part of speech ചോദ്യത്തിൽ വാക്കിന്റെ അർഥം നോക്കരുത്, ജോലി നോക്കുക: verb-നെ വിശേഷിപ്പിക്കുന്നു → adverb, noun-നെ വിശേഷിപ്പിക്കുന്നു → adjective, object-നോടൊപ്പം ബന്ധം കാണിക്കുന്നു → preposition."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-27-Q5",
+    "paperId": "HC-DAILY-2027-01-27",
+    "questionNumber": 5,
+    "topic": "Infinitive and Gerunds",
+    "topicDetail": "Question word + to-infinitive: where to put",
+    "difficulty": "medium",
+    "questionText": "Choose the correct option to complete the sentence.\nThe new teacher was not sure ____________ the extra chairs after the meeting.",
+    "optionA": "where putting",
+    "optionB": "where put",
+    "optionC": "where to put",
+    "optionD": "where to putting",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) where to put\n\n• 'was not sure where to put the extra chairs' = അധിക കസേരകൾ എവിടെ വെക്കണം എന്ന് ടീച്ചർക്ക് ഉറപ്പുണ്ടായിരുന്നില്ല.\n• where, what, how, when, which, whom തുടങ്ങിയ question words-ന് ശേഷം 'to + V1' (to-infinitive) വരും: where to put.\n• 'where to put' എന്നത് 'where the teacher should put' എന്നതിന്റെ ചുരുക്കമാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: question word + to + V1 → how to swim, what to do, where to go, when to start, which bus to take, whom to ask\n• know, wonder, decide, ask, learn, be sure, explain, show എന്നിവയ്ക്ക് ശേഷം ഈ ഘടന സാധാരണമാണ്.\n• ഇവിടെ 'to' infinitive marker ആണ്, preposition അല്ല. അതുകൊണ്ട് പിന്നാലെ V1 മാത്രം (to put; to putting അല്ല).\n• പകരം ഒരു finite clause-ഉം ഉപയോഗിക്കാം: The teacher was not sure where the chairs should be put.\n• ⭐ PSC ആവർത്തനം: Infinitive, gerund എന്നിവയുടെ ശരിയായ form തിരഞ്ഞെടുക്കുന്ന ചോദ്യങ്ങൾ PSC പേപ്പറുകളിൽ ഇടയ്ക്കിടെ വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. My grandmother taught me how to make appam.\n  2. The tourists did not know which bus to take.\n  3. We could not decide what to buy for Amma's birthday.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) where putting\n• Question word-ന് ശേഷം ഈ ഘടനയിൽ -ing form (gerund) വരില്ല. 'to + V1' ആണ് ശരി.\n• 🪤 PSC Trap: 'avoid putting', 'insist on putting' പോലുള്ള gerund ഘടനകൾ ഓർമ്മിപ്പിക്കാൻ.\n\n(B) where put\n• 'to' ഇല്ലാതെ verb വന്നാൽ അതിന് subject വേണം (where the teacher should put). ഇവിടെ subject-ഉം ഇല്ല, 'to'-യും ഇല്ല.\n• 🪤 PSC Trap: 'let / make + bare infinitive' പോലെ 'to' വേണ്ടെന്ന് തോന്നിപ്പിക്കാൻ.\n\n(D) where to putting\n• ഇവിടെ 'to' infinitive marker ആയതുകൊണ്ട് പിന്നാലെ V1 വേണം. 'to + -ing' വരുന്നത് 'to' preposition ആകുമ്പോൾ മാത്രം (look forward to meeting).\n• 🪤 PSC Trap: 'look forward to + -ing' എന്ന നിയമം ഓർമ്മയുള്ളവരെ കുഴപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"W-word കഴിഞ്ഞാൽ TO + V1\" — how to, what to, where to, when to, which to, whom to.\n• Rule family: question word + to-infinitive | look forward to / be used to + -ing | used to (past habit) + V1 | let / make + bare V1.\n• PSC exam strategy: Blank-ന് തൊട്ടുമുൻപ് how / what / where പോലുള്ള വാക്കുണ്ടെങ്കിൽ 'to + V1' ഉള്ള option തിരഞ്ഞെടുക്കുക. 'to + -ing' ഉള്ള option-ൽ 'to' preposition ആണോ എന്ന് ഉറപ്പാക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-27-Q6",
+    "paperId": "HC-DAILY-2027-01-27",
+    "questionNumber": 6,
+    "topic": "Foreign Words and Phrases",
+    "topicDetail": "French phrase: pièce de résistance",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the foreign phrase in italics.\nThe karimeen pollichathu was the __pièce de résistance__ of the wedding feast.",
+    "optionA": "the most impressive item",
+    "optionB": "a small extra side dish",
+    "optionC": "a dish made from leftovers",
+    "optionD": "a costly mistake",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) the most impressive item\n\n• 'pièce de résistance' ഒരു French phrase ആണ് (ഉച്ചാരണം ഏകദേശം: പ്യെസ് ദ റെസിസ്താൻസ്).\n• ഒരു സദ്യ, പ്രദർശനം, സമാഹാരം തുടങ്ങിയവയിലെ ഏറ്റവും മികച്ചതും ശ്രദ്ധേയവുമായ ഇനം എന്നാണ് അർഥം.\n• 'The karimeen pollichathu was the pièce de résistance of the wedding feast' = കല്യാണ സദ്യയിലെ ഏറ്റവും ശ്രദ്ധേയമായ വിഭവം കരിമീൻ പൊള്ളിച്ചതായിരുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: pièce de résistance = the best / most impressive item (of a meal, show or collection)\n• Etymology: French 'pièce' = കഷണം / ഇനം. ആദ്യകാലത്ത് ഭക്ഷണത്തിലെ പ്രധാന വിഭവത്തെ (main dish) ആണ് ഇങ്ങനെ വിളിച്ചിരുന്നത്. പിന്നീട് ഏത് മേഖലയിലെയും ഏറ്റവും മികച്ച ഇനത്തിന് ഉപയോഗിച്ചുതുടങ്ങി.\n• ബന്ധപ്പെട്ട phrases: magnum opus (Latin) = ഒരു കലാകാരന്റെ / എഴുത്തുകാരന്റെ ഏറ്റവും വലിയ കൃതി | chef-d'oeuvre (French) = masterpiece.\n• ⭐ PSC ആവർത്തനം: Foreign Words and Phrases PSC പേപ്പറുകളിൽ പതിവായി വരുന്ന ഒരു topic ആണ്.\n• ഉദാഹരണ sentences:\n  1. The giant pookalam was the pièce de résistance of the Onam celebrations.\n  2. The bronze Nataraja is the pièce de résistance of the museum's collection.\n  3. Her final dance was the pièce de résistance of the evening.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) a small extra side dish\n• ഇത് ഏതാണ്ട് വിപരീത അർഥമാണ്. pièce de résistance പ്രധാനവും ഏറ്റവും മികച്ചതുമായ ഇനമാണ്, ചെറിയ ഒരു അധിക വിഭവമല്ല.\n• 🪤 PSC Trap: വാക്യത്തിലെ സദ്യ എന്ന സന്ദർഭം കണ്ട് ഭക്ഷണവുമായി ബന്ധപ്പെട്ട ഏത് അർഥവും ശരിയാണെന്ന് തോന്നിപ്പിക്കാൻ.\n\n(C) a dish made from leftovers\n• ബാക്കിവന്ന ഭക്ഷണത്തെക്കുറിച്ച് ഈ phrase-ൽ ഒരു സൂചനയുമില്ല.\n• 🪤 PSC Trap: 'pièce' = കഷണം എന്ന് അക്ഷരാർഥം മാത്രം ഓർമ്മയുള്ളവരെ കുഴപ്പിക്കാൻ.\n\n(D) a costly mistake\n• 'faux pas' എന്ന French phrase ആണ് തെറ്റിനെ, പ്രത്യേകിച്ച് സാമൂഹികമായി നാണക്കേടുണ്ടാക്കുന്ന പിഴവിനെ (social blunder), കുറിക്കുന്നത്. pièce de résistance-ന് തെറ്റുമായി ഒരു ബന്ധവുമില്ല.\n• 🪤 PSC Trap: 'faux pas' പോലുള്ള മറ്റൊരു French phrase-ന്റെ ആശയവുമായി (പിഴവ്) കൂട്ടിക്കുഴപ്പിക്കാൻ നൽകിയ option.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"PIECE OF PRIDE\" — പരിപാടിയുടെ അഭിമാനമായ ഇനം = pièce de résistance.\n• Word family: pièce de résistance (best item), magnum opus (greatest work), faux pas (social blunder), tête-à-tête (private talk).\n• PSC exam strategy: Foreign phrase ചോദ്യങ്ങളിൽ വാക്യത്തിലെ സന്ദർഭം (ഇവിടെ 'was the ... of the wedding feast' — പ്രശംസയുടെ സ്വരം) നോക്കിയാൽ ശരിയുത്തരം ഊഹിക്കാൻ എളുപ്പമാണ്."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-27-Q7",
+    "paperId": "HC-DAILY-2027-01-27",
+    "questionNumber": 7,
+    "topic": "Singular and Plural",
+    "topicDetail": "Plural of compound nouns beginning with man/woman: both parts change",
+    "difficulty": "medium",
+    "questionText": "Fill in the blank with the correct plural form.\nThe old landlord kept three ____________ to look after his large house.",
+    "optionA": "man-servants",
+    "optionB": "men-servant",
+    "optionC": "mans-servants",
+    "optionD": "men-servants",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) men-servants\n\n• 'man-servant' = പുരുഷനായ വേലക്കാരൻ. 'three' എന്ന് പറഞ്ഞതുകൊണ്ട് plural വേണം.\n• man / woman ആദ്യ ഭാഗമായി വരുന്ന compound nouns-ൽ രണ്ട് ഭാഗവും plural ആകും: man-servant → men-servants.\n• ആധുനിക dictionaries-ൽ ഈ വാക്ക് ചേർത്ത് എഴുതുന്ന രൂപവും (manservant → menservants) കാണാം. നിയമം ഒന്നുതന്നെ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: man- / woman- + noun → രണ്ട് ഭാഗവും plural (men-servants, women doctors). ഒഴിവ്: man-of-war → men-of-war | മറ്റ് compounds → പ്രധാന വാക്ക് മാത്രം plural (brothers-in-law, passers-by)\n• പ്രധാന noun ഏതാണോ അതിനാണ് സാധാരണ plural: commander-in-chief → commanders-in-chief, son-in-law → sons-in-law.\n• 'maid-servant' എന്നതിൽ ആദ്യ ഭാഗം 'man / woman' അല്ലാത്തതുകൊണ്ട് maid-servants.\n• ⭐ PSC ആവർത്തനം: Compound nouns-ന്റെ plural (sisters-in-law, daughters-in-law) PSC-യിൽ വന്നിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The palace once had many men-servants and maid-servants.\n  2. Two women doctors joined the taluk hospital this week.\n  3. Both my brothers-in-law came for the housewarming.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) man-servants\n• രണ്ടാം ഭാഗം മാത്രം plural ആക്കി. 'man' ആദ്യ ഭാഗമായ compound-ൽ 'men' ആകണം.\n• 🪤 PSC Trap: സാധാരണ നിയമം പോലെ അവസാനം -s ചേർത്താൽ മതി എന്ന് തോന്നിപ്പിക്കാൻ.\n\n(B) men-servant\n• ആദ്യ ഭാഗം മാത്രം plural ആക്കി. 'servant' singular ആയി തുടരുന്നത് തെറ്റാണ്.\n• 🪤 PSC Trap: 'brothers-in-law' പോലെ ആദ്യ വാക്ക് മാത്രം മാറ്റണം എന്ന നിയമം ഓർമ്മിപ്പിക്കാൻ.\n\n(C) mans-servants\n• 'man'-ന്റെ plural 'men' ആണ്. 'mans' എന്ന രൂപം English-ൽ ഇല്ല.\n• 🪤 PSC Trap: Irregular plural അറിയാത്തവരെ -s ചേർത്ത് കുഴപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"MAN വന്നാൽ രണ്ടും മാറും\" — men-servants, women doctors (ഒഴിവ്: men-of-war).\n• Word family: man-servant → men-servants, woman doctor → women doctors, brother-in-law → brothers-in-law, passer-by → passers-by.\n• PSC exam strategy: Compound noun കണ്ടാൽ ആദ്യം ചോദിക്കുക: ആദ്യ ഭാഗം man / woman ആണോ? ആണെങ്കിൽ സാധാരണ രണ്ടും plural (man-of-war → men-of-war ഒഴിവ്). അല്ലെങ്കിൽ പ്രധാന noun മാത്രം plural."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-27-Q8",
+    "paperId": "HC-DAILY-2027-01-27",
+    "questionNumber": 8,
+    "topic": "Synonyms",
+    "topicDetail": "Synonym: derogatory = insulting",
+    "difficulty": "medium",
+    "questionText": "Choose the correct synonym of the word in italics.\nThe minister had to apologise for his __derogatory__ remarks about the fishermen.",
+    "optionA": "complimentary",
+    "optionB": "insulting",
+    "optionC": "humorous",
+    "optionD": "confusing",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) insulting\n\n• 'derogatory' = ഒരാളെ / ഒരു വിഭാഗത്തെ താഴ്ത്തിക്കെട്ടുന്ന, അപമാനിക്കുന്ന, അവഹേളിക്കുന്ന.\n• 'derogatory remarks about the fishermen' = മത്സ്യത്തൊഴിലാളികളെ അപമാനിക്കുന്ന പരാമർശങ്ങൾ. അതുകൊണ്ടാണ് മന്ത്രിക്ക് ക്ഷമ ചോദിക്കേണ്ടി വന്നത്.\n• 'insulting' എന്നതിനും ഇതേ അർഥമാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: derogatory = insulting = disparaging = belittling | Antonym: complimentary, flattering\n• Etymology: Latin 'derogare' = (ഒരാളുടെ വിലയോ പ്രാധാന്യമോ) കുറയ്ക്കുക. Verb: derogate.\n• ബന്ധപ്പെട്ട വാക്കുകൾ: pejorative (മോശം അർഥമുള്ള), contemptuous (പുച്ഛം കാണിക്കുന്ന), disparaging (വില കുറച്ച് കാണിക്കുന്ന).\n• ⭐ PSC ആവർത്തനം: Synonym ചോദ്യങ്ങളിൽ antonym ഒരു wrong option ആയി വരുന്നത് PSC-യുടെ സ്ഥിരം രീതിയാണ്.\n• ഉദാഹരണ sentences:\n  1. The comedian was criticised for his derogatory jokes about women.\n  2. Using derogatory words for any community is unacceptable.\n  3. The teacher warned the students against making derogatory comments online.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) complimentary\n• 'complimentary' = പ്രശംസിക്കുന്ന (അല്ലെങ്കിൽ സൗജന്യമായ). ഇത് derogatory-യുടെ വിപരീതമാണ്.\n• 🪤 PSC Trap: Antonym ഒരു option ആയി നൽകുന്നത് PSC-യുടെ സ്ഥിരം കെണിയാണ്. (complementary = പൂരകമായ, എന്ന വാക്കുമായി ഇത് കൂട്ടിക്കുഴയ്ക്കരുത്.)\n\n(C) humorous\n• 'humorous' = തമാശ നിറഞ്ഞ. ഒരു പരാമർശം തമാശയാകാം, പക്ഷേ അത് അപമാനിക്കുന്നതാകണമെന്നില്ല.\n• 🪤 PSC Trap: ക്ഷമ ചോദിക്കേണ്ടി വന്ന 'തമാശ' എന്ന് ചിന്തിപ്പിക്കാൻ.\n\n(D) confusing\n• 'confusing' = ആശയക്കുഴപ്പമുണ്ടാക്കുന്ന. derogatory-യുടെ അർഥവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: അർഥം അറിയാത്തവർക്ക് നിഷ്പക്ഷമായ ഒരു ഊഹം നൽകാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"DE-ROGATORY = DE-grade\" — ഒരാളെ താഴേക്ക് (de-) തള്ളുന്ന വാക്കുകൾ.\n• Word family: derogatory, disparaging, pejorative, belittling ↔ complimentary, flattering, laudatory.\n• PSC exam strategy: വാക്യത്തിലെ സൂചന നോക്കുക: 'had to apologise' എന്നതിൽ നിന്ന് പരാമർശം മോശമായിരുന്നു എന്ന് വ്യക്തം. അതോടെ complimentary, humorous എന്നിവ ഒഴിവാക്കാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-27-Q9",
+    "paperId": "HC-DAILY-2027-01-27",
+    "questionNumber": 9,
+    "topic": "Phrasal Verbs",
+    "topicDetail": "Phrasal verb: get bogged down = be stuck, unable to make progress",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the phrasal verb in italics.\nThe road-widening work in our town has got __bogged down__ in land disputes.",
+    "optionA": "completed ahead of schedule",
+    "optionB": "officially cancelled",
+    "optionC": "approved by the court",
+    "optionD": "stuck and unable to make progress",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) stuck and unable to make progress\n\n• 'bog' = ചതുപ്പുനിലം. ചതുപ്പിൽ കുടുങ്ങിയ വണ്ടിക്ക് മുന്നോട്ട് നീങ്ങാൻ കഴിയില്ല. അതിൽ നിന്നാണ് ഈ അർഥം.\n• 'get bogged down (in something)' = ഒരു പ്രശ്നത്തിൽ കുടുങ്ങി ഒട്ടും മുന്നോട്ട് പോകാൻ കഴിയാതെ നിൽക്കുക.\n• 'The road-widening work has got bogged down in land disputes' = സ്ഥലത്തെച്ചൊല്ലിയുള്ള തർക്കങ്ങളിൽ കുടുങ്ങി റോഡ് വീതികൂട്ടൽ പണി മുന്നോട്ട് നീങ്ങുന്നില്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: get / be bogged down (in) = stuck, unable to make progress\n• സാധാരണ passive രൂപത്തിലാണ് വരുന്നത്: get bogged down, be bogged down in details / paperwork / disputes.\n• ബന്ധപ്പെട്ട phrasal verbs: hold up = വൈകിപ്പിക്കുക, call off = റദ്ദാക്കുക, drag on = മടുപ്പിക്കുന്ന വിധം നീണ്ടുപോകുക.\n• ⭐ PSC ആവർത്തനം: Phrasal verbs-ന്റെ idiomatic അർഥം ചോദിക്കുന്ന ചോദ്യങ്ങൾ PSC-യുടെ മിക്ക പേപ്പറുകളിലും വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. Don't get bogged down in small details; finish the main answer first.\n  2. The housing scheme was bogged down in paperwork for two years.\n  3. Our meeting got bogged down in a long argument about the budget.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) completed ahead of schedule\n• ഇത് നേരെ വിപരീത അർഥമാണ്. bogged down എന്നാൽ പണി നീങ്ങുന്നില്ല എന്നാണ്.\n• 🪤 PSC Trap: വിപരീത അർഥം ഒരു option ആയി നൽകുന്ന സ്ഥിരം രീതി.\n\n(B) officially cancelled\n• റദ്ദാക്കുക = call off. bogged down ആയ പണി ഇപ്പോഴും നിലവിലുണ്ട്, പക്ഷേ മുന്നോട്ട് നീങ്ങുന്നില്ല.\n• 🪤 PSC Trap: 'തടസ്സം' എന്ന ആശയം കണ്ട് റദ്ദാക്കി എന്ന് തെറ്റിദ്ധരിപ്പിക്കാൻ.\n\n(C) approved by the court\n• വാക്യത്തിലെ 'land disputes' (തർക്കം) കണ്ട് കോടതിയെ ഓർമ്മിപ്പിക്കാൻ നൽകിയ option. phrasal verb-ന്റെ അർഥവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: സന്ദർഭത്തിലെ ഒരു വാക്കിനെ മാത്രം ആശ്രയിച്ച് ഊഹിക്കുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"BOG = ചതുപ്പ്\" — ചതുപ്പിൽ താഴ്ന്ന (down) വണ്ടി പോലെ പണി കുടുങ്ങി.\n• Phrasal verb family: bog down (stuck), hold up (delay), call off (cancel), drag on (go on too long), slow down (lose speed).\n• PSC exam strategy: Phrasal verb-ലെ പ്രധാന വാക്കിന്റെ (bog = marsh) ചിത്രം മനസ്സിൽ കാണുക. പിന്നെ വാക്യത്തിന്റെ സ്വരം (land disputes = പ്രശ്നം) നോക്കിയാൽ ശരിയുത്തരം ഉറപ്പിക്കാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-27-Q10",
+    "paperId": "HC-DAILY-2027-01-27",
+    "questionNumber": 10,
+    "topic": "One Word Substitutes",
+    "topicDetail": "One word substitute: sericulture (rearing silkworms for silk)",
+    "difficulty": "medium",
+    "questionText": "Choose the most suitable one-word substitute for the phrase in italics.\nMy uncle in Mysuru earns his living from __the rearing of silkworms for the production of raw silk__.",
+    "optionA": "apiculture",
+    "optionB": "sericulture",
+    "optionC": "pisciculture",
+    "optionD": "horticulture",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) sericulture\n\n• 'sericulture' = പട്ടുനൂൽപ്പുഴുക്കളെ വളർത്തി അസംസ്കൃത പട്ട് (raw silk) ഉൽപ്പാദിപ്പിക്കുന്ന കൃഷി.\n• Etymology: Latin 'sericum' = silk + 'culture' = വളർത്തൽ / കൃഷി.\n• മൈസൂരു പട്ട് പ്രസിദ്ധമായതുകൊണ്ട് വാക്യത്തിലെ സന്ദർഭവും ഇതിനോട് ചേരുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: -culture = വളർത്തൽ / കൃഷി. മുന്നിലുള്ള root എന്ത് വളർത്തുന്നു എന്ന് പറയും.\n• sericulture (sericum = silk) → പട്ടുനൂൽപ്പുഴു വളർത്തൽ\n• apiculture (apis = bee) → തേനീച്ച വളർത്തൽ\n• pisciculture (piscis = fish) → മത്സ്യകൃഷി\n• horticulture (hortus = garden) → പഴം, പച്ചക്കറി, പൂക്കൾ എന്നിവയുടെ കൃഷി\n• floriculture → പൂക്കൃഷി | viticulture → മുന്തിരിക്കൃഷി | silviculture → വനവൃക്ഷ പരിപാലനം\n• ⭐ PSC ആവർത്തനം: 'apiary' (തേനീച്ചകളെ വളർത്തുന്ന സ്ഥലം) പോലുള്ള ഈ word family-യിലെ വാക്കുകൾ PSC One Word Substitute ചോദ്യങ്ങളിൽ വന്നിട്ടുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. Many farmers near Mysuru depend on sericulture for their income.\n  2. My cousin took a course in apiculture and now sells honey.\n  3. Pisciculture in village ponds is encouraged by the fisheries department.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) apiculture\n• 'apiculture' = തേനീച്ച വളർത്തൽ (bee-keeping). Latin 'apis' = തേനീച്ച.\n• 🪤 PSC Trap: ഇതും ഒരു ചെറുജീവിയെ വളർത്തുന്ന -culture ആയതുകൊണ്ട് ആശയക്കുഴപ്പമുണ്ടാക്കാൻ.\n\n(C) pisciculture\n• 'pisciculture' = മത്സ്യകൃഷി (fish farming). Latin 'piscis' = മത്സ്യം (Pisces രാശി ഓർക്കുക).\n• 🪤 PSC Trap: -culture family-യിലെ മറ്റൊരു അംഗം.\n\n(D) horticulture\n• 'horticulture' = പഴങ്ങൾ, പച്ചക്കറികൾ, പൂക്കൾ എന്നിവയുടെ കൃഷി. Latin 'hortus' = തോട്ടം.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ -culture വാക്ക് ആയതുകൊണ്ട് ഊഹിച്ച് എഴുതുന്നവരെ പിടിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"SERI = SILK, API = BEE, PISCI = FISH, HORTI = GARDEN\" — റൂട്ട് ഓർത്താൽ ഈ family മുഴുവൻ ഒരുമിച്ച് പഠിക്കാം.\n• Word family: sericulture, apiculture, pisciculture, horticulture, floriculture, viticulture, aquaculture; apiary (bee house), aviary (bird house), aquarium (fish tank).\n• PSC exam strategy: എല്ലാ option-ഉം ഒരേ suffix (-culture) ഉള്ളതാണെങ്കിൽ, phrase-ലെ പ്രധാന വാക്ക് (ഇവിടെ silkworms / silk) കണ്ടെത്തി അതിന്റെ Latin root-മായി ഒത്തുനോക്കുക."
+    }
   }
 ]
