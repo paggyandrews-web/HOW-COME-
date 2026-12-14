@@ -31819,5 +31819,205 @@
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Electoral Voting Mechanism\n• 'Electronic' എന്നതിനു പകരം 'Electoral', 'Machine' എന്നതിനു പകരം 'Mechanism'. രണ്ടും തെറ്റാണ്.\n• 🪤 PSC Trap: തിരഞ്ഞെടുപ്പുമായി ബന്ധമുള്ള 'Electoral' എന്ന വാക്ക് ശരിയെന്നു തോന്നിപ്പിക്കും.\n\n(C) Electronic Vote Monitor\n• യന്ത്രം വോട്ട് നിരീക്ഷിക്കുകയല്ല (monitor), രേഖപ്പെടുത്തുകയാണ്. 'M' = Machine.\n• 🪤 PSC Trap: ആദ്യത്തെ വാക്ക് ശരിയായതിനാൽ ബാക്കി ശ്രദ്ധിക്കാതെ എടുക്കും.\n\n(D) Election Verification Machine\n• 'E' = Electronic ആണ്, Election അല്ല. 'V' = Voting ആണ്, Verification അല്ല. Verification-മായി ബന്ധമുള്ളത് VVPAT ആണ്.\n• 🪤 PSC Trap: VVPAT-ലെ 'Verifiable' എന്ന വാക്കുമായി കൂട്ടിക്കുഴയ്ക്കാൻ.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Every Vote Matters' എന്ന് EVM-ന്റെ അക്ഷരങ്ങൾ ഓർക്കാം; പക്ഷേ exam-ൽ ശരിയായ രൂപം Electronic Voting Machine തന്നെ എഴുതണം.\n• Abbreviation family: EVM, VVPAT, NOTA, ECI, MLA (Member of Legislative Assembly), MP (Member of Parliament).\n• PSC exam strategy: എല്ലാ options-ഉം ഒരുപോലെ തോന്നുമ്പോൾ ഓരോ വാക്കും ഒന്നൊന്നായി പരിശോധിക്കുക. ഒരു വാക്കെങ്കിലും തെറ്റായ option ഉടനെ വെട്ടുക."
     }
+  },
+  {
+    "id": "HC-DAILY-2027-01-20-Q1",
+    "paperId": "HC-DAILY-2027-01-20",
+    "questionNumber": 1,
+    "topic": "Correction of Sentences",
+    "topicDetail": "Dangling participle vs absolute phrase (It being a holiday)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct version of the sentence in italics.\n__Being a public holiday, the post office was closed.__",
+    "optionA": "Being a public holiday, the post office was closed.",
+    "optionB": "It being a public holiday, the post office was closed.",
+    "optionC": "Having a public holiday, the post office was closed.",
+    "optionD": "Being public holiday, the post office has closed.",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) It being a public holiday, the post office was closed.\n\n• വാക്യത്തിന്റെ തുടക്കത്തിലുള്ള -ing phrase (participle phrase) സാധാരണയായി main clause-ന്റെ subject-നെക്കുറിച്ചാണ് പറയുന്നത്.\n• 'Being a public holiday, the post office was closed' എന്നെഴുതിയാൽ 'post office ആണ് public holiday' എന്ന വിചിത്രമായ അർഥമാണ് വരുന്നത്. ഇതിനെയാണ് dangling participle എന്ന് പറയുന്നത്.\n• അവധി ദിവസത്തെക്കുറിച്ചാണ് പറയേണ്ടത്. അതുകൊണ്ട് phrase-ന് സ്വന്തം subject ആയി 'It' ചേർക്കുന്നു: 'It being a public holiday' = 'പൊതു അവധി ആയിരുന്നതിനാൽ'.\n• ഇങ്ങനെ സ്വന്തം subject ഉള്ള phrase-നെ Absolute phrase (Nominative Absolute) എന്ന് വിളിക്കുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: -ing phrase-ന്റെ 'doer' ≠ main subject ആണെങ്കിൽ → phrase-ന് മുന്നിൽ സ്വന്തം subject ചേർക്കുക (It being..., The rain having stopped...).\n• സാധാരണയായി, -ing phrase-ന്റെ 'doer' main clause-ന്റെ subject തന്നെയാണെങ്കിലാണ് subject ഇല്ലാതെ എഴുതുന്നത് ('Generally speaking', 'Judging by...' പോലുള്ള ചില fixed phrases ഒഴികെ): 'Walking along the beach, we saw a ship.' (നടന്നത് 'we' തന്നെ).\n• ഇതേ ആശയം clause ആയും എഴുതാം: 'As it was a public holiday, the post office was closed.'\n• ⭐ PSC ആവർത്തനം: 'It being a Sunday / holiday' എന്ന പ്രയോഗം grammar പുസ്തകങ്ങളിലെ ക്ലാസിക് ഉദാഹരണമാണ്. Correction of Sentences-ൽ dangling participle തിരിച്ചറിയാനുള്ള ചോദ്യങ്ങൾ വരാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. It being a Sunday, the bank was closed.\n  2. The rain having stopped, the children went out to play.\n  3. Hearing the bell, the students rushed to their classrooms. (കേട്ടത് students തന്നെ)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Being a public holiday, the post office was closed.\n• ഇത് ചോദ്യത്തിലെ അതേ വാക്യമാണ്. 'Being a public holiday' post office-നോട് ചേരുന്നു, അതായത് post office ഒരു holiday ആണെന്ന അർഥം.\n• 🪤 PSC Trap: സംസാരത്തിൽ ഇങ്ങനെ കേൾക്കുന്നത് കൊണ്ട് ശരിയാണെന്ന് തോന്നും. പക്ഷേ എഴുത്തിൽ ഇത് dangling participle ആണ്.\n\n(C) Having a public holiday, the post office was closed.\n• ഇവിടെയും phrase-ന് സ്വന്തം subject ഇല്ല. 'post office-ന് ഒരു അവധി ഉണ്ടായിരുന്നതിനാൽ' എന്ന അസ്വാഭാവിക അർഥമാണ് വരുന്നത്.\n• 🪤 PSC Trap: 'Being' മാറ്റി 'Having' ആക്കിയാൽ തെറ്റ് മാറിയെന്ന് തോന്നിപ്പിക്കാൻ.\n\n(D) Being public holiday, the post office has closed.\n• 'holiday' countable noun ആയതിനാൽ 'a' വേണം. Present perfect 'has closed' ആക്കിയതും ആവശ്യമില്ലാത്ത മാറ്റമാണ്. കൂടാതെ dangling പ്രശ്നം അതേപടി നിൽക്കുന്നു.\n• 🪤 PSC Trap: tense മാറ്റിയാൽ ഉത്തരമായി എന്ന് കരുതുന്നവരെ കുടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ആരാണ് holiday?' എന്ന് ചോദിക്കുക. Post office അല്ല! അപ്പോൾ ഒരു 'It' വേണം. 'Who is doing the -ing?' ചോദ്യം ചോദിച്ചാൽ dangling participle മിക്കവാറും പിടികിട്ടും.\n• Rule family: It being a holiday / Weather permitting / The sun having set / All things considered (ഇവയെല്ലാം absolute phrases).\n• PSC exam strategy: വാക്യം -ing അല്ലെങ്കിൽ -ed phrase കൊണ്ട് തുടങ്ങുന്നുവെങ്കിൽ, comma-ക്ക് ശേഷം വരുന്ന subject ആ പ്രവൃത്തി ചെയ്യാൻ കഴിയുന്നതാണോ എന്ന് ആദ്യം നോക്കുക. ഇത് ഓർത്തിരുന്നാൽ എളുപ്പം mark നേടാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-20-Q2",
+    "paperId": "HC-DAILY-2027-01-20",
+    "questionNumber": 2,
+    "topic": "Degrees of Comparison",
+    "topicDetail": "Positive degree fixed phrase: as + adverb + as possible",
+    "difficulty": "medium",
+    "questionText": "Choose the correct option to complete the sentence.\nThe village officer asked all the applicants to submit their documents ____________.",
+    "optionA": "as earlier as possible",
+    "optionB": "as early as possibly",
+    "optionC": "earliest as possible",
+    "optionD": "as early as possible",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) as early as possible\n\n• 'as early as possible' = കഴിയുന്നത്ര നേരത്തെ.\n• 'as ... as' ഘടനയ്ക്കുള്ളിൽ എപ്പോഴും adjective-ന്റെയോ adverb-ന്റെയോ Positive degree (അടിസ്ഥാന രൂപം) ആണ് വരുന്നത്: as early as, as soon as, as quickly as.\n• ഇവിടെ 'early' എന്നത് 'submit' എന്ന verb-നെ വിശേഷിപ്പിക്കുന്ന adverb ആണ്. 'early' adjective ആയും adverb ആയും ഒരേ രൂപത്തിൽ വരും.\n• 'possible' ഇവിടെ adjective ആണ്. 'as ... as possible' എന്നത് ഒരു fixed pattern ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: as + Positive degree + as possible (as early as possible, as fast as possible).\n• 'as ... as' ഉപയോഗിച്ചുള്ള താരതമ്യത്തിൽ Comparative (-er) ഉം Superlative (-est) ഉം വരില്ല.\n• ഇതേ അർഥം മറ്റൊരു രീതിയിലും പറയാം: 'at the earliest', 'at the earliest possible date'. superlative-ന് മുന്നിൽ 'the' വരുന്നു; ഇവിടെ 'as ... as' ഘടനയില്ല.\n• ⭐ PSC ആവർത്തനം: Positive degree-യിലെ 'as ... as' ഘടന Degrees of Comparison ചോദ്യങ്ങളിൽ സ്ഥിരം വരുന്നതാണ്.\n• ഉദാഹരണ sentences:\n  1. Please reply as soon as possible.\n  2. The doctor asked him to drink as much water as possible.\n  3. Finish the work as quickly as you can.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) as earlier as possible\n• 'earlier' Comparative degree ആണ്. 'as ... as'-നുള്ളിൽ comparative വരില്ല.\n• 🪤 PSC Trap: 'കൂടുതൽ നേരത്തെ' എന്ന് മലയാളത്തിൽ ചിന്തിക്കുമ്പോൾ 'earlier' എടുക്കാൻ തോന്നും.\n\n(B) as early as possibly\n• 'possibly' adverb ആണ്. Fixed phrase 'as ... as possible' ആണ്, 'as possibly' എന്ന് പറയില്ല.\n• 🪤 PSC Trap: 'early' adverb ആയതുകൊണ്ട് അവസാന വാക്കും -ly ആകണം എന്ന് കരുതുന്നവരെ കുടുക്കാൻ.\n\n(C) earliest as possible\n• Superlative 'earliest' ആണ്, ആദ്യത്തെ 'as' ഇല്ല. 'the earliest possible date' ശരിയാണ്, പക്ഷേ 'earliest as possible' എന്ന ഘടന ഇംഗ്ലീഷിൽ ഇല്ല.\n• 🪤 PSC Trap: 'at the earliest' എന്ന ശരിയായ പ്രയോഗം ഓർമ്മയിൽ വരുന്നതുകൊണ്ട്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'as' എന്ന രണ്ട് വാതിലുകൾക്കിടയിൽ ഒരു സാധാരണ വാക്ക് മാത്രമേ കയറൂ. -er-ഉം -est-ഉം വാതിലിന് പുറത്ത്! AS + plain word + AS.\n• Word family: as soon as possible (ASAP), as early as possible, as far as possible, as much as possible.\n• PSC exam strategy: blank-ന് മുന്നിലും പിന്നിലും 'as' കണ്ടാൽ ഉടനെ positive degree ഉള്ള option തിരഞ്ഞെടുക്കുക. -er, -est ഉള്ളതും, 'possible'-ന് പകരം 'possibly' വരുന്നതുമായ options ഒഴിവാക്കിയാൽ ഉത്തരം ഉറപ്പിക്കാം. (as quickly as possible പോലെ നടുവിലെ വാക്ക് -ly adverb ആകാം.)"
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-20-Q3",
+    "paperId": "HC-DAILY-2027-01-20",
+    "questionNumber": 3,
+    "topic": "Types of Sentences",
+    "topicDetail": "Sentence structure: identify the compound-complex sentence",
+    "difficulty": "hard",
+    "questionText": "Identify the compound-complex sentence.",
+    "optionA": "The power went off, but the students who had torches kept reading by their light.",
+    "optionB": "The power went off, but the students kept reading with their torches.",
+    "optionC": "Although the power went off, the students kept reading with their torches.",
+    "optionD": "In spite of the power cut, the students kept reading with their torches.",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) The power went off, but the students who had torches kept reading by their light.\n\n• Compound-complex sentence = കുറഞ്ഞത് രണ്ട് main (independent) clauses + കുറഞ്ഞത് ഒരു subordinate (dependent) clause.\n• Main clause 1: 'The power went off'\n• Main clause 2: 'the students kept reading by their light' (ഇവ രണ്ടും 'but' എന്ന coordinating conjunction കൊണ്ട് ചേർത്തിരിക്കുന്നു)\n• Subordinate clause: 'who had torches' (students-നെ വിശേഷിപ്പിക്കുന്ന relative clause)\n• രണ്ട് main clauses + ഒരു subordinate clause ഉള്ളതുകൊണ്ട് ഇത് compound-complex ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Simple = 1 main clause | Compound = 2+ main clauses | Complex = 1 main + 1+ subordinate | Compound-complex = 2+ main + 1+ subordinate.\n• Coordinating conjunctions (and, but, or, so, yet) രണ്ട് main clauses-നെ ചേർക്കുന്നു.\n• Subordinating conjunctions (although, because, when, if) ഉം relative pronouns (who, which, that) ഉം subordinate clause തുടങ്ങുന്നു.\n• ⭐ PSC ആവർത്തനം: 'Identify the type of sentence' ചോദ്യങ്ങൾ പതിവായി വരാറുണ്ട്. Compound-complex ആണ് ഏറ്റവും കുറച്ചുപേർക്ക് ഉറപ്പുള്ള ഭാഗം.\n• ഉദാഹരണ sentences:\n  1. I called Ravi, but he did not answer because he was asleep.\n  2. The bus stopped, and the passengers who were waiting got in.\n  3. Amma cooked lunch, and we ate it when Appa came home.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) The power went off, but the students kept reading with their torches.\n• രണ്ട് main clauses ഉണ്ട്, 'but' കൊണ്ട് ചേർത്തിരിക്കുന്നു. Subordinate clause ഒന്നുമില്ല. അതുകൊണ്ട് ഇത് Compound sentence മാത്രമാണ്.\n• 🪤 PSC Trap: രണ്ട് clauses കണ്ടാൽ 'compound-complex' എന്ന് തിടുക്കത്തിൽ തീരുമാനിക്കുന്നവരെ കുടുക്കാൻ.\n\n(C) Although the power went off, the students kept reading with their torches.\n• 'Although the power went off' subordinate clause ആണ്, ബാക്കി ഒരു main clause. 1 main + 1 subordinate = Complex sentence.\n• 🪤 PSC Trap: 'Although' കണ്ട് complex ഉണ്ടല്ലോ എന്ന് കരുതി രണ്ടാമത്തെ main clause ഇല്ലെന്ന് ശ്രദ്ധിക്കാതെ പോകുന്നവർക്ക്.\n\n(D) In spite of the power cut, the students kept reading with their torches.\n• 'In spite of the power cut' ഒരു phrase മാത്രമാണ്. അതിൽ subject + verb ഇല്ല. ഒരു main clause മാത്രം = Simple sentence.\n• 🪤 PSC Trap: നീളമുള്ള വാക്യം കണ്ടാൽ simple അല്ലെന്ന് തോന്നിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: ആദ്യം finite verbs എണ്ണുക (went off, had, kept). ഓരോ verb-ഉം ഒരു clause. പിന്നെ ഓരോ clause-ഉം സ്വതന്ത്രമായി നിൽക്കുമോ എന്ന് നോക്കുക. 'Who had torches' ഒറ്റയ്ക്ക് നിൽക്കില്ല, അതുകൊണ്ട് അത് subordinate.\n• Rule family: and / but / so → Compound; although / because / who / which → Complex; രണ്ടും ചേർന്നാൽ → Compound-complex.\n• PSC exam strategy: Phrase (subject + verb ഇല്ലാത്തത്) clause ആയി എണ്ണരുത്. 'In spite of...', 'Owing to...' തുടങ്ങിയവ phrases മാത്രമാണ്."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-20-Q4",
+    "paperId": "HC-DAILY-2027-01-20",
+    "questionNumber": 4,
+    "topic": "Parts of Speech",
+    "topicDetail": "'once' as a subordinating conjunction",
+    "difficulty": "easy",
+    "questionText": "Identify the part of speech of the word in italics.\n__Once__ you submit the form, you cannot change your answers.",
+    "optionA": "Adverb",
+    "optionB": "Noun",
+    "optionC": "Conjunction",
+    "optionD": "Adjective",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Conjunction\n\n• ഇവിടെ 'Once' എന്നതിന്റെ അർഥം 'as soon as / when' = '...ചെയ്തുകഴിഞ്ഞാൽ' എന്നാണ്.\n• 'Once you submit the form' എന്നത് subject (you) + verb (submit) ഉള്ള ഒരു clause ആണ്. ഈ clause-നെ main clause 'you cannot change your answers'-മായി ചേർക്കുന്നത് 'Once' ആണ്.\n• രണ്ട് clauses ചേർക്കുന്ന വാക്ക് Conjunction ആണ്. ഇവിടെ 'once' ഒരു subordinating conjunction ആണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: once + subject + verb (= as soon as) → Conjunction | once = 'ഒരു തവണ / മുൻപൊരിക്കൽ' → Adverb.\n• ഒരു വാക്കിന്റെ Part of Speech അത് വാക്യത്തിൽ ചെയ്യുന്ന ജോലി നോക്കിയാണ് തീരുമാനിക്കുന്നത്, വാക്ക് മാത്രം നോക്കിയല്ല.\n• Adverb ആയി: 'I have visited Kanyakumari once.' (ഒരു തവണ), 'He once lived in Thrissur.' (മുൻപൊരിക്കൽ)\n• ⭐ PSC ആവർത്തനം: since, before, after, till പോലുള്ള വാക്കുകളുടെ ഇരട്ട ഉപയോഗം (conjunction / preposition / adverb) PSC പതിവായി ചോദിക്കാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. Once the rain stops, we will start the match. (Conjunction)\n  2. Once you learn to swim, you never forget it. (Conjunction)\n  3. I met the Collector only once. (Adverb)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) Adverb\n• 'once' 'ഒരു തവണ' അല്ലെങ്കിൽ 'മുൻപൊരിക്കൽ' എന്ന അർഥത്തിൽ വരുമ്പോഴാണ് adverb. ഇവിടെ അത് ഒരു clause-നെ തുടങ്ങിവയ്ക്കുകയാണ്.\n• 🪤 PSC Trap: 'once' എന്ന് കേൾക്കുമ്പോൾ ആദ്യം ഓർമ്മ വരുന്നത് 'ഒരു തവണ' (adverb) ആയതുകൊണ്ട്.\n\n(B) Noun\n• ഇവിടെ 'once' ഒരു ആളിനെയോ വസ്തുവിനെയോ സ്ഥലത്തെയോ പേര് ചൊല്ലി വിളിക്കുന്നില്ല. വാക്യത്തിന്റെ subject-ഓ object-ഓ അല്ല.\n• 🪤 PSC Trap: വാക്യത്തിന്റെ ആദ്യ വാക്ക് subject (noun) ആകുമെന്ന ധാരണ ഉപയോഗിക്കാൻ.\n\n(D) Adjective\n• Adjective ഒരു noun-നെ വിശേഷിപ്പിക്കും. ഇവിടെ 'once' ഒരു noun-നെയും വിശേഷിപ്പിക്കുന്നില്ല.\n• 🪤 PSC Trap: ബാക്കി options ഒഴിവാക്കാൻ കഴിയാത്തവരെ ഊഹത്തിലേക്ക് തള്ളാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'once'-ന് ശേഷം subject + verb വന്നാൽ അതിന് പകരം 'as soon as' വച്ച് നോക്കുക. അർഥം ശരിയായാൽ → Conjunction! 'As soon as you submit the form...' ✔\n• Word family: once, since, before, after, until, as soon as (ഇവ clause-ന് മുന്നിൽ വരുമ്പോൾ conjunctions).\n• PSC exam strategy: 'once'-ന് ശേഷം ഒരു clause (subject + verb) വന്നാൽ → conjunction; 'ഒരു തവണ / മുൻപൊരിക്കൽ' എന്ന അർഥത്തിൽ ('once a week', 'He once lived...') → adverb. (for once, at once പോലുള്ള fixed phrases വേറെ.) since / before / after / till എന്നിവയ്ക്ക് ശേഷം clause വന്നാൽ conjunction, noun മാത്രം വന്നാൽ preposition എന്ന് നോക്കാം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-20-Q5",
+    "paperId": "HC-DAILY-2027-01-20",
+    "questionNumber": 5,
+    "topic": "Infinitive and Gerunds",
+    "topicDetail": "Gerund after a preposition (without + -ing)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct option to complete the sentence.\nThe impatient customer left the bank counter without ____________ for his receipt.",
+    "optionA": "to wait",
+    "optionB": "waiting",
+    "optionC": "wait",
+    "optionD": "waited",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) waiting\n\n• 'without' ഒരു preposition ആണ്.\n• Preposition-ന് ശേഷം ഒരു verb വരുമ്പോൾ അത് gerund (-ing) രൂപത്തിലാണ് വരേണ്ടത്.\n• 'without waiting for his receipt' = രസീതിനായി കാത്തുനിൽക്കാതെ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: Preposition + Verb-ing (without waiting, before leaving, after eating, instead of going).\n• Gerund ഒരു verb ആണെങ്കിലും noun-ന്റെ ജോലി ചെയ്യുന്നു. Preposition-ന് object ആയി noun വേണം, അതുകൊണ്ടാണ് -ing രൂപം വരുന്നത്.\n• ശ്രദ്ധിക്കുക: 'to' preposition ആകുമ്പോഴും -ing വരും (look forward to meeting). 'but', 'except' എന്നിവയ്ക്ക് ശേഷം ചിലപ്പോൾ bare infinitive വരാം (He did nothing but wait).\n• ⭐ PSC ആവർത്തനം: Preposition + gerund ചോദ്യങ്ങൾ (insist on, fond of, without, before) PSC-യിൽ ആവർത്തിച്ച് വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. He left the meeting without saying a word.\n  2. Wash your hands before eating.\n  3. Instead of complaining, try to find a solution.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) to wait\n• To-infinitive സാധാരണയായി ഒരു preposition-ന് ശേഷം വരില്ല ('no choice but to' പോലുള്ള ചില പ്രയോഗങ്ങൾ ഒഴികെ). 'without to wait' തെറ്റാണ്.\n• 🪤 PSC Trap: 'wait to...' പോലുള്ള പ്രയോഗങ്ങൾ ഓർമ്മയിൽ വരുന്നതുകൊണ്ട് 'to' ചേർക്കാൻ തോന്നും.\n\n(C) wait\n• Bare infinitive (V1) 'without'-ന് ശേഷം വരില്ല.\n• 🪤 PSC Trap: 'without' കഴിഞ്ഞ് verb-ന്റെ അടിസ്ഥാന രൂപം (V1) മതിയെന്ന് തോന്നിപ്പിക്കാൻ.\n\n(D) waited\n• Past tense രൂപം preposition-ന്റെ object ആകില്ല. വാക്യം past-ൽ ആണെങ്കിലും preposition-ന് ശേഷം past form വരില്ല.\n• 🪤 PSC Trap: വാക്യത്തിലെ 'left' (past) കണ്ട് tense ഒപ്പിക്കാൻ ശ്രമിക്കുന്നവരെ കുടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: Preposition ഒരു 'ING കാവൽക്കാരൻ' ആണ്. അതിന് ശേഷം verb കടക്കണമെങ്കിൽ -ing ടിക്കറ്റ് വേണം! without → waiting, before → leaving.\n• Word family: without doing, before going, after reaching, on hearing, by working, instead of crying.\n• PSC exam strategy: blank-ന് തൊട്ടുമുന്നിലുള്ള വാക്ക് preposition ആണോ എന്ന് ആദ്യം നോക്കുക. ആണെങ്കിൽ (but / except ഒഴികെ) -ing option തിരഞ്ഞെടുക്കുക. ഇത് ഓർത്തിരുന്നാൽ ഈ ചോദ്യം എളുപ്പമാണ്."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-20-Q6",
+    "paperId": "HC-DAILY-2027-01-20",
+    "questionNumber": 6,
+    "topic": "Foreign Words and Phrases",
+    "topicDetail": "Latin phrase: de novo (afresh, anew)",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the Latin phrase in italics.\nAfter serious flaws were found in the report, the committee decided to examine the entire project __de novo__.",
+    "optionA": "in secret",
+    "optionB": "without delay",
+    "optionC": "only in part",
+    "optionD": "afresh",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) afresh\n\n• 'de novo' എന്ന Latin phrase-ന്റെ അർഥം 'afresh / anew / from the beginning' = പുതുതായി, ആദ്യം മുതൽ വീണ്ടും.\n• Latin-ൽ 'de' = from, 'novo' = new എന്നാണ് (അക്ഷരാർഥം: 'പുതിയതിൽ നിന്ന്').\n• വാക്യത്തിൽ: റിപ്പോർട്ടിൽ ഗുരുതരമായ പിഴവുകൾ കണ്ടതുകൊണ്ട്, committee മുഴുവൻ പദ്ധതിയും ആദ്യം മുതൽ വീണ്ടും പരിശോധിക്കാൻ തീരുമാനിച്ചു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: de novo = afresh / anew (വീണ്ടും പുതുതായി തുടങ്ങുക); ab initio = from the very outset (ആദ്യ നിമിഷം മുതൽ തന്നെ, ഉദാ: void ab initio).\n• 'de novo' കൂടുതലും നിയമം, ഭരണം, ശാസ്ത്രം എന്നീ മേഖലകളിൽ ഉപയോഗിക്കുന്നു (a de novo trial = കേസ് ആദ്യം മുതൽ വീണ്ടും കേൾക്കുന്ന വിചാരണ).\n• Root 'nov' (new) ഉള്ള English വാക്കുകൾ: novel, novice, renovate, innovation.\n• ⭐ PSC ആവർത്തനം: Latin legal phrases (de facto, de jure, ab initio, sine die, prima facie) PSC Foreign Words ചോദ്യങ്ങളിൽ സ്ഥിരം വരുന്നു.\n• ഉദാഹരണ sentences:\n  1. The appeal court ordered the case to be heard de novo.\n  2. The software was not repaired; it was written de novo.\n  3. After the error, the engineers planned the bridge de novo.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) in secret\n• രഹസ്യമായി എന്നതിന് Latin phrase 'in camera' ആണ്. 'de novo'-ക്ക് ആ അർഥമില്ല.\n• 🪤 PSC Trap: രണ്ടും കോടതി ഭാഷയിൽ വരുന്നതുകൊണ്ട് 'in camera'-യുമായി കൂട്ടിക്കുഴയ്ക്കാൻ.\n\n(B) without delay\n• 'താമസമില്ലാതെ' എന്നർഥം. 'de novo' സമയത്തെക്കുറിച്ചല്ല, ആദ്യം മുതൽ തുടങ്ങുന്നതിനെക്കുറിച്ചാണ്.\n• 🪤 PSC Trap: 'committee decided' എന്ന സന്ദർഭത്തിൽ 'ഉടനെ' എന്ന അർഥം സ്വാഭാവികമായി തോന്നും.\n\n(C) only in part\n• 'ഭാഗികമായി മാത്രം'. 'entire project' എന്ന വാക്കുകൾക്ക് തന്നെ ഇത് വിരുദ്ധമാണ്, 'de novo'-ക്ക് ഈ അർഥവുമില്ല.\n• 🪤 PSC Trap: വാക്യം ശ്രദ്ധിച്ചു വായിക്കാത്തവരെ കുടുക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: NOVO = NOVEL = NEW. പുതിയ നോവൽ പോലെ 'de novo' = എല്ലാം പുതുതായി തുടങ്ങുക!\n• Word family: de novo (afresh), ab initio (from the beginning), de facto (in fact), de jure (by law), in camera (in private).\n• PSC exam strategy: Latin phrase-ലെ ഒരു വാക്കിന്റെ root ഇംഗ്ലീഷിൽ എവിടെ കണ്ടിട്ടുണ്ടെന്ന് ആലോചിക്കുക (novo → novel). Root പിടികിട്ടിയാൽ ഉത്തരം എളുപ്പം."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-20-Q7",
+    "paperId": "HC-DAILY-2027-01-20",
+    "questionNumber": 7,
+    "topic": "Singular and Plural",
+    "topicDetail": "'dozen' after a definite number: no -s, no 'of'",
+    "difficulty": "medium",
+    "questionText": "Choose the correct option to complete the sentence.\nAmma asked me to buy two ____________ eggs from the bakery.",
+    "optionA": "dozens",
+    "optionB": "dozens of",
+    "optionC": "dozen",
+    "optionD": "dozen of",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) dozen\n\n• 'two dozen eggs' = ഇരുപത്തിനാല് മുട്ട (രണ്ട് ഡസൻ).\n• ഒരു നിശ്ചിത സംഖ്യയ്ക്ക് (two, three, five...) ശേഷം 'dozen' വരുമ്പോൾ അത് singular രൂപത്തിൽ തന്നെ നിൽക്കും, '-s' ചേർക്കില്ല.\n• അതിന് ശേഷം നേരിട്ട് noun വരുന്നുവെങ്കിൽ 'of' വേണ്ട: two dozen eggs, three dozen bananas.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: a / one / two / a few / several + dozen / hundred / thousand + noun (two dozen eggs, a dozen eggs, five hundred rupees) → -s ഇല്ല, of ഇല്ല | എണ്ണം പറയാതെ 'ധാരാളം' എന്ന അർഥത്തിൽ → dozens of / hundreds of.\n• 'dozens of', 'hundreds of', 'thousands of' വരുന്നത് എണ്ണം പറയാതെ 'ധാരാളം' എന്ന അർഥം വരുമ്പോൾ മാത്രം.\n• Number-ന് ശേഷം 'of' വരുന്നത് പിന്നാലെ the / these / my പോലുള്ള determiner ഉള്ളപ്പോൾ മാത്രം: 'two dozen of these eggs'.\n• ⭐ PSC ആവർത്തനം: Singular and Plural, Subject-Verb Agreement ചോദ്യങ്ങളിൽ hundred / dozen / thousand പ്രയോഗങ്ങൾ വരാറുണ്ട്.\n• ഉദാഹരണ sentences:\n  1. The school ordered three dozen notebooks.\n  2. Dozens of people waited outside the hospital.\n  3. She bought two dozen of the ripe mangoes.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) dozens\n• 'two' എന്ന നിശ്ചിത സംഖ്യ ഉള്ളതുകൊണ്ട് 'dozen'-ന് '-s' വേണ്ട. 'two dozens eggs' തെറ്റാണ്.\n• 🪤 PSC Trap: 'two' കണ്ടാൽ plural '-s' ചേർക്കണമെന്ന സാധാരണ ശീലം.\n\n(B) dozens of\n• 'dozens of' നിശ്ചിത സംഖ്യ ഇല്ലാത്തപ്പോൾ മാത്രം ('dozens of eggs' = ധാരാളം മുട്ട). 'two dozens of eggs' തെറ്റ്.\n• 🪤 PSC Trap: 'dozens of' എന്ന പരിചിതമായ പ്രയോഗം ഓർമ്മിപ്പിക്കാൻ.\n\n(D) dozen of\n• പിന്നാലെ the / these പോലുള്ള determiner ഇല്ലാത്തതുകൊണ്ട് 'of' ഇവിടെ വേണ്ട. 'two dozen of eggs' തെറ്റ്.\n• 🪤 PSC Trap: 'a lot of', 'a pair of' പോലെ 'of' ചേർക്കാൻ തോന്നിപ്പിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: എണ്ണം (two, a, several) മുന്നിൽ കണ്ടാൽ dozen 'ഒറ്റയ്ക്ക്' നിൽക്കും. എണ്ണം പറയാതെ 'ധാരാളം' എന്ന് പറയുമ്പോൾ മാത്രം dozen-ന് 's'-ഉം 'of'-ഉം കൂട്ടിന് വരും! 'two dozen eggs' ↔ 'dozens of eggs'.\n• Word family: dozen, score, hundred, thousand, million (ഇവ സാധാരണയായി ഇതേ രീതി പാലിക്കുന്നു: five hundred people / hundreds of people).\n• PSC exam strategy: blank-ന് മുന്നിൽ ഒരു നിശ്ചിത സംഖ്യ ഉണ്ടോ എന്ന് ആദ്യം നോക്കുക. ഉണ്ടെങ്കിൽ '-s' ഉം 'of' ഉം ഇല്ലാത്ത option തിരഞ്ഞെടുക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-20-Q8",
+    "paperId": "HC-DAILY-2027-01-20",
+    "questionNumber": 8,
+    "topic": "Synonyms",
+    "topicDetail": "bleak = hopeless (of prospects)",
+    "difficulty": "medium",
+    "questionText": "Choose the word closest in meaning to the underlined word.\nAfter the cashew factory closed, the future of its workers looked __bleak__.",
+    "optionA": "hopeless",
+    "optionB": "bright",
+    "optionC": "secure",
+    "optionD": "exciting",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) hopeless\n\n• 'bleak' (future / outlook / prospects എന്നിവയെക്കുറിച്ച് പറയുമ്പോൾ) = പ്രതീക്ഷ നൽകാത്ത, ഇരുണ്ട, നിരാശാജനകമായ.\n• 'the future of its workers looked bleak' = ഫാക്ടറി അടച്ചതോടെ തൊഴിലാളികളുടെ ഭാവി പ്രതീക്ഷയില്ലാത്തതായി തോന്നി.\n• അതുകൊണ്ട് ഏറ്റവും അടുത്ത അർഥമുള്ള വാക്ക് 'hopeless' ആണ്.\n• സ്ഥലത്തെക്കുറിച്ച് പറയുമ്പോൾ 'bleak' = തണുത്ത, മരങ്ങളില്ലാത്ത, ആളൊഴിഞ്ഞ (a bleak hillside) എന്ന അർഥവുമുണ്ട്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: bleak future = hopeless / grim / dismal future ↔ bright / promising future.\n• Synonym ചോദ്യങ്ങളിൽ വാക്യത്തിലെ സന്ദർഭം (context) നോക്കിയാണ് ശരിയായ അർഥം തിരഞ്ഞെടുക്കേണ്ടത്.\n• Synonyms: hopeless, grim, dismal, gloomy, discouraging.\n• Antonyms: bright, promising, hopeful.\n• ⭐ PSC ആവർത്തനം: Synonym ചോദ്യങ്ങളിൽ ഒരു option പലപ്പോഴും antonym ആയിരിക്കും.\n• ഉദാഹരണ sentences:\n  1. Without rain, the outlook for the farmers is bleak.\n  2. The team's chances of winning looked bleak after the first half.\n  3. They walked across a bleak, windy hillside.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(B) bright\n• 'bright future' = ശോഭനമായ ഭാവി. ഇത് 'bleak'-ന്റെ നേർവിപരീതം (antonym) ആണ്.\n• 🪤 PSC Trap: Antonym-നെ synonym-ന്റെ കൂട്ടത്തിൽ വയ്ക്കുന്ന സ്ഥിരം PSC തന്ത്രം.\n\n(C) secure\n• 'സുരക്ഷിതമായ'. ഫാക്ടറി അടച്ചുപൂട്ടിയ സന്ദർഭത്തിന് ഇത് ചേരില്ല. 'bleak'-ന് ഈ അർഥവുമില്ല.\n• 🪤 PSC Trap: 'job security' എന്ന ആശയം ഓർമ്മിപ്പിക്കാൻ.\n\n(D) exciting\n• 'ആവേശകരമായ'. 'bleak'-ന്റെ അർഥവുമായി ഒരു ബന്ധവുമില്ല.\n• 🪤 PSC Trap: അർഥം അറിയാത്തവരെ ഊഹത്തിലേക്ക് നയിക്കാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: BLEAK ≈ BLACK. കറുത്തിരുണ്ട ഭാവി = bleak future!\n• Word family: bleak, grim, dismal, gloomy, desolate (എല്ലാം ഇരുണ്ട / പ്രതീക്ഷയില്ലാത്ത മൂഡ്).\n• PSC exam strategy: ആദ്യം വാക്ക് positive ആണോ negative ആണോ എന്ന് context-ൽ നിന്ന് തീരുമാനിക്കുക. 'factory closed' → negative. എന്നിട്ട് negative options മാത്രം നോക്കുക."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-20-Q9",
+    "paperId": "HC-DAILY-2027-01-20",
+    "questionNumber": 9,
+    "topic": "Phrasal Verbs",
+    "topicDetail": "clam up = become silent, refuse to speak",
+    "difficulty": "medium",
+    "questionText": "Choose the correct meaning of the phrasal verb in italics.\nWhen the headmistress asked who had broken the window, the whole class __clammed up__.",
+    "optionA": "confessed at once",
+    "optionB": "began to argue loudly",
+    "optionC": "became silent and refused to speak",
+    "optionD": "blamed one another",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) became silent and refused to speak\n\n• 'clam up' = പെട്ടെന്ന് മിണ്ടാതാകുക, ഒന്നും പറയാൻ കൂട്ടാക്കാതിരിക്കുക (പേടി, കുറ്റബോധം, നാണം എന്നിവ കാരണം).\n• 'clam' എന്നത് കക്ക പോലുള്ള ഒരു ജലജീവിയാണ്. അപകടം തോന്നിയാൽ അത് തോട് ഇറുക്കി അടയ്ക്കും. അതുപോലെ വായ അടച്ചുപിടിക്കുന്നതാണ് 'clam up'.\n• വാക്യത്തിൽ: ജനൽ ആര് പൊട്ടിച്ചുവെന്ന് headmistress ചോദിച്ചപ്പോൾ ക്ലാസ് മുഴുവൻ ഒന്നും മിണ്ടാതെയിരുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: clam up = shut up suddenly and refuse to talk ↔ open up / speak up.\n• Phrasal verb-ന്റെ അർഥം അതിലെ വാക്കുകളുടെ അക്ഷരാർഥത്തിൽ നിന്ന് എപ്പോഴും കിട്ടില്ല. ഒരു ചിത്രമായി ഓർത്തുവയ്ക്കുന്നതാണ് നല്ലത്.\n• Related phrasal verbs: own up (കുറ്റം സമ്മതിക്കുക), speak up (ഉറക്കെ / ധൈര്യമായി പറയുക), open up (മനസ്സ് തുറന്ന് സംസാരിക്കുക).\n• ⭐ PSC ആവർത്തനം: Phrasal verbs-ന്റെ അർഥം ചോദിക്കുന്ന ചോദ്യങ്ങൾ മിക്കവാറും എല്ലാ PSC പേപ്പറിലും ഉണ്ട്.\n• ഉദാഹരണ sentences:\n  1. When the police questioned him, the witness clammed up.\n  2. She clams up whenever someone asks about her exam marks.\n  3. Don't clam up; tell us what happened.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) confessed at once\n• ഉടനെ കുറ്റം സമ്മതിക്കുക. ഇതിനുള്ള phrasal verb 'own up' ആണ്. 'clam up'-ന്റെ നേർവിപരീതമാണ് ഈ അർഥം.\n• 🪤 PSC Trap: ചോദ്യം ചോദിച്ചപ്പോൾ എന്തെങ്കിലും 'up' ചെയ്തു എന്ന് കണ്ട് 'own up' ഓർമ്മ വരുന്നവരെ കുടുക്കാൻ.\n\n(B) began to argue loudly\n• ഉറക്കെ തർക്കിക്കുക. സംസാരിക്കാതിരിക്കുക എന്ന അർഥത്തിന് തികച്ചും എതിരാണ്.\n• 🪤 PSC Trap: ക്ലാസ്സ് മുറിയിലെ ബഹളം എന്ന സ്വാഭാവിക ചിത്രം ഓർമ്മിപ്പിക്കാൻ.\n\n(D) blamed one another\n• പരസ്പരം കുറ്റപ്പെടുത്തുക. അതിനും സംസാരിക്കണം, 'clam up'-ൽ ആരും സംസാരിക്കുന്നില്ല.\n• 🪤 PSC Trap: 'ആര് പൊട്ടിച്ചു' എന്ന ചോദ്യ സന്ദർഭത്തിന് ഈ ഉത്തരം യുക്തിപരമായി തോന്നും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: കക്ക (clam) തോട് പൂട്ടുന്നത് സങ്കൽപ്പിക്കുക. ചോദ്യം വന്നു, വായ 'ക്ലിക്ക്' എന്ന് അടഞ്ഞു = CLAM UP!\n• Word family: clam up (silent) ↔ open up / speak up (talk) | own up (confess) | hush up (keep secret).\n• PSC exam strategy: phrasal verb-ൽ മൃഗമോ വസ്തുവോ (clam, butter) ഉണ്ടെങ്കിൽ അതിന്റെ സ്വഭാവം ഒരു ചിത്രമായി ഓർക്കുക. ആ ചിത്രം മിക്കപ്പോഴും അർഥത്തിലേക്ക് നയിക്കും."
+    }
+  },
+  {
+    "id": "HC-DAILY-2027-01-20-Q10",
+    "paperId": "HC-DAILY-2027-01-20",
+    "questionNumber": 10,
+    "topic": "One Word Substitutes",
+    "topicDetail": "intermittent = stopping and starting at irregular intervals",
+    "difficulty": "hard",
+    "questionText": "Choose the most suitable one-word substitute for the phrase in italics.\nThe mobile network in our hill village is __not continuous, but stops and starts at irregular intervals__.",
+    "optionA": "incessant",
+    "optionB": "intermittent",
+    "optionC": "chronic",
+    "optionD": "seasonal",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) intermittent\n\n• 'intermittent' = ഇടയ്ക്കിടെ നിന്നും വീണ്ടും തുടങ്ങിയും പോകുന്ന, ക്രമമില്ലാത്ത ഇടവേളകളിൽ മുടങ്ങുന്ന.\n• 'The mobile network in our hill village is intermittent' = ഞങ്ങളുടെ മലയോര ഗ്രാമത്തിലെ മൊബൈൽ നെറ്റ്‌വർക്ക് ഇടയ്ക്കിടെ മുറിഞ്ഞുപോകുന്നു.\n• Latin: inter (between) + mittere (to let go, send) → ഇടയ്ക്കിടെ 'വിട്ടുപോകുന്ന'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: intermittent = on-off at irregular intervals | incessant = never stopping | continuous = without any break.\n• One word substitute ചോദ്യങ്ങളിൽ phrase-ലെ ഓരോ സൂചനയും ('not continuous', 'stops and starts', 'irregular') ഉത്തരവുമായി ഒത്തുനോക്കണം.\n• Related words: sporadic (ചിതറിയ, ഇടയ്ക്കിടെ മാത്രം), continual (ഇടവേളകളോടെ ആവർത്തിക്കുന്ന), chronic (ദീർഘകാലം നീളുന്ന).\n• ⭐ PSC ആവർത്തനം: Latin root ഉള്ള adjectives (incessant, perennial, intermittent) One Word Substitute ചോദ്യങ്ങളിൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n  1. The weather report predicted intermittent showers.\n  2. The patient had intermittent pain in his knee.\n  3. Intermittent power cuts disturbed the students during the exam week.",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n(A) incessant\n• 'ഒരിക്കലും നിലയ്ക്കാത്ത, തുടർച്ചയായ'. Phrase പറയുന്നത് 'not continuous' എന്നാണ്. അതുകൊണ്ട് ഇത് ഏകദേശം വിപരീത അർഥമാണ്.\n• 🪤 PSC Trap: കാഴ്ചയിൽ രണ്ടും 'in' എന്ന അക്ഷരങ്ങളിൽ തുടങ്ങുന്ന Latin വാക്കുകളായതുകൊണ്ട് കൂട്ടിക്കുഴയ്ക്കാൻ (intermittent = inter-, incessant = in- 'not').\n\n(C) chronic\n• 'ദീർഘകാലം നീണ്ടുനിൽക്കുന്ന' (chronic disease, chronic shortage). നിന്നും തുടങ്ങിയും പോകുന്നതിനെ ഇത് സൂചിപ്പിക്കുന്നില്ല.\n• 🪤 PSC Trap: 'chronic network problem' എന്ന് സംസാരത്തിൽ പറയാമെന്നതുകൊണ്ട്, പക്ഷേ അത് phrase-ന്റെ അർഥമല്ല.\n\n(D) seasonal\n• 'ഒരു പ്രത്യേക കാലത്ത് മാത്രം ഉള്ള' (seasonal fruits). ക്രമമില്ലാത്ത ഇടവേളകൾ എന്ന ആശയം ഇതിലില്ല.\n• 🪤 PSC Trap: മലയോര ഗ്രാമം, മഴക്കാലം എന്ന ചിന്തയിലേക്ക് മനസ്സിനെ കൊണ്ടുപോകാൻ.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: INTER-MITTENT = INTERval + MISSING. ഇടവേളകളിൽ മിസ്സ് ആകുന്ന network പോലെ! INCESSANT = 'CEASE' ഇല്ലാത്തത്, ഒരിക്കലും നിൽക്കാത്തത്.\n• Word family: intermittent / sporadic (ഇടയ്ക്കിടെ) ↔ incessant / continuous / perpetual (നിർത്താതെ).\n• PSC exam strategy: Phrase-ൽ 'not' ഉണ്ടെങ്കിൽ അത് അടിവരയിടുക. 'not continuous' കണ്ടാൽ 'never stopping' എന്ന അർഥമുള്ള options ഉടനെ ഒഴിവാക്കാം."
+    }
   }
 ]
