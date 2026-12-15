@@ -103,7 +103,7 @@ function renderMathText(str, keyPrefix) {
    correctly — plus fraction detection (above) inside both plain and
    underlined text. */
 function renderWithUnderlines(line) {
-  const parts = String(line || '').split(/(__[^_]+__)/)
+  const parts = String(line || '').split(/((?<!_)__[^_]+__(?!_))/)
   return parts.map((part, i) => {
     if (part.startsWith('__') && part.endsWith('__')) {
       return (

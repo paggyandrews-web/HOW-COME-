@@ -64,7 +64,7 @@ function isPublished(paper) {
 
 /* ── Question text renderer: supports \n line breaks and __underline__ ── */
 function renderWithUnderlines(line) {
-  const parts = line.split(/(__[^_]+__)/)
+  const parts = line.split(/((?<!_)__[^_]+__(?!_))/)
   return parts.map((part, i) => {
     if (part.startsWith('__') && part.endsWith('__')) {
       return (
