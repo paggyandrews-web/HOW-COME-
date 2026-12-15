@@ -8,8 +8,11 @@ Flow (no manual work per sale):
   4. My Purchases calls get_download_link per book -> the book is stamped with name/email/phone/order code on demand
      and a private download link is returned. Stamped copies are deleted after 2 days (cleanup_stamped) and remade on request.
 
+Also: question_report_alert / question_report_fallback_alert send each "Report this question" from the app
+to the owner's Telegram (set up with shop-setup/14 TELEGRAM REPORT ALERTS.bat).
+
 Secrets (set once with `firebase functions:secrets:set NAME`):
-  RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET, WHATSAPP_TOKEN, WHATSAPP_APP_SECRET
+  RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET, WHATSAPP_TOKEN, WHATSAPP_APP_SECRET, TELEGRAM_BOT_TOKEN
 Plain settings live in functions/.env (see .env.example).
 """
 import base64, datetime, hashlib, hmac, json, os, re, secrets, tempfile, time, traceback, uuid
@@ -17,7 +20,7 @@ from urllib.parse import quote
 
 import requests
 from firebase_admin import firestore, initialize_app, messaging, storage
-from firebase_functions import https_fn, options, params, scheduler_fn
+from firebase_functions import firestore_fn, https_fn, options, params, scheduler_fn
 
 import stamping
 
@@ -38,6 +41,8 @@ TEST_PRICE = params.StringParam("TEST_PRICE_RUPEES", default="")   # e.g. "1" fo
 # So test-mode orders are allowed only for these emails (comma-separated). Live keys: open to everyone (2026-12-01).
 TESTERS = params.StringParam("SHOP_TEST_EMAILS", default="paggyandrews@gmail.com")
 GRAPH = "https://graph.facebook.com/v25.0"
+TG_TOKEN = params.SecretParam("TELEGRAM_BOT_TOKEN")
+TG_CHAT = params.StringParam("TELEGRAM_ADMIN_CHAT_ID", default="")
 
 PRODUCTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "products.json"), encoding="utf-8"))
 CORS = options.CorsOptions(cors_origins=["https://howcome.in", "https://www.howcome.in", "https://how-come.pages.dev",
@@ -674,3 +679,57 @@ def daily_mock_reminder(event: scheduler_fn.ScheduledEvent) -> None:
     log.set({"title": title, "body": body, "devices": len(tokens), "sent": sent, "failed": failed,
              "removedDeadDevices": removed, "finishedAt": now()}, merge=True)
     print(f"{m['id']}: {sent} sent, {failed} failed, {removed} dead devices removed (of {len(tokens)})")
+
+
+# ------------------------------------------------------------------ question report -> Telegram (2026-12-15)
+# The app's "Report this question" button writes to questionReports, or to errorLogs (context "question-report")
+# when the security rules refuse questionReports. Either way the owner gets one Telegram message per report.
+def tg_esc(s):
+    return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def report_text(r):
+    paper = r.get("paperId") or "?"
+    qno = r.get("questionNumber")
+    lines = [f"🚩 <b>Question reported</b> — {tg_esc(paper)}{f' · Q{tg_esc(qno)}' if qno else ''}",
+             f"<b>Reason:</b> {tg_esc(r.get('reason') or '-')}"]
+    note = (r.get("note") or "").strip()
+    if note:
+        lines.append(f"<b>Note:</b> {tg_esc(note[:1000])}")
+    lines.append(f"<b>Question ID:</b> <code>{tg_esc(r.get('questionId') or '-')}</code>")
+    if r.get("url"):
+        lines.append(f"<b>Page:</b> {tg_esc(r['url'])}")
+    lines.append(f"<b>User:</b> <code>{tg_esc(r.get('userId') or 'not signed in')}</code>")
+    lines.append(datetime.datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST"))
+    return "\n".join(lines)
+
+
+def tg_send_report(r, doc_path):
+    chat = TG_CHAT.value
+    if not chat:
+        print("TELEGRAM_ADMIN_CHAT_ID not set - report not sent:", doc_path)
+        return
+    text = report_text(r) + f"\n<i>{tg_esc(doc_path)}</i>"
+    res = requests.post(f"https://api.telegram.org/bot{TG_TOKEN.value}/sendMessage", timeout=20,
+                        json={"chat_id": chat, "text": text, "parse_mode": "HTML",
+                              "disable_web_page_preview": True})
+    if not res.ok:
+        print("Telegram send failed:", res.status_code, res.text[:300])
+        res.raise_for_status()
+
+
+@firestore_fn.on_document_created(document="questionReports/{reportId}", secrets=[TG_TOKEN])
+def question_report_alert(event: firestore_fn.Event[firestore_fn.DocumentSnapshot]) -> None:
+    if event.data is None:
+        return
+    tg_send_report(event.data.to_dict() or {}, f"questionReports/{event.params['reportId']}")
+
+
+@firestore_fn.on_document_created(document="errorLogs/{logId}", secrets=[TG_TOKEN])
+def question_report_fallback_alert(event: firestore_fn.Event[firestore_fn.DocumentSnapshot]) -> None:
+    if event.data is None:
+        return
+    r = event.data.to_dict() or {}
+    if r.get("context") != "question-report":
+        return   # an ordinary app error log
+    tg_send_report(r, f"errorLogs/{event.params['logId']}")
