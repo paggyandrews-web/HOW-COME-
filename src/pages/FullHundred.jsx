@@ -6,6 +6,7 @@ import fullQuestions from '../data/fullQuestions.json'
 import Confetti from '../components/Confetti'
 import QuestionTools from '../components/QuestionTools'
 import StatusTabs from '../components/StatusTabs'
+import Dropdown from '../components/Dropdown'
 import ShareLinkButton, { paperShareUrl } from '../components/ShareLinkButton'
 import { useAuth } from '../contexts/AuthContext'
 import { useResults } from '../hooks/useResults'
@@ -229,10 +230,26 @@ function paperGroupKey(id) {
   return String(id).replace(/-(M-EN|E-ML|M|E)$/, '')
 }
 
+// Year the test was held, from the date ("14-Oct-2026" → "2026").
+function paperYear(p) {
+  const m = /(\d{4})\s*$/.exec(String(p?.date || ''))
+  return m ? m[1] : (p?.year ? String(p.year) : '')
+}
+const FULL_YEARS = [...new Set(fullPapers.map(paperYear))].filter(Boolean).sort().reverse()
+// The year pick survives the trip into an exam and back (PaperList remounts).
+const YEAR_KEY = 'full100Year'
+
 /* ── Paper list ─────────────────────────────────────────────────────── */
 function PaperList({ onStart, onResume, initialQuery = '' }) {
   const [status, setStatus] = useState('')
   const [query, setQuery] = useState(initialQuery)
+  const [year, setYearState] = useState(() => {
+    try { return sessionStorage.getItem(YEAR_KEY) || '' } catch { return '' }
+  })
+  const setYear = y => {
+    setYearState(y)
+    try { y ? sessionStorage.setItem(YEAR_KEY, y) : sessionStorage.removeItem(YEAR_KEY) } catch { /* private mode */ }
+  }
   const { user } = useAuth()
   const needsSignup = !user
   const location = useLocation()
@@ -342,6 +359,7 @@ function PaperList({ onStart, onResume, initialQuery = '' }) {
     .filter(g => {
       const langs = visibleLangs(g)
       if (langs.length === 0) return false
+      if (year && !langs.some(({ paper }) => paperYear(paper) === year)) return false
       return langs.some(({ paper }) => matchesRevisionBucket(displayProgress[paper.id], status, effectiveStages))
     })
     .filter(groupMatchesQuery)
@@ -364,7 +382,8 @@ function PaperList({ onStart, onResume, initialQuery = '' }) {
         )}
       </p>
 
-      <div className="relative mb-3">
+      <div className="flex gap-2 mb-3">
+      <div className="relative flex-1 min-w-0">
         <input
           value={query}
           onChange={e => setQuery(e.target.value)}
@@ -380,6 +399,9 @@ function PaperList({ onStart, onResume, initialQuery = '' }) {
             ✕
           </button>
         )}
+      </div>
+        <Dropdown value={year} onChange={setYear} placeholder="All Years" className="w-32 shrink-0"
+          options={[{ value: '', label: 'All Years' }, ...FULL_YEARS.map(y => ({ value: y, label: y }))]} />
       </div>
 
       <div className="mb-4">
@@ -410,10 +432,12 @@ function PaperList({ onStart, onResume, initialQuery = '' }) {
         <div className="rounded-xl p-5 text-center" style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
           <div className="text-2xl mb-1">📄</div>
           <div className="font-semibold text-sm">
-            {trimmedQuery ? `No papers match "${query.trim()}"` : 'No papers archived yet'}
+            {trimmedQuery
+              ? `No papers match "${query.trim()}"${year ? ` in ${year}` : ''}`
+              : year ? `No papers from ${year} here` : 'No papers archived yet'}
           </div>
           <div className="text-xs mt-1" style={{ color: 'var(--text2)' }}>
-            {trimmedQuery ? 'Try a different exam code or name.' : 'Check back soon.'}
+            {trimmedQuery ? 'Try a different exam code or name.' : year ? 'Try another year or tab.' : 'Check back soon.'}
           </div>
         </div>
       )}
