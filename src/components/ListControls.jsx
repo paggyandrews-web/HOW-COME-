@@ -7,8 +7,9 @@ import Dropdown from './Dropdown'
  *   query, setQuery     search text
  *   sort, setSort       current sort key
  *   sortOptions         [{ value, label }]
+ *   children            extra controls (e.g. a year picker) shown before the sort
  */
-export default function ListControls({ query, setQuery, placeholder = 'Search...', sort, setSort, sortOptions }) {
+export default function ListControls({ query, setQuery, placeholder = 'Search...', sort, setSort, sortOptions, children }) {
   return (
     <div className="flex flex-wrap gap-3 mb-4">
       <div className="relative flex-1 min-w-40">
@@ -28,6 +29,7 @@ export default function ListControls({ query, setQuery, placeholder = 'Search...
           </button>
         )}
       </div>
+      {children}
       {sortOptions && (
         <Dropdown value={sort} onChange={setSort} placeholder="Sort" className="w-40" options={sortOptions} />
       )}

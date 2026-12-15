@@ -29,3 +29,11 @@ export function mlPaperTime(paperId) {
   const m = d.match(/^(\d{1,2})-([A-Za-z]{3})-(\d{4})$/)
   return m ? new Date(+m[3], MONTHS[m[2]] ?? 0, +m[1]).getTime() : 0
 }
+
+// Year the test was held (from the date, e.g. "14-Oct-2026" → "2026").
+export function mlPaperYear(paperId) {
+  const p = ML_PAPER_BY_ID[paperId]
+  const m = (p?.date || '').match(/(\d{4})$/)
+  return m ? m[1] : (p?.year ? String(p.year) : '')
+}
+export const ML_YEARS = [...new Set(mlPapers.map(p => mlPaperYear(p.id)))].filter(Boolean).sort().reverse()

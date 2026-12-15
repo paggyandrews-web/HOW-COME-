@@ -1,19 +1,21 @@
 import { useMemo } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import mlQuestions from '../data/mlQuestions.json'
 import SignupGate from '../components/SignupGate'
 import PracticeSet from '../components/PracticeSet'
 import { useAuth } from '../contexts/AuthContext'
-import { ML_TOPIC_BY_ID, mlPaperTime } from '../data/mlTopics'
+import { ML_TOPIC_BY_ID, mlPaperTime, mlPaperYear } from '../data/mlTopics'
 
 export default function MalayalamTopic() {
   const { topicId } = useParams()
   const { user } = useAuth()
+  const [search] = useSearchParams()
+  const year = search.get('year') || ''
   const topic = ML_TOPIC_BY_ID[topicId]
   const pool = useMemo(() =>
-    mlQuestions.filter(q => q.topicId === topicId)
+    mlQuestions.filter(q => q.topicId === topicId && (!year || mlPaperYear(q.paperId) === year))
       .sort((a, b) => mlPaperTime(b.paperId) - mlPaperTime(a.paperId) || (a.questionNumber || 0) - (b.questionNumber || 0)),
-  [topicId])
+  [topicId, year])
 
   if (!topic) {
     return (
@@ -29,12 +31,12 @@ export default function MalayalamTopic() {
   return (
     <PracticeSet
       pool={pool}
-      backTo="/malayalam/topics"
+      backTo={'/malayalam/topics' + (year ? '?year=' + year : '')}
       backLabel="All Malayalam topics"
       exitLabel="Back to this topic"
       wholeSet="Practise every question in this topic"
       title={<h1 className="display" style={{ fontSize: '1.6rem', lineHeight: 1.2 }}>{topic.name}</h1>}
-      subtitle={`${pool.length} PSC questions with verified Malayalam explanations`}
+      subtitle={`${pool.length} PSC questions${year ? ` from ${year}` : ''} with verified Malayalam explanations`}
     />
   )
 }

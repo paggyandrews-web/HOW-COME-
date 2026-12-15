@@ -1,11 +1,12 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import ListControls, { matchesQuery } from '../components/ListControls'
+import Dropdown from '../components/Dropdown'
 import mlPapers from '../data/mlPapers.json'
 import mlQuestions from '../data/mlQuestions.json'
 import SignupGate from '../components/SignupGate'
 import { useAuth } from '../contexts/AuthContext'
-import { mlPaperTime } from '../data/mlTopics'
+import { mlPaperTime, mlPaperYear, ML_YEARS } from '../data/mlTopics'
 
 const COUNT = {}
 mlQuestions.forEach(q => { COUNT[q.paperId] = (COUNT[q.paperId] || 0) + 1 })
@@ -21,10 +22,13 @@ export default function MalayalamPapers() {
   const { user } = useAuth()
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState('new')
+  const [search, setSearch] = useSearchParams()
+  const year = search.get('year') || ''
+  const setYear = y => setSearch(y ? { year: y } : {}, { replace: true })
   if (!user) {
     return <SignupGate title="Sign up to practise Malayalam papers" subtitle="Malayalam section PYQs with verified explanations need an account." />
   }
-  const list = mlPapers.filter(p => matchesQuery(query, p.post, p.paperCode, p.id, p.date))
+  const list = mlPapers.filter(p => (!year || mlPaperYear(p.id) === year) && matchesQuery(query, p.post, p.paperCode, p.id, p.date))
   if (sort === 'old') list.sort((a, b) => mlPaperTime(a.id) - mlPaperTime(b.id))
   else if (sort === 'az') list.sort((a, b) => (a.post || '').localeCompare(b.post || ''))
   else if (sort === 'most') list.sort((a, b) => (COUNT[b.id] || 0) - (COUNT[a.id] || 0))
@@ -37,9 +41,12 @@ export default function MalayalamPapers() {
         {mlPapers.length} {mlPapers.length === 1 ? 'paper' : 'papers'} · {mlQuestions.length} questions · every answer checked against the PSC final answer key
       </p>
       <ListControls query={query} setQuery={setQuery} placeholder="Search by post name or code..."
-        sort={sort} setSort={setSort} sortOptions={SORTS} />
+        sort={sort} setSort={setSort} sortOptions={SORTS}>
+        <Dropdown value={year} onChange={setYear} placeholder="All Years" className="w-32"
+          options={[{ value: '', label: 'All Years' }, ...ML_YEARS.map(y => ({ value: y, label: y }))]} />
+      </ListControls>
       {list.length === 0 && (
-        <p className="text-sm text-center py-10" style={{ color: 'var(--text2)' }}>No papers match "{query.trim()}"</p>
+        <p className="text-sm text-center py-10" style={{ color: 'var(--text2)' }}>{query.trim() ? `No papers match "${query.trim()}"` : ''}{year ? `${query.trim() ? ' in' : 'No papers from'} ${year}` : ''}</p>
       )}
       <div className="flex flex-col gap-3">
         {list.map(p => (
