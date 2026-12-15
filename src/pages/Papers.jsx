@@ -49,15 +49,6 @@ export default function Papers() {
     return c
   }, [progress, effectiveStages])
 
-  if (!user) {
-    return (
-      <SignupGate
-        title="Sign up to browse previous question papers"
-        subtitle="Every archived PSC paper, topic-wise breakdown and progress tracker needs an account."
-      />
-    )
-  }
-
   const qCountByPaper = useMemo(() => {
     const map = {}
     questions.forEach(q => {
@@ -88,6 +79,17 @@ export default function Papers() {
       })
       .sort((a, b) => parseDate(b.date) - parseDate(a.date)),
     [year, status, query, progress, effectiveStages])
+
+  // Kept below every hook: returning early before a hook makes React crash
+  // ("Rendered more/fewer hooks") when sign-in changes while this page is open.
+  if (!user) {
+    return (
+      <SignupGate
+        title="Sign up to browse previous question papers"
+        subtitle="Every archived PSC paper, topic-wise breakdown and progress tracker needs an account."
+      />
+    )
+  }
 
   return (
     <div className="max-w-5xl mx-auto px-4 py-6">
