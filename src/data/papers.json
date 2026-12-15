@@ -2323,5 +2323,15 @@
     "year": "2026",
     "categoryCode": "269/2025",
     "answerKeyStatus": "provisional"
+  },
+  {
+    "id": "106-2026-M",
+    "paperCode": "106/2026 M",
+    "post": "Confidential Assistant / LD Typist / Stenographer / Computer Assistant",
+    "date": "11-Dec-2026",
+    "medium": "M",
+    "year": "2026",
+    "categoryCode": "003/2026,031/2026,032/2026,037/2026,050/2026,054/2026,056/2026,061/2026",
+    "answerKeyStatus": "provisional"
   }
 ]
