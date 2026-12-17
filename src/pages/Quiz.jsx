@@ -31,6 +31,18 @@ function PaperSource({ q, className = '' }) {
   )
 }
 
+/* Optional per-question note (q.note) shown with the question, before it is
+ * answered — e.g. "statements are as of the exam date" on dated questions. */
+function QuestionNote({ q, className = '' }) {
+  if (!q.note) return null
+  return (
+    <div className={`text-xs leading-relaxed rounded-lg px-3 py-2 ${className}`}
+      style={{ background: 'var(--bg2)', color: 'var(--text2)', borderLeft: '3px solid #f59e0b' }}>
+      {q.note}
+    </div>
+  )
+}
+
 // Bookmarks and past-mistake ids can point at a regular PSC paper question
 // or a mock-test (model paper) question — same as the /quiz?questionId=
 // deep link, the 'Saved' and 'Mistakes' pools below search both banks.
@@ -883,6 +895,7 @@ function QuizResult({ questions, answers, onRetry, onHome, streakMilestone, home
           <div className="text-sm font-medium mb-3">
             <QuestionText text={q.questionText} />
           </div>
+          <QuestionNote q={q} className="mb-3" />
           <div className="space-y-1 mb-3">
             {opts.map(([letter, text]) => {
               let style = { background: 'var(--bg2)', color: 'var(--text)', border: '1px solid var(--border)' }
@@ -1233,6 +1246,7 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
           </div>
         </div>
         <QuestionText num={!q.topic ? (q.questionNumber || current + 1) : null} text={q.questionText} />
+        <QuestionNote q={q} className="mt-3" />
       </div>
 
       {/* Options */}
