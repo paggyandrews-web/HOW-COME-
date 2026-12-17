@@ -15,6 +15,21 @@ import ReportQuestionButton from '../components/ReportQuestionButton'
 import { useStreak, isStreakMilestone } from '../hooks/useStreak'
 import { unlockAudio, playChime } from '../utils/sound'
 import { tap } from '../utils/haptics'
+import { paperInfo } from '../utils/paperInfo'
+
+/* "025/2024 M · 17-Feb-2024 · Q30 · Women Civil Excise Officer" — same line
+ * the PDF books print above each question. Nothing for mock-test questions. */
+function PaperSource({ q, className = '' }) {
+  const info = paperInfo(q.paperId)
+  if (!info) return null
+  const parts = [info.date, q.questionNumber ? `Q${q.questionNumber}` : '', info.post].filter(Boolean)
+  return (
+    <div className={`text-xs leading-snug ${className}`} style={{ color: 'var(--text2)' }}>
+      <span className="font-semibold" style={{ color: 'var(--text)' }}>{info.code}</span>
+      {parts.map((t, i) => <span key={i}> · {t}</span>)}
+    </div>
+  )
+}
 
 // Bookmarks and past-mistake ids can point at a regular PSC paper question
 // or a mock-test (model paper) question — same as the /quiz?questionId=
@@ -861,6 +876,7 @@ function QuizResult({ questions, answers, onRetry, onHome, streakMilestone, home
       {/* Single question */}
       {q && (
         <div className="card rounded-xl p-4">
+          <PaperSource q={q} className="mb-1" />
           <div className="text-xs font-semibold mb-2" style={{ color: 'var(--text2)' }}>
             Q{q.questionNumber || (reviewIdx + 1)}{q.topic ? ` • ${q.topic}` : ''}
           </div>
@@ -1162,7 +1178,7 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
         style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
         <span className="font-semibold" style={{ color: 'var(--text)' }}>Question {current + 1} of {quizData.questions.length}</span>
         <span className="text-xs" style={{ color: 'var(--text2)' }}>{answers.filter(Boolean).length}/{quizData.questions.length} answered</span>
-        <span style={{ color: 'var(--accent)' }} className="font-medium">{q.paperId}</span>
+        <span style={{ color: 'var(--accent)' }} className="font-medium">{paperInfo(q.paperId)?.code || q.paperId}</span>
         {!isBrowse && (
           <button onClick={handleSaveExit}
             title="Save your progress and exit — only answered questions are saved"
@@ -1193,7 +1209,14 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
       {/* Question */}
       <div className="card rounded-2xl p-5 mb-4">
         <div className="flex items-start justify-between gap-2 mb-3">
-          {q.topic && (
+          {paperInfo(q.paperId) ? (
+            <div className="min-w-0">
+              <PaperSource q={q} />
+              {q.topic && (
+                <div className="text-xs font-semibold mt-1" style={{ color: 'var(--text2)' }}>{q.topic}</div>
+              )}
+            </div>
+          ) : q.topic && (
             <div className="text-xs font-semibold" style={{ color: 'var(--text2)' }}>
               {q.questionNumber || (current + 1)} • {q.topic}
             </div>
