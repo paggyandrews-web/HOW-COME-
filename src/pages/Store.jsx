@@ -48,9 +48,7 @@ export function Countdown({ end, small = false }) {
 const END_TEXT = 'Sunday 13 Dec, 11:59 PM'
 const Free = () => <b style={{ color: '#dc2626' }}>FREE</b>
 // One line per product about new editions (2026-12-04): only the ₹699 pack gets the next update free
-export const updateText = p => p.free_next_update
-  ? <><b style={{ color: '#16a34a' }}>Next update FREE</b>, then ₹{p.update_price} per update</>
-  : p.update_price ? <>Next update: ₹{p.update_price}</> : null
+export const updateText = () => null   // new-edition update offers are not advertised (2026-12-18)
 const TABS = [
   [OFFER_ID, 'Any 1 topic-wise book', <b style={{ color: '#dc2626' }}>₹9 offer · till {END_TEXT}</b>],
   [PRODUCT_ID, 'Full PYQ Pack', 'all subjects'],

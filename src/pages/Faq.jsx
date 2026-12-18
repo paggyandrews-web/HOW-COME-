@@ -120,12 +120,6 @@ const SECTIONS = [
         am: <>ചെയ്യാം. ഫോണിലോ കമ്പ്യൂട്ടറിലോ ഏത് PDF reader-ലും തുറക്കാം. സ്വന്തം പഠനത്തിനായി print ചെയ്യാനും highlight ചെയ്യാനും കഴിയും. Full Question Papers book വലുതാണ് (ഏകദേശം 47 MB) – കഴിയുമെങ്കിൽ Wi-Fi-ൽ download ചെയ്യുക.</>,
       },
       {
-        q: 'Do I get updates when new papers come?',
-        a: <>Only the <b>Full PYQ Pack (₹399)</b> gets the next updated edition free – after that, ₹99 per update. For the other products the next update is not free: <b>Full Papers + 1 (₹349)</b> and the <b>English &amp; Malayalam Set (₹299)</b> can be updated for <b>₹69</b> per new edition, and the <b>English only / Malayalam only sets (₹199)</b> for <b>₹49</b> per new edition.</>,
-        qm: 'പുതിയ പേപ്പറുകൾ വരുമ്പോൾ update കിട്ടുമോ?',
-        am: <><b>Full PYQ Pack (₹399)</b>-ന് മാത്രമാണ് അടുത്ത updated edition free – പിന്നീട് ഓരോ update-നും ₹99. മറ്റുള്ളവയ്ക്ക് അടുത്ത update free അല്ല: <b>Full Papers + 1 (₹349)</b>, <b>English &amp; Malayalam Set (₹299)</b> – ഓരോ പുതിയ edition-നും <b>₹69</b>; <b>English only / Malayalam only sets (₹199)</b> – ഓരോ പുതിയ edition-നും <b>₹49</b>.</>,
-      },
-      {
         q: "Money was debited but nothing shows in My PDF.",
         a: <>Wait a few minutes and refresh – payments are confirmed automatically. If it still doesn't appear, email <a href="mailto:howcomepsc@hotmail.com">howcomepsc@hotmail.com</a> with your order code (like HC-12345). If we can't fix it within 72 hours, you get a full refund.</>,
         qm: 'പണം പോയി, പക്ഷേ My PDF-ൽ ഒന്നും കാണുന്നില്ല.',
