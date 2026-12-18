@@ -54,9 +54,9 @@ const SECTIONS = [
         am: <><b>2020 മുതൽ 2026 വരെ</b>യുള്ള യഥാർത്ഥ Kerala PSC ചോദ്യങ്ങൾ <b>paper-wise</b> (പരീക്ഷാക്രമത്തിൽ മുഴുവൻ പേപ്പറുകൾ) ആയും <b>topic-wise</b> (ഒരേ topic-ലെ ചോദ്യങ്ങൾ ഒരുമിച്ച്) ആയും ക്രമീകരിച്ച PDF books. Final Answer Key പ്രകാരമുള്ള ശരിയുത്തരം വലതുവശത്തെ margin-ൽ mark ചെയ്തിട്ടുണ്ട്.</>,
       },
       {
-        q: 'What is in the Full PYQ Pack (₹699)?',
+        q: 'What is in the Full PYQ Pack (₹399)?',
         a: <><b>40 PDF books, about 9,100 pages:</b> the Full Question Papers 2020–2026 (all subjects, every paper in exam order), <b>21 topic-wise books in Malayalam medium</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs and more) and <b>18 English-medium companion books</b>.</>,
-        qm: 'Full PYQ Pack (₹699)-ൽ എന്തൊക്കെയുണ്ട്?',
+        qm: 'Full PYQ Pack (₹399)-ൽ എന്തൊക്കെയുണ്ട്?',
         am: <><b>40 PDF books, ഏകദേശം 9,100 പേജുകൾ:</b> Full Question Papers 2020–2026 (എല്ലാ വിഷയങ്ങളും, പരീക്ഷാക്രമത്തിൽ), <b>Malayalam medium-ൽ 21 topic-wise books</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs തുടങ്ങിയവ), കൂടാതെ <b>18 English-medium books</b>.</>,
       },
       {
@@ -85,9 +85,9 @@ const SECTIONS = [
       },
       {
         q: 'Can I upgrade to a bigger set later?',
-        a: <>Yes, you pay only the difference. ₹349 Full Papers + 1 owners upgrade to the full pack for <b>₹350</b>. ₹299 set owners upgrade to the full pack for <b>₹400</b>. ₹199 set owners upgrade to the English &amp; Malayalam set for <b>₹100</b> or to the full pack for <b>₹500</b>. The Upgrade button is in the Store and in My PDF.</>,
+        a: <>Yes, you pay only the difference. ₹349 Full Papers + 1 owners upgrade to the full pack for <b>₹50</b>. ₹299 set owners upgrade to the full pack for <b>₹100</b>. ₹199 set owners upgrade to the English &amp; Malayalam set for <b>₹100</b> or to the full pack for <b>₹200</b>. The Upgrade button is in the Store and in My PDF.</>,
         qm: 'പിന്നീട് വലിയ set-ലേക്ക് upgrade ചെയ്യാമോ?',
-        am: <>ചെയ്യാം, വ്യത്യാസത്തുക മാത്രം നൽകിയാൽ മതി. ₹349 Full Papers + 1-ൽ നിന്ന് full pack-ലേക്ക് <b>₹350</b>. ₹299 set-ൽ നിന്ന് full pack-ലേക്ക് <b>₹400</b>. ₹199 set-ൽ നിന്ന് English &amp; Malayalam set-ലേക്ക് <b>₹100</b>, full pack-ലേക്ക് <b>₹500</b>. Upgrade ബട്ടൺ Store-ലും My PDF-ലും കാണാം.</>,
+        am: <>ചെയ്യാം, വ്യത്യാസത്തുക മാത്രം നൽകിയാൽ മതി. ₹349 Full Papers + 1-ൽ നിന്ന് full pack-ലേക്ക് <b>₹50</b>. ₹299 set-ൽ നിന്ന് full pack-ലേക്ക് <b>₹100</b>. ₹199 set-ൽ നിന്ന് English &amp; Malayalam set-ലേക്ക് <b>₹100</b>, full pack-ലേക്ക് <b>₹200</b>. Upgrade ബട്ടൺ Store-ലും My PDF-ലും കാണാം.</>,
       },
       {
         q: 'Are the answers marked correctly?',
@@ -127,9 +127,9 @@ const SECTIONS = [
       },
       {
         q: 'Do I get updates when new papers come?',
-        a: <>Only the <b>Full PYQ Pack (₹699)</b> gets the next updated edition free – after that, ₹99 per update. For the other products the next update is not free: <b>Full Papers + 1 (₹349)</b> and the <b>English &amp; Malayalam Set (₹299)</b> can be updated for <b>₹69</b> per new edition, and the <b>English only / Malayalam only sets (₹199)</b> for <b>₹49</b> per new edition. You can also upgrade to the full pack any time by paying only the difference.</>,
+        a: <>Only the <b>Full PYQ Pack (₹399)</b> gets the next updated edition free – after that, ₹99 per update. For the other products the next update is not free: <b>Full Papers + 1 (₹349)</b> and the <b>English &amp; Malayalam Set (₹299)</b> can be updated for <b>₹69</b> per new edition, and the <b>English only / Malayalam only sets (₹199)</b> for <b>₹49</b> per new edition. You can also upgrade to the full pack any time by paying only the difference.</>,
         qm: 'പുതിയ പേപ്പറുകൾ വരുമ്പോൾ update കിട്ടുമോ?',
-        am: <><b>Full PYQ Pack (₹699)</b>-ന് മാത്രമാണ് അടുത്ത updated edition free – പിന്നീട് ഓരോ update-നും ₹99. മറ്റുള്ളവയ്ക്ക് അടുത്ത update free അല്ല: <b>Full Papers + 1 (₹349)</b>, <b>English &amp; Malayalam Set (₹299)</b> – ഓരോ പുതിയ edition-നും <b>₹69</b>; <b>English only / Malayalam only sets (₹199)</b> – ഓരോ പുതിയ edition-നും <b>₹49</b>. വ്യത്യാസത്തുക മാത്രം നൽകി എപ്പോൾ വേണമെങ്കിലും full pack-ലേക്ക് upgrade ചെയ്യാം.</>,
+        am: <><b>Full PYQ Pack (₹399)</b>-ന് മാത്രമാണ് അടുത്ത updated edition free – പിന്നീട് ഓരോ update-നും ₹99. മറ്റുള്ളവയ്ക്ക് അടുത്ത update free അല്ല: <b>Full Papers + 1 (₹349)</b>, <b>English &amp; Malayalam Set (₹299)</b> – ഓരോ പുതിയ edition-നും <b>₹69</b>; <b>English only / Malayalam only sets (₹199)</b> – ഓരോ പുതിയ edition-നും <b>₹49</b>. വ്യത്യാസത്തുക മാത്രം നൽകി എപ്പോൾ വേണമെങ്കിലും full pack-ലേക്ക് upgrade ചെയ്യാം.</>,
       },
       {
         q: "Money was debited but nothing shows in My PDF.",
