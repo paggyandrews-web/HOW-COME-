@@ -13,7 +13,7 @@ function upgradeOffers(o, orders) {
   if (!OWNED(o.status)) return []
   const mine = orders.filter(x => OWNED(x.status)).map(x => x.productId)
   const me = products[o.productId]
-  return upgradeTargets(me).filter(t => !mine.includes(t)
+  return upgradeTargets(me).filter(t => products[t]?.on_sale !== false && !mine.includes(t)
       && !mine.some(id => (products[id]?.includes || []).includes(t))
       && !mine.some(id => id !== o.productId && upgradeTargets(products[id]).includes(t)
         && (products[id].price > me.price || (products[id].price === me.price && mine.indexOf(id) < mine.indexOf(o.productId)))))

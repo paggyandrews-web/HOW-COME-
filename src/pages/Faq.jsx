@@ -49,39 +49,15 @@ const SECTIONS = [
     items: [
       {
         q: 'What are the HOW COME? PYQ books?',
-        a: <>PDF books of real Kerala PSC previous-year questions from <b>2020 to 2026</b>, arranged <b>paper-wise</b> (full papers in exam order) and <b>topic-wise</b> (questions on the same topic together), with the correct answer from the Final Answer Key marked in the right margin.</>,
+        a: <>PDF books of real Kerala PSC previous-year questions from <b>2020 to 2026</b>, arranged <b>topic-wise</b> (questions on the same topic together), with the correct answer from the Final Answer Key marked in the right margin.</>,
         qm: 'HOW COME? PYQ books എന്താണ്?',
-        am: <><b>2020 മുതൽ 2026 വരെ</b>യുള്ള യഥാർത്ഥ Kerala PSC ചോദ്യങ്ങൾ <b>paper-wise</b> (പരീക്ഷാക്രമത്തിൽ മുഴുവൻ പേപ്പറുകൾ) ആയും <b>topic-wise</b> (ഒരേ topic-ലെ ചോദ്യങ്ങൾ ഒരുമിച്ച്) ആയും ക്രമീകരിച്ച PDF books. Final Answer Key പ്രകാരമുള്ള ശരിയുത്തരം വലതുവശത്തെ margin-ൽ mark ചെയ്തിട്ടുണ്ട്.</>,
+        am: <><b>2020 മുതൽ 2026 വരെ</b>യുള്ള യഥാർത്ഥ Kerala PSC ചോദ്യങ്ങൾ <b>topic-wise</b> (ഒരേ topic-ലെ ചോദ്യങ്ങൾ ഒരുമിച്ച്) ആയി ക്രമീകരിച്ച PDF books. Final Answer Key പ്രകാരമുള്ള ശരിയുത്തരം വലതുവശത്തെ margin-ൽ mark ചെയ്തിട്ടുണ്ട്.</>,
       },
       {
-        q: 'What is in the Full PYQ Pack (₹399)?',
-        a: <><b>40 PDF books, about 9,100 pages:</b> the Full Question Papers 2020–2026 (all subjects, every paper in exam order), <b>21 topic-wise books in Malayalam medium</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs and more) and <b>18 English-medium companion books</b>.</>,
-        qm: 'Full PYQ Pack (₹399)-ൽ എന്തൊക്കെയുണ്ട്?',
-        am: <><b>40 PDF books, ഏകദേശം 9,100 പേജുകൾ:</b> Full Question Papers 2020–2026 (എല്ലാ വിഷയങ്ങളും, പരീക്ഷാക്രമത്തിൽ), <b>Malayalam medium-ൽ 21 topic-wise books</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs തുടങ്ങിയവ), കൂടാതെ <b>18 English-medium books</b>.</>,
-      },
-      {
-        q: 'What is in Full Papers + 1 Topic-wise Book (₹349)?',
-        a: <>The <b>Full Question Papers 2020–2026</b> (all subjects, every paper in exam order, about 4,400 pages, final answer keys marked) plus <b>one topic-wise PYQ book of your choice</b> – any subject except English and Malayalam (those come as the ₹199 sets), Malayalam or English medium. You choose the book in the Store before paying, and it can't be changed later.</>,
-        qm: 'Full Papers + 1 Topic-wise Book (₹349)-ൽ എന്തൊക്കെയുണ്ട്?',
-        am: <><b>Full Question Papers 2020–2026</b> (എല്ലാ വിഷയങ്ങളും, പരീക്ഷാക്രമത്തിൽ, ഏകദേശം 4,400 പേജ്, final answer key mark ചെയ്തത്), കൂടാതെ <b>നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ഒരു topic-wise PYQ book</b> – English, Malayalam ഒഴികെ ഏത് വിഷയവും (അവ ₹199 set-ആയി ലഭ്യമാണ്), Malayalam അല്ലെങ്കിൽ English medium. Pay ചെയ്യുന്നതിന് മുൻപ് Store-ൽ book തിരഞ്ഞെടുക്കണം; പിന്നീട് മാറ്റാൻ കഴിയില്ല.</>,
-      },
-      {
-        q: 'What is in the English & Malayalam Set (₹299)?',
-        a: <>3 PDF books covering only <b>General English</b> and <b>Malayalam (Regional Language)</b>: the English &amp; Malayalam questions of every paper 2020–2026 (paper-wise, 549 pages), the English topic-wise book (332 pages) and the Malayalam topic-wise book (250 pages).</>,
-        qm: 'English & Malayalam Set (₹299)-ൽ എന്തൊക്കെയുണ്ട്?',
-        am: <><b>General English</b>, <b>Malayalam (Regional Language)</b> എന്നീ വിഷയങ്ങൾ മാത്രമുള്ള 3 PDF books: 2020–2026 വരെയുള്ള എല്ലാ പേപ്പറുകളിലെയും English &amp; Malayalam ചോദ്യങ്ങൾ (paper-wise, 549 പേജ്), English topic-wise book (332 പേജ്), Malayalam topic-wise book (250 പേജ്).</>,
-      },
-      {
-        q: 'What is in the English only and Malayalam only sets (₹199 each)?',
-        a: <>2 PDF books each. <b>English only:</b> the General English questions of every paper 2020–2026 (paper-wise, 416 pages) and the English topic-wise book (332 pages). <b>Malayalam only:</b> the Malayalam (Regional Language) questions of every paper 2020–2026 (paper-wise, 397 pages) and the Malayalam topic-wise book (250 pages).</>,
-        qm: 'English only, Malayalam only sets (₹199 വീതം)-ൽ എന്തൊക്കെയുണ്ട്?',
-        am: <>ഓരോന്നിലും 2 PDF books. <b>English only:</b> 2020–2026 വരെയുള്ള എല്ലാ പേപ്പറുകളിലെയും General English ചോദ്യങ്ങൾ (paper-wise, 416 പേജ്), English topic-wise book (332 പേജ്). <b>Malayalam only:</b> എല്ലാ പേപ്പറുകളിലെയും Malayalam (Regional Language) ചോദ്യങ്ങൾ (paper-wise, 397 പേജ്), Malayalam topic-wise book (250 പേജ്).</>,
-      },
-      {
-        q: 'Which one should I buy?',
-        a: <>If you are preparing for all subjects, take the <b>Full PYQ Pack</b> – it already contains everything in the set. If you only want to strengthen English and Malayalam, the <b>₹299 set</b> is enough, and if you need just one of them, take the <b>₹199 English only</b> or <b>Malayalam only</b> set.</>,
-        qm: 'ഏതാണ് വാങ്ങേണ്ടത്?',
-        am: <>എല്ലാ വിഷയങ്ങളും പഠിക്കുന്നവർക്ക് <b>Full PYQ Pack</b> – set-ലുള്ളതെല്ലാം അതിൽ ഉണ്ട്. English-ഉം Malayalam-ഉം മാത്രം ശക്തിപ്പെടുത്തണമെങ്കിൽ <b>₹299 set</b> മതി; ഇവയിൽ ഒന്നു മാത്രം മതിയെങ്കിൽ <b>₹199</b>-ന്റെ <b>English only</b> അല്ലെങ്കിൽ <b>Malayalam only</b> set.</>,
+        q: 'What is in the Topic-wise PYQ Pack (₹399)?',
+        a: <><b>41 PDF books, about 6,300 pages:</b> <b>21 topic-wise books in Malayalam medium</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs and more) <b>18 English-medium companion books</b>, and the General English and Malayalam questions of every paper (paper-wise). The full question papers are not included.</>,
+        qm: 'Topic-wise PYQ Pack (₹399)-ൽ എന്തൊക്കെയുണ്ട്?',
+        am: <><b>41 PDF books, ഏകദേശം 6,300 പേജുകൾ:</b> <b>Malayalam medium-ൽ 21 topic-wise books</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs തുടങ്ങിയവ), <b>18 English-medium books</b>, കൂടാതെ എല്ലാ പേപ്പറുകളിലെയും General English, Malayalam ചോദ്യങ്ങൾ (paper-wise). Full question papers ഇതിൽ ഇല്ല.</>,
       },
       {
         q: 'Are the answers marked correctly?',
@@ -115,9 +91,9 @@ const SECTIONS = [
       },
       {
         q: 'Can I print the books or read them on my phone?',
-        a: <>Yes. They open in any PDF reader on phone or computer, and you may print and highlight them for your own study. The Full Question Papers book is large (about 47 MB) – download it on Wi-Fi if you can.</>,
+        a: <>Yes. They open in any PDF reader on phone or computer, and you may print and highlight them for your own study. Some books are large (up to about 30 MB) – download them on Wi-Fi if you can.</>,
         qm: 'Books print ചെയ്യാമോ? ഫോണിൽ വായിക്കാമോ?',
-        am: <>ചെയ്യാം. ഫോണിലോ കമ്പ്യൂട്ടറിലോ ഏത് PDF reader-ലും തുറക്കാം. സ്വന്തം പഠനത്തിനായി print ചെയ്യാനും highlight ചെയ്യാനും കഴിയും. Full Question Papers book വലുതാണ് (ഏകദേശം 47 MB) – കഴിയുമെങ്കിൽ Wi-Fi-ൽ download ചെയ്യുക.</>,
+        am: <>ചെയ്യാം. ഫോണിലോ കമ്പ്യൂട്ടറിലോ ഏത് PDF reader-ലും തുറക്കാം. സ്വന്തം പഠനത്തിനായി print ചെയ്യാനും highlight ചെയ്യാനും കഴിയും. ചില books വലുതാണ് (ഏകദേശം 30 MB വരെ) – കഴിയുമെങ്കിൽ Wi-Fi-ൽ download ചെയ്യുക.</>,
       },
       {
         q: "Money was debited but nothing shows in My PDF.",

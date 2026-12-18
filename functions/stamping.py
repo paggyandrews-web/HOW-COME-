@@ -174,7 +174,7 @@ def letter(b, prod, out_path):
 <h1>Dear {esc(b['name'].title())},</h1>
 <p>Thank you for choosing <b>HOW COME?</b> for your Kerala PSC preparation. Your copy of the
 <b>{esc(prod['name'])}</b> was made specially for you – real PSC questions from 2020 to 2026,
-arranged paper-wise and topic-wise, with the final answer keys marked.</p>
+arranged {'paper-wise and topic-wise' if full else 'topic-wise'}, with the final answer keys marked.</p>
 <p class="ml">നിങ്ങളുടെ വിശ്വാസത്തിന് ഹൃദയം നിറഞ്ഞ നന്ദി. ഓരോ ദിവസവും കുറച്ച് ചോദ്യങ്ങൾ – പതിവായി – അതാണ് വിജയത്തിന്റെ രഹസ്യം!</p>
 <h2>Your order</h2>
 <table class="sum">{trs}</table>
@@ -200,7 +200,7 @@ arranged paper-wise and topic-wise, with the final answer keys marked.</p>
     def col(items):
         return "".join(f"<tr><td><span class='tick'>&#10003;</span>&#160; {esc(x)}</td></tr>" for x in items)
     if ml or en:
-        inside = (f"""<div class="box"><b>{esc(full[0]) if full else 'Full Question Papers'}</b> – every paper in exam order, with the final answer key marked.</div>{''.join(f'<div class="box" style="margin-top:6pt"><b>{esc(t)}</b></div>' for t in sub)}
+        inside = ((f"""<div class="box"><b>{esc(full[0])}</b> – every paper in exam order, with the final answer key marked.</div>""" if full else '') + f"""{''.join(f'<div class="box" style="margin-top:6pt"><b>{esc(t)}</b></div>' for t in sub)}
 <table style="margin-top:8pt"><tr>
 <td style="width:50%;padding-right:8pt"><div class="k" style="margin-bottom:3pt">TOPIC-WISE BOOKS · MALAYALAM MEDIUM ({len(ml)})</div><table class="list">{col(ml)}</table></td>
 <td style="width:50%;padding-left:8pt"><div class="k" style="margin-bottom:3pt">TOPIC-WISE BOOKS · ENGLISH MEDIUM ({len(en)})</div><table class="list">{col(en)}</table></td>
@@ -217,8 +217,8 @@ arranged paper-wise and topic-wise, with the final answer keys marked.</p>
 <table class="list">
 <tr><td><b>1.</b>&#160; Start with the topic-wise books of your weakest subjects – questions on the same point sit together, so patterns jump out.</td></tr>
 <tr><td><b>2.</b>&#160; Cover the answer mark, attempt, then check. Repeat questions you got wrong after 3 days.</td></tr>
-<tr><td><b>3.</b>&#160; Attempt full papers from the Full Papers book at your convenience – timing yourself like the real exam helps.</td></tr>
-<tr><td><b>4.</b>&#160; Join {esc(prod['telegram'])} for more English practice and PDFs.</td></tr>
+{'<tr><td><b>3.</b>&#160; Attempt full papers from the Full Papers book at your convenience – timing yourself like the real exam helps.</td></tr>' if full else ''}
+<tr><td><b>{4 if full else 3}.</b>&#160; Join {esc(prod['telegram'])} for more English practice and PDFs.</td></tr>
 </table>
 <h2>Your personal licence</h2>
 <p class="small">This copy is licensed only to <b>{esc(b['name'])}</b> ({esc(b['order_id'])}) for personal study. Your name, email and

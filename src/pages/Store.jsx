@@ -57,7 +57,7 @@ const TABS = [
   ['en-set-2026', 'English only', 'General English'],
   ['ml-set-2026', 'Malayalam only', 'Regional Language'],
   ['ldtypist-gk-2026', 'LD Typist GK', <>GK + Current Affairs <Free /></>],
-].filter(([id]) => products[id])
+].filter(([id]) => products[id] && products[id].on_sale !== false)
 const BLURB = {
   [OFFER_ID]: <>Try a HOW COME topic-wise PYQ book for just ₹9. Pick any one subject, in Malayalam or English medium – every question PSC asked on it from 2020 to 2026, topic-wise, with the final answer keys marked. (The English and Malayalam subject books are not part of this offer.) <b>One per person, for first-time buyers only. Offer ends {END_TEXT}.</b></>,
   'papers-plus1-2026': <>Every Kerala PSC question paper from 2020 to 2026 (all subjects, in exam order, final answer keys marked) – plus one topic-wise PYQ book of your choice, <Free />.</>,
@@ -83,7 +83,7 @@ const SAMPLE = {
   ltg: ['LD Typist GK topic-wise book', '3 sections', '/samples/ld-typist-gk-sample.pdf'],
 }
 const SAMPLES_FOR = {
-  [PRODUCT_ID]: ['full', 'gep', 'mlp', 'ent', 'mlt', 'khs', 'bio', 'cmp'],
+  [PRODUCT_ID]: ['ent', 'mlt', 'khs', 'bio', 'cmp'],
   'papers-plus1-2026': ['full', 'ent', 'mlt', 'khs', 'bio', 'cmp'],
   [SET_ID]: ['gep', 'mlp', 'ent', 'mlt'],
   'en-set-2026': ['gep', 'ent'],
@@ -227,9 +227,6 @@ function Inside({ prod, pick, setPick }) {
   if (prod === P) {
     return (
       <>
-        <div className="rounded-lg p-3 mb-3 text-sm" style={box}>
-          <b>Full Question Papers 2020–2026</b> – every paper in exam order, answer key marked.
-        </div>
         {SUB.length > 0 && (
           <div className="rounded-lg p-3 mb-3 text-sm" style={box}>
             <b>Subject-wise question papers</b> – {SUB.map(x => x.title.replace(/ Question Papers.*$/, '')).join(' and ')} sections pulled out of every paper, by test date.
@@ -264,7 +261,7 @@ export default function Store() {
   const { user, profile } = useAuth()
   const navigate = useNavigate()
   const [params, setParams] = useSearchParams()
-  const pid = products[params.get('p')] ? params.get('p') : PRODUCT_ID
+  const pid = products[params.get('p')]?.on_sale ? params.get('p') : PRODUCT_ID
   const prod = products[pid]
   const [name, setName] = useState('')
   const [error, setError] = useState('')
@@ -279,7 +276,7 @@ export default function Store() {
   const shownName = name || profile?.name || user?.displayName || ''
   const tick = useNow()   // re-render every second so the offer disappears at the deadline
   const offerP = products[OFFER_ID]
-  const offerOn = !!offerP && offerLive(offerP)
+  const offerOn = !!offerP && offerP.on_sale !== false && offerLive(offerP)
   const ended = !!prod.offer && !offerLive(prod)
   const notFirst = !!prod.offer?.first_purchase_only && mine.length > 0
   const freeWord = prod.books.length ? 'free ' : ''
@@ -412,7 +409,7 @@ export default function Store() {
                     <h2 className="font-bold text-xl leading-snug">{prod.name}</h2>
                     <p className="text-sm mt-2" style={{ color: 'var(--text2)' }}>
                       {pid === PRODUCT_ID
-                        ? 'Real Kerala PSC questions from 2020 to 2026, paper-wise and topic-wise, with the final answer keys marked.'
+                        ? 'Real Kerala PSC questions from 2020 to 2026, topic-wise for every subject, with the final answer keys marked.'
                         : BLURB[pid] || BLURB[SET_ID]}
                       {` ${bookCount(prod)} PDF ${books(bookCount(prod)).split(' ')[1]} · ${pages.toLocaleString('en-IN')}${prod.pick && !picked ? '+' : ''} pages.`}
                     </p>

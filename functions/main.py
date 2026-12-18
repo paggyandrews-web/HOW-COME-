@@ -208,9 +208,9 @@ def check_coupon(req: https_fn.CallableRequest):
 def create_order(req: https_fn.CallableRequest):
     uid, tok = need_user(req)
     data = req.data or {}
-    pid = data.get("productId", "pyq-pack-2026")
+    pid = data.get("productId", "pyq-pack-399")
     prod = PRODUCTS.get(pid)
-    if not prod:
+    if not prod or prod.get("on_sale") is False:   # only the ₹399 pack is sold (2026-12-18)
         raise err("NOT_FOUND", "This product is not available.")
     pick_id = None
     if prod.get("pick"):

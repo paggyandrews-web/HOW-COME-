@@ -10,7 +10,7 @@ import { policyLinks } from '../utils/policyLinks'
 import { listPurchases, isAndroidApp, STORE_OPEN } from '../utils/shop'
 import products from '../../functions/products.json'
 
-const FULL_BOOKS = products['pyq-pack-2026'].books.length   // shop card count follows the pack (2026-12-03)
+const FULL_BOOKS = products['pyq-pack-399'].books.length   // shop card count follows the pack (2026-12-03)
 // ₹9 any-1-topic-wise-book offer, shown on the shop card until it ends (2026-12-08)
 const OFFER = products['topic9-offer-2026']
 const offerOn = () => !!OFFER?.offer?.ends && Date.now() < new Date(OFFER.offer.ends).getTime()
@@ -382,7 +382,7 @@ function ShopCard({ user }) {
         <div className="font-semibold text-[15px]">{owned ? 'Your PYQ books are ready' : 'Kerala PSC PYQ Books 2020–2026'}</div>
         <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>
           {owned ? 'Open My PDF to download your personal books.'
-            : STORE_OPEN ? `Full pack (${FULL_BOOKS} books) ₹399 · Full papers + 1 topic book ₹349 · English & Malayalam ₹299 · English or Malayalam only ₹199 · final answer keys marked.`
+            : STORE_OPEN ? `Topic-wise PYQ Pack (${FULL_BOOKS} books, every subject) ₹399 · final answer keys marked.`
             : `Coming soon: full pack (${FULL_BOOKS} books) and an English & Malayalam set, with final answer keys.`}
         </div>
         {promo && <div className="text-xs font-bold mt-1" style={{ color: '#dc2626' }}>🔥 This week only: any 1 topic-wise book for ₹9 – till Sunday midnight</div>}

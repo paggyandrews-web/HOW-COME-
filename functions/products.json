@@ -1,8 +1,391 @@
 {
+  "pyq-pack-399": {
+    "name": "Kerala PSC Topic-wise PYQ Pack",
+    "short": "PSC Topic-wise PYQ Pack 2020-2026",
+    "price": 399,
+    "telegram": "t.me/howcomepsc",
+    "labels": {
+      "sub": "Subject-wise question papers",
+      "ml": "Topic-wise · Malayalam medium",
+      "en": "Topic-wise · English medium"
+    },
+    "books": [
+      {
+        "id": "b02",
+        "file": "Arts, Sports, Literature & Culture Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Arts, Sports, Literature & Culture",
+        "group": "ml",
+        "pages": 229,
+        "bytes": 28577747,
+        "master": "pyq-pack-2026/Arts, Sports, Literature & Culture Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b03",
+        "file": "Biology and Public Health Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Biology and Public Health",
+        "group": "ml",
+        "pages": 256,
+        "bytes": 24726409,
+        "master": "pyq-pack-2026/Biology and Public Health Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b04",
+        "file": "Chemistry Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Chemistry",
+        "group": "ml",
+        "pages": 123,
+        "bytes": 20588967,
+        "master": "pyq-pack-2026/Chemistry Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b05",
+        "file": "Civics Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Civics",
+        "group": "ml",
+        "pages": 48,
+        "bytes": 5189977,
+        "master": "pyq-pack-2026/Civics Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b06",
+        "file": "Computer - Basic Information Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Computer - Basic Information",
+        "group": "ml",
+        "pages": 220,
+        "bytes": 17066471,
+        "master": "pyq-pack-2026/Computer - Basic Information Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b07",
+        "file": "Current Affairs Topic-wise PYQ Book - 2024-2026- Combined.pdf",
+        "title": "Current Affairs",
+        "group": "ml",
+        "pages": 151,
+        "bytes": 14756754,
+        "master": "pyq-pack-2026/Current Affairs Topic-wise PYQ Book - 2024-2026- Combined.pdf"
+      },
+      {
+        "id": "b08",
+        "file": "Economics Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Economics",
+        "group": "ml",
+        "pages": 225,
+        "bytes": 25426494,
+        "master": "pyq-pack-2026/Economics Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b09",
+        "file": "English Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "English",
+        "group": "ml",
+        "pages": 375,
+        "bytes": 16741869,
+        "master": "pyq-pack-2026/English Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b10",
+        "file": "Important Laws Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Important Laws",
+        "group": "ml",
+        "pages": 151,
+        "bytes": 18697518,
+        "master": "pyq-pack-2026/Important Laws Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b11",
+        "file": "Indian Constitution Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Indian Constitution",
+        "group": "ml",
+        "pages": 296,
+        "bytes": 27785404,
+        "master": "pyq-pack-2026/Indian Constitution Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b12",
+        "file": "Indian Geography Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Indian Geography",
+        "group": "ml",
+        "pages": 180,
+        "bytes": 27966188,
+        "master": "pyq-pack-2026/Indian Geography Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b13",
+        "file": "Indian History Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Indian History",
+        "group": "ml",
+        "pages": 225,
+        "bytes": 28818140,
+        "master": "pyq-pack-2026/Indian History Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b14",
+        "file": "Kerala Administration Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Kerala Administration",
+        "group": "ml",
+        "pages": 165,
+        "bytes": 20750874,
+        "master": "pyq-pack-2026/Kerala Administration Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b15",
+        "file": "Kerala Geography Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Kerala Geography",
+        "group": "ml",
+        "pages": 140,
+        "bytes": 22471609,
+        "master": "pyq-pack-2026/Kerala Geography Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b16",
+        "file": "Kerala History Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Kerala History",
+        "group": "ml",
+        "pages": 204,
+        "bytes": 28843320,
+        "master": "pyq-pack-2026/Kerala History Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b17",
+        "file": "Malayalam Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Malayalam",
+        "group": "ml",
+        "pages": 284,
+        "bytes": 18240623,
+        "master": "pyq-pack-2026/Malayalam Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b18",
+        "file": "Maths & Mental Ability Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Maths & Mental Ability",
+        "group": "ml",
+        "pages": 485,
+        "bytes": 30759447,
+        "master": "pyq-pack-2026/Maths & Mental Ability Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b19",
+        "file": "Physical and World Geography Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Physical and World Geography",
+        "group": "ml",
+        "pages": 104,
+        "bytes": 19708991,
+        "master": "pyq-pack-2026/Physical and World Geography Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b20",
+        "file": "Physics Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Physics",
+        "group": "ml",
+        "pages": 132,
+        "bytes": 21748517,
+        "master": "pyq-pack-2026/Physics Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b21",
+        "file": "Science and Technology Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Science and Technology",
+        "group": "ml",
+        "pages": 85,
+        "bytes": 19778374,
+        "master": "pyq-pack-2026/Science and Technology Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b22",
+        "file": "World History Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "World History",
+        "group": "ml",
+        "pages": 54,
+        "bytes": 13263944,
+        "master": "pyq-pack-2026/World History Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b23",
+        "file": "Arts, Sports, Literature & Culture (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Arts, Sports, Literature & Culture",
+        "group": "en",
+        "pages": 104,
+        "bytes": 4161915,
+        "master": "pyq-pack-2026/Arts, Sports, Literature & Culture (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b24",
+        "file": "Biology and Public Health (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Biology and Public Health",
+        "group": "en",
+        "pages": 64,
+        "bytes": 3863441,
+        "master": "pyq-pack-2026/Biology and Public Health (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b25",
+        "file": "Chemistry (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Chemistry",
+        "group": "en",
+        "pages": 38,
+        "bytes": 1940584,
+        "master": "pyq-pack-2026/Chemistry (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b26",
+        "file": "Civics (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Civics",
+        "group": "en",
+        "pages": 44,
+        "bytes": 1438784,
+        "master": "pyq-pack-2026/Civics (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b27",
+        "file": "Computer - Basic Information (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Computer - Basic Information",
+        "group": "en",
+        "pages": 206,
+        "bytes": 5216864,
+        "master": "pyq-pack-2026/Computer - Basic Information (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b28",
+        "file": "Economics (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Economics",
+        "group": "en",
+        "pages": 112,
+        "bytes": 5885509,
+        "master": "pyq-pack-2026/Economics (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b29",
+        "file": "Important Laws (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Important Laws",
+        "group": "en",
+        "pages": 55,
+        "bytes": 2434889,
+        "master": "pyq-pack-2026/Important Laws (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b30",
+        "file": "Indian Constitution (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Indian Constitution",
+        "group": "en",
+        "pages": 105,
+        "bytes": 3566905,
+        "master": "pyq-pack-2026/Indian Constitution (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b31",
+        "file": "Indian Geography (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Indian Geography",
+        "group": "en",
+        "pages": 56,
+        "bytes": 2530101,
+        "master": "pyq-pack-2026/Indian Geography (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b32",
+        "file": "Indian History (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Indian History",
+        "group": "en",
+        "pages": 75,
+        "bytes": 2946026,
+        "master": "pyq-pack-2026/Indian History (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b33",
+        "file": "Kerala Administration (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Kerala Administration",
+        "group": "en",
+        "pages": 62,
+        "bytes": 3166746,
+        "master": "pyq-pack-2026/Kerala Administration (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b34",
+        "file": "Kerala Geography (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Kerala Geography",
+        "group": "en",
+        "pages": 36,
+        "bytes": 1718331,
+        "master": "pyq-pack-2026/Kerala Geography (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b35",
+        "file": "Kerala History (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Kerala History",
+        "group": "en",
+        "pages": 72,
+        "bytes": 2548121,
+        "master": "pyq-pack-2026/Kerala History (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b36",
+        "file": "Maths & Mental Ability (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Maths & Mental Ability",
+        "group": "en",
+        "pages": 149,
+        "bytes": 9069290,
+        "master": "pyq-pack-2026/Maths & Mental Ability (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b37",
+        "file": "Physical and World Geography (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Physical and World Geography",
+        "group": "en",
+        "pages": 54,
+        "bytes": 2262487,
+        "master": "pyq-pack-2026/Physical and World Geography (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b38",
+        "file": "Physics (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Physics",
+        "group": "en",
+        "pages": 47,
+        "bytes": 2732993,
+        "master": "pyq-pack-2026/Physics (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b39",
+        "file": "Science and Technology (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "Science and Technology",
+        "group": "en",
+        "pages": 45,
+        "bytes": 2192131,
+        "master": "pyq-pack-2026/Science and Technology (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b40",
+        "file": "World History (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf",
+        "title": "World History",
+        "group": "en",
+        "pages": 34,
+        "bytes": 1755647,
+        "master": "pyq-pack-2026/World History (English Medium) Topic-wise PYQ Book - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b41",
+        "file": "General English Question Papers - 2020-2026- Combined.pdf",
+        "title": "General English Question Papers 2020-2026 (paper-wise)",
+        "group": "sub",
+        "pages": 416,
+        "bytes": 16139971,
+        "master": "en-set-2026/General English Question Papers - 2020-2026- Combined.pdf"
+      },
+      {
+        "id": "b42",
+        "file": "Malayalam Question Papers - 2020-2026- Combined.pdf",
+        "title": "Malayalam (Regional Language) Question Papers 2020-2026 (paper-wise)",
+        "group": "sub",
+        "pages": 397,
+        "bytes": 17059125,
+        "master": "ml-set-2026/Malayalam Question Papers - 2020-2026- Combined.pdf"
+      }
+    ],
+    "on_sale": true
+  },
   "pyq-pack-2026": {
     "name": "Kerala PSC Full Papers + Topic-wise PYQ Pack",
     "short": "PSC PYQ Pack 2020-2026",
-    "price": 399,
+    "price": 699,
     "update_price": 99,
     "telegram": "t.me/howcomepsc",
     "books": [
@@ -356,9 +739,11 @@
       "en-ml-set-2026",
       "en-set-2026",
       "ml-set-2026",
-      "papers-plus1-2026"
+      "papers-plus1-2026",
+      "pyq-pack-399"
     ],
-    "free_next_update": true
+    "free_next_update": true,
+    "on_sale": false
   },
   "papers-plus1-2026": {
     "name": "Kerala PSC Full Question Papers + 1 Topic-wise Book",
@@ -398,7 +783,8 @@
         "ml": "Malayalam medium",
         "en": "English medium"
       }
-    }
+    },
+    "on_sale": false
   },
   "en-ml-set-2026": {
     "name": "Kerala PSC English & Malayalam PYQ Set",
@@ -443,7 +829,8 @@
     "includes": [
       "en-set-2026",
       "ml-set-2026"
-    ]
+    ],
+    "on_sale": false
   },
   "en-set-2026": {
     "name": "Kerala PSC General English PYQ Set",
@@ -478,7 +865,8 @@
         "bytes": 16741869,
         "master": "pyq-pack-2026/English Topic-wise PYQ Book - 2020-2026- Combined.pdf"
       }
-    ]
+    ],
+    "on_sale": false
   },
   "ml-set-2026": {
     "name": "Kerala PSC Malayalam PYQ Set",
@@ -513,7 +901,8 @@
         "bytes": 18240623,
         "master": "pyq-pack-2026/Malayalam Topic-wise PYQ Book - 2020-2026- Combined.pdf"
       }
-    ]
+    ],
+    "on_sale": false
   },
   "ldtypist-gk-2026": {
     "name": "LD Typist GK Topic-wise PYQ Book + Current Affairs",
@@ -543,7 +932,8 @@
         "bytes": 14756754,
         "master": "pyq-pack-2026/Current Affairs Topic-wise PYQ Book - 2024-2026- Combined.pdf"
       }
-    ]
+    ],
+    "on_sale": false
   },
   "topic9-offer-2026": {
     "name": "Any 1 Topic-wise PYQ Book – ₹9 Offer",
@@ -579,6 +969,7 @@
       "first_purchase_only": true,
       "one_per_phone": true
     },
-    "books": []
+    "books": [],
+    "on_sale": false
   }
 }
