@@ -423,11 +423,27 @@ function QuizSetup({ onStart, needsSignup }) {
   const years = [...new Set(papers.map(p => p.year))].sort().reverse()
   const [year, setYear] = useState('')
 
+  const paperYear = useMemo(() => {
+    const m = {}
+    papers.forEach(p => { m[p.id] = p.year })
+    return m
+  }, [])
+
+  // Topic counts follow the selected year so Year + Topic can be combined
   const allTopics = useMemo(() => {
     const map = {}
-    questions.forEach(q => { if (q.topic) map[q.topic] = (map[q.topic] || 0) + 1 })
+    questions.forEach(q => {
+      if (!q.topic) return
+      if (year && paperYear[q.paperId] !== year) return
+      map[q.topic] = (map[q.topic] || 0) + 1
+    })
     return Object.entries(map).sort((a, b) => a[0].localeCompare(b[0]))
-  }, [])
+  }, [year, paperYear])
+
+  // Drop a selected topic that has no questions in the newly chosen year
+  useEffect(() => {
+    if (topicId && !allTopics.some(([t]) => t === topicId)) setTopicId('')
+  }, [allTopics, topicId])
 
   const filteredPapers = useMemo(() =>
     papers.filter(p => !year || p.year === year), [year])
@@ -471,9 +487,10 @@ function QuizSetup({ onStart, needsSignup }) {
     }
     return stripDeleted(questions.filter(q =>
       (!paperId || q.paperId === paperId) &&
+      (!year || paperYear[q.paperId] === year) &&
       (!topicId || q.topic === topicId)
     ))
-  }, [paperId, topicId, mode, bookmarks, mistakeIds, savedBank])
+  }, [paperId, topicId, year, paperYear, mode, bookmarks, mistakeIds, savedBank])
 
   // When a topic is pre-selected, default count to all questions in that topic
   useEffect(() => {
@@ -578,7 +595,7 @@ function QuizSetup({ onStart, needsSignup }) {
         <div className="grid grid-cols-3 gap-2">
           <Dropdown
             value={topicId}
-            onChange={v => { setTopicId(v); setPaperId(''); setYear('') }}
+            onChange={v => { setTopicId(v); setPaperId('') }}
             placeholder="Topic"
             options={[
               { value: '', label: 'All Topics' },
@@ -587,7 +604,7 @@ function QuizSetup({ onStart, needsSignup }) {
           />
           <Dropdown
             value={year}
-            onChange={v => { setYear(v); setPaperId(''); setTopicId('') }}
+            onChange={v => { setYear(v); setPaperId('') }}
             placeholder="Year"
             options={[
               { value: '', label: 'All Years' },
