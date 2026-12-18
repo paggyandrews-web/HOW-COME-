@@ -32,16 +32,10 @@ function page(path, { title, desc, image }) {
   console.log('page-meta: wrote', `dist${path}/index.html`)
 }
 
-const prices = [
-  `Full pack (${full.books.length} books) ${price('pyq-pack-2026')}`,
-  price('papers-plus1-2026') && `Full papers + 1 topic book ${price('papers-plus1-2026')}`,
-  price('en-ml-set-2026') && `English & Malayalam ${price('en-ml-set-2026')}`,
-  price('en-set-2026') && `English or Malayalam only ${price('en-set-2026')}`,
-  price('ldtypist-gk-2026') && `LD Typist GK ${price('ldtypist-gk-2026')}`,
-].filter(Boolean).join(' · ')
+const prices = `Topic-wise PYQ Pack (${products['pyq-pack-399'].books.length} books) ${price('pyq-pack-399')}`   // only product on sale (2026-12-18)
 
 page('/store', {
-  title: 'Kerala PSC PYQ Books 2020–2026 – Full papers + topic-wise | HOW COME?',
-  desc: `Real Kerala PSC questions from 2020 to 2026, paper-wise and topic-wise for all subjects, with the final answer keys marked. ${prices}. Personal PDF copies, delivered in minutes.`,
+  title: 'Kerala PSC Topic-wise PYQ Books 2020–2026 | HOW COME?',
+  desc: `Real Kerala PSC questions from 2020 to 2026, topic-wise for all subjects, with the final answer keys marked. ${prices}. Personal PDF copies, delivered in minutes.`,
   image: '/og-store.png',
 })

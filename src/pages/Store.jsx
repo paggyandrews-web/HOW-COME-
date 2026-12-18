@@ -51,7 +51,7 @@ const Free = () => <b style={{ color: '#dc2626' }}>FREE</b>
 export const updateText = () => null   // new-edition update offers are not advertised (2026-12-18)
 const TABS = [
   [OFFER_ID, 'Any 1 topic-wise book', <b style={{ color: '#dc2626' }}>₹9 offer · till {END_TEXT}</b>],
-  [PRODUCT_ID, 'Full PYQ Pack', 'all subjects'],
+  [PRODUCT_ID, 'Topic-wise PYQ Pack', 'all subjects'],
   ['papers-plus1-2026', 'Full Papers + 1', <>+ 1 topic-wise book <Free /></>],
   [SET_ID, 'English & Malayalam', '2 subjects'],
   ['en-set-2026', 'English only', 'General English'],
