@@ -79,15 +79,9 @@ const SECTIONS = [
       },
       {
         q: 'Which one should I buy?',
-        a: <>If you are preparing for all subjects, take the <b>Full PYQ Pack</b> – it already contains everything in the set. If you only want to strengthen English and Malayalam, the <b>₹299 set</b> is enough, and if you need just one of them, take the <b>₹199 English only</b> or <b>Malayalam only</b> set. You can upgrade later and pay only the difference.</>,
+        a: <>If you are preparing for all subjects, take the <b>Full PYQ Pack</b> – it already contains everything in the set. If you only want to strengthen English and Malayalam, the <b>₹299 set</b> is enough, and if you need just one of them, take the <b>₹199 English only</b> or <b>Malayalam only</b> set.</>,
         qm: 'ഏതാണ് വാങ്ങേണ്ടത്?',
-        am: <>എല്ലാ വിഷയങ്ങളും പഠിക്കുന്നവർക്ക് <b>Full PYQ Pack</b> – set-ലുള്ളതെല്ലാം അതിൽ ഉണ്ട്. English-ഉം Malayalam-ഉം മാത്രം ശക്തിപ്പെടുത്തണമെങ്കിൽ <b>₹299 set</b> മതി; ഇവയിൽ ഒന്നു മാത്രം മതിയെങ്കിൽ <b>₹199</b>-ന്റെ <b>English only</b> അല്ലെങ്കിൽ <b>Malayalam only</b> set. പിന്നീട് വ്യത്യാസത്തുക മാത്രം നൽകി upgrade ചെയ്യാം.</>,
-      },
-      {
-        q: 'Can I upgrade to a bigger set later?',
-        a: <>Yes, you pay only the difference. ₹349 Full Papers + 1 owners upgrade to the full pack for <b>₹50</b>. ₹299 set owners upgrade to the full pack for <b>₹100</b>. ₹199 set owners upgrade to the English &amp; Malayalam set for <b>₹100</b> or to the full pack for <b>₹200</b>. The Upgrade button is in the Store and in My PDF.</>,
-        qm: 'പിന്നീട് വലിയ set-ലേക്ക് upgrade ചെയ്യാമോ?',
-        am: <>ചെയ്യാം, വ്യത്യാസത്തുക മാത്രം നൽകിയാൽ മതി. ₹349 Full Papers + 1-ൽ നിന്ന് full pack-ലേക്ക് <b>₹50</b>. ₹299 set-ൽ നിന്ന് full pack-ലേക്ക് <b>₹100</b>. ₹199 set-ൽ നിന്ന് English &amp; Malayalam set-ലേക്ക് <b>₹100</b>, full pack-ലേക്ക് <b>₹200</b>. Upgrade ബട്ടൺ Store-ലും My PDF-ലും കാണാം.</>,
+        am: <>എല്ലാ വിഷയങ്ങളും പഠിക്കുന്നവർക്ക് <b>Full PYQ Pack</b> – set-ലുള്ളതെല്ലാം അതിൽ ഉണ്ട്. English-ഉം Malayalam-ഉം മാത്രം ശക്തിപ്പെടുത്തണമെങ്കിൽ <b>₹299 set</b> മതി; ഇവയിൽ ഒന്നു മാത്രം മതിയെങ്കിൽ <b>₹199</b>-ന്റെ <b>English only</b> അല്ലെങ്കിൽ <b>Malayalam only</b> set.</>,
       },
       {
         q: 'Are the answers marked correctly?',
@@ -127,9 +121,9 @@ const SECTIONS = [
       },
       {
         q: 'Do I get updates when new papers come?',
-        a: <>Only the <b>Full PYQ Pack (₹399)</b> gets the next updated edition free – after that, ₹99 per update. For the other products the next update is not free: <b>Full Papers + 1 (₹349)</b> and the <b>English &amp; Malayalam Set (₹299)</b> can be updated for <b>₹69</b> per new edition, and the <b>English only / Malayalam only sets (₹199)</b> for <b>₹49</b> per new edition. You can also upgrade to the full pack any time by paying only the difference.</>,
+        a: <>Only the <b>Full PYQ Pack (₹399)</b> gets the next updated edition free – after that, ₹99 per update. For the other products the next update is not free: <b>Full Papers + 1 (₹349)</b> and the <b>English &amp; Malayalam Set (₹299)</b> can be updated for <b>₹69</b> per new edition, and the <b>English only / Malayalam only sets (₹199)</b> for <b>₹49</b> per new edition.</>,
         qm: 'പുതിയ പേപ്പറുകൾ വരുമ്പോൾ update കിട്ടുമോ?',
-        am: <><b>Full PYQ Pack (₹399)</b>-ന് മാത്രമാണ് അടുത്ത updated edition free – പിന്നീട് ഓരോ update-നും ₹99. മറ്റുള്ളവയ്ക്ക് അടുത്ത update free അല്ല: <b>Full Papers + 1 (₹349)</b>, <b>English &amp; Malayalam Set (₹299)</b> – ഓരോ പുതിയ edition-നും <b>₹69</b>; <b>English only / Malayalam only sets (₹199)</b> – ഓരോ പുതിയ edition-നും <b>₹49</b>. വ്യത്യാസത്തുക മാത്രം നൽകി എപ്പോൾ വേണമെങ്കിലും full pack-ലേക്ക് upgrade ചെയ്യാം.</>,
+        am: <><b>Full PYQ Pack (₹399)</b>-ന് മാത്രമാണ് അടുത്ത updated edition free – പിന്നീട് ഓരോ update-നും ₹99. മറ്റുള്ളവയ്ക്ക് അടുത്ത update free അല്ല: <b>Full Papers + 1 (₹349)</b>, <b>English &amp; Malayalam Set (₹299)</b> – ഓരോ പുതിയ edition-നും <b>₹69</b>; <b>English only / Malayalam only sets (₹199)</b> – ഓരോ പുതിയ edition-നും <b>₹49</b>.</>,
       },
       {
         q: "Money was debited but nothing shows in My PDF.",

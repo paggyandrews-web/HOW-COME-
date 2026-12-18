@@ -320,11 +320,7 @@ export default function Store() {
   const picked = pickOptions(prod).find(b => b.id === pick)
   const pages = prod.books.reduce((n, b) => n + b.pages, 0) + (picked?.pages || 0)
   // Only the ₹699 pack gets the next update free; the others pay a member price per new edition (2026-12-04)
-  const priceNote = prod.free_next_update
-    ? 'one-time payment'
-    : ['one-time payment',
-      upgradeTargets(prod).length && `upgrade later by paying only the difference (${upgradeTargets(prod).map(t => `₹${products[t].price - prod.price} for the ${t === PRODUCT_ID ? `${bookCount(products[t])}-book full pack` : t === SET_ID ? `${bookCount(products[t])}-book English & Malayalam set` : products[t].short.replace(/ 20\d\d-20\d\d$/, '')}`).join(', ')})`,
-    ].filter(Boolean).join(' · ')
+  const priceNote = 'one-time payment'   // upgrade offers are not advertised (2026-12-18)
 
   if (isAndroidApp()) {
     return (
