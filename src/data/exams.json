@@ -6218,7 +6218,9 @@
     "candidates": 5734,
     "duration": "1 Hour 30 Minutes",
     "confirmBy": "2026-11-14",
-    "confirmTime": "23:59"
+    "confirmTime": "23:59",
+    "cancelled": true,
+    "cancelledNote": "Postponed from 22.01.2027 to 18 February 2027 (February 2027 finalized examination programme, published 17.12.2026) — see s-2027-02-18-078-2026-statewide."
   },
   {
     "id": "s-2027-01-23-221-2025-statewide",
@@ -6446,7 +6448,9 @@
     "candidates": 4545,
     "duration": "1 Hour 30 Minutes",
     "confirmBy": "2026-11-14",
-    "confirmTime": "23:59"
+    "confirmTime": "23:59",
+    "cancelled": true,
+    "cancelledNote": "Postponed from 29.01.2027 to 25 February 2027 (February 2027 finalized examination programme, published 17.12.2026) — see s-2027-02-25-045-2026-statewide."
   },
   {
     "id": "s-2027-01-30-058-2026-statewide",
@@ -6472,13 +6476,12 @@
     "dept": "Various",
     "scope": "Kasargode",
     "date": "2027-02-11",
-    "mode": "Online / OMR",
+    "time": "08:15",
+    "mode": "Online",
     "medium": "Part I – Kannada; Part II – Malayalam; Part III – English",
     "admissionFrom": "2027-01-27",
-    "candidates": 1940,
-    "duration": "1 Hour 15 Minutes",
-    "confirmBy": "2026-12-16",
-    "confirmTime": "23:59"
+    "candidates": 1351,
+    "duration": "1 Hour 15 Minutes"
   },
   {
     "id": "s-2027-02-11-122-2026-kasargode",
@@ -6488,13 +6491,12 @@
     "dept": "Various",
     "scope": "Kasargode",
     "date": "2027-02-11",
-    "mode": "Online / OMR",
+    "time": "08:15",
+    "mode": "Online",
     "medium": "Part I – Kannada; Part II – Malayalam; Part III – English",
     "admissionFrom": "2027-01-27",
-    "candidates": 753,
-    "duration": "1 Hour 15 Minutes",
-    "confirmBy": "2026-12-16",
-    "confirmTime": "23:59"
+    "candidates": 574,
+    "duration": "1 Hour 15 Minutes"
   },
   {
     "id": "s-2027-02-11-123-2026-kasargode",
@@ -6504,13 +6506,12 @@
     "dept": "Various",
     "scope": "Kasargode",
     "date": "2027-02-11",
-    "mode": "Online / OMR",
+    "time": "08:15",
+    "mode": "Online",
     "medium": "Part I – Kannada; Part II – Malayalam; Part III – English",
     "admissionFrom": "2027-01-27",
-    "candidates": 1057,
-    "duration": "1 Hour 15 Minutes",
-    "confirmBy": "2026-12-16",
-    "confirmTime": "23:59"
+    "candidates": 792,
+    "duration": "1 Hour 15 Minutes"
   },
   {
     "id": "s-2027-02-16-083-2026-statewide",
@@ -6520,13 +6521,12 @@
     "dept": "Land Use Department",
     "scope": "Statewide",
     "date": "2027-02-16",
-    "mode": "Online / OMR",
+    "time": "08:00",
+    "mode": "Online",
     "medium": "English",
     "admissionFrom": "2027-02-01",
-    "candidates": 7296,
-    "duration": "1 Hour 30 Minutes",
-    "confirmBy": "2026-12-16",
-    "confirmTime": "23:59"
+    "candidates": 5876,
+    "duration": "1 Hour 30 Minutes"
   },
   {
     "id": "s-2027-02-18-078-2026-statewide",
@@ -6536,6 +6536,7 @@
     "dept": "Industrial Training",
     "scope": "Statewide",
     "date": "2027-02-18",
+    "time": "08:00",
     "mode": "Online",
     "medium": "English",
     "admissionFrom": "2027-02-03",
@@ -6550,13 +6551,12 @@
     "dept": "Kerala State Water Transport",
     "scope": "Statewide",
     "date": "2027-02-24",
-    "mode": "Online / OMR",
+    "time": "08:00",
+    "mode": "Online",
     "medium": "English",
     "admissionFrom": "2027-02-09",
-    "candidates": 2625,
-    "duration": "1 Hour 30 Minutes",
-    "confirmBy": "2026-12-16",
-    "confirmTime": "23:59"
+    "candidates": 1520,
+    "duration": "1 Hour 30 Minutes"
   },
   {
     "id": "s-2027-02-25-045-2026-statewide",
@@ -6566,6 +6566,7 @@
     "dept": "Fisheries",
     "scope": "Statewide",
     "date": "2027-02-25",
+    "time": "08:00",
     "mode": "Online",
     "medium": "English",
     "admissionFrom": "2027-02-10",
@@ -6580,13 +6581,12 @@
     "dept": "Kerala State Water Transport",
     "scope": "Statewide",
     "date": "2027-02-25",
-    "mode": "Online / OMR",
+    "time": "08:00",
+    "mode": "Online",
     "medium": "M/T/K",
     "admissionFrom": "2027-02-10",
-    "candidates": 982,
-    "duration": "1 Hour 30 Minutes",
-    "confirmBy": "2026-12-16",
-    "confirmTime": "23:59"
+    "candidates": 862,
+    "duration": "1 Hour 30 Minutes"
   },
   {
     "id": "s-2027-02-26-053-2026-statewide",
@@ -6596,13 +6596,12 @@
     "dept": "Kerala State Water Transport",
     "scope": "Statewide",
     "date": "2027-02-26",
-    "mode": "Online / OMR",
+    "time": "09:00",
+    "mode": "Online",
     "medium": "English",
     "admissionFrom": "2027-02-11",
-    "candidates": 808,
-    "duration": "1 Hour 30 Minutes",
-    "confirmBy": "2026-12-16",
-    "confirmTime": "23:59"
+    "candidates": 501,
+    "duration": "1 Hour 30 Minutes"
   },
   {
     "id": "s-2027-02-26-093-2026-statewide",
@@ -6612,13 +6611,12 @@
     "dept": "KVHSE",
     "scope": "Statewide",
     "date": "2027-02-26",
-    "mode": "Online / OMR",
+    "time": "09:00",
+    "mode": "Online",
     "medium": "English",
     "admissionFrom": "2027-02-11",
     "candidates": 7,
-    "duration": "1 Hour 30 Minutes",
-    "confirmBy": "2026-12-16",
-    "confirmTime": "23:59"
+    "duration": "1 Hour 30 Minutes"
   },
   {
     "id": "s-2027-02-26-100-2026-statewide",
@@ -6628,12 +6626,11 @@
     "dept": "Medical Education",
     "scope": "Statewide",
     "date": "2027-02-26",
-    "mode": "Online / OMR",
+    "time": "09:00",
+    "mode": "Online",
     "medium": "English",
     "admissionFrom": "2027-02-11",
-    "candidates": 9,
-    "duration": "1 Hour 30 Minutes",
-    "confirmBy": "2026-12-16",
-    "confirmTime": "23:59"
+    "candidates": 7,
+    "duration": "1 Hour 30 Minutes"
   }
 ]
