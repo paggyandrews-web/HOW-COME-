@@ -6,7 +6,7 @@ FN = os.path.join(APP, "functions")
 BOOKS = os.path.join(os.path.dirname(APP), "COMBINED PDF", "FULL PAPERS- 699")
 WIN = os.name == "nt"
 VENV_PY = os.path.join(FN, "venv", "Scripts" if WIN else "bin", "python.exe" if WIN else "python")
-FB = "npx -y firebase-tools@latest"
+FB = "npx -y firebase-tools@15.37.0"   # pinned 2026-12-03: 15.38.1 fails Python discovery on Windows ("fetch failed")
 
 
 def run(cmd, cwd=APP):
@@ -97,7 +97,18 @@ def deploy():
     ensure_venv()
     if not os.path.exists(os.path.join(FN, ".env")):
         sys.exit("Run '1 SETUP SHOP (once).bat' first.")
-    code = run(f"{FB} deploy --only functions --force")
+    # 2026-12-05: firebase-tools' HTTP discovery of the Python functions fails on this PC ("fetch failed"),
+    # so write the functions manifest ourselves; firebase-tools uses functions.yaml when it exists.
+    yml = os.path.join(FN, "functions.yaml")
+    gen = ("import os,sys; os.chdir(sys.argv[1]); from firebase_functions.private import serving as s; "
+           "open('functions.yaml','w',encoding='utf-8').write(s.functions_as_yaml(s.get_functions()))")
+    if run(f'"{VENV_PY}" -c "{gen}" "{FN}"', cwd=FN) or not os.path.exists(yml):
+        sys.exit("Could not read the shop functions - send Claude a screenshot of the red text above.")
+    try:
+        code = run(f"{FB} deploy --only functions --force")
+    finally:
+        if os.path.exists(yml):
+            os.remove(yml)
     if code:
         sys.exit("Deploy failed - send Claude a screenshot of the red text above.")
     base = "https://asia-south1-how-come-80e31.cloudfunctions.net"
