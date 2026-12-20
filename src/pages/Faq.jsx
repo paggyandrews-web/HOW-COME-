@@ -55,9 +55,9 @@ const SECTIONS = [
       },
       {
         q: 'What is in the Topic-wise PYQ Pack (₹399)?',
-        a: <><b>41 PDF books, about 6,300 pages:</b> <b>21 topic-wise books in Malayalam medium</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs and more) <b>18 English-medium companion books</b>, and the General English and Malayalam questions of every paper (paper-wise). The full question papers are not included.</>,
+        a: <><b>39 PDF books, about 5,500 pages:</b> <b>21 topic-wise books in Malayalam medium</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs and more) and <b>18 English-medium companion books</b>. The full question papers are not included.</>,
         qm: 'Topic-wise PYQ Pack (₹399)-ൽ എന്തൊക്കെയുണ്ട്?',
-        am: <><b>41 PDF books, ഏകദേശം 6,300 പേജുകൾ:</b> <b>Malayalam medium-ൽ 21 topic-wise books</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs തുടങ്ങിയവ), <b>18 English-medium books</b>, കൂടാതെ എല്ലാ പേപ്പറുകളിലെയും General English, Malayalam ചോദ്യങ്ങൾ (paper-wise). Full question papers ഇതിൽ ഇല്ല.</>,
+        am: <><b>39 PDF books, ഏകദേശം 5,500 പേജുകൾ:</b> <b>Malayalam medium-ൽ 21 topic-wise books</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs തുടങ്ങിയവ), <b>18 English-medium books</b>. Full question papers ഇതിൽ ഇല്ല.</>,
       },
       {
         q: 'Are the answers marked correctly?',
