@@ -2333,5 +2333,15 @@
     "year": "2026",
     "categoryCode": "003/2026,031/2026,032/2026,037/2026,050/2026,054/2026,056/2026,061/2026",
     "answerKeyStatus": "provisional"
+  },
+  {
+    "id": "110-2026-M",
+    "paperCode": "110/2026 M",
+    "post": "Junior Assistant / Cashier / Assistant Grade II / LD Clerk I / Time Keeper",
+    "date": "19-Dec-2026",
+    "medium": "M",
+    "year": "2026",
+    "categoryCode": "382/2025",
+    "answerKeyStatus": "provisional"
   }
 ]
