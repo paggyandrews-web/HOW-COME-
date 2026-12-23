@@ -70,27 +70,10 @@ const BLURB = {
 const box = { background: 'var(--surface)', border: '1px solid var(--border)' }
 const input = { background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--text)' }
 
-// Free sample PDFs in public/samples (real pages of each book + a "get the full book" page), 2026-12-04
-const SAMPLE = {
-  full: ['Full Question Papers', '1 complete paper', '/samples/full-papers-sample.pdf'],
-  gep: ['General English papers', 'first 4 papers', '/samples/general-english-papers-sample.pdf'],
-  mlp: ['Malayalam papers', 'first 4 papers', '/samples/malayalam-papers-sample.pdf'],
-  ent: ['English topic-wise book', '2 chapters', '/samples/english-topic-wise-sample.pdf'],
-  mlt: ['Malayalam topic-wise book', '3 chapters', '/samples/malayalam-topic-wise-sample.pdf'],
-  khs: ['Kerala History topic-wise book', '2 sections', '/samples/kerala-history-sample.pdf'],
-  bio: ['Biology & Public Health topic-wise book', '2 sections', '/samples/biology-sample.pdf'],
-  cmp: ['Computer topic-wise book', '2 sections', '/samples/computer-sample.pdf'],
-  ltg: ['LD Typist GK topic-wise book', '3 sections', '/samples/ld-typist-gk-sample.pdf'],
-}
-const SAMPLES_FOR = {
-  [PRODUCT_ID]: ['ent', 'mlt', 'khs', 'bio', 'cmp'],
-  'papers-plus1-2026': ['full', 'ent', 'mlt', 'khs', 'bio', 'cmp'],
-  [SET_ID]: ['gep', 'mlp', 'ent', 'mlt'],
-  'en-set-2026': ['gep', 'ent'],
-  'ml-set-2026': ['mlp', 'mlt'],
-  'ldtypist-gk-2026': ['ltg'],
-  [OFFER_ID]: ['khs', 'bio', 'cmp'],
-}
+// Free sample PDFs: old ones removed 2026-12-23 (restore from git history if needed). For the new edition, put files in
+// public/samples, add key: [title, what, href] to SAMPLE and [productId]: [keys] to SAMPLES_FOR.
+const SAMPLE = {}
+const SAMPLES_FOR = {}
 
 function Samples({ pid }) {
   const list = (SAMPLES_FOR[pid] || []).map(k => SAMPLE[k])
