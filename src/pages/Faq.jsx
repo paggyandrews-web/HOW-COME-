@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { PolicyLinks } from './Store'
 import { isAndroidApp } from '../utils/platform'
+import { STORE_OPEN } from '../utils/shop'
 
 /* FAQ about the free HOW COME? app and the paid PYQ books (2026-12-01).
    Each item: q/a in English, qm/am in Malayalam. Answers may contain simple JSX. */
@@ -54,6 +55,7 @@ const SECTIONS = [
         am: <><b>2020 മുതൽ 2026 വരെ</b>യുള്ള യഥാർത്ഥ Kerala PSC ചോദ്യങ്ങൾ <b>topic-wise</b> (ഒരേ topic-ലെ ചോദ്യങ്ങൾ ഒരുമിച്ച്) ആയി ക്രമീകരിച്ച PDF books. Final Answer Key പ്രകാരമുള്ള ശരിയുത്തരം വലതുവശത്തെ margin-ൽ mark ചെയ്തിട്ടുണ്ട്.</>,
       },
       {
+        openOnly: true,   // shown only while the store is open
         q: 'What is in the Topic-wise PYQ Pack (₹399)?',
         a: <><b>40 PDF books, about 5,500 pages:</b> <b>21 topic-wise books in Malayalam medium</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs and more) and <b>19 English-medium companion books</b>. The full question papers are not included.</>,
         qm: 'Topic-wise PYQ Pack (₹399)-ൽ എന്തൊക്കെയുണ്ട്?',
@@ -72,6 +74,7 @@ const SECTIONS = [
         am: <>അല്ല. PSC പുറത്തിറക്കിയ <b>English-medium ചോദ്യപേപ്പറുകളിൽ നിന്ന് മാത്രമാണ്</b> English-medium books. Malayalam-medium പേപ്പറുകൾ translate ചെയ്തിട്ടില്ല – എല്ലാ ചോദ്യവും PSC അച്ചടിച്ചതുപോലെ തന്നെ.</>,
       },
       {
+        openOnly: true,
         q: 'How do I buy?',
         a: <>Open <b>howcome.in/store</b> in a browser, sign in, confirm your email, type your name and pay through <b>Razorpay</b> (UPI, card, net banking or wallet). Buying is not available inside the Android app because of Google Play's rules – buy on the website, then download anywhere.</>,
         qm: 'എങ്ങനെ വാങ്ങാം?',
@@ -153,7 +156,7 @@ export default function Faq() {
       {SECTIONS.filter(s => !(app && s.webOnly)).map(s => (
         <div key={s.title} className="card rounded-2xl px-5 pt-4 pb-1 mb-4">
           <div className="text-xs font-semibold tracking-wide mb-1" style={{ color: 'var(--accent)' }}>{(ml ? s.titleMl : s.title).toUpperCase()}</div>
-          {s.items.map(it => <Item key={it.q} it={it} ml={ml} app={app} />)}
+          {s.items.filter(it => STORE_OPEN || !it.openOnly).map(it => <Item key={it.q} it={it} ml={ml} app={app} />)}
         </div>
       ))}
       <div className="card rounded-2xl p-5 text-center text-sm">

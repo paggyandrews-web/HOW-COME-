@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
-import { listPurchases, getDownloadLink, errorText, isAndroidApp, PRODUCT_ID } from '../utils/shop'
+import { listPurchases, getDownloadLink, errorText, isAndroidApp, PRODUCT_ID, STORE_OPEN } from '../utils/shop'
 import { PolicyLinks, VerifyEmail, upgradeTargets, bookCount } from './Store'
 import products from '../../functions/products.json'
 
@@ -142,7 +142,7 @@ export default function Purchases() {
       {orders && orders.length === 0 && !newCode && (
         <div className="card rounded-2xl p-6 text-center text-sm" style={{ color: 'var(--text2)' }}>
           You haven't bought anything yet.
-          {!isAndroidApp() && <div className="mt-3"><Link to="/store" style={{ color: 'var(--accent)' }} className="font-semibold">See the PSC PYQ Pack →</Link></div>}
+          {STORE_OPEN && !isAndroidApp() && <div className="mt-3"><Link to="/store" style={{ color: 'var(--accent)' }} className="font-semibold">See the PSC PYQ Pack →</Link></div>}
         </div>
       )}
       {orders && orders.map(o => (
@@ -180,7 +180,7 @@ export default function Purchases() {
               })}
             </>
           )}
-          {!isAndroidApp() && upgradeOffers(o, orders).map(({ to, price }) => (
+          {STORE_OPEN && !isAndroidApp() && upgradeOffers(o, orders).map(({ to, price }) => (
             <Link key={to} to={to === PRODUCT_ID ? '/store' : `/store?p=${to}`} className="block mt-4 p-3 rounded-xl text-sm" style={{ ...box, borderColor: 'var(--accent)', textDecoration: 'none', color: 'inherit' }}>
               ⬆️ <b>Upgrade to the {to === PRODUCT_ID ? `${bookCount(products[to])}-book full PSC PYQ Pack` : to === 'papers-plus1-2026' ? 'Full Papers + 1 Topic-wise Book pack' : `${bookCount(products[to])}-book ${products[to].short.replace(/ 20\d\d-20\d\d$/, '')}`} for ₹{price}</b>
               <span className="block text-xs mt-0.5" style={{ color: 'var(--text2)' }}>{to === PRODUCT_ID ? 'All subjects, paper-wise and topic-wise' : to === 'papers-plus1-2026' ? 'Every question paper of all subjects, plus one more topic-wise book of your choice' : 'English and Malayalam, paper-wise and topic-wise'}. You only pay the difference.</span>

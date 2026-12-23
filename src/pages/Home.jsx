@@ -383,7 +383,7 @@ function ShopCard({ user }) {
         <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>
           {owned ? 'Open My PDF to download your personal books.'
             : STORE_OPEN ? `Topic-wise PYQ Pack (${FULL_BOOKS} books, every subject) ₹399 · final answer keys marked.`
-            : `Coming soon: full pack (${FULL_BOOKS} books) and an English & Malayalam set, with final answer keys.`}
+            : 'New topic-wise edition coming soon.'}
         </div>
         {promo && <div className="text-xs font-bold mt-1" style={{ color: '#dc2626' }}>🔥 This week only: any 1 topic-wise book for ₹9 – till Sunday midnight</div>}
       </div>
