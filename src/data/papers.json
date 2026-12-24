@@ -2343,5 +2343,263 @@
     "year": "2026",
     "categoryCode": "382/2025",
     "answerKeyStatus": "provisional"
+  },
+  {
+    "id": "178-2026-OL-M",
+    "paperCode": "178/2026/OL",
+    "post": "Photographer (By Transfer)",
+    "dept": "Information and Public Relations",
+    "date": "12-Nov-2026",
+    "medium": "M",
+    "year": "2026",
+    "categoryCode": "880/2025",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "135-2026-OL-M",
+    "paperCode": "135/2026/OL",
+    "post": "Assistant Compiler",
+    "dept": "Kerala Livestock Development Board Limited",
+    "date": "23-Jul-2026",
+    "medium": "M",
+    "year": "2026",
+    "categoryCode": "231/2025",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "119-2025-M",
+    "paperCode": "119/2025 M",
+    "post": "Assistant Grade II / Junior Assistant",
+    "date": "24-Sep-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "022/2024,305/2024,451/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "105-2025-OL-M",
+    "paperCode": "105/2025/OL",
+    "post": "Clerk (Tamil and Malayalam Knowing) - Various",
+    "date": "15-Sep-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "503/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "104-2025-OL-E",
+    "paperCode": "104/2025/OL",
+    "post": "Instructor in Secretarial Practice and Business Correspondence",
+    "dept": "Technical Education",
+    "date": "12-Sep-2025",
+    "medium": "E",
+    "year": "2025",
+    "categoryCode": "407/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "103-2025-OL-M",
+    "paperCode": "103/2025/OL",
+    "post": "Excise Inspector (Trainee)",
+    "dept": "Excise",
+    "date": "11-Sep-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "443/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "44-2025-OL-M",
+    "paperCode": "44/2025/OL",
+    "post": "Beat Forest Officer",
+    "dept": "Forest",
+    "date": "23-Apr-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "116/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "43-2025-OL-M",
+    "paperCode": "43/2025/OL",
+    "post": "LDC / Time Keeper / Computer Programmer",
+    "dept": "Kerala Water Authority",
+    "date": "22-Apr-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "073/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "29-2025-OL-E",
+    "paperCode": "29/2025/OL",
+    "post": "Instructor in Commerce",
+    "dept": "Technical Education",
+    "date": "27-Mar-2025",
+    "medium": "E",
+    "year": "2025",
+    "categoryCode": "020/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "23-2025-OL-M",
+    "paperCode": "23/2025/OL",
+    "post": "Clerk - Various",
+    "date": "11-Mar-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "334/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "065-2025-M",
+    "paperCode": "065/2025 M",
+    "post": "KAS Officer (Junior Time Scale) Trainee - Stream I, II & III (Paper II)",
+    "date": "14-Jun-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "001/2025,002/2025,003/2025",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "146-2024-M",
+    "paperCode": "146/2024 M",
+    "post": "Assistant Information Officer",
+    "dept": "Information and Public Relations",
+    "date": "25-Oct-2024",
+    "medium": "M",
+    "year": "2024",
+    "categoryCode": "639/2023",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "115-2024-OL-M",
+    "paperCode": "115/2024/OL",
+    "post": "Excise Inspector (Trainee)",
+    "dept": "Excise",
+    "date": "18-Oct-2024",
+    "medium": "M",
+    "year": "2024",
+    "categoryCode": "544/2023",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "116-2024-M",
+    "paperCode": "116/2024 M",
+    "post": "Confidential Assistant Grade II / LD Typist / Typist Grade II",
+    "date": "30-Aug-2024",
+    "medium": "M",
+    "year": "2024",
+    "categoryCode": "093/2023,250/2023,256/2023,684/2023,698/2023",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "157-2023-OL-E",
+    "paperCode": "157/2023/OL",
+    "post": "Junior Instructor (Stenographer and Secretarial Assistant - English) (SR for SC/ST)",
+    "dept": "Industrial Training",
+    "date": "13-Oct-2023",
+    "medium": "E",
+    "year": "2023",
+    "categoryCode": "063/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "150-2023-OL-M",
+    "paperCode": "150/2023/OL",
+    "post": "Fireman Grade II",
+    "dept": "Kerala Minerals and Metals Ltd",
+    "date": "15-Sep-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "071/2021",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "140-2023-OL-M",
+    "paperCode": "140/2023/OL",
+    "post": "Security Officer",
+    "dept": "Universities in Kerala",
+    "date": "07-Aug-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "646/2021",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "130-2023-OL-E",
+    "paperCode": "130/2023/OL",
+    "post": "Reporter Grade II (Malayalam) (NCA - ST)",
+    "dept": "Legislature Secretariat",
+    "date": "01-Aug-2023",
+    "medium": "E",
+    "year": "2023",
+    "categoryCode": "736/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "103-2023-OL-M",
+    "paperCode": "103/2023/OL",
+    "post": "Range Forest Officer (By Transfer from Forest Officers) (Preliminary Examination)",
+    "dept": "Forest and Wildlife",
+    "date": "02-Jul-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "515/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "100-2023-OL-M",
+    "paperCode": "100/2023/OL",
+    "post": "Time Keeper (Degree Level Main Examination 2022)",
+    "dept": "Kerala State Electrical and Allied Engineering Company Ltd",
+    "date": "01-Jul-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "095/2019",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "094-2023-E",
+    "paperCode": "094/2023 E",
+    "post": "Deputy Manager - Kerala State Co-operative Agricultural and Rural Development Bank Ltd",
+    "date": "27-Jun-2023",
+    "medium": "E",
+    "year": "2023",
+    "categoryCode": "095/2020,096/2020",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "94-2023-OL-M",
+    "paperCode": "94/2023/OL",
+    "post": "Telephone Operator (Degree Level Main Examination 2022)",
+    "dept": "Kerala State Cooperative Coir Marketing Federation Ltd",
+    "date": "25-Jun-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "059/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "82-2023-OL-M",
+    "paperCode": "82/2023/OL",
+    "post": "Computer Operator (Degree Level Main Examination 2022)",
+    "dept": "Kerala State Poultry Development Corporation Ltd",
+    "date": "14-Jun-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "078/2021",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "72-2023-OL-M",
+    "paperCode": "72/2023/OL",
+    "post": "Senior Superintendent (Degree Level Main Examination 2022)",
+    "dept": "Police",
+    "date": "08-Jun-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "033/2022",
+    "answerKeyStatus": "final"
   }
 ]
