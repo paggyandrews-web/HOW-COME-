@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import pyqTopics from '../data/pyqTopics.json'
 import fullQuestions from '../data/fullQuestions.json'
 import fullPapers from '../data/fullPapers.json'
+import gkExplanations from '../data/gkExplanations.json'
 import SignupGate from '../components/SignupGate'
 import PracticeSet from '../components/PracticeSet'
 import ListControls, { matchesQuery } from '../components/ListControls'
@@ -14,11 +15,12 @@ import { useResults } from '../hooks/useResults'
  *   /subjects/:slug                 topics of one subject
  *   /subjects/:slug/:topic          one topic + its subtopics
  *   /subjects/:slug/:topic/:sub     one subtopic
- * Answer key only: Full 100 questions have no explanations. */
+ * Full 100 questions have no explanations; the few written for topic practice are in
+ * src/data/gkExplanations.json (by question id) and show only here. */
 
 export const PYQ_SUBJECTS = pyqTopics.subjects
 const SUBJECT_BY_SLUG = Object.fromEntries(PYQ_SUBJECTS.map(s => [s.slug, s]))
-const Q_BY_ID = Object.fromEntries(fullQuestions.map(q => [q.id, q]))
+const Q_BY_ID = Object.fromEntries(fullQuestions.map(q => [q.id, gkExplanations[q.id] ? { ...q, explanation: gkExplanations[q.id] } : q]))
 const MEDIUM_BY_PAPER = Object.fromEntries(fullPapers.map(p => [p.id, p.medium]))
 
 const MEDIUM_KEY = 'cs-pyq-medium'
@@ -56,6 +58,11 @@ export function chapterIds(ch) {
 
 function toPool(ids, ch, subName) {
   return ids.map(id => Q_BY_ID[id]).filter(Boolean).map(q => ({ ...q, topic: ch.name, subtopic: subName || '' }))
+}
+
+const explainedLabel = pool => {
+  const n = pool.filter(q => q.explanation).length
+  return n ? `${n} with Malayalam explanation` : 'answer key only'
 }
 
 const lc = s => s.toLowerCase()
@@ -245,7 +252,7 @@ function ChapterPage({ subject, chapter }) {
       title={<>
         <h1 className="display" style={{ fontSize: '1.6rem', lineHeight: 1.2 }}>{chapter.name}</h1>
         <p className="text-sm mt-1.5" style={{ color: 'var(--text2)' }}>{chapter.desc}</p>
-        <p className="text-sm mt-1" style={{ color: 'var(--text2)' }}>{pool.length} PSC questions · answer key only</p>
+        <p className="text-sm mt-1" style={{ color: 'var(--text2)' }}>{pool.length} PSC questions · {explainedLabel(pool)}</p>
         <MediumPicker medium={medium} setMedium={setMedium} counts={counts} />
       </>}
       footer={outcomes => subs.length > 0 && (
@@ -280,7 +287,7 @@ function SubtopicPage({ subject, chapter, subtopic }) {
       wholeSet="Practise every question in this subtopic"
       title={<>
         <h1 className="display" style={{ fontSize: '1.6rem', lineHeight: 1.2 }}>{subtopic.name}</h1>
-        <p className="text-sm mt-1.5" style={{ color: 'var(--text2)' }}>{subject.name} · {pool.length} PSC questions · answer key only</p>
+        <p className="text-sm mt-1.5" style={{ color: 'var(--text2)' }}>{subject.name} · {pool.length} PSC questions · {explainedLabel(pool)}</p>
         <MediumPicker medium={medium} setMedium={setMedium} counts={counts} />
       </>}
     />
