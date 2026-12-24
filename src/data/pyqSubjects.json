@@ -3,7 +3,7 @@
   "slug": "kerala-history",
   "name": "Kerala History",
   "group": "History",
-  "n": 3603,
+  "n": 2964,
   "topics": 9,
   "subtopics": 44
  },
@@ -11,7 +11,7 @@
   "slug": "indian-history",
   "name": "Indian History",
   "group": "History",
-  "n": 2179,
+  "n": 1560,
   "topics": 14,
   "subtopics": 34
  },
@@ -19,7 +19,7 @@
   "slug": "world-history",
   "name": "World History",
   "group": "History",
-  "n": 386,
+  "n": 278,
   "topics": 8,
   "subtopics": 13
  },
@@ -27,7 +27,7 @@
   "slug": "kerala-geography",
   "name": "Kerala Geography",
   "group": "Geography",
-  "n": 1082,
+  "n": 755,
   "topics": 11,
   "subtopics": 21
  },
@@ -35,7 +35,7 @@
   "slug": "india-geography",
   "name": "Indian Geography",
   "group": "Geography",
-  "n": 1603,
+  "n": 1087,
   "topics": 14,
   "subtopics": 28
  },
@@ -43,7 +43,7 @@
   "slug": "world-geography",
   "name": "Physical and World Geography",
   "group": "Geography",
-  "n": 770,
+  "n": 556,
   "topics": 12,
   "subtopics": 25
  },
@@ -51,7 +51,7 @@
   "slug": "indian-constitution",
   "name": "Indian Constitution",
   "group": "Polity, Governance and Economy",
-  "n": 3221,
+  "n": 2548,
   "topics": 8,
   "subtopics": 47
  },
@@ -59,7 +59,7 @@
   "slug": "kerala-administration",
   "name": "Kerala Administration",
   "group": "Polity, Governance and Economy",
-  "n": 1179,
+  "n": 876,
   "topics": 11,
   "subtopics": 39
  },
@@ -67,7 +67,7 @@
   "slug": "civics",
   "name": "Civics",
   "group": "Polity, Governance and Economy",
-  "n": 334,
+  "n": 227,
   "topics": 13,
   "subtopics": 17
  },
@@ -75,7 +75,7 @@
   "slug": "important-laws",
   "name": "Important Laws",
   "group": "Polity, Governance and Economy",
-  "n": 1206,
+  "n": 972,
   "topics": 6,
   "subtopics": 0
  },
@@ -83,7 +83,7 @@
   "slug": "economics",
   "name": "Economics",
   "group": "Polity, Governance and Economy",
-  "n": 2029,
+  "n": 1497,
   "topics": 9,
   "subtopics": 26
  },
@@ -91,7 +91,7 @@
   "slug": "physics",
   "name": "Physics",
   "group": "Science",
-  "n": 1036,
+  "n": 716,
   "topics": 9,
   "subtopics": 45
  },
@@ -99,7 +99,7 @@
   "slug": "chemistry",
   "name": "Chemistry",
   "group": "Science",
-  "n": 1098,
+  "n": 749,
   "topics": 4,
   "subtopics": 26
  },
@@ -107,7 +107,7 @@
   "slug": "biology-public-health",
   "name": "Biology and Public Health",
   "group": "Science",
-  "n": 2010,
+  "n": 1447,
   "topics": 8,
   "subtopics": 31
  },
@@ -115,7 +115,7 @@
   "slug": "science-and-technology",
   "name": "Science and Technology",
   "group": "Science",
-  "n": 804,
+  "n": 572,
   "topics": 7,
   "subtopics": 22
  },
@@ -123,7 +123,7 @@
   "slug": "arts-sports-literature-culture",
   "name": "Arts, Sports, Literature & Culture",
   "group": "More subjects",
-  "n": 2490,
+  "n": 1850,
   "topics": 25,
   "subtopics": 41
  },
@@ -131,7 +131,7 @@
   "slug": "computer-science",
   "name": "Computer - Basic Information",
   "group": "More subjects",
-  "n": 2232,
+  "n": 1833,
   "topics": 16,
   "subtopics": 22
  },
@@ -139,7 +139,7 @@
   "slug": "current-affairs",
   "name": "Current Affairs",
   "group": "More subjects",
-  "n": 1348,
+  "n": 1145,
   "topics": 16,
   "subtopics": 29
  },
@@ -147,7 +147,7 @@
   "slug": "simple-arithmetic-mental-ability",
   "name": "Maths & Mental Ability",
   "group": "More subjects",
-  "n": 4760,
+  "n": 2656,
   "topics": 26,
   "subtopics": 28
  },
@@ -155,15 +155,15 @@
   "slug": "general-english",
   "name": "English",
   "group": "Languages",
-  "n": 2086,
+  "n": 1170,
   "topics": 28,
-  "subtopics": 98
+  "subtopics": 96
  },
  {
   "slug": "regional-language",
   "name": "Malayalam",
   "group": "Languages",
-  "n": 2222,
+  "n": 1070,
   "topics": 14,
   "subtopics": 35
  },
@@ -171,15 +171,15 @@
   "slug": "si-special",
   "name": "SI of Police - Special Topics",
   "group": "Post-wise special topics",
-  "n": 2085,
+  "n": 1443,
   "topics": 16,
-  "subtopics": 94
+  "subtopics": 91
  },
  {
   "slug": "special-topics-typewriting",
   "name": "Typewriting",
   "group": "Post-wise special topics",
-  "n": 146,
+  "n": 126,
   "topics": 11,
   "subtopics": 5
  }

@@ -3,7 +3,6 @@ import { useBookmarks } from '../hooks/useBookmarks'
 import questions from '../data/questions.json'
 import modelQuestions from '../data/modelQuestions.json'
 import { useExtraQuestions } from '../utils/extraQuestions'
-import QuestionImages from '../components/QuestionImages'
 import SignupGate from '../components/SignupGate'
 import { useAuth } from '../contexts/AuthContext'
 
@@ -81,7 +80,6 @@ function QuestionsTab() {
               </svg>
             </button>
           </div>
-          <QuestionImages q={q} className="mb-3" />
           <p className="text-sm leading-relaxed mb-3" style={{ color: 'var(--text)' }}>
             {q.questionText?.replace(/\n/g, ' ').slice(0, 120)}{q.questionText?.length > 120 ? '…' : ''}
           </p>

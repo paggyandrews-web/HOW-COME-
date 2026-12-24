@@ -225,6 +225,7 @@ html, body {
 /* Prevent mobile browsers from auto-boosting font size on orientation
    change / zoom heuristics, so layout stays exactly as designed. */
 html {
+  touch-action: pan-x pan-y; /* scroll only: no pinch or double-tap zoom (iPhone ignores the viewport tag) */
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }

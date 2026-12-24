@@ -6,7 +6,6 @@ import papers from '../data/papers.json'
 import modelQuestions from '../data/modelQuestions.json'
 import OmrBubble, { bubbleState } from '../components/OmrBubble'
 import Confetti from '../components/Confetti'
-import QuestionImages, { optionRows } from '../components/QuestionImages'
 import Dropdown from '../components/Dropdown'
 import { useResults } from '../hooks/useResults'
 import { useAuth } from '../contexts/AuthContext'
@@ -850,7 +849,9 @@ function QuizResult({ questions, answers, onRetry, onHome, streakMilestone, home
   const q = questions[reviewIdx]
   const userAns = answers[reviewIdx]
   const correct = q?.correctAnswer
-  const opts = q ? optionRows(q) : []
+  const opts = q ? [
+    ['A', q.optionA], ['B', q.optionB], ['C', q.optionC], ['D', q.optionD]
+  ].filter(([, v]) => v) : []
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-8">
@@ -987,7 +988,6 @@ function QuizResult({ questions, answers, onRetry, onHome, streakMilestone, home
             Q{q.questionNumber || (reviewIdx + 1)}{q.topic ? ` • ${q.topic}` : ''}
           </div>
           <div className="text-sm font-medium mb-3">
-            <QuestionImages q={q} />
             <QuestionText text={q.questionText} />
           </div>
           <QuestionNote q={q} className="mb-3" />
@@ -1281,7 +1281,9 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
   }
 
   // Active quiz
-  const opts = optionRows(q)
+  const opts = [
+    ['A', q.optionA], ['B', q.optionB], ['C', q.optionC], ['D', q.optionD]
+  ].filter(([, v]) => v)
 
   const progress = ((current + 1) / quizData.questions.length) * 100
 
@@ -1362,13 +1364,12 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
             </button>
           </div>
         </div>
-        <QuestionImages q={q} />
         <QuestionText num={!q.topic ? (q.questionNumber || current + 1) : null} text={q.questionText} />
         <QuestionNote q={q} className="mt-3" />
       </div>
 
-      {/* Options — a picture question has them in the picture, so just the four letters in a row */}
-      <div className={q.images ? 'grid grid-cols-4 gap-2 mb-4' : 'space-y-2 mb-4'}>
+      {/* Options */}
+      <div className="space-y-2 mb-4">
         {opts.map(([letter, text]) => {
           const isSelected = selected === letter
           const isCorrect = q.correctAnswer && letter === q.correctAnswer
@@ -1395,13 +1396,12 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
           return (
             <button key={letter}
               onClick={() => handleSelect(letter)}
-              aria-label={q.images ? `Option ${letter}` : undefined}
               disabled={revealed || (isTimed && selected !== null) || timedOut || isBrowse}
-              className={`omr-option w-full ${q.images ? 'justify-center px-2' : 'px-3.5'} py-3 rounded-2xl text-[15px] border${
+              className={`omr-option w-full px-3.5 py-3 rounded-2xl text-[15px] border${
                 showFeedback && isCorrect && isSelected ? ' answer-right' : showFeedback && isSelected && !isBrowse ? ' answer-wrong' : vibratingOption === letter ? ' vibrate' : ''}`}
               style={style}>
               <OmrBubble letter={letter} state={bubbleState({ chosen: isSelected, isRight: isCorrect, revealed: showFeedback })} />
-              {!q.images && <span className="leading-snug">{renderWithUnderlines(text || '')}</span>}{icon}
+              <span className="leading-snug">{renderWithUnderlines(text || '')}</span>{icon}
             </button>
           )
         })}
