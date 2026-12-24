@@ -7,10 +7,11 @@
 import papers from '../data/papers.json'
 import fullPapers from '../data/fullPapers.json'
 import mlPapers from '../data/mlPapers.json'
+import pyqExtraPapers from '../data/pyqExtraPapers.json' // papers that are only in the topic-wise books
 
 const BY_ID = {}
 // Later lists only fill in papers (or fields) the earlier ones don't have.
-;[papers, fullPapers, mlPapers].forEach(list => list.forEach(p => {
+;[papers, fullPapers, mlPapers, pyqExtraPapers].forEach(list => list.forEach(p => {
   if (!p || !p.id) return
   const cur = BY_ID[p.id] || (BY_ID[p.id] = {})
   ;['paperCode', 'post', 'date'].forEach(k => { if (!cur[k] && p[k]) cur[k] = p[k] })

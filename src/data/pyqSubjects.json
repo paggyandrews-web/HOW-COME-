@@ -3,7 +3,7 @@
   "slug": "kerala-history",
   "name": "Kerala History",
   "group": "History",
-  "n": 724,
+  "n": 3603,
   "topics": 9,
   "subtopics": 44
  },
@@ -11,7 +11,7 @@
   "slug": "indian-history",
   "name": "Indian History",
   "group": "History",
-  "n": 703,
+  "n": 2179,
   "topics": 14,
   "subtopics": 34
  },
@@ -19,15 +19,15 @@
   "slug": "world-history",
   "name": "World History",
   "group": "History",
-  "n": 113,
+  "n": 386,
   "topics": 8,
-  "subtopics": 12
+  "subtopics": 13
  },
  {
   "slug": "kerala-geography",
   "name": "Kerala Geography",
   "group": "Geography",
-  "n": 520,
+  "n": 1082,
   "topics": 11,
   "subtopics": 21
  },
@@ -35,7 +35,7 @@
   "slug": "india-geography",
   "name": "Indian Geography",
   "group": "Geography",
-  "n": 632,
+  "n": 1603,
   "topics": 14,
   "subtopics": 28
  },
@@ -43,7 +43,7 @@
   "slug": "world-geography",
   "name": "Physical and World Geography",
   "group": "Geography",
-  "n": 294,
+  "n": 770,
   "topics": 12,
   "subtopics": 25
  },
@@ -51,7 +51,7 @@
   "slug": "indian-constitution",
   "name": "Indian Constitution",
   "group": "Polity, Governance and Economy",
-  "n": 984,
+  "n": 3221,
   "topics": 8,
   "subtopics": 47
  },
@@ -59,7 +59,7 @@
   "slug": "kerala-administration",
   "name": "Kerala Administration",
   "group": "Polity, Governance and Economy",
-  "n": 522,
+  "n": 1179,
   "topics": 11,
   "subtopics": 39
  },
@@ -67,15 +67,15 @@
   "slug": "civics",
   "name": "Civics",
   "group": "Polity, Governance and Economy",
-  "n": 60,
-  "topics": 12,
-  "subtopics": 16
+  "n": 334,
+  "topics": 13,
+  "subtopics": 17
  },
  {
   "slug": "important-laws",
   "name": "Important Laws",
   "group": "Polity, Governance and Economy",
-  "n": 495,
+  "n": 1206,
   "topics": 6,
   "subtopics": 0
  },
@@ -83,7 +83,7 @@
   "slug": "economics",
   "name": "Economics",
   "group": "Polity, Governance and Economy",
-  "n": 680,
+  "n": 2029,
   "topics": 9,
   "subtopics": 26
  },
@@ -91,15 +91,15 @@
   "slug": "physics",
   "name": "Physics",
   "group": "Science",
-  "n": 507,
+  "n": 1036,
   "topics": 9,
-  "subtopics": 44
+  "subtopics": 45
  },
  {
   "slug": "chemistry",
   "name": "Chemistry",
   "group": "Science",
-  "n": 517,
+  "n": 1098,
   "topics": 4,
   "subtopics": 26
  },
@@ -107,7 +107,7 @@
   "slug": "biology-public-health",
   "name": "Biology and Public Health",
   "group": "Science",
-  "n": 1074,
+  "n": 2010,
   "topics": 8,
   "subtopics": 31
  },
@@ -115,15 +115,15 @@
   "slug": "science-and-technology",
   "name": "Science and Technology",
   "group": "Science",
-  "n": 249,
+  "n": 804,
   "topics": 7,
-  "subtopics": 21
+  "subtopics": 22
  },
  {
   "slug": "arts-sports-literature-culture",
   "name": "Arts, Sports, Literature & Culture",
   "group": "More subjects",
-  "n": 732,
+  "n": 2490,
   "topics": 25,
   "subtopics": 41
  },
@@ -131,7 +131,7 @@
   "slug": "computer-science",
   "name": "Computer - Basic Information",
   "group": "More subjects",
-  "n": 885,
+  "n": 2232,
   "topics": 16,
   "subtopics": 22
  },
@@ -139,7 +139,7 @@
   "slug": "current-affairs",
   "name": "Current Affairs",
   "group": "More subjects",
-  "n": 610,
+  "n": 1348,
   "topics": 16,
   "subtopics": 29
  },
@@ -147,8 +147,40 @@
   "slug": "simple-arithmetic-mental-ability",
   "name": "Maths & Mental Ability",
   "group": "More subjects",
-  "n": 1970,
+  "n": 4760,
   "topics": 26,
   "subtopics": 28
+ },
+ {
+  "slug": "general-english",
+  "name": "English",
+  "group": "Languages",
+  "n": 2086,
+  "topics": 28,
+  "subtopics": 98
+ },
+ {
+  "slug": "regional-language",
+  "name": "Malayalam",
+  "group": "Languages",
+  "n": 2222,
+  "topics": 14,
+  "subtopics": 35
+ },
+ {
+  "slug": "si-special",
+  "name": "SI of Police - Special Topics",
+  "group": "Post-wise special topics",
+  "n": 2085,
+  "topics": 16,
+  "subtopics": 94
+ },
+ {
+  "slug": "special-topics-typewriting",
+  "name": "Typewriting",
+  "group": "Post-wise special topics",
+  "n": 146,
+  "topics": 11,
+  "subtopics": 5
  }
 ]

@@ -100,7 +100,7 @@ function drawEmber(ctx, p) {
  * routine per-answer confetti already gets a tap-vibration from the answer
  * handler, so adding it here too would double-buzz on the common case.
  */
-export default function Confetti({ active, tier = 'normal', variant = 'confetti' }) {
+export default function Confetti({ active, tier = 'normal', variant = 'confetti', silent = false }) {
   const canvasRef = useRef(null)
   const animRef   = useRef(null)
 
@@ -125,7 +125,7 @@ export default function Confetti({ active, tier = 'normal', variant = 'confetti'
       playChime(isFire ? 'fire' : 'big')
     } else {
       if (navigator.vibrate && isVibrationEnabled()) navigator.vibrate(20)
-      playChime('normal')
+      if (!silent) playChime('normal') // silent: the quiz plays its own rising 'combo' note
     }
 
     const pick = variant === 'answer' ? getCelebrationPref() : null

@@ -1,0 +1,4313 @@
+[
+  {
+    "id": "054-2026-E-Q21",
+    "paperId": "054-2026-E",
+    "questionNumber": 21,
+    "questionText": "Which of the following best explains why Parliamentary Committees are considered important instruments of legislative control over the executive?",
+    "optionA": "They directly implement government policies",
+    "optionB": "They enable detailed examination of administrative actions",
+    "optionC": "They replace debates in the legislature",
+    "optionD": "They exercise judicial authority over ministries",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "054-2026-E-Q22",
+    "paperId": "054-2026-E",
+    "questionNumber": 22,
+    "questionText": "In the context of Indian administration, the concept of “Generalist Administrator” primarily refers to:",
+    "optionA": "Officers with specialized technical expertise",
+    "optionB": "Officials appointed on political considerations",
+    "optionC": "Civil servants trained to perform diverse administrative roles",
+    "optionD": "Personnel recruited only for state-level services",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "054-2026-E-Q23",
+    "paperId": "054-2026-E",
+    "questionNumber": 23,
+    "questionText": "Which principle best justifies the establishment of Lokpal and Lokayukta?",
+    "optionA": "Administrative decentralization",
+    "optionB": "Separation of powers",
+    "optionC": "Institutional accountability",
+    "optionD": "Political representation",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "054-2026-E-Q24",
+    "paperId": "054-2026-E",
+    "questionNumber": 24,
+    "questionText": "Why are political parties considered essential for democratic functioning?",
+    "optionA": "They aggregate and articulate public interests",
+    "optionB": "They limit voter choice",
+    "optionC": "They control the executive",
+    "optionD": "They replace civil society institutions",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "054-2026-E-Q25",
+    "paperId": "054-2026-E",
+    "questionNumber": 25,
+    "questionText": "Human rights are described as “Universal” primarily because they:",
+    "optionA": "Depend on national constitutions",
+    "optionB": "Apply equally to all human beings",
+    "optionC": "Are enforced by international courts",
+    "optionD": "Are granted by governments",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "054-2026-E-Q28",
+    "paperId": "054-2026-E",
+    "questionNumber": 28,
+    "questionText": "Anna Hazare was related to _______",
+    "optionA": "Anti-Nuke Movement",
+    "optionB": "Anti-Graft Movement",
+    "optionC": "Anti-Caste Movement",
+    "optionD": "Anti-Reservation Protest",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2026-E-Q21",
+    "paperId": "043-2026-E",
+    "questionNumber": 21,
+    "questionText": "Watershed management programmes primarily aim to",
+    "optionA": "Improve groundwater recharge and soil conservation",
+    "optionB": "Promote industrial growth",
+    "optionC": "Increase urban water supply",
+    "optionD": "Expand irrigation subsidies",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2026-E-Q22",
+    "paperId": "043-2026-E",
+    "questionNumber": 22,
+    "questionText": "Which feature distinguishes social security from social welfare ?",
+    "optionA": "Targeted beneficiaries",
+    "optionB": "Voluntary participation",
+    "optionC": "Legal entitlement based on contribution or status",
+    "optionD": "Temporary assistance",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2026-E-Q23",
+    "paperId": "043-2026-E",
+    "questionNumber": 23,
+    "questionText": "Why is decentralisation important for effective rural employment programmes ?",
+    "optionA": "It reduces budget allocation",
+    "optionB": "It improves local accountability and planning",
+    "optionC": "It limits administrative oversight",
+    "optionD": "It avoids judicial scrutiny",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2026-E-Q24",
+    "paperId": "043-2026-E",
+    "questionNumber": 24,
+    "questionText": "Which principle underlying labour legislation most directly supports fair working conditions ?",
+    "optionA": "Freedom of contract without state intervention",
+    "optionB": "Protection of workers from unequal bargaining power",
+    "optionC": "Complete deregulation of labour markets",
+    "optionD": "Privatisation of dispute resolution mechanisms",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2026-E-Q25",
+    "paperId": "043-2026-E",
+    "questionNumber": 25,
+    "questionText": "Which indicator best reflects inclusive socio-economic development ?",
+    "optionA": "GDP growth rate",
+    "optionB": "Per capita income alone",
+    "optionC": "Human Development Index",
+    "optionD": "Fiscal deficit",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2026-E-Q29",
+    "paperId": "043-2026-E",
+    "questionNumber": 29,
+    "questionText": "India’s ‘Look East Policy’ was enunciated by",
+    "optionA": "Narendra Modi",
+    "optionB": "Narasimha Rao",
+    "optionC": "Manmohan Singh",
+    "optionD": "A. B. Vajpayee",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "003-2026-E-Q25",
+    "paperId": "003-2026-E",
+    "questionNumber": 25,
+    "questionText": "The Principle of Natural Justice primarily ensures :\n(i) Equality before law\n(ii) Fair hearing and absence of bias\n(iii) Delegation of essential legislative functions\n(iv) Unrestricted discretionary power to the executive",
+    "optionA": "(i) and (ii) only",
+    "optionB": "(iii) and (iv) only",
+    "optionC": "(ii) and (iii) only",
+    "optionD": "(i) and (iv) only",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "003-2026-E-Q26",
+    "paperId": "003-2026-E",
+    "questionNumber": 26,
+    "questionText": "The welfare state is often justified as a means to :\n(i) Secure minimum quality of life for all\n(ii) Promote distributive equality\n(iii) Uphold social justice\n(iv) Reduce state intervention",
+    "optionA": "(i) and (iii) only",
+    "optionB": "(iii) and (iv) only",
+    "optionC": "(i), (ii) and (iii) only",
+    "optionD": "(ii) and (iii) only",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "003-2026-E-Q27",
+    "paperId": "003-2026-E",
+    "questionNumber": 27,
+    "questionText": "The first recommendation for Lokyukta in states was made by :\n(i) Administrative Reforms Commission (1966)\n(ii) Parliament (1987)\n(iii) Anna Hazare Movement (2011)\n(iv) A judicial committee",
+    "optionA": "(i) only",
+    "optionB": "(i) and (ii) only",
+    "optionC": "(iii) only",
+    "optionD": "(ii) and (iv) only",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "003-2026-E-Q28",
+    "paperId": "003-2026-E",
+    "questionNumber": 28,
+    "questionText": "ICTs provide three major change potentials in governance :\n(i) Automation\n(ii) Informatization\n(iii) Transformation\n(iv) Privatization",
+    "optionA": "(i), (ii) and (iii) only",
+    "optionB": "(i) and (ii) only",
+    "optionC": "(ii), (iii) and (iv) only",
+    "optionD": "(i), (iii) and (iv) only",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "003-2026-E-Q29",
+    "paperId": "003-2026-E",
+    "questionNumber": 29,
+    "questionText": "Parliamentary oversight over the executive includes :\n(i) Parliamentary committees\n(ii) Question Hour and Zero Hour\n(iii) Compelling executive to issue writs\n(iv) Submission of administrative reports",
+    "optionA": "(i), (ii) and (iv) only",
+    "optionB": "(i) and (ii) only",
+    "optionC": "(i), (iii) and (iv) only",
+    "optionD": "(ii), (iii) and (iv) only",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "003-2026-E-Q30",
+    "paperId": "003-2026-E",
+    "questionNumber": 30,
+    "questionText": "The nodal agency for coordinating and providing technical guidance for NFHS is :\n(i) Ministry of Health and Family Welfare\n(ii) International Institute for Population Sciences (IIPS)\n(iii) Central Statistics Office (CSO)\n(iv) Registrar General of India (RGI)",
+    "optionA": "(i) and (ii) only",
+    "optionB": "(ii) only",
+    "optionC": "(ii) and (iv) only",
+    "optionD": "(iii) and (iv) only",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "003-2026-E-Q34",
+    "paperId": "003-2026-E",
+    "questionNumber": 34,
+    "questionText": "MGNREGA was passed and received Presidential approval in :\n(i) August 23, 2005 and September 5, 2005\n(ii) February 2, 2006 and March 2006\n(iii) March 2, 2006 and September 2006\n(iv) March 2006",
+    "optionA": "(i) only",
+    "optionB": "(iii) and (iv) only",
+    "optionC": "(ii) and (iii) only",
+    "optionD": "(i) and (iii) only",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "176-2025-E-Q15",
+    "paperId": "176-2025-E",
+    "questionNumber": 15,
+    "questionText": "Which Committee was asked to consider the question of “how best Panchayati Raj Institutions could be made effective”?",
+    "optionA": "Gadgil Committee",
+    "optionB": "Ashok Mehta Committee",
+    "optionC": "Belwant Rai Mehta Committee",
+    "optionD": "G V K Rao Committee",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q1",
+    "paperId": "123-2025-E",
+    "questionNumber": 1,
+    "questionText": "Which among the following advocates centralization and hierarchy, but also stresses that leadership should balance equity and esprit de corps?",
+    "optionA": "Fayol’s Principles",
+    "optionB": "Bureaucratic Theory",
+    "optionC": "Behavioral Theory",
+    "optionD": "Scientific Management",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q2",
+    "paperId": "123-2025-E",
+    "questionNumber": 2,
+    "questionText": "Assertion – Reason :\nA : Contingency theory rejects the idea of “One best way”.\nR : It adapts to different situations.",
+    "optionA": "Both true, R explain A",
+    "optionB": "Both true, R does not explain A",
+    "optionC": "A true, R false",
+    "optionD": "A false, R true",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q3",
+    "paperId": "123-2025-E",
+    "questionNumber": 3,
+    "questionText": "Statement – Assumptions :\nStatement : “Informal communication exists in every organization”.\nAssumptions :\nI. Employees form social groups.\nII. Informal system always harms efficiency.",
+    "optionA": "Only I assumed",
+    "optionB": "Only II assumed",
+    "optionC": "Both I and II assumed",
+    "optionD": "Neither I nor II assumed",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q4",
+    "paperId": "123-2025-E",
+    "questionNumber": 4,
+    "questionText": "Assertion – Reason :\nA : Organizational culture affects performance.\nR : Shared values shape behavior.",
+    "optionA": "Both true, R explains A",
+    "optionB": "Both true, R does not explain A",
+    "optionC": "A true, R false",
+    "optionD": "A false, R true",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q5",
+    "paperId": "123-2025-E",
+    "questionNumber": 5,
+    "questionText": "Statement – Assumptions :\nStatement : “Trait theory says leaders are born”.\nAssumptions :\nI. Leadership qualities are innate.\nII. Leadership skills cannot be developed.",
+    "optionA": "Only I assumed",
+    "optionB": "Only II assumed",
+    "optionC": "Both I and II assumed",
+    "optionD": "Neither I nor II assumed",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q6",
+    "paperId": "123-2025-E",
+    "questionNumber": 6,
+    "questionText": "Assertion – Reason :\nA : Max Weber advocated bureaucracy for efficiency.\nR : Bureaucracy ensures clear rules, hierarchy and merit-based promotion.",
+    "optionA": "Both true, R explains A",
+    "optionB": "Both true, R does not explain A",
+    "optionC": "A true, R false",
+    "optionD": "A false, R true",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q7",
+    "paperId": "123-2025-E",
+    "questionNumber": 7,
+    "questionText": "Match the following :\nMechanism | Function\nSocial Audit | → Citizen review\nJudicial Review | → Legal check\nOmbudsman | → Complaint redress\nWhich mechanism best suits monitoring local programs?",
+    "optionA": "Social Audit",
+    "optionB": "Judicial Review",
+    "optionC": "Ombudsman",
+    "optionD": "Zila Parishad",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q8",
+    "paperId": "123-2025-E",
+    "questionNumber": 8,
+    "questionText": "Citizens file an RTI application to know details of budget spending. Which principle of good governance is applied?",
+    "optionA": "Transparency",
+    "optionB": "Accountability",
+    "optionC": "Equity",
+    "optionD": "Rule of law",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q9",
+    "paperId": "123-2025-E",
+    "questionNumber": 9,
+    "questionText": "Statement : “E-governance improves service delivery.”\nConclusions :\nI. It reduces delay.\nII. It always ensures equality of access.",
+    "optionA": "Only I follows",
+    "optionB": "Only II follows",
+    "optionC": "Both I and II follow",
+    "optionD": "Neither I nor II follow",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q10",
+    "paperId": "123-2025-E",
+    "questionNumber": 10,
+    "questionText": "After joining a highly competitive organization, an employee constantly seeks praise for achievements and status symbols. Which need is most active?",
+    "optionA": "Self-actualization",
+    "optionB": "Esteem",
+    "optionC": "Belongingness",
+    "optionD": "None of the above",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q11",
+    "paperId": "123-2025-E",
+    "questionNumber": 11,
+    "questionText": "According to Mintzberg, which of the following is NOT a decisional role of managers?",
+    "optionA": "Entrepreneur",
+    "optionB": "Resource allocator",
+    "optionC": "Disturbance Handler",
+    "optionD": "Monitor",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q12",
+    "paperId": "123-2025-E",
+    "questionNumber": 12,
+    "questionText": "The contingency approach to management emphasizes that :",
+    "optionA": "There is one best way to manage",
+    "optionB": "Managerial actions depend on situational factors",
+    "optionC": "Employees must always follow rules",
+    "optionD": "Scientific management principles apply universally",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q13",
+    "paperId": "123-2025-E",
+    "questionNumber": 13,
+    "questionText": "Which among these principles is central to Total Quality Management (TQM)?",
+    "optionA": "Rigid control over employees",
+    "optionB": "Customer focus and continuous improvement",
+    "optionC": "Strict supervision",
+    "optionD": "Cost reduction at all levels",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q14",
+    "paperId": "123-2025-E",
+    "questionNumber": 14,
+    "questionText": "The utilitarian approach in ethical decision-making proposes to consider :",
+    "optionA": "the effect of each decision alternative on all parties and select one that optimises the greatest number of people",
+    "optionB": "an action which is intended to produce a greater ratio of good to bad for an individual",
+    "optionC": "standards of equity, fairness and utility",
+    "optionD": "decision that best maintains the rights of those affected by it",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q15",
+    "paperId": "123-2025-E",
+    "questionNumber": 15,
+    "questionText": "Which of the following situations BEST reflects the principle of ‘‘Unity of Command’’?",
+    "optionA": "An employee receives instructions from both HR and operations heads simultaneously",
+    "optionB": "A team member is encouraged to follow multiple mentors",
+    "optionC": "An employee receives orders from a single supervisor for clarity in responsibility",
+    "optionD": "Employees are left to self-direct their activities",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q16",
+    "paperId": "123-2025-E",
+    "questionNumber": 16,
+    "questionText": "Which among the list is NOT included in the classification of technology by James Thompson?",
+    "optionA": "Intensive technology",
+    "optionB": "Mediating technology",
+    "optionC": "Long-linked technology",
+    "optionD": "Long-batch technology",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q17",
+    "paperId": "123-2025-E",
+    "questionNumber": 17,
+    "questionText": "Which of the following is NOT a matching pair regarding leadership styles?",
+    "optionA": "Michigan studies – Middle of the Road",
+    "optionB": "Managerial Grid – Country Club",
+    "optionC": "Ohio State Studies – Initiating structure",
+    "optionD": "Tannenbaum and Schmidt’s Continuum – Authoritarian Leader",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q18",
+    "paperId": "123-2025-E",
+    "questionNumber": 18,
+    "questionText": "Scalar Chain primarily refers to :",
+    "optionA": "The vertical flow of authority and communication from top to bottom",
+    "optionB": "Encouraging Cross-communication in organisations",
+    "optionC": "Employees should only communicate through informal network chains",
+    "optionD": "A network of decisions made collectively by employees",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q19",
+    "paperId": "123-2025-E",
+    "questionNumber": 19,
+    "questionText": "Which Indian authority is responsible for monitoring CSR compliance under the Companies Act, 2013?",
+    "optionA": "NITI Aayog",
+    "optionB": "Ministry of Finance",
+    "optionC": "Ministry of Corporate Affairs",
+    "optionD": "Securities and Exchange Board of India (SEBI)",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q20",
+    "paperId": "123-2025-E",
+    "questionNumber": 20,
+    "questionText": "Predicting various future outcomes and making plans is described as :",
+    "optionA": "Contingency Planning",
+    "optionB": "Scenario planning",
+    "optionC": "Forecasting",
+    "optionD": "Benchmarking",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q91",
+    "paperId": "123-2025-E",
+    "questionNumber": 91,
+    "questionText": "One of the key objectives of good governance is :",
+    "optionA": "Maximizing state control over citizens",
+    "optionB": "Enhancing transparency and accountability",
+    "optionC": "Restricting access to information",
+    "optionD": "Encouraging monopolistic practices",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q92",
+    "paperId": "123-2025-E",
+    "questionNumber": 92,
+    "questionText": "Which among the following is NOT a challenge for e-governance in India?",
+    "optionA": "Digital divide",
+    "optionB": "Lack of awareness and literacy",
+    "optionC": "Abundant multilingual digital resources",
+    "optionD": "Infrastructure limitations",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q93",
+    "paperId": "123-2025-E",
+    "questionNumber": 93,
+    "questionText": "Incentivizing e-Governance is expected to reduce corruption mainly by :",
+    "optionA": "Reducing human interface in service delivery",
+    "optionB": "Increasing paperwork and manual checks",
+    "optionC": "Strengthening middlemen’s role",
+    "optionD": "Limiting access to grievance redressal",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q94",
+    "paperId": "123-2025-E",
+    "questionNumber": 94,
+    "questionText": "Match the following e–Governance initiatives with their objectives :\n(i) e-Seva | (a) Case information access\n(ii) MCA21 | (b) System Land records digitization\n(iii) Bhoomi | (c) Corporate filing\n(iv) e-Court | (d) Online utility bill payments",
+    "optionA": "(i-a), (ii-c), (iii-d), (iv-b)",
+    "optionB": "(i-d), (ii-c), (iii-b), (iv-a)",
+    "optionC": "(i-b), (ii-a), (iii-c), (iv-d)",
+    "optionD": "(i-d), (ii-b), (iii-a), (iv-c)",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q97",
+    "paperId": "123-2025-E",
+    "questionNumber": 97,
+    "questionText": "A survey shows the impact of e-Governance incentives :\nCitizen Service Satisfaction: Before 42% → After 78%\nReported Cases of Corruption: Before 38% → After 12%\nService Delivery Efficiency: Before 46% → After 81%\nFrom the survey, which conclusion is most valid?",
+    "optionA": "Incentivizing e-Governance reduces efficiency but increases satisfaction",
+    "optionB": "Corruption cases increased despite efficiency gains",
+    "optionC": "Incentivizing e-Governance improved satisfaction, efficiency and reduced corruption",
+    "optionD": "No significant impact observed",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q98",
+    "paperId": "123-2025-E",
+    "questionNumber": 98,
+    "questionText": "Kerala’s Akshaya Project is primarily associated with:",
+    "optionA": "Rural banking",
+    "optionB": "Citizen-centric e-literacy and service delivery",
+    "optionC": "Defense procurement",
+    "optionD": "Agricultural mechanization",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2025-E-Q100",
+    "paperId": "123-2025-E",
+    "questionNumber": 100,
+    "questionText": "Consider this case :\nA state government implements a new e-Tendering platform. Within a year, bidding transparency improves, participation from small firms rises and cost savings are achieved. Which governance principles are directly demonstrated here?",
+    "optionA": "Equity, Transparency, Efficiency",
+    "optionB": "Monopoly, Accountability, Accessibility",
+    "optionC": "Restriction, Control, Compliance",
+    "optionD": "Secrecy, Uniformity, Bureaucracy",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "119-2025-E-Q4",
+    "paperId": "119-2025-E",
+    "questionNumber": 4,
+    "questionText": "Which among the following was not included among the principles of India’s Foreign Policy?",
+    "optionA": "Non-alignment",
+    "optionB": "Peaceful co-existence",
+    "optionC": "Promotion of international peace",
+    "optionD": "Policy of interference and settling in other country’s internal affairs",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "109-2025-E-Q4",
+    "paperId": "109-2025-E",
+    "questionNumber": 4,
+    "questionText": "The National Security Guard (NSG) works under which union ministry?",
+    "optionA": "Ministry of commerce and industry",
+    "optionB": "Ministry of home affairs",
+    "optionC": "Ministry of culture",
+    "optionD": "Ministry of communications",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "072-2025-E-Q22",
+    "paperId": "072-2025-E",
+    "questionNumber": 22,
+    "questionText": "Who is the first Chairperson of Lokpal?",
+    "optionA": "Justice A M Khanwilkar",
+    "optionB": "Justice Pinaki Chandra Ghose",
+    "optionC": "Justice Sanjay Yadav",
+    "optionD": "Justice Cyriac Joseph",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "060-2025-E-Q27",
+    "paperId": "060-2025-E",
+    "questionNumber": 27,
+    "questionText": "Which among the following principles of natural justice are emphasized in the context of e-governance ?\nI. Encouraging unilateral administrative decisions to streamline governance.\nII. Strengthening transparency and accountability in government processes.\nIII. Enhancing responsiveness and participation to ensure equitable governance.\nIV. Limiting grievance mechanisms to improve decision-making efficiency.",
+    "optionA": "Only II",
+    "optionB": "Only II and III",
+    "optionC": "Only IV",
+    "optionD": "All the above (I, II, III and IV)",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "060-2025-E-Q28",
+    "paperId": "060-2025-E",
+    "questionNumber": 28,
+    "questionText": "Which of the following socio-demographic trends is/are most likely to increase the overall vulnerability of human population to various risks and hazards ?\nI. Rapid urbanization\nII. Enhanced disaster awareness and preparedness\nIII. Decentralized governance systems\nIV. Population growth",
+    "optionA": "Only I and IV",
+    "optionB": "Only I",
+    "optionC": "Only I and III",
+    "optionD": "Only IV",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "060-2025-E-Q29",
+    "paperId": "060-2025-E",
+    "questionNumber": 29,
+    "questionText": "The formulation of which Act is mentioned as providing the initial impetus for the concept of state-provided employment as a legal right ?\nI. The National Rural Employment Guarantee Act.\nII. The Public Works Programme Act.\nIII. The Maharashtra Employment Guarantee Act.\nIV. The Food for Work Programme Act.",
+    "optionA": "Only I and IV",
+    "optionB": "Only I and II",
+    "optionC": "Only I",
+    "optionD": "Only III",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "060-2025-E-Q31",
+    "paperId": "060-2025-E",
+    "questionNumber": 31,
+    "questionText": "Under the Reverse Mortgage Scheme, what do senior citizen homeowners mortgage to financial institutions ?\nI. Their savings accounts\nII. Their movable assets\nIII. Their property\nIV. Their future income",
+    "optionA": "Only III",
+    "optionB": "Only I",
+    "optionC": "Only I and III",
+    "optionD": "All the above",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "056-2025-E-Q21",
+    "paperId": "056-2025-E",
+    "questionNumber": 21,
+    "questionText": "The National e-Governance Plan (NeGP) is an initiative of the Government of India to make all government services available to the citizens of India via electronic media.\nNeGP was formulated by the following departments:\n(i) Electronics and Information Technology\n(ii) Department of Administrative Reforms and Public Grievances\n(iii) Central e-Governance Department\n(iv) Office of the Information Technology of India",
+    "optionA": "Only (i)",
+    "optionB": "Only (i) and (ii)",
+    "optionC": "Only (iii)",
+    "optionD": "All of the above",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "056-2025-E-Q22",
+    "paperId": "056-2025-E",
+    "questionNumber": 22,
+    "questionText": "Under section 24 of the Right to Information (RTI) Act, the Government of Kerala has exempted certain organizations from the Act’s purview. But the following circumstances they are responsible to provide the information :\n(i) Policing\n(ii) Corruption\n(iii) Human Rights Violations\n(iv) Honour Killings",
+    "optionA": "Only (i)",
+    "optionB": "Only (ii) and (iii)",
+    "optionC": "Only (iii)",
+    "optionD": "All of the above",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "056-2025-E-Q24",
+    "paperId": "056-2025-E",
+    "questionNumber": 24,
+    "questionText": "The four basis of departmentalisation is popularly known as “4Ps”, they are\n(i) Purpose\n(ii) Promotion\n(iii) Process\n(iv) Persons and Place",
+    "optionA": "Only (i)",
+    "optionB": "Only (iii)",
+    "optionC": "Only (i), (iii) and (iv)",
+    "optionD": "All of the above",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "056-2025-E-Q25",
+    "paperId": "056-2025-E",
+    "questionNumber": 25,
+    "questionText": "The Human Rights Day 2024 theme is\n(i) “Our Rights, Our Future, Right Now”\n(ii) “Freedom, Equality and Justice for All”\n(iii) “Dignity, Freedom and Justice for All”\n(iv) “EQUALITY – Reducing inequalities, advancing human rights”",
+    "optionA": "Only (i)",
+    "optionB": "Only (ii)",
+    "optionC": "Only (iii)",
+    "optionD": "Only (iv)",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "071-2024-E-Q21",
+    "paperId": "071-2024-E",
+    "questionNumber": 21,
+    "questionText": "“The public agreements between citizens and service delivery providers that clearly codify expectations and standards in the realm of service delivery”; identify the public agreement.",
+    "optionA": "Manifesto",
+    "optionB": "Citizen Charter",
+    "optionC": "Constitution",
+    "optionD": "PIL",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "071-2024-E-Q25",
+    "paperId": "071-2024-E",
+    "questionNumber": 25,
+    "questionText": "Which is treated as the birthplace of Human Relations Theory in Administration ?",
+    "optionA": "Toyota Motor Corporation",
+    "optionB": "Bell Labs",
+    "optionC": "NASA",
+    "optionD": "The Hawthrone Plant of the Western Electrical Company",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "038-2024-E-Q10",
+    "paperId": "038-2024-E",
+    "questionNumber": 10,
+    "questionText": "Which of the following is not an official language of United Nations?",
+    "optionA": "Spanish",
+    "optionB": "French",
+    "optionC": "Arabic",
+    "optionD": "Portuguese",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "038-2024-E-Q21",
+    "paperId": "038-2024-E",
+    "questionNumber": 21,
+    "questionText": "Which of the following is not a function of civil service?",
+    "optionA": "Implementation of Government’s Policies",
+    "optionB": "Delegated Legislation",
+    "optionC": "Mobilize opposition to the Government",
+    "optionD": "Carrying out the social services",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "038-2024-E-Q22",
+    "paperId": "038-2024-E",
+    "questionNumber": 22,
+    "questionText": "Which among the following is/are correct regarding the objectives of NeGP as articulated in its Vision Statement?\n(i) to bring public services closer home to citizens\n(ii) ensure efficiency and transparency\n(iii) services at free of costs",
+    "optionA": "only (i)",
+    "optionB": "only (i) and (ii)",
+    "optionC": "only (i) and (iii)",
+    "optionD": "only (ii) and (iii)",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "038-2024-E-Q23",
+    "paperId": "038-2024-E",
+    "questionNumber": 23,
+    "questionText": "Which among the following is/are correct regarding the functions of Political parties?\n(i) function of socialization and participation\n(ii) function of integration\n(iii) function of exercising political power",
+    "optionA": "only (i) and (ii)",
+    "optionB": "only (iii)",
+    "optionC": "only (i) and (iii)",
+    "optionD": "all the above",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "047-2023-E-Q21",
+    "paperId": "047-2023-E",
+    "questionNumber": 21,
+    "questionText": "Which of the following statements are correct about Weber’s Ideal type of Bureaucracy ?\ni) Division of labour.\nii) Extensive Paperwork.\niii) Well-defined authority of the hierarchy.\niv) Impersonal nature.",
+    "optionA": "Only (ii & iii)",
+    "optionB": "All the above",
+    "optionC": "Only (i, iii, iv)",
+    "optionD": "Only (ii, iii & iv)",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "047-2023-E-Q24",
+    "paperId": "047-2023-E",
+    "questionNumber": 24,
+    "questionText": "Who is the author of the book “Human Rights and Inhuman Wrongs” ?",
+    "optionA": "Upendra Baxi",
+    "optionB": "Anju Soni",
+    "optionC": "V. R. Krishna Iyer",
+    "optionD": "Prof. R. P. Remanan",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "037-2023-E-Q21",
+    "paperId": "037-2023-E",
+    "questionNumber": 21,
+    "questionText": "Identify the women member who was both part of Universal Declaration of Human Rights (UDHR) and Constituent Assembly of India.",
+    "optionA": "Vijaya Lakshmi Pandit",
+    "optionB": "Sarojini Naidu",
+    "optionC": "Durgabhai Deshmukh",
+    "optionD": "Hansa Jivaraj Mehta",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "037-2023-E-Q26",
+    "paperId": "037-2023-E",
+    "questionNumber": 26,
+    "questionText": "Who did coin the term ‘‘bureaucracy’’ to explain the government administration of non-elected officials ?",
+    "optionA": "Max Weber",
+    "optionB": "Martin Albrow",
+    "optionC": "Vincent de Gournay",
+    "optionD": "Herbert A. Simon",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "037-2023-E-Q28",
+    "paperId": "037-2023-E",
+    "questionNumber": 28,
+    "questionText": "Consider the following statements regarding National Parties in India, find out the right answer from the codes given below.\n1) There are 8 National Parties in India today.\n2) Require 6 percent of the votes polled in at least 4 States plus 4 members in the Lok Sabha.\n3) Samajwadi Party is National Party.\n4) National People’s Party is a National Party.",
+    "optionA": "(1) and (2) only",
+    "optionB": "(2) and (3) only",
+    "optionC": "(3) and (4) only",
+    "optionD": "(1), (2) and (4) only",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "037-2023-E-Q30",
+    "paperId": "037-2023-E",
+    "questionNumber": 30,
+    "questionText": "When did the Indian Civil Service (ICS) examination started to be held in India ?",
+    "optionA": "1922",
+    "optionB": "1854",
+    "optionC": "1864",
+    "optionD": "None of them",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "031-2023-E-Q27",
+    "paperId": "031-2023-E",
+    "questionNumber": 27,
+    "questionText": "Identify the political party which is not recognized a national party in India (as on 2022 data).",
+    "optionA": "Bharatiya Janata Party",
+    "optionB": "Bahujan Samaj Party",
+    "optionC": "Nationalist Congress Party",
+    "optionD": "Aam Admi Party",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "031-2023-E-Q30",
+    "paperId": "031-2023-E",
+    "questionNumber": 30,
+    "questionText": "Which State initiated the ‘Bhoomi’ project ?",
+    "optionA": "Karnataka",
+    "optionB": "Kerala",
+    "optionC": "Andhra Pradesh",
+    "optionD": "Tamil Nadu",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "130-2022-E-Q29",
+    "paperId": "130-2022-E",
+    "questionNumber": 29,
+    "questionText": "Jeremy Bentham laid down certain criteria for measuring pleasure and pain. It is known as",
+    "optionA": "Felicific calculus",
+    "optionB": "Materialism",
+    "optionC": "Labour theory",
+    "optionD": "Surplus value",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "130-2022-E-Q30",
+    "paperId": "130-2022-E",
+    "questionNumber": 30,
+    "questionText": "Who coined the term ‘Psephology’ ?",
+    "optionA": "C. H. Thakkur",
+    "optionB": "Martin Vladimir",
+    "optionC": "Thomas Jefferson",
+    "optionD": "R. B. McCallum",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "130-2022-E-Q31",
+    "paperId": "130-2022-E",
+    "questionNumber": 31,
+    "questionText": "The four basis of departmentalisation, Purpose, Process, Persons and Place popularly known as the ‘‘4Ps’’, is a concept developed by\na. Luther Gulick\nb. Chester Bernard\nc. Woodrow Wilson\nd. Lyndall Urwick",
+    "optionA": "Only c and d",
+    "optionB": "Only a and d",
+    "optionC": "Only a and b",
+    "optionD": "None of the above",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "118-2022-E-Q34",
+    "paperId": "118-2022-E",
+    "questionNumber": 34,
+    "questionText": "Which one of the following legislative procedure is not a device used for legislative control over executive in the State Legislature ?",
+    "optionA": "Question Hour",
+    "optionB": "Calling Attention Motion",
+    "optionC": "Governor’s Address",
+    "optionD": "Adjournment Debates",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "075-2021-E-Q26",
+    "paperId": "075-2021-E",
+    "questionNumber": 26,
+    "questionText": "The condition of service of members of All India Service are determined by",
+    "optionA": "President of India",
+    "optionB": "Constitution of India",
+    "optionC": "Parliament of India",
+    "optionD": "Union Public Service Commission",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "075-2021-E-Q27",
+    "paperId": "075-2021-E",
+    "questionNumber": 27,
+    "questionText": "Constitutional safeguards to Civil Servants are ensured by",
+    "optionA": "Article 310",
+    "optionB": "Article 311",
+    "optionC": "Article 312",
+    "optionD": "Article 315",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "096-2021-E-Q21",
+    "paperId": "096-2021-E",
+    "questionNumber": 21,
+    "questionText": "Which is the portable document format version of the election photo identity card ?",
+    "optionA": "E-EPIC",
+    "optionB": "E-EPID",
+    "optionC": "e-EPIC",
+    "optionD": "EEPIC",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "096-2021-E-Q22",
+    "paperId": "096-2021-E",
+    "questionNumber": 22,
+    "questionText": "The bank authorized to issue and encash Electoral Bonds in India",
+    "optionA": "Reserve Bank of India",
+    "optionB": "State Bank of India",
+    "optionC": "Union Bank of India",
+    "optionD": "All the above",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "096-2021-E-Q29",
+    "paperId": "096-2021-E",
+    "questionNumber": 29,
+    "questionText": "The first Chairperson of the Lokpal",
+    "optionA": "Justice Pinaki Chandra Ghose",
+    "optionB": "Justice Pradip Kumar Mohanty",
+    "optionC": "Dr. Indrajeet Prasad Gautam",
+    "optionD": "Smt. Justice Abhilasha Kumari",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "106-2022-M-Q37",
+    "paperId": "106-2022-M",
+    "questionNumber": 37,
+    "questionText": "‘The spirit of law’ is written by :",
+    "optionA": "A.V. Dicey",
+    "optionB": "J.S. Mill",
+    "optionC": "Austin",
+    "optionD": "Montesquieu",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "083-2026-OL-Q6",
+    "paperId": "083-2026-OL",
+    "questionNumber": 6,
+    "questionText": "Which countries from the list below governed by a presidential republic?",
+    "optionA": "Britain, Japan, U.S.A",
+    "optionB": "Brazil, USA, Indonesia",
+    "optionC": "Russia, USA, China",
+    "optionD": "USA, China, Greece",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "099-2026-OL-Q88",
+    "paperId": "099-2026-OL",
+    "questionNumber": 88,
+    "questionText": "Social welfare programmes aim at :",
+    "optionA": "Growth only",
+    "optionB": "Equity",
+    "optionC": "Tax",
+    "optionD": "Judiciary",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "006-2023-OL-Q29",
+    "paperId": "006-2023-OL",
+    "questionNumber": 29,
+    "questionText": "Suspension of a Government servant can be ordered by which of the following authority/authorities\na. The appointing authority\nb. Any authority to-which the appointing authority is subordinate (i.e. any superior authority)\nc. Any authority empowered by Government for the purpose",
+    "optionA": "Only a",
+    "optionB": "Only a and b",
+    "optionC": "Only b and c",
+    "optionD": "All the above",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "006-2023-OL-Q37",
+    "paperId": "006-2023-OL",
+    "questionNumber": 37,
+    "questionText": "Crime and Criminal Tracking Networks and Systems (CCTNS) aims at\na. Make the police functioning citizen friendly and more transparent by automating the functioning of police stations\nb. Improve police functioning in various other areas such as Law and Order, Traffic, Management etc\nc. Improve delivery of citizen-centric services through effective usage of ICT\nd. Keep track of the progress of Cases, including in Courts\nChoose the correct option",
+    "optionA": "Only a and b",
+    "optionB": "Only a, b and c",
+    "optionC": "Only a, b and d",
+    "optionD": "All the above",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "040-2023-OL-Q86",
+    "paperId": "040-2023-OL",
+    "questionNumber": 86,
+    "questionText": "Sakshi, the Non-Governmental organization is related with",
+    "optionA": "Democracy Advocacy",
+    "optionB": "Women's Rights",
+    "optionC": "Anti-corruption",
+    "optionD": "Environmental Protection",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "100-2023-OL-Q25",
+    "paperId": "100-2023-OL",
+    "questionNumber": 25,
+    "questionText": "According to Administrative Reforms Commission, the institution of Lokpal and Lokayukta should be characterised by which of the following features.\n(i) Their appointment should as far as possible, be non-political\n(ii) Their proceedings should be subjected to judicial interference\n(iii) Their investigation and proceedings should be conducted in public and should be formal in character\n(iv) They should not look forward to any benefit from executive",
+    "optionA": "Only (i) and (ii)",
+    "optionB": "Only (i), (iii) and (iv)",
+    "optionC": "Only (i) and (iv)",
+    "optionD": "All of the above ((i), (ii), (iii) and (iv))",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "100-2023-OL-Q70",
+    "paperId": "100-2023-OL",
+    "questionNumber": 70,
+    "questionText": "Lokpal has jurisdiction over",
+    "optionA": "State Government to inquire into allegations of corruption against its public functionaries",
+    "optionB": "Central Government to inquire into allegations of corruption against its public functionaries",
+    "optionC": "Central Government to inquire into allegations of sexual harassment against its public functionaries",
+    "optionD": "None of the above",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "103-2023-OL-Q23",
+    "paperId": "103-2023-OL",
+    "questionNumber": 23,
+    "questionText": "Which among the following statement correct about the Chairperson and every member of Lokpal",
+    "optionA": "Eligible for reappointment as the Chairperson or a Member of the Lokpa",
+    "optionB": "Eligible for further employment to any other office of profit under the Government of India or the Government of a State",
+    "optionC": "A member shall be eligible to be appointed as a Chairperson, if his total tenure as member and chairperson does not exceed five years",
+    "optionD": "All the above",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "066-2022-OL-Q82",
+    "paperId": "066-2022-OL",
+    "questionNumber": 82,
+    "questionText": "Match List I with List II and choose the correct answer using the options given below:\nList I | List II\n(i) First Estate | (a) legislature\n(ii) Second Estate | (b) Executive\n(iii) Third Estate | (c) Judiciary\n(iv) Fourth Estate | (d) Press",
+    "optionA": "(i)-(a), (ii)-(b), (iii)-(c), (iv)-(d)",
+    "optionB": "(i)-(b), (ii)-(a), (iii)-(c), (iv)-(d)",
+    "optionC": "(i)-(c), (ii)-(a), (iii)-(b), (iv)-(d)",
+    "optionD": "(i)-(b), (ii)-(c), (iii)-(a), (iv)-(d)",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "066-2022-OL-Q92",
+    "paperId": "066-2022-OL",
+    "questionNumber": 92,
+    "questionText": "Lokayuktha is an authority constituted to prevent",
+    "optionA": "Corruption at administrative, bureaucratic and political levels",
+    "optionB": "Social evils",
+    "optionC": "Pollution of the atmosphere",
+    "optionD": "The intervention of private parties in the functioning of a company",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "009-2019-OL-Q17",
+    "paperId": "009-2019-OL",
+    "questionNumber": 17,
+    "questionText": "'Shadow Cabinet' is the feature of the parliamentary system of",
+    "optionA": "France",
+    "optionB": "Britain",
+    "optionC": "Spain",
+    "optionD": "Portugal",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "014-2019-OL-Q16",
+    "paperId": "014-2019-OL",
+    "questionNumber": 16,
+    "questionText": "Who is the founder of SEWA?",
+    "optionA": "Swarnakumari Devi",
+    "optionB": "Ramabhai Saraswathi",
+    "optionC": "Ela Bhatt",
+    "optionD": "Devi Chaudhurani",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "028-2019-OL-Q54",
+    "paperId": "028-2019-OL",
+    "questionNumber": 54,
+    "questionText": "Give an example direct democracy",
+    "optionA": "India, USA",
+    "optionB": "Switzerland",
+    "optionC": "Pakistan, Bangladesh",
+    "optionD": "Russia, China",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "032-2019-OL-Q46",
+    "paperId": "032-2019-OL",
+    "questionNumber": 46,
+    "questionText": "First Indian state to introduce the institution of Lokayukta?",
+    "optionA": "Maharashtra",
+    "optionB": "Kerala",
+    "optionC": "Rajasthan",
+    "optionD": "Delhi",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "044-2019-OL-Q11",
+    "paperId": "044-2019-OL",
+    "questionNumber": 11,
+    "questionText": "Who defined democracy as 'A Government of the people, by the people and for the people'?",
+    "optionA": "Aristotle",
+    "optionB": "Plato",
+    "optionC": "Nelson Mandela",
+    "optionD": "Abraham Lincoln",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "044-2019-OL-Q13",
+    "paperId": "044-2019-OL",
+    "questionNumber": 13,
+    "questionText": "The first Lokpal of India",
+    "optionA": "Justice P.C. Ghose",
+    "optionB": "Justice Abhilasha Kumari",
+    "optionC": "Justice Dileep Baba Saheb Bhosale",
+    "optionD": "Sri DK Jain",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q26",
+    "paperId": "046-2019-OL",
+    "questionNumber": 26,
+    "questionText": "\"Rights are those powers which are necessary in the fulfilment of man's vocation as a moral being\". Who made the remark?",
+    "optionA": "T.H. Green",
+    "optionB": "Lasky",
+    "optionC": "Bentham",
+    "optionD": "J.S. Mill",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q27",
+    "paperId": "046-2019-OL",
+    "questionNumber": 27,
+    "questionText": "Who has stated that \"Political liberty without economic equality is a myth\"?",
+    "optionA": "Karl Marx",
+    "optionB": "J.S. Mill",
+    "optionC": "G.D.H. Cole",
+    "optionD": "T.H. Green",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q28",
+    "paperId": "046-2019-OL",
+    "questionNumber": 28,
+    "questionText": "The most popular device of Direct Democracy is:",
+    "optionA": "Referendum",
+    "optionB": "Initiative",
+    "optionC": "Plebscite",
+    "optionD": "Recall",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q29",
+    "paperId": "046-2019-OL",
+    "questionNumber": 29,
+    "questionText": "Women in England got Universal adult franchise on equal terms with men in:",
+    "optionA": "1909",
+    "optionB": "1919",
+    "optionC": "1928",
+    "optionD": "1948",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q40",
+    "paperId": "046-2019-OL",
+    "questionNumber": 40,
+    "questionText": "Right to development and environment are included in the category of:",
+    "optionA": "First generation human rights",
+    "optionB": "Second generation human rights",
+    "optionC": "Third generation human rights",
+    "optionD": "None of these",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q43",
+    "paperId": "046-2019-OL",
+    "questionNumber": 43,
+    "questionText": "The prominent issue which promoted joined initiative between USA and India in the dawn of the 21st Century is:",
+    "optionA": "Energy",
+    "optionB": "Environment",
+    "optionC": "Weapons",
+    "optionD": "Terrorism",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q46",
+    "paperId": "046-2019-OL",
+    "questionNumber": 46,
+    "questionText": "Who edited the book \"Public Administration in a time of Turbulence\"",
+    "optionA": "Frank Marini",
+    "optionB": "Dwight Waldo",
+    "optionC": "Willoughby",
+    "optionD": "Woodrow Wilson",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q47",
+    "paperId": "046-2019-OL",
+    "questionNumber": 47,
+    "questionText": "The concept of 'POSDCoRB' was contributed by:",
+    "optionA": "L.D. White",
+    "optionB": "Luther Gullick",
+    "optionC": "Chester Bernard",
+    "optionD": "Simon",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q49",
+    "paperId": "046-2019-OL",
+    "questionNumber": 49,
+    "questionText": "The merit system for recruitment based on competitive examinations was first introduced in:",
+    "optionA": "China",
+    "optionB": "Russia",
+    "optionC": "USA",
+    "optionD": "Britain",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q51",
+    "paperId": "046-2019-OL",
+    "questionNumber": 51,
+    "questionText": "The phrase 'Developmental Bureaucracy' was coined by:",
+    "optionA": "Max Webber",
+    "optionB": "La Palambora",
+    "optionC": "Willougby",
+    "optionD": "Simon",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q52",
+    "paperId": "046-2019-OL",
+    "questionNumber": 52,
+    "questionText": "Who called the Indian Civil Service as the steel frame of Indian Constitution?",
+    "optionA": "JL Nehru",
+    "optionB": "M.K. Gandhi",
+    "optionC": "Sadar Patel",
+    "optionD": "Indira Gandhi",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q53",
+    "paperId": "046-2019-OL",
+    "questionNumber": 53,
+    "questionText": "Who stated that 'the heart of an administrator must be located in his brain'?",
+    "optionA": "SVB Patel",
+    "optionB": "Alladi Krishna Swami Ayyar",
+    "optionC": "Motilal Nehru",
+    "optionD": "JL Nehru",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q54",
+    "paperId": "046-2019-OL",
+    "questionNumber": 54,
+    "questionText": "The Scientific Management Movement was founded by:",
+    "optionA": "Woodrow Wilson",
+    "optionB": "Max Weber",
+    "optionC": "Elton Mayo",
+    "optionD": "F.W. Taylor",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "046-2019-OL-Q55",
+    "paperId": "046-2019-OL",
+    "questionNumber": 55,
+    "questionText": "The principal function of the secretariat of a state government is:",
+    "optionA": "Day to day administration of the state",
+    "optionB": "Assist in policy formulation and its implimentation",
+    "optionC": "Appointment and transfer",
+    "optionD": "Legislation",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "009-2018-OL-Q4",
+    "paperId": "009-2018-OL",
+    "questionNumber": 4,
+    "questionText": "The Central Social Welfare Board was established in the year __________.",
+    "optionA": "1951",
+    "optionB": "1952",
+    "optionC": "1953",
+    "optionD": "1954",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2018-OL-Q4",
+    "paperId": "015-2018-OL",
+    "questionNumber": 4,
+    "questionText": "Rurbanism is a term that is retaled to the study of ____________",
+    "optionA": "Village",
+    "optionB": "Towns and cities",
+    "optionC": "Rural area",
+    "optionD": "Life styles of rural-urban people",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "016-2018-OL-Q79",
+    "paperId": "016-2018-OL",
+    "questionNumber": 79,
+    "questionText": "The National Human Rights Commission of India was constituted in",
+    "optionA": "1999",
+    "optionB": "1995",
+    "optionC": "1993",
+    "optionD": "2002",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "018-2018-OL-Q82",
+    "paperId": "018-2018-OL",
+    "questionNumber": 82,
+    "questionText": "Which of the following explains the process of Westernization in India?",
+    "optionA": "Ethnocentrism",
+    "optionB": "Accommodation",
+    "optionC": "Reference group",
+    "optionD": "Assimilation",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "031-2018-OL-Q17",
+    "paperId": "031-2018-OL",
+    "questionNumber": 17,
+    "questionText": "Anti-Arrack movement started against alcoholism and social evils mainly in the State?",
+    "optionA": "Andhra Pradesh",
+    "optionB": "Maharashtra",
+    "optionC": "Tamil Nadu",
+    "optionD": "Uttar Pradesh",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "031-2018-OL-Q29",
+    "paperId": "031-2018-OL",
+    "questionNumber": 29,
+    "questionText": "The headquarters of the Central Information Commission",
+    "optionA": "New Delhi",
+    "optionB": "Kolkata",
+    "optionC": "Mumbai",
+    "optionD": "Bengaluru",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "034-2018-OL-Q19",
+    "paperId": "034-2018-OL",
+    "questionNumber": 19,
+    "questionText": "Burning candle wrapped in barbed wire is the logo of",
+    "optionA": "International Committee of Red Cross",
+    "optionB": "Interpol",
+    "optionC": "Amnesty International",
+    "optionD": "Migrant Rights International",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "039-2026-E-Q8",
+    "paperId": "039-2026-E",
+    "questionNumber": 8,
+    "questionText": "Which two below-given employment schemes were merged with MGNREGS in 2006?\nI. National Rural Employment Programme\nII. Sampoorna Grameen Rozgar Yojana\nIII. Jawahar Gram Samridhi Yojana\nIV. National Food for Work Programme",
+    "optionA": "I and II only",
+    "optionB": "II and IV only",
+    "optionC": "I, II and IV only",
+    "optionD": "II and III only",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "003-2017-OL-Q4",
+    "paperId": "003-2017-OL",
+    "questionNumber": 4,
+    "questionText": "Which Central Security Force is known as Black Cats?",
+    "optionA": "Home Guards",
+    "optionB": "Special Protection Group",
+    "optionC": "Rapid Action Force",
+    "optionD": "National Security Force",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "013-2017-OL-Q28",
+    "paperId": "013-2017-OL",
+    "questionNumber": 28,
+    "questionText": "Pranab Mukherjee, the President of India launched a '100 Million for 100 Million' Campaign to end violence against",
+    "optionA": "Women",
+    "optionB": "Poor",
+    "optionC": "Elders",
+    "optionD": "Children",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2017-OL-Q16",
+    "paperId": "015-2017-OL",
+    "questionNumber": 16,
+    "questionText": "Who is known as Iron Lady of Manipur?",
+    "optionA": "Dayabai",
+    "optionB": "Irom Sharmila",
+    "optionC": "Rukhsana Kausar",
+    "optionD": "Aruna Roy",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "016-2017-OL-Q27",
+    "paperId": "016-2017-OL",
+    "questionNumber": 27,
+    "questionText": "In order to be eligible for gratuity under the Payment of Gratuity Act, 1972, an employee should have a minimum continuous service of",
+    "optionA": "10 years",
+    "optionB": "5 years",
+    "optionC": "7 years",
+    "optionD": "3 years",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "017-2017-OL-Q6",
+    "paperId": "017-2017-OL",
+    "questionNumber": 6,
+    "questionText": "Irom Sharmila fought for the repeal of",
+    "optionA": "UAPA",
+    "optionB": "AFSPA",
+    "optionC": "MISA",
+    "optionD": "POTA",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "029-2017-OL-Q6",
+    "paperId": "029-2017-OL",
+    "questionNumber": 6,
+    "questionText": "When was the Lokpal Bill introduced in the Lok Sabha?",
+    "optionA": "2013",
+    "optionB": "2012",
+    "optionC": "2011",
+    "optionD": "2010",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "029-2017-OL-Q18",
+    "paperId": "029-2017-OL",
+    "questionNumber": 18,
+    "questionText": "Name the Nobel Peace Prize winner who is also associated with an organisation called 'Bachpan Bachao Andolan'?",
+    "optionA": "Kailash Satyarthi",
+    "optionB": "Baba Amte",
+    "optionC": "Sunderlal Bahuguna",
+    "optionD": "Naresh Bedi",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2017-OL-Q100",
+    "paperId": "043-2017-OL",
+    "questionNumber": 100,
+    "questionText": "The first _______________ has been launched for blind and visually impaired in 2015.",
+    "optionA": "Eyeway National Programme",
+    "optionB": "Eyeway National Helpdesk",
+    "optionC": "Eyeway domestic Helpdesk",
+    "optionD": "None of the above",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "067-2017-OL-Q100",
+    "paperId": "067-2017-OL",
+    "questionNumber": 100,
+    "questionText": "The first State to appoint Lokayukta",
+    "optionA": "Kerala",
+    "optionB": "Karnataka",
+    "optionC": "Andhra Pradesh",
+    "optionD": "Maharashtra",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "076-2017-OL-Q7",
+    "paperId": "076-2017-OL",
+    "questionNumber": 7,
+    "questionText": "South India's First Children's Court was opened in which of the following city?",
+    "optionA": "Chennai",
+    "optionB": "Bangalore",
+    "optionC": "Thiruvananthapuram",
+    "optionD": "Hyderabad",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "088-2017-OL-Q30",
+    "paperId": "088-2017-OL",
+    "questionNumber": 30,
+    "questionText": "In which year was a National Policy on Open Standards for E-Governance first notified in India?",
+    "optionA": "2008",
+    "optionB": "2009",
+    "optionC": "2010",
+    "optionD": "2011",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "090-2017-OL-Q2",
+    "paperId": "090-2017-OL",
+    "questionNumber": 2,
+    "questionText": "\"The Peoples Democracy\" is the publication of",
+    "optionA": "CPI",
+    "optionB": "CPI (M)",
+    "optionC": "DMK",
+    "optionD": "NCP",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "058-2025-E-Q15",
+    "paperId": "058-2025-E",
+    "questionNumber": 15,
+    "questionText": "The National Human Rights Commission (NHRC) organized a Meeting of the Core Group on Women on 19th February 2025. Which of the following was the central theme of it?",
+    "optionA": "Empowering ASHAs: Securing the Right to Work with Dignity",
+    "optionB": "Pro Women, Pro Family, Pro Life",
+    "optionC": "One Stop Centre and Universalization of Women Helplines (WHLs)",
+    "optionD": "Mission Shakthi (Unemployed Women) for Safety Security and Survival",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q25",
+    "paperId": "064-2025-E",
+    "questionNumber": 25,
+    "questionText": "Who analysed the role of print media in imagining nationhood?",
+    "optionA": "Perry Anderson",
+    "optionB": "Benedict Anderson",
+    "optionC": "Victor Kiernann",
+    "optionD": "Walter Bagehot",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q49",
+    "paperId": "064-2025-E",
+    "questionNumber": 49,
+    "questionText": "To strengthen e-Governance in Panchayati Raj Institutions (PRIs) the Ministry of Panchayati Raj (MoPR) launched _______________ a user-friendly web-based portal.",
+    "optionA": "e-GrameenSwaraj",
+    "optionB": "e-Panchayat Portal",
+    "optionC": "e-Seva Portal",
+    "optionD": "e-GramSwaraj",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q51",
+    "paperId": "064-2025-E",
+    "questionNumber": 51,
+    "questionText": "Consider the given four statements and choose the correct answer from the given options. (Under Mahatma Gandhi National Rural Employment Guarantee Scheme)\n1. Gives the Gram Sabha the right to Social Audit of all works and expenditures.\n2. The Barefoot Technician (BFT) Project was launched in 2010-2011.\n3. Project ‘UNNATI’, a skilling project intends to upgrade the skill base of the MGNREGA beneficiaries.\n4. Cluster Facilitation Project was launched in 2014 with the objective to provide SC/ST people the livelihood under MGNREGA.",
+    "optionA": "Only 1 and 2",
+    "optionB": "Only 2 and 3",
+    "optionC": "Only 1 and 3",
+    "optionD": "Only 3 and 4",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q52",
+    "paperId": "064-2025-E",
+    "questionNumber": 52,
+    "questionText": "Match List – I with List – II and choose the correct answer from the given options.\nList – I (E-governance Initiatives of Central Government) | List – II (Initiated/Launched in the Year)\na. E-Biz | 1. 2013\nb. MeghRaj | 2. 2022\nc. Diksha | 3. 2017\nd. Meri Pehchaan | 4. 2014",
+    "optionA": "a-1, b-2, c-3, d-4",
+    "optionB": "a-1, b-4, c-3, d-2",
+    "optionC": "a-2, b-3, c-4, d-1",
+    "optionD": "a-4, b-2, c-3, d-1",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q53",
+    "paperId": "064-2025-E",
+    "questionNumber": 53,
+    "questionText": "Which one of the following conventions that India has ratified/party to?",
+    "optionA": "UN Convention on Status of Refugee (1951)",
+    "optionB": "ILO Convention on Violence and Harassment Convention (2019)",
+    "optionC": "UN Convention on Law of Sea (1982)",
+    "optionD": "ILO Convention on Night Work Convention (1990)",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q55",
+    "paperId": "064-2025-E",
+    "questionNumber": 55,
+    "questionText": "Consider the given four statements and choose the correct answer from the given options.\nWhich are the divisions in Ministry of External Affairs, Government of India?\n1. G-7\n2. Indo-Pacific\n3. South Asia\n4. Eurasia",
+    "optionA": "Only 1 and 2",
+    "optionB": "Only 2 and 4",
+    "optionC": "Only 1 and 3",
+    "optionD": "Only 3 and 4",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q56",
+    "paperId": "064-2025-E",
+    "questionNumber": 56,
+    "questionText": "Match List – I with List – II and choose the correct answer from the given options.\nList – I (Arms Control Group/Convention) | List – II (India)\na. UN Convention against Corruption | 1. Joined in 2018\nb. Missile Technology Control Regime (MTCR) | 2. Ratified in 2011\nc. Conventions on Rights of Persons with Disabilities | 3. Joined in 2016\nd. Australia Group (AG) | 4. Ratified in 2007",
+    "optionA": "a-2, b-3, c-4, d-1",
+    "optionB": "a-1, b-2, c-3, d-4",
+    "optionC": "a-3, b-1, c-2, d-4",
+    "optionD": "a-2, b-4, c-3, d-1",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q69",
+    "paperId": "064-2025-E",
+    "questionNumber": 69,
+    "questionText": "With reference to the principle of Rule of Law, consider the following statements:\ni. It is the supreme manifestation of human civilization and culture.\nii. It is an animation of the historical law.\niii. It mandates that power must be unaccountable, governance progressively just and equal.\niv. It is based on the principles of freedom, equality, non-discrimination, fraternity, accountability and non-arbitrariness.\nWhich of the statements given above are correct?",
+    "optionA": "Only (i and ii)",
+    "optionB": "Only (ii and iii)",
+    "optionC": "Only (ii and iv)",
+    "optionD": "Only (i and iv)",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q97",
+    "paperId": "064-2025-E",
+    "questionNumber": 97,
+    "questionText": "Which of the following is not a cause of cultural lag?",
+    "optionA": "Swift advancement of technology",
+    "optionB": "Absence of legislative changes",
+    "optionC": "Slow cultural and social adjustment",
+    "optionD": "Increased education and awareness",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "141-2025-E-Q2",
+    "paperId": "141-2025-E",
+    "questionNumber": 2,
+    "questionText": "Which among the following political party used oil lamp as an election symbol in its elections upto 1977?",
+    "optionA": "Rashtriya Lok Dal",
+    "optionB": "Shiv Sena",
+    "optionC": "Jan Sangh",
+    "optionD": "Forward Bloc",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "033-2024-E-Q8",
+    "paperId": "033-2024-E",
+    "questionNumber": 8,
+    "questionText": "‘Human Rights Day’ is celebrated on:",
+    "optionA": "January - 10",
+    "optionB": "November - 10",
+    "optionC": "December – 10",
+    "optionD": "October - 10",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "040-2024-E-Q11",
+    "paperId": "040-2024-E",
+    "questionNumber": 11,
+    "questionText": "Who was firstly proposed Mahatma Gandhi National Rural Employment Guarantee Act?",
+    "optionA": "P.V. Narasimha Rao",
+    "optionB": "Manmohan Singh",
+    "optionC": "Narendra Modi",
+    "optionD": "A.B. Vajpay",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "040-2024-E-Q15",
+    "paperId": "040-2024-E",
+    "questionNumber": 15,
+    "questionText": "Human Rights day is celebrates on",
+    "optionA": "December – 10",
+    "optionB": "March – 10",
+    "optionC": "January – 10",
+    "optionD": "November – 10",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "040-2024-E-Q17",
+    "paperId": "040-2024-E",
+    "questionNumber": 17,
+    "questionText": "Which of the following statements are true about child line?\n1. The child line is an agency of women and child development.\n2. Child line started in India in 1998.\n3. The credit of establishing child line goes to Pro. Jero Billimore.\n4. The toll free number of child line is 1092.",
+    "optionA": "1, 2 and 3",
+    "optionB": "1 and 3",
+    "optionC": "2 and 4",
+    "optionD": "All the above",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "059-2023-E-Q9",
+    "paperId": "059-2023-E",
+    "questionNumber": 9,
+    "questionText": "The concept of a merit based modern Civil Service in India was introduced in the year",
+    "optionA": "1853",
+    "optionB": "1852",
+    "optionC": "1854",
+    "optionD": "1855",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "079-2023-E-Q90",
+    "paperId": "079-2023-E",
+    "questionNumber": 90,
+    "questionText": "The vision of Digital India programme is to transform India into a digitally empowered society and knowledge economy. The key vision of the programme is centred on:\n(i) Digital Infrastructure as a Core Utility to Every Citizen\n(ii) Governance and Services on Demand\n(iii) Digital Empowerment of Citizens\n(iv) Formation of India’s own Internet companies like Chine did",
+    "optionA": "Only (i and ii)",
+    "optionB": "Only (i and iii)",
+    "optionC": "Only (i, ii and iii)",
+    "optionD": "All the above (i, ii, iii and iv)",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "193-2023-E-Q99",
+    "paperId": "193-2023-E",
+    "questionNumber": 99,
+    "questionText": "Which authority is responsible for giving compensation in the absence of 100 days of employment as per MGNEGA?",
+    "optionA": "Pvt. Enterprises",
+    "optionB": "Local Bodies",
+    "optionC": "Cooperative Societies",
+    "optionD": "Voluntary organization",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2022-E-Q5",
+    "paperId": "015-2022-E",
+    "questionNumber": 5,
+    "questionText": "Choose the incorrect statement.",
+    "optionA": "Auguste Comte is considered as the father of sociology.",
+    "optionB": "Article 24 indicates right against child labour.",
+    "optionC": "Aristotle defined philosophy as the Science of Knowledge.",
+    "optionD": "Acculturation is the process in which members of one cultural group adopt the beliefs and behaviour of another group.",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2022-E-Q97",
+    "paperId": "065-2022-E",
+    "questionNumber": 97,
+    "questionText": "Which of the following statement/s about Ujjawala Scheme is/are not true?\ni. Launched by Prime Minister's Office\nii. For prevention of trafficking, rescue and rehabilitation of the victims\niii. Voluntary organisations are also an implementing agency\niv. Formation and functioning of community vigilant groups",
+    "optionA": "i and ii",
+    "optionB": "iii and iv",
+    "optionC": "i only",
+    "optionD": "i and iii",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "117-2022-E-Q6",
+    "paperId": "117-2022-E",
+    "questionNumber": 6,
+    "questionText": "The Directorate of Enforcement is empowered to\ni. Investigate the offence of money laundering and violations of foreign exchange laws.\nii. Investigate governmental corruption.\niii. Investigate cases of tax evasion.",
+    "optionA": "Only i",
+    "optionB": "Only ii",
+    "optionC": "Only iii",
+    "optionD": "None of the above (i, ii and iii)",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "112-2021-E-Q12",
+    "paperId": "112-2021-E",
+    "questionNumber": 12,
+    "questionText": "Which of the following is an Indian News Agency?",
+    "optionA": "AFP",
+    "optionB": "AP",
+    "optionC": "PTI",
+    "optionD": "Tass Ittar",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q28",
+    "paperId": "015-2020-E",
+    "questionNumber": 28,
+    "questionText": "With reference to the politico-economic theory of Communism, which one of the following statements is not correct?",
+    "optionA": "Marxist ideas of how to change the world was based on a scientific analysis of society through history.",
+    "optionB": "No society can be Socialist before having gone through the stages of Capitalism.",
+    "optionC": "Capitalism itself creates the conditions for the overthrow of the capitalist society.",
+    "optionD": "Karl Marx showed that the material bases of life never determine the nature of society.",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q62",
+    "paperId": "015-2020-E",
+    "questionNumber": 62,
+    "questionText": "Which one of the following is NOT true with regard to India's reservation to the provisions of Convention on Elimination of All forms of Discrimination Against Women (CEDAW)?",
+    "optionA": "to take measures to eliminate culture-induced stereotype role of men and women.",
+    "optionB": "to take measures in changing personal laws especially in matters of marriage, family, guardianship etc.",
+    "optionC": "reference of disputes to International Court of Justice in case of failure of arbitration.",
+    "optionD": "to take measures to eliminate discrimination by any person, organization or enterprise.",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q63",
+    "paperId": "015-2020-E",
+    "questionNumber": 63,
+    "questionText": "Which of the following is NOT one of the core values of Public Administration?",
+    "optionA": "Efficiency",
+    "optionB": "Equity",
+    "optionC": "Bureaucracy",
+    "optionD": "Effectiveness",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q64",
+    "paperId": "015-2020-E",
+    "questionNumber": 64,
+    "questionText": "\"Entropy\" is a law of nature in which all forms of organizations move towards",
+    "optionA": "Disorganization and death",
+    "optionB": "Continuous improvement",
+    "optionC": "Growth and continuity",
+    "optionD": "Rebirth and emergency.",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q66",
+    "paperId": "015-2020-E",
+    "questionNumber": 66,
+    "questionText": "The process of transmitting the idea or thought into meaningful symbols is called:",
+    "optionA": "Decoding",
+    "optionB": "Encoding",
+    "optionC": "Feedback",
+    "optionD": "Reception.",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q69",
+    "paperId": "015-2020-E",
+    "questionNumber": 69,
+    "questionText": "Which of the following is NOT a feature of good governance?",
+    "optionA": "Accountability",
+    "optionB": "Transparency",
+    "optionC": "Nepotism",
+    "optionD": "Rule of law",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q70",
+    "paperId": "015-2020-E",
+    "questionNumber": 70,
+    "questionText": "\"Leaders are born and not made\" is a perception based on:",
+    "optionA": "Contingency Theory of Leadership",
+    "optionB": "Trait Theory of Leadership",
+    "optionC": "Fiedler's Model of Leadership",
+    "optionD": "Situational Leadership.",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2020-E-Q23",
+    "paperId": "065-2020-E",
+    "questionNumber": 23,
+    "questionText": "Consider the following:\n1) Individuals are not responsible for their actions.\n2) Religion makes a man weak.\n3) Support for factory system.\n4) Introducing National Workshops run by the state.\nWhich of the above is the feature of Robert Owen’s philosophy?",
+    "optionA": "1 and 2 only",
+    "optionB": "1, 2 and 3",
+    "optionC": "3 and 4 only",
+    "optionD": "1 and 4 only",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2020-E-Q24",
+    "paperId": "065-2020-E",
+    "questionNumber": 24,
+    "questionText": "Karl Marx was awarded the doctrate degree from which university and in which discipline?",
+    "optionA": "University of Bonn in Humanities",
+    "optionB": "University of Jena in Philosophy",
+    "optionC": "University of Mosco in Socialism",
+    "optionD": "University of Cambridge in Marxism",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2020-E-Q70",
+    "paperId": "065-2020-E",
+    "questionNumber": 70,
+    "questionText": "Which one of the following element is related to transaction cost economics theory?",
+    "optionA": "Cost benefit analysis",
+    "optionB": "Bounded rationality",
+    "optionC": "Economic forecasting",
+    "optionD": "Social indicators",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "014-2020-E-Q93",
+    "paperId": "014-2020-E",
+    "questionNumber": 93,
+    "questionText": "Protection of Human Rights Act came into force in India on:",
+    "optionA": "18.9.1992",
+    "optionB": "17.9.1992",
+    "optionC": "16.9.1992",
+    "optionD": "28.9.1993",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "014-2020-E-Q95",
+    "paperId": "014-2020-E",
+    "questionNumber": 95,
+    "questionText": "The International Bill of Human Rights consists of:",
+    "optionA": "The Universal Declaration of Human Rights",
+    "optionB": "The International Covenant on Economic, Social and Cultural Rights",
+    "optionC": "The International Covenant on Civil and Political Rights",
+    "optionD": "All of the above",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "016-2020-M-Q8",
+    "paperId": "016-2020-M",
+    "questionNumber": 8,
+    "questionText": "The second national commission on labour was set-up on 15th October, 1999 under the chairmanship of Ravindra Verma and the report was submitted on 29th June, 2002.\nWhich of the following is not a recommendation of the report?",
+    "optionA": "Prior permission is necessary before lay off or retrenchment.",
+    "optionB": "‘Go slow’ and ‘work to rule’ steps taken by trade unions should be considered misconduct.",
+    "optionC": "Organization should set-up a grievance redressal committee for organisations employing 50 or more.",
+    "optionD": "To check multiplicity of trade unions.",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "003-2020-M-Q4",
+    "paperId": "003-2020-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "003-2020-M-Q4.webp?v=64bee8f729f7",
+        "w": 563,
+        "h": 237
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "003-2020-M-Q12",
+    "paperId": "003-2020-M",
+    "questionNumber": 12,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "003-2020-M-Q12.webp?v=f380268817ac",
+        "w": 627,
+        "h": 364
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "003-2020-M-Q15",
+    "paperId": "003-2020-M",
+    "questionNumber": 15,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "003-2020-M-Q15.webp?v=175240438e1a",
+        "w": 593,
+        "h": 241
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "096-2021-M-Q21",
+    "paperId": "096-2021-M",
+    "questionNumber": 21,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "096-2021-M-Q21.webp?v=3b851deb8ece",
+        "w": 539,
+        "h": 260
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "096-2021-M-Q22",
+    "paperId": "096-2021-M",
+    "questionNumber": 22,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "096-2021-M-Q22.webp?v=e503b52a335d",
+        "w": 645,
+        "h": 271
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "096-2021-M-Q29",
+    "paperId": "096-2021-M",
+    "questionNumber": 29,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "096-2021-M-Q29.webp?v=63dc5c367ccf",
+        "w": 944,
+        "h": 98
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "075-2021-M-Q26",
+    "paperId": "075-2021-M",
+    "questionNumber": 26,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "075-2021-M-Q26.webp?v=a4f58b85132f",
+        "w": 577,
+        "h": 238
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "075-2021-M-Q27",
+    "paperId": "075-2021-M",
+    "questionNumber": 27,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "075-2021-M-Q27.webp?v=8188da96dcd7",
+        "w": 646,
+        "h": 187
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "118-2022-M-Q34",
+    "paperId": "118-2022-M",
+    "questionNumber": 34,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "118-2022-M-Q34.webp?v=02d183309048",
+        "w": 628,
+        "h": 257
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "130-2022-M-Q29",
+    "paperId": "130-2022-M",
+    "questionNumber": 29,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "130-2022-M-Q29.webp?v=9c757e76e391",
+        "w": 658,
+        "h": 220
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "130-2022-M-Q30",
+    "paperId": "130-2022-M",
+    "questionNumber": 30,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "130-2022-M-Q30.webp?v=7f11ff5cc248",
+        "w": 546,
+        "h": 186
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "130-2022-M-Q31",
+    "paperId": "130-2022-M",
+    "questionNumber": 31,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "130-2022-M-Q31.webp?v=bafe0d8dbeb6",
+        "w": 657,
+        "h": 395
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "031-2023-M-Q27",
+    "paperId": "031-2023-M",
+    "questionNumber": 27,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "031-2023-M-Q27.webp?v=14ad9fb66e51",
+        "w": 621,
+        "h": 271
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "031-2023-M-Q30",
+    "paperId": "031-2023-M",
+    "questionNumber": 30,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "031-2023-M-Q30.webp?v=872bc93f3764",
+        "w": 436,
+        "h": 189
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "037-2023-M-Q21",
+    "paperId": "037-2023-M",
+    "questionNumber": 21,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "037-2023-M-Q21.webp?v=81678a80af55",
+        "w": 652,
+        "h": 302
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "037-2023-M-Q26",
+    "paperId": "037-2023-M",
+    "questionNumber": 26,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "037-2023-M-Q26.webp?v=1d806e038817",
+        "w": 643,
+        "h": 270
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "037-2023-M-Q28",
+    "paperId": "037-2023-M",
+    "questionNumber": 28,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "037-2023-M-Q28.webp?v=ec3ae8526cd7",
+        "w": 644,
+        "h": 524
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "037-2023-M-Q30",
+    "paperId": "037-2023-M",
+    "questionNumber": 30,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "037-2023-M-Q30.webp?v=0045e1cf1e85",
+        "w": 612,
+        "h": 238
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "047-2023-M-Q21",
+    "paperId": "047-2023-M",
+    "questionNumber": 21,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "047-2023-M-Q21.webp?v=1295d952ce62",
+        "w": 641,
+        "h": 414
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "047-2023-M-Q24",
+    "paperId": "047-2023-M",
+    "questionNumber": 24,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "047-2023-M-Q24.webp?v=7a90c17395ba",
+        "w": 658,
+        "h": 230
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "038-2024-M-Q10",
+    "paperId": "038-2024-M",
+    "questionNumber": 10,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "038-2024-M-Q10.webp?v=9182615ca75f",
+        "w": 645,
+        "h": 244
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "038-2024-M-Q21",
+    "paperId": "038-2024-M",
+    "questionNumber": 21,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "038-2024-M-Q21.webp?v=d73627ad2b31",
+        "w": 640,
+        "h": 244
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "038-2024-M-Q22",
+    "paperId": "038-2024-M",
+    "questionNumber": 22,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "038-2024-M-Q22.webp?v=5c2b25b1e947",
+        "w": 603,
+        "h": 409
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "038-2024-M-Q23",
+    "paperId": "038-2024-M",
+    "questionNumber": 23,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "038-2024-M-Q23.webp?v=d7d0923a706c",
+        "w": 551,
+        "h": 452
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "071-2024-M-Q21",
+    "paperId": "071-2024-M",
+    "questionNumber": 21,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "071-2024-M-Q21.webp?v=b6fa49d29d64",
+        "w": 574,
+        "h": 335
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "071-2024-M-Q25",
+    "paperId": "071-2024-M",
+    "questionNumber": 25,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "071-2024-M-Q25.webp?v=259443c554c4",
+        "w": 640,
+        "h": 232
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "056-2025-M-Q21",
+    "paperId": "056-2025-M",
+    "questionNumber": 21,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "056-2025-M-Q21.webp?v=99f46cbf0bd4",
+        "w": 642,
+        "h": 640
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "056-2025-M-Q22",
+    "paperId": "056-2025-M",
+    "questionNumber": 22,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "056-2025-M-Q22.webp?v=d50835066248",
+        "w": 616,
+        "h": 499
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "056-2025-M-Q24",
+    "paperId": "056-2025-M",
+    "questionNumber": 24,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "056-2025-M-Q24.webp?v=1d6faacfdf86",
+        "w": 627,
+        "h": 377
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "056-2025-M-Q25",
+    "paperId": "056-2025-M",
+    "questionNumber": 25,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "056-2025-M-Q25.webp?v=69517ff45ebf",
+        "w": 649,
+        "h": 395
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "060-2025-M-Q27",
+    "paperId": "060-2025-M",
+    "questionNumber": 27,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "060-2025-M-Q27.webp?v=470e686a75bb",
+        "w": 1028,
+        "h": 358
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "060-2025-M-Q28",
+    "paperId": "060-2025-M",
+    "questionNumber": 28,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "060-2025-M-Q28.webp?v=840f6e155f1d",
+        "w": 1008,
+        "h": 331
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "060-2025-M-Q29",
+    "paperId": "060-2025-M",
+    "questionNumber": 29,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "060-2025-M-Q29.webp?v=606ad08b7ecd",
+        "w": 644,
+        "h": 448
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "060-2025-M-Q31",
+    "paperId": "060-2025-M",
+    "questionNumber": 31,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "060-2025-M-Q31.webp?v=3234f2e37fd7",
+        "w": 613,
+        "h": 411
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "072-2025-M-Q22",
+    "paperId": "072-2025-M",
+    "questionNumber": 22,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "072-2025-M-Q22.webp?v=00f5d280cd35",
+        "w": 473,
+        "h": 183
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "119-2025-M-Q4",
+    "paperId": "119-2025-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "119-2025-M-Q4.webp?v=d243794c85ae",
+        "w": 1055,
+        "h": 252
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q1",
+    "paperId": "123-2025-M",
+    "questionNumber": 1,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q1.webp?v=2463ce45b54d",
+        "w": 1052,
+        "h": 149
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q2",
+    "paperId": "123-2025-M",
+    "questionNumber": 2,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q2.webp?v=0d1093f357e2",
+        "w": 617,
+        "h": 477
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q3",
+    "paperId": "123-2025-M",
+    "questionNumber": 3,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q3.webp?v=8b541d28e380",
+        "w": 1053,
+        "h": 342
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q4",
+    "paperId": "123-2025-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q4.webp?v=44faa7b36079",
+        "w": 886,
+        "h": 273
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q5",
+    "paperId": "123-2025-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q5.webp?v=4114a50fbbff",
+        "w": 1006,
+        "h": 241
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q6",
+    "paperId": "123-2025-M",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q6.webp?v=5af14d01a665",
+        "w": 1054,
+        "h": 305
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q7",
+    "paperId": "123-2025-M",
+    "questionNumber": 7,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q7.webp?v=68f32ff3de8a",
+        "w": 1053,
+        "h": 349
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q8",
+    "paperId": "123-2025-M",
+    "questionNumber": 8,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q8.webp?v=1f04586da23e",
+        "w": 1053,
+        "h": 148
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q9",
+    "paperId": "123-2025-M",
+    "questionNumber": 9,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q9.webp?v=1e2a13236fd3",
+        "w": 977,
+        "h": 241
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q10",
+    "paperId": "123-2025-M",
+    "questionNumber": 10,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q10.webp?v=952603f21f22",
+        "w": 643,
+        "h": 376
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q11",
+    "paperId": "123-2025-M",
+    "questionNumber": 11,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q11.webp?v=04cfb5bf305a",
+        "w": 1052,
+        "h": 150
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q12",
+    "paperId": "123-2025-M",
+    "questionNumber": 12,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q12.webp?v=e8bf1bf19c30",
+        "w": 1052,
+        "h": 230
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q13",
+    "paperId": "123-2025-M",
+    "questionNumber": 13,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q13.webp?v=89f4c5134746",
+        "w": 624,
+        "h": 325
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q14",
+    "paperId": "123-2025-M",
+    "questionNumber": 14,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q14.webp?v=fda7ec4ef1fb",
+        "w": 1053,
+        "h": 341
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q15",
+    "paperId": "123-2025-M",
+    "questionNumber": 15,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q15.webp?v=919bcc372e8d",
+        "w": 1053,
+        "h": 346
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q16",
+    "paperId": "123-2025-M",
+    "questionNumber": 16,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q16.webp?v=d941c797d5ff",
+        "w": 1053,
+        "h": 169
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q17",
+    "paperId": "123-2025-M",
+    "questionNumber": 17,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q17.webp?v=4d2ddc5d7d37",
+        "w": 654,
+        "h": 332
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q18",
+    "paperId": "123-2025-M",
+    "questionNumber": 18,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q18.webp?v=84ca7d12a381",
+        "w": 1052,
+        "h": 290
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q19",
+    "paperId": "123-2025-M",
+    "questionNumber": 19,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q19.webp?v=2d7bf5fa6a04",
+        "w": 661,
+        "h": 326
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q20",
+    "paperId": "123-2025-M",
+    "questionNumber": 20,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q20.webp?v=d03f427a981f",
+        "w": 633,
+        "h": 280
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q91",
+    "paperId": "123-2025-M",
+    "questionNumber": 91,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q91.webp?v=9ee8e7d003d9",
+        "w": 586,
+        "h": 331
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q92",
+    "paperId": "123-2025-M",
+    "questionNumber": 92,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q92.webp?v=22795804c4a5",
+        "w": 1054,
+        "h": 214
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q93",
+    "paperId": "123-2025-M",
+    "questionNumber": 93,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q93.webp?v=54191910fd54",
+        "w": 1054,
+        "h": 216
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q94",
+    "paperId": "123-2025-M",
+    "questionNumber": 94,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q94.webp?v=8b4b14c4d441",
+        "w": 1053,
+        "h": 358
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q97",
+    "paperId": "123-2025-M",
+    "questionNumber": 97,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q97.webp?v=0cd9ae8e6920",
+        "w": 1053,
+        "h": 376
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q98",
+    "paperId": "123-2025-M",
+    "questionNumber": 98,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q98.webp?v=9fafa986696c",
+        "w": 604,
+        "h": 285
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2025-M-Q100",
+    "paperId": "123-2025-M",
+    "questionNumber": 100,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2025-M-Q100.webp?v=2c98209d613f",
+        "w": 1052,
+        "h": 286
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "043-2026-M-Q21",
+    "paperId": "043-2026-M",
+    "questionNumber": 21,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "043-2026-M-Q21.webp?v=5ea90eb0d2b7",
+        "w": 557,
+        "h": 275
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "043-2026-M-Q22",
+    "paperId": "043-2026-M",
+    "questionNumber": 22,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "043-2026-M-Q22.webp?v=c041deb475de",
+        "w": 641,
+        "h": 264
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "043-2026-M-Q23",
+    "paperId": "043-2026-M",
+    "questionNumber": 23,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "043-2026-M-Q23.webp?v=0f8e7c85bbb8",
+        "w": 629,
+        "h": 307
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "043-2026-M-Q24",
+    "paperId": "043-2026-M",
+    "questionNumber": 24,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "043-2026-M-Q24.webp?v=d92dc6da85ef",
+        "w": 646,
+        "h": 346
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "043-2026-M-Q25",
+    "paperId": "043-2026-M",
+    "questionNumber": 25,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "043-2026-M-Q25.webp?v=69a6367886d6",
+        "w": 619,
+        "h": 267
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "043-2026-M-Q29",
+    "paperId": "043-2026-M",
+    "questionNumber": 29,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "043-2026-M-Q29.webp?v=a6a884d01f74",
+        "w": 622,
+        "h": 226
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "053-2026-OL-Q19",
+    "paperId": "053-2026-OL",
+    "questionNumber": 19,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "053-2026-OL-Q19.webp?v=40b386f40088",
+        "w": 652,
+        "h": 445
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "024-2023-OL-Q16",
+    "paperId": "024-2023-OL",
+    "questionNumber": 16,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "024-2023-OL-Q16.webp?v=8ab71f4b0e18",
+        "w": 601,
+        "h": 470
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "024-2023-OL-Q22",
+    "paperId": "024-2023-OL",
+    "questionNumber": 22,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "024-2023-OL-Q22.webp?v=d46e11197baf",
+        "w": 575,
+        "h": 404
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "035-2023-OL-Q19",
+    "paperId": "035-2023-OL",
+    "questionNumber": 19,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "035-2023-OL-Q19.webp?v=746a2781f796",
+        "w": 849,
+        "h": 134
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "044-2019-OL-Q58",
+    "paperId": "044-2019-OL",
+    "questionNumber": 58,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "044-2019-OL-Q58.webp?v=3584717f88f1",
+        "w": 560,
+        "h": 187
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q25",
+    "paperId": "064-2025-M",
+    "questionNumber": 25,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q25.webp?v=bd0e7068cc52",
+        "w": 611,
+        "h": 234
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q49",
+    "paperId": "064-2025-M",
+    "questionNumber": 49,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q49.webp?v=88e0ee2cb7c6",
+        "w": 1011,
+        "h": 170
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q51",
+    "paperId": "064-2025-M",
+    "questionNumber": 51,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q51.webp?v=2413de2a4a2d",
+        "w": 649,
+        "h": 639
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q52",
+    "paperId": "064-2025-M",
+    "questionNumber": 52,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q52.webp?v=2ccff0e3332f",
+        "w": 929,
+        "h": 385
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q53",
+    "paperId": "064-2025-M",
+    "questionNumber": 53,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q53.webp?v=58b0cd76a914",
+        "w": 659,
+        "h": 339
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q55",
+    "paperId": "064-2025-M",
+    "questionNumber": 55,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q55.webp?v=7308e4a496c0",
+        "w": 1029,
+        "h": 160
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q56",
+    "paperId": "064-2025-M",
+    "questionNumber": 56,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q56.webp?v=ce76cb7c4b33",
+        "w": 1046,
+        "h": 336
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q69",
+    "paperId": "064-2025-M",
+    "questionNumber": 69,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q69.webp?v=ca5b280a0bff",
+        "w": 1062,
+        "h": 280
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q97",
+    "paperId": "064-2025-M",
+    "questionNumber": 97,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q97.webp?v=0d7334ca84bb",
+        "w": 643,
+        "h": 269
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "154-2025-M-Q7",
+    "paperId": "154-2025-M",
+    "questionNumber": 7,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "154-2025-M-Q7.webp?v=b8a7df2ce2b3",
+        "w": 562,
+        "h": 345
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "154-2025-M-Q16",
+    "paperId": "154-2025-M",
+    "questionNumber": 16,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "154-2025-M-Q16.webp?v=1504baa7301c",
+        "w": 1052,
+        "h": 176
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "012-2023-M-Q9",
+    "paperId": "012-2023-M",
+    "questionNumber": 9,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "012-2023-M-Q9.webp?v=a16f3f1eeb40",
+        "w": 657,
+        "h": 479
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "042-2022-M-Q11",
+    "paperId": "042-2022-M",
+    "questionNumber": 11,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "042-2022-M-Q11.webp?v=07e3255574d6",
+        "w": 633,
+        "h": 275
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "042-2022-M-Q16",
+    "paperId": "042-2022-M",
+    "questionNumber": 16,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "042-2022-M-Q16.webp?v=7d85eed0108e",
+        "w": 640,
+        "h": 674
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "045-2022-M-Q15",
+    "paperId": "045-2022-M",
+    "questionNumber": 15,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "045-2022-M-Q15.webp?v=d94bc1bc0574",
+        "w": 624,
+        "h": 342
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "030-2021-M-Q26",
+    "paperId": "030-2021-M",
+    "questionNumber": 26,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "030-2021-M-Q26.webp?v=de7513a0a2ab",
+        "w": 572,
+        "h": 302
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "030-2021-M-Q27",
+    "paperId": "030-2021-M",
+    "questionNumber": 27,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "030-2021-M-Q27.webp?v=123ab7eafeb3",
+        "w": 622,
+        "h": 215
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "030-2021-M-Q28",
+    "paperId": "030-2021-M",
+    "questionNumber": 28,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "030-2021-M-Q28.webp?v=874c5186e83f",
+        "w": 661,
+        "h": 217
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "030-2021-M-Q29",
+    "paperId": "030-2021-M",
+    "questionNumber": 29,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "030-2021-M-Q29.webp?v=d3dac4ff7abb",
+        "w": 607,
+        "h": 262
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "030-2021-M-Q30",
+    "paperId": "030-2021-M",
+    "questionNumber": 30,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "030-2021-M-Q30.webp?v=8b1a571912b9",
+        "w": 638,
+        "h": 302
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "031-2021-M-Q36",
+    "paperId": "031-2021-M",
+    "questionNumber": 36,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "031-2021-M-Q36.webp?v=eea11964f698",
+        "w": 656,
+        "h": 305
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "031-2021-M-Q37",
+    "paperId": "031-2021-M",
+    "questionNumber": 37,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "031-2021-M-Q37.webp?v=994200bf8a7c",
+        "w": 563,
+        "h": 256
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "031-2021-M-Q38",
+    "paperId": "031-2021-M",
+    "questionNumber": 38,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "031-2021-M-Q38.webp?v=3e61d57453ca",
+        "w": 538,
+        "h": 303
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "031-2021-M-Q39",
+    "paperId": "031-2021-M",
+    "questionNumber": 39,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "031-2021-M-Q39.webp?v=86237ebfc922",
+        "w": 618,
+        "h": 213
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "031-2021-M-Q40",
+    "paperId": "031-2021-M",
+    "questionNumber": 40,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "031-2021-M-Q40.webp?v=5a66752ef287",
+        "w": 639,
+        "h": 253
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "041-2021-M-Q11",
+    "paperId": "041-2021-M",
+    "questionNumber": 11,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "041-2021-M-Q11.webp?v=75e3e3a8b38c",
+        "w": 599,
+        "h": 345
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "041-2021-M-Q14",
+    "paperId": "041-2021-M",
+    "questionNumber": 14,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "041-2021-M-Q14.webp?v=1bd94545ef36",
+        "w": 637,
+        "h": 342
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "041-2021-M-Q15",
+    "paperId": "041-2021-M",
+    "questionNumber": 15,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "041-2021-M-Q15.webp?v=945c681d7097",
+        "w": 533,
+        "h": 283
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "041-2021-M-Q23",
+    "paperId": "041-2021-M",
+    "questionNumber": 23,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "041-2021-M-Q23.webp?v=f93b68e59622",
+        "w": 590,
+        "h": 336
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "042-2021-M-Q12",
+    "paperId": "042-2021-M",
+    "questionNumber": 12,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "042-2021-M-Q12.webp?v=b762e7e00408",
+        "w": 602,
+        "h": 217
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "042-2021-M-Q14",
+    "paperId": "042-2021-M",
+    "questionNumber": 14,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "042-2021-M-Q14.webp?v=efc814c744bb",
+        "w": 496,
+        "h": 264
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "042-2021-M-Q15",
+    "paperId": "042-2021-M",
+    "questionNumber": 15,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "042-2021-M-Q15.webp?v=0724384bb5b3",
+        "w": 633,
+        "h": 260
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "084-2021-M-Q38",
+    "paperId": "084-2021-M",
+    "questionNumber": 38,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "084-2021-M-Q38.webp?v=8c1e1cd6bb5e",
+        "w": 661,
+        "h": 428
+      }
+    ],
+    "medium": "M"
+  }
+]

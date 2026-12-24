@@ -64,8 +64,15 @@ export function unlockAudio() {
  *                        (perfect/near-perfect quiz score).
  * playChime('fire')   — warmer, lower descending pair for a streak milestone.
  * playChime('normal') — quick, quiet single tick for a routine correct answer.
+ * playChime('combo', n) — same tick climbing one step per answer in a row.
+ * playChime('select') — soft pencil tap when an OMR bubble is shaded.
+ * playChime('wrong')  — low, gentle two-note drop (never a harsh buzzer).
+ * playChime('tick')   — clock tick for the last seconds of a timer.
+ * playChime('finish') — short rising run when a result opens.
  */
-export function playChime(kind = 'big') {
+const SCALE = [784.0, 880.0, 987.77, 1174.66, 1318.51, 1567.98] // G5 A5 B5 D6 E6 G6
+
+export function playChime(kind = 'big', step = 0) {
   try {
     if (!isSoundEnabled()) return
     const audioCtx = getCtx()
@@ -75,6 +82,19 @@ export function playChime(kind = 'big') {
     if (kind === 'fire') {
       tone(audioCtx, 523.25, now, 0.22, 0.1)       // C5
       tone(audioCtx, 659.25, now + 0.09, 0.28, 0.1) // E5
+    } else if (kind === 'combo') {
+      const f = SCALE[Math.min(Math.max(step - 1, 0), SCALE.length - 1)]
+      tone(audioCtx, f, now, 0.12, 0.07)
+      if (step >= 3) tone(audioCtx, f * 1.5, now + 0.08, 0.18, 0.05)
+    } else if (kind === 'select') {
+      tone(audioCtx, 330.0, now, 0.05, 0.05)
+    } else if (kind === 'wrong') {
+      tone(audioCtx, 233.08, now, 0.16, 0.07)       // Bb3
+      tone(audioCtx, 174.61, now + 0.11, 0.24, 0.07) // F3
+    } else if (kind === 'tick') {
+      tone(audioCtx, 1046.5, now, 0.04, 0.035)
+    } else if (kind === 'finish') {
+      ;[523.25, 659.25, 784.0, 1046.5].forEach((f, i) => tone(audioCtx, f, now + i * 0.08, 0.2, 0.07))
     } else if (kind === 'normal') {
       tone(audioCtx, 784.0, now, 0.12, 0.07)        // G5, short and soft
     } else {

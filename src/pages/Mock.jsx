@@ -455,7 +455,7 @@ function ExamScreen({ paper, questions, onSubmit, practice = false }) {
       setShowConfetti(true)
       playChime('normal')
       setTimeout(() => setShowConfetti(false), 2500)
-    }
+    } else playChime(practice && q.correctAnswer ? 'wrong' : 'select')
   }
 
   return (

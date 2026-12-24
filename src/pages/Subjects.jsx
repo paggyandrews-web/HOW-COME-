@@ -150,7 +150,7 @@ export default function Subjects() {
           </section>
         ))}
         <p style={{ margin: '4px 0 0', fontSize: 12, color: 'var(--text2)' }}>
-          Topic-wise questions from the Full 100 papers, with the PSC final answer key.
+          Topic-wise questions from past PSC papers, with the PSC final answer key.
         </p>
       </div>
     </div>

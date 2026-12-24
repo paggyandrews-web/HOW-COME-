@@ -3,10 +3,12 @@
 Source of truth for the grouping is the COMBINED PDF topic-wise books:
   - chapter names: SUBJ table in COMBINED PDF/_tools/build_topic.py
   - tags + subtopic names: COMBINED PDF/_tools/topic_tags/<slug>.json and <slug>-english.json
-Only questions that exist in src/data/fullQuestions.json are listed. AI-translated
+Only questions that exist in src/data/fullQuestions.json or src/data/pyqExtra/ (the book questions
+that no Full 100 paper has, written by sync.py) are listed. AI-translated
 renderings (paper ids ending -M-EN) and PSC-deleted questions are left out.
 
-usage: python build.py            (writes the file and prints a summary)
+usage: python sync.py   after the books change (it runs this file at the end)
+       python build.py  (writes the file and prints a summary)
 """
 import json, os, re, sys
 from datetime import datetime
@@ -16,8 +18,8 @@ APP = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 TAGS = 'C:/CORNER STONE/COMBINED PDF/_tools/topic_tags'
 OUT = os.path.join(APP, 'src', 'data', 'pyqTopics.json')
 
-# (slug, group) in the order the Subjects screen shows them. English and Malayalam
-# are left out: they already have their own subject sections with explanations.
+# (slug, group) in the order the Subjects screen shows them. English and Malayalam also have
+# their own sections with explanations; here they carry the topic-wise book's questions.
 SUBJECTS = [
     ('kerala-history', 'History'), ('indian-history', 'History'), ('world-history', 'History'),
     ('kerala-geography', 'Geography'), ('india-geography', 'Geography'), ('world-geography', 'Geography'),
@@ -28,7 +30,10 @@ SUBJECTS = [
     ('science-and-technology', 'Science'),
     ('arts-sports-literature-culture', 'More subjects'), ('computer-science', 'More subjects'),
     ('current-affairs', 'More subjects'), ('simple-arithmetic-mental-ability', 'More subjects'),
+    ('general-english', 'Languages'), ('regional-language', 'Languages'),
+    ('si-special', 'Post-wise special topics'), ('special-topics-typewriting', 'Post-wise special topics'),
 ]
+EXTRA = os.path.join(APP, 'src', 'data', 'pyqExtra')
 
 
 def norm(k):
@@ -44,6 +49,12 @@ def main():
     subj = load_subj()
     qs = json.load(open(os.path.join(APP, 'src/data/fullQuestions.json'), encoding='utf-8'))
     papers = json.load(open(os.path.join(APP, 'src/data/fullPapers.json'), encoding='utf-8'))
+    for f in sorted(os.listdir(EXTRA)) if os.path.isdir(EXTRA) else []:
+        qs += json.load(open(os.path.join(EXTRA, f), encoding='utf-8'))
+    ep = os.path.join(APP, 'src', 'data', 'pyqExtraPapers.json')
+    if os.path.exists(ep):
+        have = {p['id'] for p in papers}
+        papers += [p for p in json.load(open(ep, encoding='utf-8')) if p['id'] not in have]
     pdate = {}
     for p in papers:
         try:
@@ -110,7 +121,7 @@ def main():
     summary = [{'slug': s['slug'], 'name': s['name'], 'group': s['group'], 'n': s['n'], 'topics': len(s['chapters']),
                 'subtopics': sum(len(c['subs']) for c in s['chapters'])} for s in out]
     json.dump(summary, open(OUT.replace('pyqTopics.json', 'pyqSubjects.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print(f'TOTAL unique questions: {len(unique_all)} of {len(qmap)} Full 100 questions ->', OUT,
+    print(f'TOTAL unique questions: {len(unique_all)} of {len(qmap)} questions in the app ->', OUT,
           f'({os.path.getsize(OUT)//1024} KB)')
 
 

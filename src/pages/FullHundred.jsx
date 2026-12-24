@@ -4,6 +4,7 @@ import { Link, useSearchParams, useLocation } from 'react-router-dom'
 import fullPapers from '../data/fullPapers.json'
 import fullQuestions from '../data/fullQuestions.json'
 import Confetti from '../components/Confetti'
+import { playChime } from '../utils/sound'
 import QuestionTools from '../components/QuestionTools'
 import StatusTabs from '../components/StatusTabs'
 import Dropdown from '../components/Dropdown'
@@ -688,7 +689,7 @@ function ExamScreen({ paper, questions, onSubmit, initial }) {
     if (letter === q.correctAnswer) {
       setShowConfetti(true)
       setTimeout(() => setShowConfetti(false), 2500)
-    }
+    } else playChime('wrong')
   }
 
   return (

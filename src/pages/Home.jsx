@@ -489,6 +489,25 @@ export default function Home() {
         </div>
       )}
 
+      {/* ── Exam gadget: pace clock + marks calculator ────────────── */}
+      <Link to="/gadget" className="card rounded-2xl p-3.5 flex items-center gap-3"
+        style={{ textDecoration: 'none', color: 'var(--text)' }}>
+        <div style={{
+          width: 44, height: 44, borderRadius: 14, flexShrink: 0,
+          background: 'var(--accent-soft)', color: 'var(--accent)',
+          display: 'flex', alignItems: 'center', justifyContent: 'center',
+        }}>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9.5 2h5"/><path d="m18.5 6.5 1.5-1.5"/>
+          </svg>
+        </div>
+        <div style={{ flex: 1, minWidth: 0 }}>
+          <div className="font-semibold text-[15px] leading-tight">Exam gadget</div>
+          <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>Pace clock and negative-mark calculator.</div>
+        </div>
+        <span className="text-sm font-semibold shrink-0" style={{ color: 'var(--accent)' }}>Open →</span>
+      </Link>
+
       <TelegramBanner />
 
       {/* ── Saved Exams ──────────────────────────────────────────── */}

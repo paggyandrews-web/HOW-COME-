@@ -6,6 +6,7 @@ import papers from '../data/papers.json'
 import modelQuestions from '../data/modelQuestions.json'
 import OmrBubble, { bubbleState } from '../components/OmrBubble'
 import Confetti from '../components/Confetti'
+import QuestionImages, { optionRows } from '../components/QuestionImages'
 import Dropdown from '../components/Dropdown'
 import { useResults } from '../hooks/useResults'
 import { useAuth } from '../contexts/AuthContext'
@@ -103,10 +104,45 @@ function renderWithUnderlines(text) {
   })
 }
 
+// "a | b" lines (match-the-following, small tables) grouped into one table
+function QuestionTable({ rows }) {
+  return (
+    <table className="my-2" style={{ borderCollapse: 'collapse', fontSize: 14 }}>
+      <tbody>
+        {rows.map((cells, r) => (
+          <tr key={r}>
+            {cells.map((c, i) => (
+              <td key={i} style={{ border: '1px solid var(--border)', padding: '4px 10px', verticalAlign: 'top' }}>{renderWithUnderlines(c)}</td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )
+}
+
+const isTableLine = line => / \| |^\|.*\|$/.test(line.trim())
+const isRuleLine = line => /^\|?[\s:|-]*-{2,}[\s:|-]*$/.test(line)
+
+function groupLines(lines) {
+  const out = []
+  lines.forEach(line => {
+    const table = isTableLine(line)
+    const last = out[out.length - 1]
+    if (!table) { out.push(line); return }
+    if (isRuleLine(line)) return
+    const cells = line.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim())
+    if (Array.isArray(last)) last.push(cells)
+    else out.push([cells])
+  })
+  return out
+}
+
 // Fix 1: Question number left-aligned
 function QuestionText({ num, text }) {
+  if (!text) return null
   const formatted = formatQuestion(text)
-  const lines = formatted.split('\n')
+  const lines = groupLines(formatted.split('\n'))
   return (
     <div className="flex gap-2" style={{ fontFamily: "'Times New Roman', Times, serif", fontSize: '15px' }}>
       {num && (
@@ -114,14 +150,58 @@ function QuestionText({ num, text }) {
       )}
       <div className="font-medium leading-relaxed">
         {lines.map((line, i) => (
-          <span key={i}>
-            {i > 0 && <br />}
-            {renderWithUnderlines(line)}
-          </span>
+          Array.isArray(line) ? <QuestionTable key={i} rows={line} /> : (
+            <span key={i}>
+              {i > 0 && !Array.isArray(lines[i - 1]) && <br />}
+              {renderWithUnderlines(line)}
+            </span>
+          )
         ))}
       </div>
     </div>
   )
+}
+
+const reducedMotion = () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+
+// Score ring that fills up while the percentage counts from 0
+function ScoreRing({ pct }) {
+  const [shown, setShown] = useState(() => (reducedMotion() ? pct : 0))
+  useEffect(() => {
+    if (reducedMotion()) { setShown(pct); return }
+    let raf, start
+    const step = t => {
+      start ??= t
+      const k = Math.min((t - start) / 900, 1)
+      setShown(Math.round(pct * (1 - (1 - k) ** 3)))
+      if (k < 1) raf = requestAnimationFrame(step)
+    }
+    raf = requestAnimationFrame(step)
+    // a hidden tab pauses animation frames: never leave a wrong number standing
+    const done = setTimeout(() => setShown(pct), 1200)
+    return () => { cancelAnimationFrame(raf); clearTimeout(done) }
+  }, [pct])
+  const R = 52, C = 2 * Math.PI * R
+  const color = pct >= 71 ? 'var(--ok)' : pct >= 51 ? 'var(--accent)' : pct >= 31 ? '#f59e0b' : 'var(--bad)'
+  return (
+    <div className="mx-auto mb-3" style={{ position: 'relative', width: 124, height: 124 }} role="img" aria-label={`${pct}% correct`}>
+      <svg width="124" height="124" viewBox="0 0 124 124" style={{ transform: 'rotate(-90deg)' }} aria-hidden="true">
+        <circle cx="62" cy="62" r={R} fill="none" stroke="var(--bg2)" strokeWidth="9" />
+        {shown > 0 && <circle cx="62" cy="62" r={R} fill="none" stroke={color} strokeWidth="9" strokeLinecap="round"
+          strokeDasharray={C} strokeDashoffset={C * (1 - shown / 100)} />}
+      </svg>
+      <div className="text-3xl font-bold" style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontVariantNumeric: 'tabular-nums' }}>
+        {shown}%
+      </div>
+    </div>
+  )
+}
+
+// Correct answers in a row, counting back from question i
+function runLength(questions, answers, i) {
+  let n = 0
+  while (i - n >= 0 && answers[i - n] && answers[i - n] === questions[i - n].correctAnswer) n++
+  return n
 }
 
 function ExplanationText({ text }) {
@@ -454,7 +534,7 @@ function QuizSetup({ onStart, needsSignup }) {
   // separately so the mode cards never promise more than Start Quiz can
   // actually deliver.
   const needExtra = useMemo(() => bookmarks.some(id => !BASE_IDS.has(id)), [bookmarks])
-  const { extra } = useExtraQuestions(needExtra)
+  const { extra } = useExtraQuestions(needExtra, bookmarks, BASE_IDS)
   const savedBank = useMemo(() => extra.length ? [...ALL_QUESTIONS, ...extra] : ALL_QUESTIONS, [extra])
   const usableBookmarkCount = useMemo(
     () => savedBank.filter(q => bookmarks.includes(q.id) && !isDeletedByPsc(q)).length,
@@ -726,6 +806,7 @@ function QuizResult({ questions, answers, onRetry, onHome, streakMilestone, home
 
   // Fire confetti for scores >= 71%
   useEffect(() => {
+    if (pct < 71) playChime('finish')
     if (pct >= 71) {
       setShowConfetti(true)
       playChime(confettiTier)
@@ -769,9 +850,7 @@ function QuizResult({ questions, answers, onRetry, onHome, streakMilestone, home
   const q = questions[reviewIdx]
   const userAns = answers[reviewIdx]
   const correct = q?.correctAnswer
-  const opts = q ? [
-    ['A', q.optionA], ['B', q.optionB], ['C', q.optionC], ['D', q.optionD]
-  ].filter(([, v]) => v) : []
+  const opts = q ? optionRows(q) : []
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-8">
@@ -784,9 +863,7 @@ function QuizResult({ questions, answers, onRetry, onHome, streakMilestone, home
         <h2 className="text-2xl font-bold mb-1">
           {questions[0]?.correctAnswer ? `${score} / ${questions.length}` : `${answered} answered`}
         </h2>
-        {questions[0]?.correctAnswer && (
-          <div className="text-4xl font-bold mb-3" style={{ color: 'var(--accent)' }}>{pct}%</div>
-        )}
+        {questions[0]?.correctAnswer && <ScoreRing pct={pct} />}
         <p style={{ color: 'var(--text2)' }} className="text-sm">{message}</p>
         {streakMilestone && (
           <div
@@ -910,6 +987,7 @@ function QuizResult({ questions, answers, onRetry, onHome, streakMilestone, home
             Q{q.questionNumber || (reviewIdx + 1)}{q.topic ? ` • ${q.topic}` : ''}
           </div>
           <div className="text-sm font-medium mb-3">
+            <QuestionImages q={q} />
             <QuestionText text={q.questionText} />
           </div>
           <QuestionNote q={q} className="mb-3" />
@@ -927,7 +1005,7 @@ function QuizResult({ questions, answers, onRetry, onHome, streakMilestone, home
               return (
                 <div key={letter} className="px-2.5 py-1.5 rounded-xl text-xs flex items-center gap-2" style={style}>
                   <OmrBubble small letter={letter} state={bubbleState({ chosen: userAns === letter, isRight: !!correct && letter === correct, revealed: !!correct })} />
-                  <span>{text}</span>{icon}
+                  <span>{renderWithUnderlines(text || '')}</span>{icon}
                 </div>
               )
             })}
@@ -975,6 +1053,7 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
   const [timedOut, setTimedOut] = useState(false)
   const [showConfetti, setShowConfetti] = useState(false)
   const [vibratingOption, setVibratingOption] = useState(null)
+  const [combo, setCombo] = useState(0) // correct answers in a row, shown from 3 up
   const [streakMilestone, setStreakMilestone] = useState(null)
   const [showPalette, setShowPalette] = useState(false)
   const { saveResult } = useResults()
@@ -1013,7 +1092,7 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
     if (found) { handleStart({ questions: [found], mode: 'browse', secsPerQ: 30 }); return }
     // Malayalam / subject (Full 100) question — e.g. opened from Saved
     let alive = true
-    loadExtraQuestions().then(list => {
+    loadExtraQuestions([qid]).then(list => {
       const q = alive && list.find(x => x.id === qid)
       if (q) handleStart({ questions: [q], mode: 'browse', secsPerQ: 30 })
     })
@@ -1031,6 +1110,11 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
   useEffect(() => {
     if (isBrowse && quizState === 'quiz') setRevealed(true)
   }, [current, isBrowse, quizState])
+
+  // Clock tick for the last 5 seconds of a timed question
+  useEffect(() => {
+    if (quizState === 'quiz' && isTimed && !timedOut && selected === null && timeLeft > 0 && timeLeft <= 5) playChime('tick')
+  }, [quizState, isTimed, timeLeft, timedOut, selected])
 
   // Timer — stops when answer is selected or timed out
   useEffect(() => {
@@ -1050,7 +1134,21 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
     setRevealed(false)
     setTimeLeft(secsPerQ)
     setTimedOut(false)
+    setCombo(0)
     setQuizState('quiz')
+  }
+
+  // Sound, confetti and the "in a row" badge once the answer is known
+  function celebrate(letter) {
+    if (!q?.correctAnswer) return
+    if (letter !== q.correctAnswer) { setCombo(0); playChime('wrong'); return }
+    const marked = [...answers]
+    marked[current] = letter
+    const run = runLength(quizData.questions, marked, current)
+    setCombo(run)
+    setShowConfetti(true)
+    playChime('combo', run)
+    setTimeout(() => setShowConfetti(false), 3000)
   }
 
   // Fix 3: No reveal on select in timed mode
@@ -1066,21 +1164,14 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
     tap(30)
     setVibratingOption(letter)
     setTimeout(() => setVibratingOption(null), 350)
-    // Confetti only in timed mode when correct
-    if (isTimed && q?.correctAnswer && letter === q.correctAnswer) {
-      setShowConfetti(true)
-      playChime('normal')
-      setTimeout(() => setShowConfetti(false), 3000)
-    }
+    // Timed mode shows the answer straight away; practice waits for Check Answer
+    if (isTimed) celebrate(letter)
+    else playChime('select')
   }
 
   function handleCheck() {
     setRevealed(true)
-    if (q?.correctAnswer && selected === q.correctAnswer) {
-      setShowConfetti(true)
-      playChime('normal')
-      setTimeout(() => setShowConfetti(false), 3000)
-    }
+    celebrate(selected)
   }
 
   function handleNext() {
@@ -1140,6 +1231,7 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
   // which is a one-way, per-question-timer flow.
   function goToQuestion(i) {
     setCurrent(i)
+    setCombo(0)
     setSelected(answers[i] ?? null)
     setRevealed(isBrowse || (!isTimed && answers[i] !== null))
     setTimedOut(false)
@@ -1189,9 +1281,7 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
   }
 
   // Active quiz
-  const opts = [
-    ['A', q.optionA], ['B', q.optionB], ['C', q.optionC], ['D', q.optionD]
-  ].filter(([, v]) => v)
+  const opts = optionRows(q)
 
   const progress = ((current + 1) / quizData.questions.length) * 100
 
@@ -1201,7 +1291,7 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-6">
-      <Confetti active={showConfetti} variant="answer" />
+      <Confetti active={showConfetti} variant="answer" silent />
       {backToSearchBtn}
       {/* Header */}
       <div className="flex items-center justify-between gap-2 mb-3 text-sm sticky top-14 z-10 rounded-lg px-3 py-2 flex-wrap"
@@ -1236,7 +1326,17 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
         </div>
       )}
 
+      {combo >= 3 && (
+        <div className="text-center mb-3" role="status">
+          <span key={combo} className="combo-in inline-block px-3.5 py-1.5 rounded-full text-sm font-bold"
+            style={{ background: 'rgba(255,107,53,0.14)', color: '#ff6b35' }}>
+            🔥 {combo} in a row!
+          </span>
+        </div>
+      )}
+
       {/* Question */}
+      <div key={current} className="question-in">
       <div className="card rounded-2xl p-5 mb-4">
         <div className="flex items-start justify-between gap-2 mb-3">
           {paperInfo(q.paperId) ? (
@@ -1262,12 +1362,13 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
             </button>
           </div>
         </div>
+        <QuestionImages q={q} />
         <QuestionText num={!q.topic ? (q.questionNumber || current + 1) : null} text={q.questionText} />
         <QuestionNote q={q} className="mt-3" />
       </div>
 
-      {/* Options */}
-      <div className="space-y-2 mb-4">
+      {/* Options — a picture question has them in the picture, so just the four letters in a row */}
+      <div className={q.images ? 'grid grid-cols-4 gap-2 mb-4' : 'space-y-2 mb-4'}>
         {opts.map(([letter, text]) => {
           const isSelected = selected === letter
           const isCorrect = q.correctAnswer && letter === q.correctAnswer
@@ -1294,14 +1395,17 @@ export default function Quiz({ preset = null, onExit = null, exitLabel = 'New Qu
           return (
             <button key={letter}
               onClick={() => handleSelect(letter)}
+              aria-label={q.images ? `Option ${letter}` : undefined}
               disabled={revealed || (isTimed && selected !== null) || timedOut || isBrowse}
-              className={`omr-option w-full px-3.5 py-3 rounded-2xl text-[15px] border${vibratingOption === letter ? ' vibrate' : ''}`}
+              className={`omr-option w-full ${q.images ? 'justify-center px-2' : 'px-3.5'} py-3 rounded-2xl text-[15px] border${
+                showFeedback && isCorrect && isSelected ? ' answer-right' : showFeedback && isSelected && !isBrowse ? ' answer-wrong' : vibratingOption === letter ? ' vibrate' : ''}`}
               style={style}>
               <OmrBubble letter={letter} state={bubbleState({ chosen: isSelected, isRight: isCorrect, revealed: showFeedback })} />
-              <span className="leading-snug">{text}</span>{icon}
+              {!q.images && <span className="leading-snug">{renderWithUnderlines(text || '')}</span>}{icon}
             </button>
           )
         })}
+      </div>
       </div>
 
       {/* Fix 4: Action buttons — single instance, no duplicate */}

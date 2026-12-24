@@ -11,3 +11,6 @@ shop-setup/*.log
 _shop_preview
 shop-setup/FREE MEMBERS.txt
 shop-setup/free_members_given.csv
+
+# old copies kept by tools/pyq_topics/sync.py
+tools/pyq_topics/_backup

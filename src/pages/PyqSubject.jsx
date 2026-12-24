@@ -9,8 +9,10 @@ import PracticeSet from '../components/PracticeSet'
 import ListControls, { matchesQuery } from '../components/ListControls'
 import { useAuth } from '../contexts/AuthContext'
 import { useResults } from '../hooks/useResults'
+import { loadBookQuestions } from '../utils/extraQuestions'
 
-/* Subject -> Topic -> Subtopic practice built from the Full 100 papers.
+/* Subject -> Topic -> Subtopic practice built from the Full 100 papers and the topic-wise PDF books
+ * (book questions no Full 100 paper has: src/data/pyqExtra/<slug>.json, loaded when the subject opens).
  * Grouping comes from src/data/pyqTopics.json (tools/pyq_topics/build.py).
  *   /subjects/:slug                 topics of one subject
  *   /subjects/:slug/:topic          one topic + its subtopics
@@ -22,6 +24,27 @@ export const PYQ_SUBJECTS = pyqTopics.subjects
 const SUBJECT_BY_SLUG = Object.fromEntries(PYQ_SUBJECTS.map(s => [s.slug, s]))
 const Q_BY_ID = Object.fromEntries(fullQuestions.map(q => [q.id, gkExplanations[q.id] ? { ...q, explanation: gkExplanations[q.id] } : q]))
 const MEDIUM_BY_PAPER = Object.fromEntries(fullPapers.map(p => [p.id, p.medium]))
+const mediumOf = id => Q_BY_ID[id]?.medium || MEDIUM_BY_PAPER[Q_BY_ID[id]?.paperId]
+
+const booksLoaded = new Set()
+
+// Adds the subject's book questions to Q_BY_ID; 'ready' | 'loading' | 'error'
+function useBookQuestions(slug) {
+  const [state, setState] = useState({ slug: null, error: false })
+  const [attempt, setAttempt] = useState(0)
+  useEffect(() => {
+    if (!slug || booksLoaded.has(slug)) return
+    let alive = true
+    loadBookQuestions(slug).then(list => {
+      list.forEach(q => { Q_BY_ID[q.id] = gkExplanations[q.id] ? { ...q, explanation: gkExplanations[q.id] } : q })
+      booksLoaded.add(slug)
+      if (alive) setState({ slug, error: false })
+    }).catch(() => { if (alive) setState({ slug, error: true }) })
+    return () => { alive = false }
+  }, [slug, attempt])
+  const status = !slug || booksLoaded.has(slug) ? 'ready' : state.slug === slug && state.error ? 'error' : 'loading'
+  return { status, retry: () => { setState({ slug: null, error: false }); setAttempt(n => n + 1) } }
+}
 
 const MEDIUM_KEY = 'cs-pyq-medium'
 const MEDIUMS = [['all', 'All'], ['M', 'മലയാളം'], ['E', 'English']]
@@ -39,7 +62,7 @@ function useMedium(allIds) {
   const [saved, setSaved] = useState(readMedium)
   const counts = useMemo(() => {
     const c = { all: allIds.length, M: 0, E: 0 }
-    allIds.forEach(id => { const m = MEDIUM_BY_PAPER[Q_BY_ID[id]?.paperId]; if (m in c) c[m]++ })
+    allIds.forEach(id => { const m = mediumOf(id); if (m in c) c[m]++ })
     return c
   }, [allIds])
   function setMedium(v) {
@@ -50,7 +73,7 @@ function useMedium(allIds) {
   return { medium, setMedium, counts }
 }
 
-const inMedium = medium => id => medium === 'all' || MEDIUM_BY_PAPER[Q_BY_ID[id]?.paperId] === medium
+const inMedium = medium => id => medium === 'all' || mediumOf(id) === medium
 
 export function chapterIds(ch) {
   return [...new Set([...(ch.q || []), ...(ch.rest || []), ...ch.subs.flatMap(s => s.q)])]
@@ -73,6 +96,7 @@ export default function PyqSubject() {
   const subject = SUBJECT_BY_SLUG[slug]
   const chapter = subject && topic ? subject.chapters.find(c => lc(c.id) === topic) : null
   const subtopic = chapter && sub ? chapter.subs.find(s => lc(s.id) === sub) : null
+  const books = useBookQuestions(user && subject ? subject.slug : null)
 
   if (!subject || (topic && !chapter) || (sub && !subtopic)) {
     return (
@@ -83,7 +107,23 @@ export default function PyqSubject() {
     )
   }
   if (!user) {
-    return <SignupGate title={`Sign up to practise ${subject.name}`} subtitle="Topic-wise PSC questions from the Full 100 papers need an account." />
+    return <SignupGate title={`Sign up to practise ${subject.name}`} subtitle="Topic-wise PSC questions need an account." />
+  }
+  if (books.status !== 'ready') {
+    return (
+      <div className="max-w-2xl mx-auto px-4 py-5" aria-busy={books.status === 'loading'}>
+        <BackLink to="/subjects" label="All subjects" />
+        <h1 className="display" style={{ fontSize: '1.6rem', lineHeight: 1.2 }}>{subject.name}</h1>
+        {books.status === 'loading' ? (
+          <div className="mt-5 space-y-2.5">{[0, 1, 2, 3, 4].map(i => <div key={i} className="skeleton" style={{ height: 58, borderRadius: 16 }} />)}</div>
+        ) : (
+          <div className="mt-5 text-sm" style={{ color: 'var(--text2)' }}>
+            <p className="mb-3">Couldn't load the questions. Check your internet and try again.</p>
+            <button onClick={books.retry} className="btn-solid h-10 px-5 rounded-full font-semibold">Try again</button>
+          </div>
+        )}
+      </div>
+    )
   }
   if (subtopic) return <SubtopicPage subject={subject} chapter={chapter} subtopic={subtopic} />
   if (chapter) return <ChapterPage subject={subject} chapter={chapter} />
@@ -206,7 +246,7 @@ function SubjectPage({ subject }) {
       <BackLink to="/subjects" label="All subjects" />
       <h1 className="display" style={{ fontSize: '1.6rem', lineHeight: 1.2 }}>{subject.name}</h1>
       <p className="text-sm mt-1.5" style={{ color: 'var(--text2)' }}>
-        {allRows.length} topics · {total} PSC questions from Full 100 papers · answer key only
+        {allRows.length} topics · {total} PSC questions · PSC final answer key
       </p>
       <MediumPicker medium={medium} setMedium={setMedium} counts={counts} />
       <div className="mt-4">

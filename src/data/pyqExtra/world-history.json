@@ -1,0 +1,4307 @@
+[
+  {
+    "id": "091-2026-E-Q4",
+    "paperId": "091-2026-E",
+    "questionNumber": 4,
+    "questionText": "Which of the following statement/s about the French Revolution is/are incorrect ?\n1. The ‘Tennis Court Oath’ was taken after the representatives of the Third Estate found themselves locked out of the meeting hall of the Estates-General.\n2. ‘The Declaration of the Rights of Man and of the Citizen’ proclaimed equality before law but did not initially grant political rights to women.\n3. The ‘Reign of Terror’ was primarily associated with the political dominance of Maximilien Robespierre and the Jacobins.\n4. The Directory was established immediately after the fall of the Bastille in 1789.",
+    "optionA": "1 and 4 only",
+    "optionB": "2 only",
+    "optionC": "4 only",
+    "optionD": "2 and 3 only",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "069-2026-E-Q4",
+    "paperId": "069-2026-E",
+    "questionNumber": 4,
+    "questionText": "Which of the following statement is/are correct about Rousseau?\n(i) Rousseau is referred as the prophet of the French Revolution.\n(ii) He wrote the work ‘The Social Contract’.\n(iii) Rousseau is referred as the founder of Romanticism.",
+    "optionA": "Only (ii) & (iii)",
+    "optionB": "Only (i) & (ii)",
+    "optionC": "All of the above (i), (ii) & (iii)",
+    "optionD": "Only (i) & (iii)",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "054-2026-E-Q8",
+    "paperId": "054-2026-E",
+    "questionNumber": 8,
+    "questionText": "What political party was co-founded by Thomas Jefferson?",
+    "optionA": "Federalist",
+    "optionB": "Whigs",
+    "optionC": "Torry",
+    "optionD": "Democratic-Republicans",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "054-2026-E-Q9",
+    "paperId": "054-2026-E",
+    "questionNumber": 9,
+    "questionText": "Who wrote the influential pamphlet What is the Third Estate?",
+    "optionA": "Montesquieu",
+    "optionB": "Montesquieu II",
+    "optionC": "Voltaire",
+    "optionD": "Abbe Sieyes",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "054-2026-E-Q10",
+    "paperId": "054-2026-E",
+    "questionNumber": 10,
+    "questionText": "French society in the 18thCentury was divided into three estates, and only members of the ______ estate paid taxes.",
+    "optionA": "Third",
+    "optionB": "First",
+    "optionC": "Five",
+    "optionD": "All of the above",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2026-E-Q10",
+    "paperId": "043-2026-E",
+    "questionNumber": 10,
+    "questionText": "Which British Prime Minister is most closely associated with the policy of appeasement towards Nazi Germany ?",
+    "optionA": "Ramsay MacDonald",
+    "optionB": "Neville Chamberlain",
+    "optionC": "Clement Attlee",
+    "optionD": "Winston Churchill",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "003-2026-E-Q4",
+    "paperId": "003-2026-E",
+    "questionNumber": 4,
+    "questionText": "Who was the King of England during time of the Glorious Revolution in 1688?",
+    "optionA": "Oliver Cromwell",
+    "optionB": "Charles II",
+    "optionC": "William of Orange",
+    "optionD": "James II",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "003-2026-E-Q5",
+    "paperId": "003-2026-E",
+    "questionNumber": 5,
+    "questionText": "Who drafted The Declaration of Independence after American War of Independence?",
+    "optionA": "George Washington",
+    "optionB": "Thomas Jefferson",
+    "optionC": "James Madison",
+    "optionD": "Alexander Hamilton",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "174-2025-E-Q3",
+    "paperId": "174-2025-E",
+    "questionNumber": 3,
+    "questionText": "‘Marianne’ was a symbol of national unity and liberty which became prominent during the :",
+    "optionA": "French Revolution",
+    "optionB": "Russian Revolution",
+    "optionC": "Industrial Revolution",
+    "optionD": "American War of Independence",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "122-2025-E-Q1",
+    "paperId": "122-2025-E",
+    "questionNumber": 1,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "122-2025-E-Q1.webp?v=ae7be9fc968e",
+        "w": 1043,
+        "h": 552
+      }
+    ],
+    "medium": "E"
+  },
+  {
+    "id": "122-2025-E-Q2",
+    "paperId": "122-2025-E",
+    "questionNumber": 2,
+    "questionText": "Arrange the following events in chronological order and select the correct answer from the codes given below:\n(a) Native Americans protested against the British Parliament’s tax on tea at Boston Harbour by throwing 342 chests of tea into the sea\n(b) The Toleration Act granted religious freedom to all religious groups, including Protestants in England\n(c) The Declaration of the Rights of Man and the Citizen was prepared based on a variety of Enlightenment ideas and the political philosophy of John Locke and Montesquieu\n(d) The National Assembly formed by the third estate and some sympathetic clergy held their meeting in an indoor tennis court and vowed to stay together to write a constitution",
+    "optionA": "(b), (a), (d), (c)",
+    "optionB": "(b), (a), (c), (d)",
+    "optionC": "(a), (b), (d), (c)",
+    "optionD": "(d), (b), (c), (a)",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "119-2025-E-Q5",
+    "paperId": "119-2025-E",
+    "questionNumber": 5,
+    "questionText": "Which of the following statements regarding the impact of the French Revolution was wrong?",
+    "optionA": "End of autocratic rule of Bourbon Kings",
+    "optionB": "Little improvement in the condition of middle class",
+    "optionC": "Decline in the supremacy of the Church",
+    "optionD": "Declaration of Human Rights",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "109-2025-E-Q3",
+    "paperId": "109-2025-E",
+    "questionNumber": 3,
+    "questionText": "What was the main slogan of the Bolsheviks during the revolution?",
+    "optionA": "Liberty Equality Fraternity",
+    "optionB": "Workers of the world",
+    "optionC": "Peace, Land and Bread",
+    "optionD": "Down with the Tsar",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "083-2025-E-Q2",
+    "paperId": "083-2025-E",
+    "questionNumber": 2,
+    "questionText": "Who forwarded the term Cold War in 1945 to mention the diverging interests of USA and Soviet Union ?",
+    "optionA": "Winston Churchill",
+    "optionB": "George Orwell",
+    "optionC": "Vladimir Lenin",
+    "optionD": "George F. Kennady",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "083-2025-E-Q4",
+    "paperId": "083-2025-E",
+    "questionNumber": 4,
+    "questionText": "Which port in China was considered the only authorized port for international exchange unit in the mid-19th century ?",
+    "optionA": "Shanghai",
+    "optionB": "Canton",
+    "optionC": "Shenzhen",
+    "optionD": "Hong Kong",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "083-2025-E-Q5",
+    "paperId": "083-2025-E",
+    "questionNumber": 5,
+    "questionText": "What played leading role in India’s foreign policy, in the context of Cold War confrontation ?",
+    "optionA": "ASEAN",
+    "optionB": "SAARC",
+    "optionC": "NAM",
+    "optionD": "IORA",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "072-2025-E-Q9",
+    "paperId": "072-2025-E",
+    "questionNumber": 9,
+    "questionText": "Match the following events and movements and find out the correct answer from the choices given:\na) Stamp Act | i) Great Revolution of England\nb) Tennis Court Oath | ii) American Revolution\nc) Bill of Rights | iii) Russian Revolution\nd) Treaty of Brest-Litovsk | iv) French Revolution",
+    "optionA": "a – ii, b – iv, c – iii, d – i",
+    "optionB": "a – ii, b – iii, c – iv, d – i",
+    "optionC": "a – iv, b – i, c – ii, d – iii",
+    "optionD": "a – ii, b – iv, c – i, d – iii",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "072-2025-E-Q10",
+    "paperId": "072-2025-E",
+    "questionNumber": 10,
+    "questionText": "Which of the following leaders were the signatories of Atlantic Charter?\ni) Franklin D. Roosevelt\nii) Joseph Stalin\niii) Winston Churchill\niv) Chiang Kai-Shek\nSelect the correct answer from the codes given below:",
+    "optionA": "Only (i & ii)",
+    "optionB": "Only (i & iii)",
+    "optionC": "Only (i, ii & iii)",
+    "optionD": "Only (ii, iii & iv)",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "060-2025-E-Q5",
+    "paperId": "060-2025-E",
+    "questionNumber": 5,
+    "questionText": "Identify the false statement/statements among the following.\ni. Ho Chi Minh established the Democratic Republic of Vietnam.\nii. Ngo Dinh Diem was the dictator of South Vietnam.\niii. Vietnam war was a great success for the US.\niv. In 1954, French rule in Vietnam came to an end.",
+    "optionA": "ii",
+    "optionB": "iv",
+    "optionC": "iii",
+    "optionD": "All of the above",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "056-2025-E-Q1",
+    "paperId": "056-2025-E",
+    "questionNumber": 1,
+    "questionText": "Which among the following events is/are associated with the Cold War?\n(i) Cuban Missile Crisis\n(ii) Pearl Harbor Attack\n(iii) Vietnam War\n(iv) The formation of NATO\n(v) The Munich Conference",
+    "optionA": "Only (i), (iii) and (iv)",
+    "optionB": "Only (i), (ii) and (v)",
+    "optionC": "Only (i), (iii) and (v)",
+    "optionD": "Only (i), (ii) and (iv)",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "056-2025-E-Q5",
+    "paperId": "056-2025-E",
+    "questionNumber": 5,
+    "questionText": "Which of these statements on the Russian Revolution is/are true?\n(i) The ‘Soviet’ was a body of workers’ representatives set upto conduct strikes.\n(ii) The final goal of the Bolsheviks was not the establishment of socialism but the establishment of a republic.\n(iii) The first act of the Lenin government was the adoption of the Decree on Peace by which Russia withdrew from the First World War at the cost of losing many of her territories.\n(iv) The Romanovs were the only dynasty to fall during the First World War.",
+    "optionA": "Only (i) and (ii)",
+    "optionB": "Only (i) and (iii)",
+    "optionC": "Only (i) and (iv)",
+    "optionD": "None of the above",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "056-2025-E-Q8",
+    "paperId": "056-2025-E",
+    "questionNumber": 8,
+    "questionText": "Which among the following is/are the aim of the UNO?\n(i) To maintain international peace and security.\n(ii) To develop friendly relations among nations.\n(iii) To achieve international cooperation in solving international problems.\n(iv) Promoting respect for human rights and fundamental freedoms.",
+    "optionA": "Only (i), (ii) and (iii)",
+    "optionB": "Only (ii), (iii) and (iv)",
+    "optionC": "Only (i), (iii) and (iv)",
+    "optionD": "All the above",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "155-2024-E-Q8",
+    "paperId": "155-2024-E",
+    "questionNumber": 8,
+    "questionText": "Which of the following sequences is not correct when considering the comments or quotations of the leaders during the French Revolution?",
+    "optionA": "‘‘Oh! Liberty, what crimes are committed in thy name’’ : Madam Rolland",
+    "optionB": "‘‘A mad dog! That I may be! but elect me and despotism and privilege will die of my bite’’ : Comte De Mirabeau",
+    "optionC": "‘‘Terror is only justice, more inexorable and therefore virtue’s true child’’ : Maximilien Robespierre",
+    "optionD": "‘‘Not only France but we can make a heaven of the entire world on the principles of Rousseau’’ : Jean-Paul Marat",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "152-2024-E-Q1",
+    "paperId": "152-2024-E",
+    "questionNumber": 1,
+    "questionText": "Which of the following statements is/are correct about the Taiping Revolution ?\ni. The greatest of upheavals which has toppled the ruling class.\nii. It lasted from 1850 to 1864, ranging over sixteen provinces and destroying more than 600 cities.\niii. It freed China from British domination.",
+    "optionA": "Only i and ii",
+    "optionB": "Only iii",
+    "optionC": "Only i and iii",
+    "optionD": "All of the above (i, ii and iii)",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "152-2024-E-Q2",
+    "paperId": "152-2024-E",
+    "questionNumber": 2,
+    "questionText": "Which of the following statements is/are correct about French Revolution ?\ni. The French Revolution constitutes the crowning achievement of a long economic and social revolution that made the bourgeoisie the matter of the world.\nii. The Revolution of 1789 – 1794 marked the advent of modern society-bourgeois and capitalist in the history of France.\niii. It brought an end to British domination in France.",
+    "optionA": "Only iii",
+    "optionB": "Only ii",
+    "optionC": "Only i and ii",
+    "optionD": "None of the above (i, ii and iii)",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "149-2024-E-Q4",
+    "paperId": "149-2024-E",
+    "questionNumber": 4,
+    "questionText": "Which of the following leaders were not associated with Nehru in fostering the Non-Aligned Movement, one of the basic principles of India’s foreign policy?",
+    "optionA": "Sukarno",
+    "optionB": "Chou En-Lai",
+    "optionC": "Gamal Abdul Nasser",
+    "optionD": "Marshall Tito",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "149-2024-E-Q5",
+    "paperId": "149-2024-E",
+    "questionNumber": 5,
+    "questionText": "Arrange the following revolutions in the order of their occurrence.\n(i) French Revolution\n(ii) Great Revolution in England\n(iii) Chinese Revolution\n(iv) Russian Revolution\nSelect the correct answer from the codes given below :",
+    "optionA": "(i), (ii), (iii), (iv)",
+    "optionB": "(iv), (iii), (ii), (i)",
+    "optionC": "(ii), (i), (iv), (iii)",
+    "optionD": "(i), (ii), (iv), (iii)",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "127-2024-E-Q3",
+    "paperId": "127-2024-E",
+    "questionNumber": 3,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "127-2024-E-Q3.webp?v=802e596d0073",
+        "w": 975,
+        "h": 205
+      }
+    ],
+    "medium": "E"
+  },
+  {
+    "id": "047-2024-E-Q8",
+    "paperId": "047-2024-E",
+    "questionNumber": 8,
+    "questionText": "Among the following statements which is/are not correct ?\n1) Reign of Terror was related to French Revolution.\n2) Bloody Sunday is related to American Revolution.\n3) Glorious Revolution in England took place in1688.\n4) Nationalist Revolution broke out in China in 1949.",
+    "optionA": "Only (1 and 3 )",
+    "optionB": "Only (2 and 4)",
+    "optionC": "Only (3)",
+    "optionD": "All of the above (1, 2, 3 and 4)",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "038-2024-E-Q8",
+    "paperId": "038-2024-E",
+    "questionNumber": 8,
+    "questionText": "The war criminals of the Second World War were put to trial in :",
+    "optionA": "Pittsburgh",
+    "optionB": "Peitersburg",
+    "optionC": "Gettysburg",
+    "optionD": "Nuremberg",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "038-2024-E-Q9",
+    "paperId": "038-2024-E",
+    "questionNumber": 9,
+    "questionText": "During the 18th Century who among the following philosophers said these famous words?\n“Man is born free but everywhere in chains” :",
+    "optionA": "Jean Jacques Rousseau",
+    "optionB": "Voltaire",
+    "optionC": "Baron de Montesquieu",
+    "optionD": "Denis Diderot",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "160-2023-E-Q6",
+    "paperId": "160-2023-E",
+    "questionNumber": 6,
+    "questionText": "Deterrence relationship between superpowers means;\ni. Both sides have the capacity to retaliate against an attack and to cause so much destruction that neither can afford to initiate war\nii. Superpowers maintained arms control by signing agreements within a decade\niii. A policy of staying out of war and not helping to end a war\niv. It is a condition of extreme unfriendliness",
+    "optionA": "Both i and ii are correct",
+    "optionB": "Both i and iii are correct",
+    "optionC": "Only i is correct",
+    "optionD": "Only iv is correct",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "097-2023-E-Q4",
+    "paperId": "097-2023-E",
+    "questionNumber": 4,
+    "questionText": "Which organization of the UNO is known as the “Town Meeting of the World” ?",
+    "optionA": "The Trusteeship Council",
+    "optionB": "The Secretariat",
+    "optionC": "The Security Council",
+    "optionD": "The General Assembly",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "076-2023-E-Q5",
+    "paperId": "076-2023-E",
+    "questionNumber": 5,
+    "questionText": "Which of the following is/are related to the Russian Revolution of 1917 ?\n1. Autocratic rule of Tsars\n2. Boston Tea party\n3. Formation of socialist parties\n4. Stamp acts\nSelect the correct answer using the code given below :",
+    "optionA": "1 and 2 only",
+    "optionB": "1 and 3 only",
+    "optionC": "2 and 4 only",
+    "optionD": "1, 2, 3 and 4",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "060-2023-E-Q5",
+    "paperId": "060-2023-E",
+    "questionNumber": 5,
+    "questionText": "Which of the following is/are related to American War of Independence ?\ni. Divine Right Theory of Kingship\nii. Boston Protests\niii. Intolerable Acts\nSelect the correct answer using the code given below.",
+    "optionA": "i and ii only",
+    "optionB": "iii only",
+    "optionC": "ii and iii only",
+    "optionD": "i, ii and iii",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "047-2023-E-Q8",
+    "paperId": "047-2023-E",
+    "questionNumber": 8,
+    "questionText": "‘The Fall of Bastille’ is associated with which Revolution ?",
+    "optionA": "French Revolution",
+    "optionB": "Russian Revolution",
+    "optionC": "English Revolution",
+    "optionD": "American War of Independence",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "037-2023-E-Q7",
+    "paperId": "037-2023-E",
+    "questionNumber": 7,
+    "questionText": "Who led the historic Long March in China ?",
+    "optionA": "Chiang Kai Shek",
+    "optionB": "Sun Yat Sen",
+    "optionC": "Mao Tse Tung",
+    "optionD": "Yuan Shikai",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "031-2023-E-Q9",
+    "paperId": "031-2023-E",
+    "questionNumber": 9,
+    "questionText": "Facts about the causes of Second World War.\ni. Rearmament and appeasement.\nii. Militarism, imperialism and colonialism.\niii. Munich Pacts and Decisions.\niv. Italian Polish Corridor attack.",
+    "optionA": "i, ii, iii are correct",
+    "optionB": "ii, iii, iv are correct",
+    "optionC": "ii and iv are correct",
+    "optionD": "i and iii are correct",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "130-2022-E-Q5",
+    "paperId": "130-2022-E",
+    "questionNumber": 5,
+    "questionText": "Find out the correctly matched details regarding some major World Organizations listed below.\ni. The League of Nations – Woodrow Wilson – Treaty of Versailles.\nii. The United Nations – Franklin D. Roosevelt – The Atlantic Charter.\niii. The Commonwealth of Nations – Arthur James Balfour – Statute of Westminster",
+    "optionA": "All of the above",
+    "optionB": "i and ii only",
+    "optionC": "ii and iii only",
+    "optionD": "None of the above",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "127-2022-E-Q6",
+    "paperId": "127-2022-E",
+    "questionNumber": 6,
+    "questionText": "Who preceded Yuri Andropov as the leader in the Government of U.S.S.R. ?",
+    "optionA": "Nikita Khrushchev",
+    "optionB": "Konstantin Chernenko",
+    "optionC": "Leonid Brezhnev",
+    "optionD": "Mikhail Gorbachev",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2022-E-Q3",
+    "paperId": "123-2022-E",
+    "questionNumber": 3,
+    "questionText": "Which of the following statement is/are correct about cause of French Revolution ?\ni. The inability of King to carry forward centralised administrative processes.\nii. Tension between the nobles of the robe and the nobles of the sword.\niii. Peasant had to give the fee called banalities.\niv. Physiocrats were against monarchical absolutism.",
+    "optionA": "Only i and iv",
+    "optionB": "Only i and iii",
+    "optionC": "Only ii and iii",
+    "optionD": "All of the above (i, ii, iii and iv)",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "123-2022-E-Q4",
+    "paperId": "123-2022-E",
+    "questionNumber": 4,
+    "questionText": "Revolutionary Catechism was written by",
+    "optionA": "Lenin",
+    "optionB": "Bakunin",
+    "optionC": "Sergi Nechaev",
+    "optionD": "Stalin",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "120-2022-E-Q5",
+    "paperId": "120-2022-E",
+    "questionNumber": 5,
+    "questionText": "The wrong statement relating to formation of United Nations Organization.\ni. The draft charted was then discussed, modified, improved and finally signed by representatives of fifty states at the San Francisco Conference in April-June 1945.\nii. Under Article 24, members confer on the Security Council primary responsibility for the maintenance of international peace and security.\niii. The Norwegian Foreign Minister Trygvelie was elected as First Secretary General.\niv. The United Nations non permanent members also enjoyed veto power.",
+    "optionA": "Only i, ii, iii are correct",
+    "optionB": "Only iv is correct",
+    "optionC": "Only i and ii are correct",
+    "optionD": "Only i and iii are correct",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "118-2022-E-Q4",
+    "paperId": "118-2022-E",
+    "questionNumber": 4,
+    "questionText": "Consider the following statements :\nThe American Revolution of 1776 precipitated into serious and open conflict against Great Britain because\ni. The Americans opted to go outside the British empire and its controlling system.\nii. The Americans were inspired by democracy and republicanism.\niii. The British Government in the colonies treated Americans as subjects of British monarchs.\niv. The Americans desired freedom from Britain.\nWhich of the statements given above is/are correct ? Select the answer from the options given below.",
+    "optionA": "Only ii and iv",
+    "optionB": "Only i and iii",
+    "optionC": "Only i and ii",
+    "optionD": "All of the above",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "118-2022-E-Q5",
+    "paperId": "118-2022-E",
+    "questionNumber": 5,
+    "questionText": "Consider the following statements :\nThe pre-revolutionary France was characterised by feudal economy and society because of\ni. Existing royal absolutism.\nii. Prevailing government corruption.\niii. Division of French economy and society into orders or estates.\niv. The formation of the National Assembly.\nWhich of the statements given above is/are correct ? Select the answer from the options given below.",
+    "optionA": "Only ii and iv",
+    "optionB": "Only iii",
+    "optionC": "Only i",
+    "optionD": "None of the above",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "116-2022-E-Q5",
+    "paperId": "116-2022-E",
+    "questionNumber": 5,
+    "questionText": "The Second American Continental Congress in 1775 was held at",
+    "optionA": "New York",
+    "optionB": "Philadelphia",
+    "optionC": "Washington",
+    "optionD": "San Francisco",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "116-2022-E-Q6",
+    "paperId": "116-2022-E",
+    "questionNumber": 6,
+    "questionText": "Who wrote the book ‘The Spirit of Laws’ ?",
+    "optionA": "Montesquieu",
+    "optionB": "Voltaire",
+    "optionC": "Rousseau",
+    "optionD": "Thomas Paine",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "116-2022-E-Q7",
+    "paperId": "116-2022-E",
+    "questionNumber": 7,
+    "questionText": "Name the treaty through which Russia withdraw from First World War.",
+    "optionA": "Treaty of St. Petersburg",
+    "optionB": "Treaty of Brest Litovsk",
+    "optionC": "Treaty of Versailles",
+    "optionD": "Treaty of St. Germain",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "075-2021-E-Q7",
+    "paperId": "075-2021-E",
+    "questionNumber": 7,
+    "questionText": "Which of the following statement/s is/are true ?\ni. ‘Sugar Act’ was related with American Revolution.\nii. ‘Green Ribbon Club’ was associated with English Revolution.\niii. ‘Three People’s Principles’ were associated with Chinese Revolution.\niv. ‘Ten Days That Shook The World’ was associated with French Revolution.",
+    "optionA": "i, ii and iii",
+    "optionB": "i, ii and iv",
+    "optionC": "ii, iii and iv",
+    "optionD": "Only iv",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "075-2021-E-Q8",
+    "paperId": "075-2021-E",
+    "questionNumber": 8,
+    "questionText": "Which one of the following statement/s about UNO is/are not true ?\ni. UNO was based on the concept of National sovereignty and Big power co-operation.\nii. The purpose of UNO is defined in Article I of the UN Charter.\niii. WTO (World Trade Organisation) is a specialised agency of UNO.\niv. UNO was formed to maintain international peace and security.",
+    "optionA": "i, ii and iii",
+    "optionB": "i, iii and iv",
+    "optionC": "ii, iii and iv",
+    "optionD": "Only iii",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "075-2021-E-Q9",
+    "paperId": "075-2021-E",
+    "questionNumber": 9,
+    "questionText": "Consider the following statements, which one is correct ?\ni. Tennis Court Oath was related with French Revolution.\nii. ‘Taille’, ‘tithe’ and ‘gabelle’ were terms denoting taxes prevailed in France during French Revolution.\niii. “The Friend of our Country” was a journal of rebels during the French Revolution.\niv. ‘Pride’s Purge’ was connected with French Revolution.",
+    "optionA": "i, ii and iv",
+    "optionB": "i, ii and iii",
+    "optionC": "ii, iii and iv",
+    "optionD": "i, iii and iv",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "096-2021-E-Q7",
+    "paperId": "096-2021-E",
+    "questionNumber": 7,
+    "questionText": "Among the following combinations which one correctly represents the effects of World War I ?",
+    "optionA": "Collapse of Habsburg Empire, Russian Revolution, United Nations",
+    "optionB": "Russian Revolution, United Nations, Revolt of Germany",
+    "optionC": "Collapse of Habsburg Empire, Russian Revolution, League of Nations",
+    "optionD": "Revolt of Germany, Collapse of Habsburg, United Nations",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "096-2021-E-Q8",
+    "paperId": "096-2021-E",
+    "questionNumber": 8,
+    "questionText": "Read the following statements and then choose the correct answer.\nStatement 1 : French Revolution began as an assertion of National Sovereignty.\nStatement 2 : The National Assembly in 1790 demanded that France could never make war except in self-defence.",
+    "optionA": "Both are true",
+    "optionB": "Only Statement 1 is true",
+    "optionC": "Only Statement 2 is true",
+    "optionD": "Both are false",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "096-2021-E-Q9",
+    "paperId": "096-2021-E",
+    "questionNumber": 9,
+    "questionText": "The idea of abandonment of parliamentary democracy in favour of a ‘dictatorship of the proletariat’ was associated with",
+    "optionA": "American Revolution",
+    "optionB": "French Revolution",
+    "optionC": "Russian Revolution",
+    "optionD": "None of the above",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "038-2026-OL-Q4",
+    "paperId": "038-2026-OL",
+    "questionNumber": 4,
+    "questionText": "The name of the royal palace that was attached by the mob on Oct. 6th, 1789, leading to the return of the royal family to pairs?\ni. Tuileries Palace\nii. Palace of Verssailes\niii. Luxemburg Palace\niv. Palace of Fountainebleau",
+    "optionA": "i",
+    "optionB": "ii",
+    "optionC": "iii",
+    "optionD": "iv",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "038-2026-OL-Q5",
+    "paperId": "038-2026-OL",
+    "questionNumber": 5,
+    "questionText": "What was the name of Mao Zedong's programme for purging capitalist and traditional element from Chinese Society?\ni. New Economic Policy\nii. Cultural Revolution\niii. Yellow Revolution\niv. Great Leap Forward",
+    "optionA": "i",
+    "optionB": "iii",
+    "optionC": "ii",
+    "optionD": "iv",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "102-2024-M-Q3",
+    "paperId": "102-2024-M",
+    "questionNumber": 3,
+    "questionText": "Who was the elected chairman of the United Nations Commission on Korea in 1947?",
+    "optionA": "V.K. Krishna Menon",
+    "optionB": "K.M. Panikkar",
+    "optionC": "K.P.S. Menon",
+    "optionD": "Capt. Lakshmi",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "102-2024-M-Q4",
+    "paperId": "102-2024-M",
+    "questionNumber": 4,
+    "questionText": "Consider the following events in Second World War. Which of the following is/are correct?\n(i) The term ‘Phoney war’ was coined by the American Press.\n(ii) The German invasion of Poland was called Operation Barbarossa.\n(iii) The battle of Britain proved that Germans were not invincible.\n(iv) Japan attacked Pearl Harbor on 7th December, 1940.",
+    "optionA": "Only (i) and (ii)",
+    "optionB": "Only (iii) and (iv)",
+    "optionC": "Only (ii) and (iv)",
+    "optionD": "Only (i) and (iii)",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "106-2022-M-Q5",
+    "paperId": "106-2022-M",
+    "questionNumber": 5,
+    "questionText": "‘The Declaration of the Rights of Man and of the Citizen’ is associated with :",
+    "optionA": "English Revolution",
+    "optionB": "American War of Independence",
+    "optionC": "Chinese Revolution",
+    "optionD": "French Revolution",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "035-2019-E-Q6",
+    "paperId": "035-2019-E",
+    "questionNumber": 6,
+    "questionText": "Which country did Nazi party come in to power in 1933?",
+    "optionA": "Italy",
+    "optionB": "Germany",
+    "optionC": "Spain",
+    "optionD": "France",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "131-2017-E-Q62",
+    "paperId": "131-2017-E",
+    "questionNumber": 62,
+    "questionText": "The first Non-Alignment Summit was held at",
+    "optionA": "Brion",
+    "optionB": "Belgrade",
+    "optionC": "Bandung",
+    "optionD": "Delhi",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "054-2017-E-Q28",
+    "paperId": "054-2017-E",
+    "questionNumber": 28,
+    "questionText": "26 July movement is associated with",
+    "optionA": "Fidel Castro",
+    "optionB": "Mussolini",
+    "optionC": "Simon Bolivar",
+    "optionD": "Hitler",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "093-2026-E-Q2",
+    "paperId": "093-2026-E",
+    "questionNumber": 2,
+    "questionText": "Match List – I with List – II and select the correct answer by using the codes given below.\nList – I | List – II\n1. Stroming of the Bastille prison | a. June, 1789\n2. Oath of the Tennis Court | b. July, 1789\n3. The Declaration of the Rights of Man, and of the Citizen | c. January, 1793\n4. Execution of Louis XVI | d. August, 1789",
+    "optionA": "1-a, 2-b, 3-c, 4-d",
+    "optionB": "1-b, 2-c, 3-d, 4-a",
+    "optionC": "1-b, 2-a, 3-d, 4-c",
+    "optionD": "1-a, 2-d, 3-b, 4-c",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "126-2026-OL-Q3",
+    "paperId": "126-2026-OL",
+    "questionNumber": 3,
+    "questionText": "Match List – I with List – II and select the correct answer from the codes given below.\nList – I | List – II\na. Glorious Revolution | i. Louis XVI\nb. French Revolution | ii. Puyi\nc. Russian Revolution | iii. James II\nd. Chinese Revolution | iv. Nicholas II",
+    "optionA": "a – iv, b – iii, c – ii, d – i",
+    "optionB": "a – iii, b – iv, c – i, d – ii",
+    "optionC": "a – ii, b – i, c – iv, d – iii",
+    "optionD": "a – iii, b – i, c – iv, d – ii",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "141-2026-OL-Q3",
+    "paperId": "141-2026-OL",
+    "questionNumber": 3,
+    "questionText": "Arrange the following events in the chronological order\ni. American Revolution\nii. Russian Revolution\niii. English Revolution\niv. French Revolution",
+    "optionA": "ii, i, iv, iii",
+    "optionB": "i, iv, ii, iii",
+    "optionC": "iii, i, iv, ii",
+    "optionD": "iv, iii, i, ii",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "141-2026-OL-Q4",
+    "paperId": "141-2026-OL",
+    "questionNumber": 4,
+    "questionText": "Match the following with the correct Options.\na. Josip Broz Tito | 1. Egypt\nb. Jawaharlal Nehru | 2. Indonesia\nc. Gamal Abdel Nasser | 3. India\nd. Sukarno | 4. Yugoslavia",
+    "optionA": "a-4, b-3, c-1, d-2",
+    "optionB": "a-3, b-4, c-2, d-1",
+    "optionC": "a-2, b-1, c-3, d-4",
+    "optionD": "a-1, b-4, c-3, d-2",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "174-2026-OL-Q3",
+    "paperId": "174-2026-OL",
+    "questionNumber": 3,
+    "questionText": "Arrange the following in chronological order:\nI. COVID-19 Pandemic\nII. Arab Spring\nIII. Russian Invasion of Ukraine\nIV. Brexit Referendum",
+    "optionA": "II-IV-I-III",
+    "optionB": "IV-II-I-III",
+    "optionC": "II-I-IV-III",
+    "optionD": "I-II-IV-III",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "174-2026-OL-Q6",
+    "paperId": "174-2026-OL",
+    "questionNumber": 6,
+    "questionText": "The secret police force established by Lenin in December 1917 to eliminate political opponents and counter-revolutionaries was known as:",
+    "optionA": "KGB",
+    "optionB": "Cheka",
+    "optionC": "NKVD",
+    "optionD": "Gestapo",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "017-2025-OL-Q4",
+    "paperId": "017-2025-OL",
+    "questionNumber": 4,
+    "questionText": "Oath of Tennis Court was related to which among the following revolutions?",
+    "optionA": "French Revolution",
+    "optionB": "Cuban Revolution",
+    "optionC": "Chineese Revolution",
+    "optionD": "Russian Revolution",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "087-2025-OL-Q8",
+    "paperId": "087-2025-OL",
+    "questionNumber": 8,
+    "questionText": "Identify the statements related to the Non-Aligned Movement from the following :\n(i) It was formally formed in Belgrade in 1961\n(ii) The countries that were expelled from the Belgrade Conference of 1961 were : China, Turkey, Philipines etc.\n(iii) The 27-point declaration, which is the basic document of the Non-Aligned Movement, was adopted at the Belgrade Conference",
+    "optionA": "Statement (i) and (ii) are true but (iii) is false",
+    "optionB": "Statement (i) and (iii) are true but (ii) is false",
+    "optionC": "Statement (ii) and (iii) are true but (i) is false",
+    "optionD": "Statement three ((i), (ii), (iii)) are true",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "103-2025-OL-Q1",
+    "paperId": "103-2025-OL",
+    "questionNumber": 1,
+    "questionText": "Consider the following statements about cold war and arrange it in chronological order.\n(i) The Marshall plan\n(ii) The Cominform\n(iii) The Truman Doctrine\n(iv) The Berlin Blockade and airlift",
+    "optionA": "(i), (ii), (iii), (iv)",
+    "optionB": "(i), (ii), (iv), (iii)",
+    "optionC": "(iii), (i), (iv), (ii)",
+    "optionD": "(iii), (i), (ii), (iv)",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "102-2024-OL-Q9",
+    "paperId": "102-2024-OL",
+    "questionNumber": 9,
+    "questionText": "Niyander Valley is located in which of the following :\n(i) Germany\n(ii) China\n(iii) Africa\n(iv) India",
+    "optionA": "Only (i)",
+    "optionB": "Only (ii)",
+    "optionC": "Only (iii)",
+    "optionD": "All the above (i), (ii), (iii) and (iv)",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "115-2024-OL-Q6",
+    "paperId": "115-2024-OL",
+    "questionNumber": 6,
+    "questionText": "Assertion (A) : The Reign of Terror was a period during the French Revolution characterized by extreme violence and mass executions.\nReason (R) : The Reign of Terror was initiated to eliminate counter-revolutionaries and protect the newly established Republic.",
+    "optionA": "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+    "optionB": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "optionC": "(A) is true, but (R) is false",
+    "optionD": "(A) is false, but (R) is true",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "006-2023-OL-Q8",
+    "paperId": "006-2023-OL",
+    "questionNumber": 8,
+    "questionText": "No taxation without representation was the motto used in which revolution?",
+    "optionA": "French Revolution",
+    "optionB": "English Revolution",
+    "optionC": "Chinese Revolution",
+    "optionD": "American War of Independence",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "072-2023-OL-Q5",
+    "paperId": "072-2023-OL",
+    "questionNumber": 5,
+    "questionText": "Which of the following is/are related to the French Revolution?\n(1) A watershed movement in modern history.\n(2) The siege of the Bastille\n(3) Jean-Jacques Rousseau is consider the father of the Revolution\n(4) Tennis Court Oath\nSelect the correct answer using the code given below :",
+    "optionA": "(1), (2) and (3)",
+    "optionB": "(2), (3) and (4)",
+    "optionC": "(4) only",
+    "optionD": "(1), (2), (3) and (4)",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "082-2023-OL-Q1",
+    "paperId": "082-2023-OL",
+    "questionNumber": 1,
+    "questionText": "Consider the following events of second world war;\ni. Yalta Conference\nii. Teheran Meeting\niii. Casablanca Conference\niv. Dumbarton Oaks Conference\nSelect the correct chronological order of events from the codes given below :",
+    "optionA": "iii, ii, iv, i",
+    "optionB": "ii, iv, iii, i",
+    "optionC": "iv, iii, i, ii",
+    "optionD": "i, iv, iii, ii",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "094-2023-OL-Q5",
+    "paperId": "094-2023-OL",
+    "questionNumber": 5,
+    "questionText": "Which of the following is/are not related to Great Revolution in England?\n(1) The storming of the Bastille\n(2) Bloodless Revolution\n(3) Toleration Act\n(4) Continental Congress\nSelect the correct answer using the code given below :",
+    "optionA": "(1) and (2) only",
+    "optionB": "(2) and (3) only",
+    "optionC": "(3) and (4) only",
+    "optionD": "(1) and (4) only",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "100-2023-OL-Q2",
+    "paperId": "100-2023-OL",
+    "questionNumber": 2,
+    "questionText": "Who is known as the ''Prophet of the French Revolution''?",
+    "optionA": "Adam Smith",
+    "optionB": "Montesquieu",
+    "optionC": "Voltaire",
+    "optionD": "Rousseau",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "100-2023-OL-Q3",
+    "paperId": "100-2023-OL",
+    "questionNumber": 3,
+    "questionText": "The Bill of Rights was passed in the year",
+    "optionA": "1689",
+    "optionB": "1701",
+    "optionC": "1694",
+    "optionD": "1695",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "100-2023-OL-Q5",
+    "paperId": "100-2023-OL",
+    "questionNumber": 5,
+    "questionText": "Which of the following was known as the second ''Magna Carta'' in English History?",
+    "optionA": "Religious Toleration Act",
+    "optionB": "The Petition of Rights",
+    "optionC": "The Act of Settlement",
+    "optionD": "The Bill of Rights",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "100-2023-OL-Q6",
+    "paperId": "100-2023-OL",
+    "questionNumber": 6,
+    "questionText": "Who wrote the book ''The Spirit of Laws''?",
+    "optionA": "Montesquieu",
+    "optionB": "Voltaire",
+    "optionC": "Rousseau",
+    "optionD": "John Lock",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "103-2023-OL-Q5",
+    "paperId": "103-2023-OL",
+    "questionNumber": 5,
+    "questionText": "The Bourbon King of France who declared 'I am the state' is?",
+    "optionA": "Louis XV",
+    "optionB": "Louis XVI",
+    "optionC": "Louis XIV",
+    "optionD": "Louis IX",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "103-2023-OL-Q6",
+    "paperId": "103-2023-OL",
+    "questionNumber": 6,
+    "questionText": "Which among the following was not a cause of American Revolution?",
+    "optionA": "Stamp Act of 1765",
+    "optionB": "Tea Act of 1773",
+    "optionC": "Town Send Acts",
+    "optionD": "Charter of 1830",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "103-2023-OL-Q7",
+    "paperId": "103-2023-OL",
+    "questionNumber": 7,
+    "questionText": "Long March was conducted in China under the leadership of?",
+    "optionA": "Sun-Yat Sen",
+    "optionB": "Chiang Kaishik",
+    "optionC": "Mao-Tse Tung",
+    "optionD": "Yuan Shikai",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "103-2023-OL-Q90",
+    "paperId": "103-2023-OL",
+    "questionNumber": 90,
+    "questionText": "Which of the following is the correct expansion of the abbreviation ''NATO''?",
+    "optionA": "North Atlantic Treaty Organization",
+    "optionB": "National Association of Technical Officers",
+    "optionC": "Northern American Trade Organization",
+    "optionD": "National Air Traffic Operations",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "128-2023-OL-Q96",
+    "paperId": "128-2023-OL",
+    "questionNumber": 96,
+    "questionText": "Who was the ruler of England during the outbreak of Glorious revolution?",
+    "optionA": "James II",
+    "optionB": "Charles I",
+    "optionC": "Charles III",
+    "optionD": "James III",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "140-2023-OL-Q2",
+    "paperId": "140-2023-OL",
+    "questionNumber": 2,
+    "questionText": "The American War of Independence was ended by the Treaty of",
+    "optionA": "The Treaty of Portsmouth",
+    "optionB": "The Treaty of Lausanne",
+    "optionC": "The Treaty of Versailles",
+    "optionD": "The Treaty of Paris",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "140-2023-OL-Q5",
+    "paperId": "140-2023-OL",
+    "questionNumber": 5,
+    "questionText": "Who was the Chariman of the Philadelphia Convention of 1787?",
+    "optionA": "Thomas Jafferson",
+    "optionB": "James Madison",
+    "optionC": "George Washington",
+    "optionD": "Alexander Hamilton",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "103-2025-OL-Q4",
+    "paperId": "103-2025-OL",
+    "questionNumber": 4,
+    "questionText": "Consider the following subsidiary agencies of UNO and their head quaters. Which of the following option is properly matched?\nUN Agencies | Head quarters\n(a) UNESCO | (i) Rome\n(b) UNICEF | (ii) Washington, DC\n(c) FAO | (iii) New York City\n(d) IMF | (iv) Paris",
+    "optionA": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+    "optionB": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+    "optionC": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+    "optionD": "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "082-2023-OL-Q5",
+    "paperId": "082-2023-OL",
+    "questionNumber": 5,
+    "questionText": "Expand NATO",
+    "optionA": "North Atlantic Territories Organization",
+    "optionB": "North Asian Treaty Organization",
+    "optionC": "Non-Alliance Treaty Organization",
+    "optionD": "North Atlantic Treaty Organization",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "005-2022-OL-Q43",
+    "paperId": "005-2022-OL",
+    "questionNumber": 43,
+    "questionText": "The word \"United Nations\" coined by",
+    "optionA": "Winston Churchil",
+    "optionB": "Richard Nixon",
+    "optionC": "Franklin Roosevelt",
+    "optionD": "Abraham Lincon",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "054-2022-OL-Q100",
+    "paperId": "054-2022-OL",
+    "questionNumber": 100,
+    "questionText": "Which of the following countries consist of the Group of seven (G-7)\n(i) China\n(ii) Germany\n(iii) Italy",
+    "optionA": "Only (i)",
+    "optionB": "Only (ii) and (iii)",
+    "optionC": "All of the above (i), (ii) and (iii)",
+    "optionD": "Only (i) and (iii)",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "058-2022-OL-Q98",
+    "paperId": "058-2022-OL",
+    "questionNumber": 98,
+    "questionText": "Which of the following statements about United Nations Organizations is/are correct?\n(i) The UN charter was drawn up in San Francisco in 1945\n(ii) German is one of the official languages of UNO\n(iii) The International Court of Justice has fifteen judges elected for a term of ten years",
+    "optionA": "Only (i)",
+    "optionB": "Only (ii)",
+    "optionC": "Only (iii)",
+    "optionD": "Only (i) and (iii)",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "075-2022-OL-Q2",
+    "paperId": "075-2022-OL",
+    "questionNumber": 2,
+    "questionText": "Name the Roman author and naturalist, died in the volcanic eruption of mount Vesuvius in Italy?",
+    "optionA": "Tacitus",
+    "optionB": "Plutarch",
+    "optionC": "Pliny",
+    "optionD": "Gibbon",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "014-2019-OL-Q18",
+    "paperId": "014-2019-OL",
+    "questionNumber": 18,
+    "questionText": "ILO is situated at",
+    "optionA": "Rome",
+    "optionB": "Geneva",
+    "optionC": "Washington",
+    "optionD": "Paris",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "028-2019-OL-Q42",
+    "paperId": "028-2019-OL",
+    "questionNumber": 42,
+    "questionText": "Istanbul is the modern name of which medieval city?",
+    "optionA": "Kabul",
+    "optionB": "Tokyo",
+    "optionC": "Constantinople",
+    "optionD": "Berlin",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "028-2019-OL-Q43",
+    "paperId": "028-2019-OL",
+    "questionNumber": 43,
+    "questionText": "When did Europeans first reach America?",
+    "optionA": "9th century",
+    "optionB": "11th century",
+    "optionC": "15th century",
+    "optionD": "18th century",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2019-OL-Q64",
+    "paperId": "043-2019-OL",
+    "questionNumber": 64,
+    "questionText": "Who has been appointed as the 9th UN secretary general?",
+    "optionA": "Butros Ghali",
+    "optionB": "Antonio Guterss",
+    "optionC": "Banki Moon",
+    "optionD": "Jorge Sampaio",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "017-2018-OL-Q4",
+    "paperId": "017-2018-OL",
+    "questionNumber": 4,
+    "questionText": "The headquarters of UNESCO",
+    "optionA": "Paris",
+    "optionB": "New York",
+    "optionC": "Rome",
+    "optionD": "Geneva",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2018-OL-Q2",
+    "paperId": "043-2018-OL",
+    "questionNumber": 2,
+    "questionText": "\"I have a dream\" a speech delivered by",
+    "optionA": "Martin Luther King Sr.",
+    "optionB": "Dr. P.J. Abdul Kalam",
+    "optionC": "Martin Luther King Jr.",
+    "optionD": "Gandhiji",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2018-OL-Q7",
+    "paperId": "043-2018-OL",
+    "questionNumber": 7,
+    "questionText": "The Non Alignment Movement was formally launched in",
+    "optionA": "1972",
+    "optionB": "1975",
+    "optionC": "1956",
+    "optionD": "1961",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "043-2018-OL-Q11",
+    "paperId": "043-2018-OL",
+    "questionNumber": 11,
+    "questionText": "The Belgrade Conference was held in September",
+    "optionA": "1952",
+    "optionB": "1960",
+    "optionC": "1951",
+    "optionD": "1961",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "056-2018-OL-Q62",
+    "paperId": "056-2018-OL",
+    "questionNumber": 62,
+    "questionText": "The Great Wall of China was builted by",
+    "optionA": "Shi Huang Ti",
+    "optionB": "Kubla i Khan",
+    "optionC": "Gao Zu",
+    "optionD": "Lin Bang",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "056-2018-OL-Q68",
+    "paperId": "056-2018-OL",
+    "questionNumber": 68,
+    "questionText": "British Broad casting company started in the year",
+    "optionA": "1932",
+    "optionB": "1920",
+    "optionC": "1921",
+    "optionD": "1922",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "004-2017-OL-Q17",
+    "paperId": "004-2017-OL",
+    "questionNumber": 17,
+    "questionText": "Founder of Redcross :",
+    "optionA": "William Booth",
+    "optionB": "Henry Dunan",
+    "optionC": "Beden Powel",
+    "optionD": "Frobel",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "011-2017-OL-Q18",
+    "paperId": "011-2017-OL",
+    "questionNumber": 18,
+    "questionText": "The European country associated with BREXIT",
+    "optionA": "Belgium",
+    "optionB": "Britain",
+    "optionC": "France",
+    "optionD": "Brazil",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "013-2017-OL-Q26",
+    "paperId": "013-2017-OL",
+    "questionNumber": 26,
+    "questionText": "Who was sworn in as the 9th UN Secretary-General?",
+    "optionA": "Ban Ki Moon",
+    "optionB": "Kofi Annan",
+    "optionC": "Antonio Guterres",
+    "optionD": "Boutros Khali",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "014-2017-OL-Q17",
+    "paperId": "014-2017-OL",
+    "questionNumber": 17,
+    "questionText": "The newly elected U.N. Secretary General Antonio Gutterez belongs to which country",
+    "optionA": "Spain",
+    "optionB": "France",
+    "optionC": "Portugal",
+    "optionD": "Argentina",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2017-OL-Q18",
+    "paperId": "015-2017-OL",
+    "questionNumber": 18,
+    "questionText": "Medicins Sans Frontiers International is an organisation based in",
+    "optionA": "New York",
+    "optionB": "London",
+    "optionC": "Rome",
+    "optionD": "Geneva",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "017-2017-OL-Q12",
+    "paperId": "017-2017-OL",
+    "questionNumber": 12,
+    "questionText": "International Atomic Energy Agency (IAEA) was established in the year",
+    "optionA": "1957",
+    "optionB": "1968",
+    "optionC": "1962",
+    "optionD": "1953",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "019-2017-OL-Q17",
+    "paperId": "019-2017-OL",
+    "questionNumber": 17,
+    "questionText": "Fidel Castro, the Cuban revolutionary leader passes on",
+    "optionA": "November 22, 2016",
+    "optionB": "November 23, 2016",
+    "optionC": "November 21, 2016",
+    "optionD": "November 25, 2016",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "023-2017-OL-Q16",
+    "paperId": "023-2017-OL",
+    "questionNumber": 16,
+    "questionText": "In which year, Fedel Castro officially steps down as President of Cuba?",
+    "optionA": "2008",
+    "optionB": "2006",
+    "optionC": "2015",
+    "optionD": "1976",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "029-2017-OL-Q17",
+    "paperId": "029-2017-OL",
+    "questionNumber": 17,
+    "questionText": "Name the US President who coined the term 'United Nations'?",
+    "optionA": "J. F. Kennedy",
+    "optionB": "Franklin D. Roosevelt",
+    "optionC": "George Bush",
+    "optionD": "Bill Clinton",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "030-2017-OL-Q8",
+    "paperId": "030-2017-OL",
+    "questionNumber": 8,
+    "questionText": "The famous remark that John F. Kennedy and Richard M. Nixon lacked 'Political brains' was made in a speech delivered at United Nations by",
+    "optionA": "Fulgencio Batista",
+    "optionB": "Khrushchev",
+    "optionC": "Jawaharlal Nehru",
+    "optionD": "Fidel Castro",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "031-2017-OL-Q19",
+    "paperId": "031-2017-OL",
+    "questionNumber": 19,
+    "questionText": "What is the chronological order of Ronald Trump among the Presidents of America?",
+    "optionA": "43",
+    "optionB": "44",
+    "optionC": "45",
+    "optionD": "46",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "036-2017-OL-Q1",
+    "paperId": "036-2017-OL",
+    "questionNumber": 1,
+    "questionText": "The person who has been appointed as UN women's advocate for gender equality and Women's Empowerment in India",
+    "optionA": "Deepika Padukone",
+    "optionB": "Aiswarya Rai",
+    "optionC": "Aiswarya Rajinikanth",
+    "optionD": "Madhuri Dixit",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "038-2017-OL-Q17",
+    "paperId": "038-2017-OL",
+    "questionNumber": 17,
+    "questionText": "Head Quarters of World Tourism Organisation",
+    "optionA": "Rio",
+    "optionB": "Paris",
+    "optionC": "Madrid",
+    "optionD": "London",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "045-2017-OL-Q7",
+    "paperId": "045-2017-OL",
+    "questionNumber": 7,
+    "questionText": "In which year fidel castro wins revolution in Cuba and becomes Prime Minister?",
+    "optionA": "1959",
+    "optionB": "1962",
+    "optionC": "1976",
+    "optionD": "2006",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "045-2017-OL-Q10",
+    "paperId": "045-2017-OL",
+    "questionNumber": 10,
+    "questionText": "Newly elect, secretary general of UNO, Autonio Gutres was Prime Minister of",
+    "optionA": "Spain",
+    "optionB": "Portugal",
+    "optionC": "Italy",
+    "optionD": "France",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "048-2017-OL-Q19",
+    "paperId": "048-2017-OL",
+    "questionNumber": 19,
+    "questionText": "How many official languages of U.N.O.?",
+    "optionA": "6",
+    "optionB": "7",
+    "optionC": "5",
+    "optionD": "4",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "049-2017-OL-Q5",
+    "paperId": "049-2017-OL",
+    "questionNumber": 5,
+    "questionText": "Prime Minister David cameron resign due to",
+    "optionA": "Fear of parliament impeachment",
+    "optionB": "Lost the majority in cabinet",
+    "optionC": "Brexit",
+    "optionD": "Administrative misconduct",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "049-2017-OL-Q20",
+    "paperId": "049-2017-OL",
+    "questionNumber": 20,
+    "questionText": "\"A revolution is a struggle to the death between the future and the past\" quotes of",
+    "optionA": "Che Guevara",
+    "optionB": "Fidel Castro",
+    "optionC": "Lenin",
+    "optionD": "Karl Marx",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "052-2017-OL-Q7",
+    "paperId": "052-2017-OL",
+    "questionNumber": 7,
+    "questionText": "Recently Thousand history buffs gathered in Czech Republic to re-enact the Battle of Austerlitz. Name the ruler related with this Battle.",
+    "optionA": "Napoleon",
+    "optionB": "Henry V",
+    "optionC": "Louis XVI",
+    "optionD": "Sir Nicholas II",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "061-2017-OL-Q2",
+    "paperId": "061-2017-OL",
+    "questionNumber": 2,
+    "questionText": "The term 'Phoney war' is related to _____________",
+    "optionA": "First World War",
+    "optionB": "American War of Independence",
+    "optionC": "Seven Years War",
+    "optionD": "Second World War",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2017-OL-Q6",
+    "paperId": "064-2017-OL",
+    "questionNumber": 6,
+    "questionText": "Tzar rule was overthrow from Russia by the Revolution of",
+    "optionA": "October Revolution",
+    "optionB": "November Revolution",
+    "optionC": "February Revolution",
+    "optionD": "Blood less Revolution",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2017-OL-Q9",
+    "paperId": "065-2017-OL",
+    "questionNumber": 9,
+    "questionText": "Which American President's face is not carved in Mount Rushmore?",
+    "optionA": "George Washington",
+    "optionB": "Abraham Lincoln",
+    "optionC": "Franklin D. Roosevelt",
+    "optionD": "Theodore Roosevelt",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "067-2017-OL-Q51",
+    "paperId": "067-2017-OL",
+    "questionNumber": 51,
+    "questionText": "Tsai Ing-wen elected as the first female President of",
+    "optionA": "Myanmar",
+    "optionB": "Malasia",
+    "optionC": "Indonesia",
+    "optionD": "Taiwan",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "067-2017-OL-Q55",
+    "paperId": "067-2017-OL",
+    "questionNumber": 55,
+    "questionText": "Fidel Castro who died recently was the former President of",
+    "optionA": "Libya",
+    "optionB": "Brazil",
+    "optionC": "Venezula",
+    "optionD": "Cuba",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "068-2017-OL-Q1",
+    "paperId": "068-2017-OL",
+    "questionNumber": 1,
+    "questionText": "Who is known as the \"Father of New France\"?",
+    "optionA": "Christophed Columbus",
+    "optionB": "Samuel de Champlain",
+    "optionC": "Francisco Pizarro",
+    "optionD": "Bartolome de Las Casas",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "072-2017-OL-Q16",
+    "paperId": "072-2017-OL",
+    "questionNumber": 16,
+    "questionText": "Antoneo Guterres has been appointed as the 9th UN Secretary General. Which country he belongs to?",
+    "optionA": "Belgium",
+    "optionB": "France",
+    "optionC": "Portugal",
+    "optionD": "Germany",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "074-2017-OL-Q6",
+    "paperId": "074-2017-OL",
+    "questionNumber": 6,
+    "questionText": "US President Donald Trumb represents",
+    "optionA": "Democratic Party",
+    "optionB": "Republican Party",
+    "optionC": "Socialist Party",
+    "optionD": "Conservative Party",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "074-2017-OL-Q12",
+    "paperId": "074-2017-OL",
+    "questionNumber": 12,
+    "questionText": "First Non Aligned Conference was held in",
+    "optionA": "Geneva",
+    "optionB": "Tokyo",
+    "optionC": "Paris",
+    "optionD": "Belgrade",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "079-2017-OL-Q50",
+    "paperId": "079-2017-OL",
+    "questionNumber": 50,
+    "questionText": "The term, 'United Nations' was coined by",
+    "optionA": "Churchill",
+    "optionB": "Roosevelt",
+    "optionC": "Stalin",
+    "optionD": "Jefferson",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "084-2017-OL-Q16",
+    "paperId": "084-2017-OL",
+    "questionNumber": 16,
+    "questionText": "One of the following countries became the 29th member of NATO on 5th June 2017. Identify the new member.",
+    "optionA": "Brazil",
+    "optionB": "Albania",
+    "optionC": "Montenegro",
+    "optionD": "Denmark",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "091-2017-OL-Q11",
+    "paperId": "091-2017-OL",
+    "questionNumber": 11,
+    "questionText": "The 16th summit of the NAM was held at",
+    "optionA": "Iraq",
+    "optionB": "Kuwait",
+    "optionC": "Bahrain",
+    "optionD": "Iran",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q21",
+    "paperId": "064-2025-E",
+    "questionNumber": 21,
+    "questionText": "Pentagonal International System of 1970s included",
+    "optionA": "USA, USSR, UK, Japan, China",
+    "optionB": "USA, USSR, UK, Germany, East Asia",
+    "optionC": "USA, USSR, China, Japan and Western Europe",
+    "optionD": "USA, USSR, Germany, China, Japan",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q22",
+    "paperId": "064-2025-E",
+    "questionNumber": 22,
+    "questionText": "Which of the following treaties did not redraw the map of Europe?",
+    "optionA": "Treaty of Vienna",
+    "optionB": "Treaty of Versailles",
+    "optionC": "Treaty of Westphalia",
+    "optionD": "Treaty of Locarno",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q24",
+    "paperId": "064-2025-E",
+    "questionNumber": 24,
+    "questionText": "Organization of African Unity intended to",
+    "optionA": "Eradicate colonialism from African continent",
+    "optionB": "Resolve border disputes among African States",
+    "optionC": "Promote economic and social cooperation among the African people",
+    "optionD": "All of the above",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q26",
+    "paperId": "064-2025-E",
+    "questionNumber": 26,
+    "questionText": "Yom Kippur War was fought to",
+    "optionA": "Recover lost territories from Israel",
+    "optionB": "Open access to Suez Canal",
+    "optionC": "Occupy the territories of Lebanon",
+    "optionD": "Destroy the PLO",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q27",
+    "paperId": "064-2025-E",
+    "questionNumber": 27,
+    "questionText": "Find which statement is not true.",
+    "optionA": "Cuban Missile Crisis ended with the establishment of a direct communication line between the USA and the USSR to avoid future confrontation",
+    "optionB": "Siam was a French colony in the late 19th century",
+    "optionC": "Balkan nationalism generated in the context of the decline of the Austro Hungarian and the Ottoman Empire",
+    "optionD": "Meiji Restoration marked the beginning of industrialization and westernization in Japan",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q28",
+    "paperId": "064-2025-E",
+    "questionNumber": 28,
+    "questionText": "Whose name is associated with the study of capitalism?",
+    "optionA": "Edward Gibbon",
+    "optionB": "Maurice Dobb",
+    "optionC": "R. G. Collingwood",
+    "optionD": "Johan Huizinga",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q29",
+    "paperId": "064-2025-E",
+    "questionNumber": 29,
+    "questionText": "Choose the correct chronological order for the following matters.\ni. Monroe Doctrine\nii. Concert of Europe\niii. Zollverein\niv. Young Italy",
+    "optionA": "i, ii, iii, iv",
+    "optionB": "ii, iii, i, iv",
+    "optionC": "ii, i, iv, iii",
+    "optionD": "iii, i, iv, ii",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "064-2025-E-Q30",
+    "paperId": "064-2025-E",
+    "questionNumber": 30,
+    "questionText": "Match the following.\ni. Alexander Gerschenkron | a. Core, periphery, semi-periphery states\nii. Immanuel Wallerstein | b. Analysis of economic backwardness\niii. Eric Hobsbawm | c. History-at-a-distance\niv. Fernand Braudel | d. Real socialism",
+    "optionA": "i-b, ii-a, iii-d, iv-c",
+    "optionB": "i-c, ii-a, iii-d, iv-b",
+    "optionC": "i-d, ii-a, iii-b, iv-c",
+    "optionD": "i-a, ii-b, iii-c, iv-d",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "099-2025-E-Q13",
+    "paperId": "099-2025-E",
+    "questionNumber": 13,
+    "questionText": "In which year was the Universal Declaration of Human Rights adopted by the UN?",
+    "optionA": "1945",
+    "optionB": "1946",
+    "optionC": "1947",
+    "optionD": "1948",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "100-2025-E-Q3",
+    "paperId": "100-2025-E",
+    "questionNumber": 3,
+    "questionText": "Consider the following statements with regard to United Nations organizations:\ni) The General Assembly is the meeting house of all member nations.\nii) The UN shall not interfere in the domestic matters of the states.\niii) Its headquarters is in Geneva.\nOf these statements,",
+    "optionA": "(i) and (ii) are correct",
+    "optionB": "(i), (ii) and (iii) are correct",
+    "optionC": "(ii) and (iii) are correct",
+    "optionD": "(i) and (iii) are correct",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "106-2025-E-Q2",
+    "paperId": "106-2025-E",
+    "questionNumber": 2,
+    "questionText": "Which of the following statement is/are correct about Renaissance women Cassandra Fedele?\n(I) Cassandra Fidel questioned the idea that women were incapable of achieving the qualities of a humanist scholar\n(II) She was invited to give orations at the University of Bologna\n(III) She criticized the republic for giving limited freedom to women\n(IV) She belonged to Florence",
+    "optionA": "Only (I)",
+    "optionB": "Only (II)",
+    "optionC": "Only (I) and (III)",
+    "optionD": "Only (II) and (IV)",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "106-2025-E-Q3",
+    "paperId": "106-2025-E",
+    "questionNumber": 3,
+    "questionText": "Find the two incorrect statements about Reformation movement in Christianity:\n(I) In 1516 a German monk called Martin Luther launched a campaign against Catholic Church\n(II) This movement is also known as Protestant Reformation\n(III) In Switzerland Luther’s ideas were popularized by Ulrich Zwingli\n(IV) In Spain Ignatius Loyola set up the Society of Jesus in 1541",
+    "optionA": "Only (I) and (II)",
+    "optionB": "Only (II) and (III)",
+    "optionC": "Only (I) and (III)",
+    "optionD": "Only (I) and (IV)",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2022-E-Q1",
+    "paperId": "015-2022-E",
+    "questionNumber": 1,
+    "questionText": "Who is said to be the father of Renaissance?",
+    "optionA": "Lokmanya Thilak",
+    "optionB": "Petrarch",
+    "optionC": "Madam Cama",
+    "optionD": "Protagoras",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "023-2022-M-Q3",
+    "paperId": "023-2022-M",
+    "questionNumber": 3,
+    "questionText": "Compare the two tables given below and match them correctly:\nProgrammes/ Organisations | Mission/Vision\ni. GATT | v. Is an informal strategic forum comprising four nations, namely – United States of America (USA), India, Australia and Japan. This forum is to work for a free, open, prosperous and inclusive Indo-Pacific region\nii. QUAD | vi. To promote trade without discrimination, in which each member nation opened its markets equally to every other.\niii. NTAGI | vii. Is an autonomous organization set up by the Government of Kerala, India and having the combined mandate of popularizing Free and Open Source Software for universal use.\niv. ICFOSS | viii. An Advisory Group for informing decision-making concerning the introduction of new vaccines and strengthening the Universal Immunisation Programme.",
+    "optionA": "(i–vi), (ii–v), (iii–viii), (iv–vii)",
+    "optionB": "(i–v), (ii–vi), (iii–vii), (iv–viii)",
+    "optionC": "(i–viii), (ii–vii), (iii–vi), (iv–v)",
+    "optionD": "(i–vii), (ii–v), (iii–viii), (iv–vi)",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "117-2022-E-Q5",
+    "paperId": "117-2022-E",
+    "questionNumber": 5,
+    "questionText": "What is to be done? was\ni. The basic text of the Mensheviks.\nii. Against ‘legal Marxists’ and economism.\niii. Charter of demands submitted to the Czar.",
+    "optionA": "Only i",
+    "optionB": "Only ii",
+    "optionC": "Only iii",
+    "optionD": "None of the above (i, ii and iii)",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "115-2021-E-Q20",
+    "paperId": "115-2021-E",
+    "questionNumber": 20,
+    "questionText": "Headquarters of International Maritime Organization (IMO) is located at:",
+    "optionA": "New York",
+    "optionB": "Geneva",
+    "optionC": "Washington",
+    "optionD": "London",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q21",
+    "paperId": "015-2020-E",
+    "questionNumber": 21,
+    "questionText": "Which one of the following events is related with the 2nd World War period (1939-45)?",
+    "optionA": "Moroccan crisis",
+    "optionB": "Zimmermann Telegram",
+    "optionC": "Operation Barbarossa",
+    "optionD": "The Berlin Blockade",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q22",
+    "paperId": "015-2020-E",
+    "questionNumber": 22,
+    "questionText": "Consider the following pairs:\nIdeas | Ideology\n1. NATO | Capitalism\n2. SEATO | Communism\n3. NAM | Neo-Colonialism\n4. AUTARKY | International Trade\nWhich of the pairs given above are correctly matched?",
+    "optionA": "1, 2 and 3 only",
+    "optionB": "3 and 4 only",
+    "optionC": "1 only",
+    "optionD": "2 and 4 only",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q23",
+    "paperId": "015-2020-E",
+    "questionNumber": 23,
+    "questionText": "Consider the following statements:\n1. The process of victory of anti-colonial struggles and achievement of freedom by colonies came to be known as decolonisation.\n2. These struggles were won only by means of force and violence.\n3. Anti-colonial struggles achieved their first success in Africa and then in Asia.\nWhich of the statements given above is/are correct?",
+    "optionA": "1 and 2 only",
+    "optionB": "1 only",
+    "optionC": "1 and 3 only",
+    "optionD": "1, 2 and 3",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q24",
+    "paperId": "015-2020-E",
+    "questionNumber": 24,
+    "questionText": "Consider the following statements:\n1. The International Labour Organization (ILO) was established after the 1st World War to secure social justice.\n2. The ILO was part of the Treaty of Versailles of 1919.\n3. The ILO became the first specialised agency of the UN in 1946.\n4. India is a founder-member of the ILO.\nWhich of the statements given above is/are correct?",
+    "optionA": "1 and 2 only",
+    "optionB": "4 only",
+    "optionC": "2, 3 and 4 only",
+    "optionD": "1, 2, 3 and 4",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q25",
+    "paperId": "015-2020-E",
+    "questionNumber": 25,
+    "questionText": "With reference to the consequences of the Industrial Revolution, which of the following statements is/are correct?\n1. Subjugation of agricultural countries of the world\n2. Increased unautomated production\n3. Rise in per capita income.\nSelect the correct answer using the codes given below:",
+    "optionA": "1 and 3 only",
+    "optionB": "2 only",
+    "optionC": "2 and 3 only",
+    "optionD": "1, 2 and 3",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q27",
+    "paperId": "015-2020-E",
+    "questionNumber": 27,
+    "questionText": "With reference to the Industrial Revolution in England, which one of the following statements is correct?",
+    "optionA": "Guild System promoted Industrial Revolution.",
+    "optionB": "Greater production of goods resulted in end of factory system.",
+    "optionC": "Manufacturing methods also changed the methods of agriculture.",
+    "optionD": "None of the above.",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q29",
+    "paperId": "015-2020-E",
+    "questionNumber": 29,
+    "questionText": "With reference to colonization, which one of the following statements is NOT correct?",
+    "optionA": "The ideology of Imperialism encourages conquest and colonial domination.",
+    "optionB": "Colonialism produces a dualistic society in which one sector is modern and capitalist while another sector is traditional and pre-capitalist.",
+    "optionC": "In colonial India, agriculture had no capitalist element.",
+    "optionD": "None of the above.",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "015-2020-E-Q30",
+    "paperId": "015-2020-E",
+    "questionNumber": 30,
+    "questionText": "With reference to the resolution on Partition Plan of Palestine State of 1947, which one of the following statements is correct?",
+    "optionA": "Palestine was under French mandate System after the 1st World War.",
+    "optionB": "The Plan of Partition was recommended by the U.S.A. in 1947.",
+    "optionC": "After this resolution, a civil war broke out and the plan was not implemented.",
+    "optionD": "All the statements are correct.",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2020-E-Q21",
+    "paperId": "065-2020-E",
+    "questionNumber": 21,
+    "questionText": "Consider the following pairs:\nInventions | Inventers\n1) Flying Shuttle | John Key\n2) Spinning Jenny | Ely Whitney\n3) Automatic Loom | Edmund Cartwright\nWhich of the pairs given above is correctly matched?",
+    "optionA": "1 only",
+    "optionB": "1 and 2 only",
+    "optionC": "1 and 3 only",
+    "optionD": "2 and 3 only",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2020-E-Q22",
+    "paperId": "065-2020-E",
+    "questionNumber": 22,
+    "questionText": "Which one of the following is not a treaty drafted to make the peace of Paris (1919-20)?",
+    "optionA": "Treaty of Versailles",
+    "optionB": "Treaty at St. Germain",
+    "optionC": "Treaty at Sevres",
+    "optionD": "Treaty of Brest Litovsk",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2020-E-Q26",
+    "paperId": "065-2020-E",
+    "questionNumber": 26,
+    "questionText": "With reference to Colonialism the following distinct phases are visible in the post Renaissance practice:\n1) Commercial and industrial colonialism\n2) New Imperialism\n3) Neo-colonialism and Globalization\n4) Cold war.\nWhich of the above phases are incorrect?",
+    "optionA": "1 only",
+    "optionB": "1 and 2 only",
+    "optionC": "3 and 4 only",
+    "optionD": "4 only",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2020-E-Q28",
+    "paperId": "065-2020-E",
+    "questionNumber": 28,
+    "questionText": "With reference to the result of World War II, consider the following statements:\n1) Albania became independent and a communist state\n2) Austria was seperated from Germany\n3) Finland ceded some territories to USA\n4) Hungary and Bulgaria come under the capitalist governments.\nWhich of the statements given above are correct?",
+    "optionA": "1 only",
+    "optionB": "1 and 2 only",
+    "optionC": "2 and 3 only",
+    "optionD": "1 and 4 only",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2020-E-Q29",
+    "paperId": "065-2020-E",
+    "questionNumber": 29,
+    "questionText": "In the process of decolonisation, consider the following statements:\n1) Self Government for white settler colonies\n2) Formal end to empire followed by independent rule\n3) Formal empire replaced by informal empire\n4) Mere change of imperial masters.\nWhich statement given above are correct?",
+    "optionA": "1 only",
+    "optionB": "1 and 2 only",
+    "optionC": "1, 2, 3 only",
+    "optionD": "1, 2, 3 and 4",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2020-E-Q30",
+    "paperId": "065-2020-E",
+    "questionNumber": 30,
+    "questionText": "With reference to the impact of colonialism, consider the following statements:\n1) Drain of resources\n2) Slave trade\n3) Proselytisation\n4) Static life style.\nWhich of the statement given above is correct?",
+    "optionA": "1 and 2 only",
+    "optionB": "1, 2 and 3",
+    "optionC": "3 and 4 only",
+    "optionD": "4 only",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "065-2020-E-Q69",
+    "paperId": "065-2020-E",
+    "questionNumber": 69,
+    "questionText": "Consider the following principles relating to United Nations to shape its policies\n1) To maintain international peace and security.\n2) To develop friendly relations among nations.\n3) To achieve international co-operation in solving socio-economic problems of a country.\nWhich of the statements given above are correct?",
+    "optionA": "1 and 2 only",
+    "optionB": "2 and 3 only",
+    "optionC": "1 and 3 only",
+    "optionD": "1, 2 and 3",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "014-2020-E-Q94",
+    "paperId": "014-2020-E",
+    "questionNumber": 94,
+    "questionText": "How many Articles are there is the UN Charter?",
+    "optionA": "130",
+    "optionB": "119",
+    "optionC": "111",
+    "optionD": "112",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "166-2026-OL-Q3",
+    "paperId": "166-2026-OL",
+    "questionNumber": 3,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "166-2026-OL-Q3.webp?v=a341ea5566d6",
+        "w": 572,
+        "h": 224
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "166-2026-OL-Q6",
+    "paperId": "166-2026-OL",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "166-2026-OL-Q6.webp?v=9da54963eca9",
+        "w": 642,
+        "h": 236
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "166-2026-OL-Q9",
+    "paperId": "166-2026-OL",
+    "questionNumber": 9,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "166-2026-OL-Q9.webp?v=847253fda516",
+        "w": 657,
+        "h": 234
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "149-2024-M-Q4",
+    "paperId": "149-2024-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "149-2024-M-Q4.webp?v=53e7e6f918b8",
+        "w": 661,
+        "h": 334
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "149-2024-M-Q5",
+    "paperId": "149-2024-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "149-2024-M-Q5.webp?v=753e950442e7",
+        "w": 1053,
+        "h": 338
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "060-2023-M-Q5",
+    "paperId": "060-2023-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "060-2023-M-Q5.webp?v=b8854e787e92",
+        "w": 613,
+        "h": 378
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2022-M-Q3",
+    "paperId": "123-2022-M",
+    "questionNumber": 3,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2022-M-Q3.webp?v=8c60e8014ddf",
+        "w": 653,
+        "h": 499
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "123-2022-M-Q4",
+    "paperId": "123-2022-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "123-2022-M-Q4.webp?v=3f0ef1574d07",
+        "w": 419,
+        "h": 212
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "075-2021-M-Q7",
+    "paperId": "075-2021-M",
+    "questionNumber": 7,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "075-2021-M-Q7.webp?v=3fba61471af1",
+        "w": 645,
+        "h": 538
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "075-2021-M-Q8",
+    "paperId": "075-2021-M",
+    "questionNumber": 8,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "075-2021-M-Q8.webp?v=7841eb274abd",
+        "w": 661,
+        "h": 538
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "075-2021-M-Q9",
+    "paperId": "075-2021-M",
+    "questionNumber": 9,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "075-2021-M-Q9.webp?v=bebb2611c629",
+        "w": 618,
+        "h": 537
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "091-2026-M-Q4",
+    "paperId": "091-2026-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "091-2026-M-Q4.webp?v=732ed29d81dc",
+        "w": 652,
+        "h": 706
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "119-2025-M-Q5",
+    "paperId": "119-2025-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "119-2025-M-Q5.webp?v=b78c75b757ce",
+        "w": 1053,
+        "h": 254
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "060-2025-M-Q5",
+    "paperId": "060-2025-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "060-2025-M-Q5.webp?v=112a26de1d4c",
+        "w": 652,
+        "h": 452
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "047-2024-M-Q8",
+    "paperId": "047-2024-M",
+    "questionNumber": 8,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "047-2024-M-Q8.webp?v=2882cda7186b",
+        "w": 645,
+        "h": 461
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "031-2023-M-Q9",
+    "paperId": "031-2023-M",
+    "questionNumber": 9,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "031-2023-M-Q9.webp?v=d96b6d72b87c",
+        "w": 643,
+        "h": 369
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "120-2022-M-Q5",
+    "paperId": "120-2022-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "120-2022-M-Q5.webp?v=157042a99457",
+        "w": 655,
+        "h": 671
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "069-2026-M-Q4",
+    "paperId": "069-2026-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "069-2026-M-Q4.webp?v=0a4a49be23b8",
+        "w": 1038,
+        "h": 284
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "043-2026-M-Q10",
+    "paperId": "043-2026-M",
+    "questionNumber": 10,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "043-2026-M-Q10.webp?v=b7301b2e4231",
+        "w": 615,
+        "h": 258
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "083-2025-M-Q2",
+    "paperId": "083-2025-M",
+    "questionNumber": 2,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "083-2025-M-Q2.webp?v=67da193c3381",
+        "w": 655,
+        "h": 267
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "083-2025-M-Q4",
+    "paperId": "083-2025-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "083-2025-M-Q4.webp?v=5c32f739c2f8",
+        "w": 656,
+        "h": 267
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "083-2025-M-Q5",
+    "paperId": "083-2025-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "083-2025-M-Q5.webp?v=8f88135d4722",
+        "w": 593,
+        "h": 256
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "155-2024-M-Q8",
+    "paperId": "155-2024-M",
+    "questionNumber": 8,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "155-2024-M-Q8.webp?v=002032568db1",
+        "w": 1054,
+        "h": 453
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "097-2023-M-Q4",
+    "paperId": "097-2023-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "097-2023-M-Q4.webp?v=d73a35cc67f9",
+        "w": 605,
+        "h": 237
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "047-2023-M-Q8",
+    "paperId": "047-2023-M",
+    "questionNumber": 8,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "047-2023-M-Q8.webp?v=dde9a0945fef",
+        "w": 492,
+        "h": 237
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "037-2023-M-Q7",
+    "paperId": "037-2023-M",
+    "questionNumber": 7,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "037-2023-M-Q7.webp?v=439e2182aca9",
+        "w": 610,
+        "h": 224
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "118-2022-M-Q4",
+    "paperId": "118-2022-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "118-2022-M-Q4.webp?v=0f129625aee2",
+        "w": 638,
+        "h": 669
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "118-2022-M-Q5",
+    "paperId": "118-2022-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "118-2022-M-Q5.webp?v=6ac5ee0356e7",
+        "w": 638,
+        "h": 534
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "056-2025-M-Q1",
+    "paperId": "056-2025-M",
+    "questionNumber": 1,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "056-2025-M-Q1.webp?v=58758d6d5179",
+        "w": 1052,
+        "h": 300
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "056-2025-M-Q5",
+    "paperId": "056-2025-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "056-2025-M-Q5.webp?v=9b8f84f0ad53",
+        "w": 1053,
+        "h": 479
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "056-2025-M-Q8",
+    "paperId": "056-2025-M",
+    "questionNumber": 8,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "056-2025-M-Q8.webp?v=bdef991111d3",
+        "w": 622,
+        "h": 568
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "127-2024-M-Q3",
+    "paperId": "127-2024-M",
+    "questionNumber": 3,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "127-2024-M-Q3.webp?v=2776fffdfbc3",
+        "w": 896,
+        "h": 202
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "160-2023-M-Q6",
+    "paperId": "160-2023-M",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "160-2023-M-Q6.webp?v=ae19601eaabb",
+        "w": 658,
+        "h": 595
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "116-2022-M-Q5",
+    "paperId": "116-2022-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "116-2022-M-Q5.webp?v=a2c9e965ef6b",
+        "w": 527,
+        "h": 222
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "116-2022-M-Q6",
+    "paperId": "116-2022-M",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "116-2022-M-Q6.webp?v=64e1ab4b4ddb",
+        "w": 603,
+        "h": 228
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "116-2022-M-Q7",
+    "paperId": "116-2022-M",
+    "questionNumber": 7,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "116-2022-M-Q7.webp?v=cda91b6163cc",
+        "w": 589,
+        "h": 220
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "096-2021-M-Q7",
+    "paperId": "096-2021-M",
+    "questionNumber": 7,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "096-2021-M-Q7.webp?v=b733a8aeab4a",
+        "w": 656,
+        "h": 381
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "096-2021-M-Q8",
+    "paperId": "096-2021-M",
+    "questionNumber": 8,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "096-2021-M-Q8.webp?v=2feb55fe3ec4",
+        "w": 653,
+        "h": 423
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "096-2021-M-Q9",
+    "paperId": "096-2021-M",
+    "questionNumber": 9,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "096-2021-M-Q9.webp?v=e93e72fc695c",
+        "w": 605,
+        "h": 273
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "072-2025-M-Q9",
+    "paperId": "072-2025-M",
+    "questionNumber": 9,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "072-2025-M-Q9.webp?v=ee9855189884",
+        "w": 1053,
+        "h": 272
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "072-2025-M-Q10",
+    "paperId": "072-2025-M",
+    "questionNumber": 10,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "072-2025-M-Q10.webp?v=91e19ae6c1d9",
+        "w": 999,
+        "h": 181
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "152-2024-M-Q1",
+    "paperId": "152-2024-M",
+    "questionNumber": 1,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "152-2024-M-Q1.webp?v=94dc1dbc0fa8",
+        "w": 624,
+        "h": 450
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "152-2024-M-Q2",
+    "paperId": "152-2024-M",
+    "questionNumber": 2,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "152-2024-M-Q2.webp?v=e65c1577ac10",
+        "w": 648,
+        "h": 519
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "076-2023-M-Q5",
+    "paperId": "076-2023-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "076-2023-M-Q5.webp?v=fd1d43c644d2",
+        "w": 560,
+        "h": 439
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "130-2022-M-Q5",
+    "paperId": "130-2022-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "130-2022-M-Q5.webp?v=509f62029681",
+        "w": 608,
+        "h": 463
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "038-2024-M-Q8",
+    "paperId": "038-2024-M",
+    "questionNumber": 8,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "038-2024-M-Q8.webp?v=4de437aa072e",
+        "w": 609,
+        "h": 242
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "038-2024-M-Q9",
+    "paperId": "038-2024-M",
+    "questionNumber": 9,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "038-2024-M-Q9.webp?v=34c0eeaa8a0c",
+        "w": 614,
+        "h": 315
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "127-2022-M-Q6",
+    "paperId": "127-2022-M",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "127-2022-M-Q6.webp?v=a13f13fb3edf",
+        "w": 579,
+        "h": 232
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "003-2020-M-Q5",
+    "paperId": "003-2020-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "003-2020-M-Q5.webp?v=65705feac4d1",
+        "w": 651,
+        "h": 244
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "071-2019-M-Q24",
+    "paperId": "071-2019-M",
+    "questionNumber": 24,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "071-2019-M-Q24.webp?v=8e788619b842",
+        "w": 643,
+        "h": 240
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "066-2019-M-Q32",
+    "paperId": "066-2019-M",
+    "questionNumber": 32,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "066-2019-M-Q32.webp?v=41ee3c8c0690",
+        "w": 617,
+        "h": 243
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "066-2019-M-Q34",
+    "paperId": "066-2019-M",
+    "questionNumber": 34,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "066-2019-M-Q34.webp?v=878bc1542b48",
+        "w": 1054,
+        "h": 177
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "066-2019-M-Q35",
+    "paperId": "066-2019-M",
+    "questionNumber": 35,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "066-2019-M-Q35.webp?v=748183f790eb",
+        "w": 562,
+        "h": 238
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "066-2019-M-Q36",
+    "paperId": "066-2019-M",
+    "questionNumber": 36,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "066-2019-M-Q36.webp?v=437ceb783684",
+        "w": 617,
+        "h": 244
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "066-2019-M-Q48",
+    "paperId": "066-2019-M",
+    "questionNumber": 48,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "066-2019-M-Q48.webp?v=83d7d3ff1eb9",
+        "w": 612,
+        "h": 246
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "062-2019-M-Q25",
+    "paperId": "062-2019-M",
+    "questionNumber": 25,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "062-2019-M-Q25.webp?v=d7a6f07eba11",
+        "w": 593,
+        "h": 240
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "052-2019-M-Q31",
+    "paperId": "052-2019-M",
+    "questionNumber": 31,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "052-2019-M-Q31.webp?v=12c43ae8a359",
+        "w": 615,
+        "h": 235
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "048-2019-M-Q22",
+    "paperId": "048-2019-M",
+    "questionNumber": 22,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "048-2019-M-Q22.webp?v=ef3c01b2174f",
+        "w": 600,
+        "h": 291
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "012-2019-M-Q33",
+    "paperId": "012-2019-M",
+    "questionNumber": 33,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "012-2019-M-Q33.webp?v=041cb14c72f0",
+        "w": 394,
+        "h": 188
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "012-2019-M-Q38",
+    "paperId": "012-2019-M",
+    "questionNumber": 38,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "012-2019-M-Q38.webp?v=d698da410cfc",
+        "w": 375,
+        "h": 208
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "082-2018-M-Q24",
+    "paperId": "082-2018-M",
+    "questionNumber": 24,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "082-2018-M-Q24.webp?v=a066a7683e6c",
+        "w": 646,
+        "h": 229
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "082-2018-M-Q25",
+    "paperId": "082-2018-M",
+    "questionNumber": 25,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "082-2018-M-Q25.webp?v=2135ccb2a169",
+        "w": 647,
+        "h": 270
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "074-2018-M-Q48",
+    "paperId": "074-2018-M",
+    "questionNumber": 48,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "074-2018-M-Q48.webp?v=ebe0aec92303",
+        "w": 511,
+        "h": 241
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "117-2017-M-Q11",
+    "paperId": "117-2017-M",
+    "questionNumber": 11,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "117-2017-M-Q11.webp?v=29a15b223327",
+        "w": 603,
+        "h": 194
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "117-2017-M-Q17",
+    "paperId": "117-2017-M",
+    "questionNumber": 17,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "117-2017-M-Q17.webp?v=cb9920b60390",
+        "w": 482,
+        "h": 234
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "117-2017-M-Q54",
+    "paperId": "117-2017-M",
+    "questionNumber": 54,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "117-2017-M-Q54.webp?v=bdfd185d1365",
+        "w": 464,
+        "h": 193
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "093-2026-M-Q2",
+    "paperId": "093-2026-M",
+    "questionNumber": 2,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "093-2026-M-Q2.webp?v=eb5ed3e94818",
+        "w": 936,
+        "h": 349
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "094-2026-M-Q5",
+    "paperId": "094-2026-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "094-2026-M-Q5.webp?v=ccae36e9315f",
+        "w": 636,
+        "h": 277
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "018-2026-OL-Q1",
+    "paperId": "018-2026-OL",
+    "questionNumber": 1,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "018-2026-OL-Q1.webp?v=c9d8b29b5d58",
+        "w": 646,
+        "h": 202
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "051-2026-OL-Q1",
+    "paperId": "051-2026-OL",
+    "questionNumber": 1,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "051-2026-OL-Q1.webp?v=5fcdcf97d5a5",
+        "w": 553,
+        "h": 304
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "053-2026-OL-Q6",
+    "paperId": "053-2026-OL",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "053-2026-OL-Q6.webp?v=d42da091d052",
+        "w": 661,
+        "h": 596
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "053-2026-OL-Q7",
+    "paperId": "053-2026-OL",
+    "questionNumber": 7,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "053-2026-OL-Q7.webp?v=77fba9e6f692",
+        "w": 660,
+        "h": 558
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "135-2026-OL-Q4",
+    "paperId": "135-2026-OL",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "135-2026-OL-Q4.webp?v=0a446218aa42",
+        "w": 643,
+        "h": 407
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "177-2026-OL-Q2",
+    "paperId": "177-2026-OL",
+    "questionNumber": 2,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "177-2026-OL-Q2.webp?v=e86e65d07b91",
+        "w": 645,
+        "h": 301
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "022-2025-OL-Q6",
+    "paperId": "022-2025-OL",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "022-2025-OL-Q6.webp?v=b9aa2478674d",
+        "w": 661,
+        "h": 764
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "023-2025-OL-Q3",
+    "paperId": "023-2025-OL",
+    "questionNumber": 3,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "023-2025-OL-Q3.webp?v=e15b12bace0b",
+        "w": 532,
+        "h": 333
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "040-2025-OL-Q6",
+    "paperId": "040-2025-OL",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "040-2025-OL-Q6.webp?v=c6c98c31bc6a",
+        "w": 589,
+        "h": 257
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "044-2025-OL-Q6",
+    "paperId": "044-2025-OL",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "044-2025-OL-Q6.webp?v=3950e63e9b6a",
+        "w": 556,
+        "h": 238
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "111-2024-OL-Q44",
+    "paperId": "111-2024-OL",
+    "questionNumber": 44,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "111-2024-OL-Q44.webp?v=8baec910b274",
+        "w": 633,
+        "h": 195
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "024-2023-OL-Q3",
+    "paperId": "024-2023-OL",
+    "questionNumber": 3,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "024-2023-OL-Q3.webp?v=4a338b37fd6e",
+        "w": 624,
+        "h": 210
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "024-2023-OL-Q4",
+    "paperId": "024-2023-OL",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "024-2023-OL-Q4.webp?v=094b13ac8e08",
+        "w": 569,
+        "h": 232
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "035-2023-OL-Q5",
+    "paperId": "035-2023-OL",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "035-2023-OL-Q5.webp?v=61c18e16883d",
+        "w": 648,
+        "h": 522
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "035-2023-OL-Q6",
+    "paperId": "035-2023-OL",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "035-2023-OL-Q6.webp?v=843fb3e24084",
+        "w": 531,
+        "h": 361
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "096-2023-OL-Q7",
+    "paperId": "096-2023-OL",
+    "questionNumber": 7,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "096-2023-OL-Q7.webp?v=b0e68d3dae7c",
+        "w": 531,
+        "h": 230
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "135-2023-OL-Q95",
+    "paperId": "135-2023-OL",
+    "questionNumber": 95,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "135-2023-OL-Q95.webp?v=ae0d8133e17c",
+        "w": 636,
+        "h": 217
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "150-2023-OL-Q3",
+    "paperId": "150-2023-OL",
+    "questionNumber": 3,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "150-2023-OL-Q3.webp?v=2aeb2b837867",
+        "w": 602,
+        "h": 201
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "150-2023-OL-Q5",
+    "paperId": "150-2023-OL",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "150-2023-OL-Q5.webp?v=b1fdfad382d5",
+        "w": 537,
+        "h": 227
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q21",
+    "paperId": "064-2025-M",
+    "questionNumber": 21,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q21.webp?v=9087871c8353",
+        "w": 649,
+        "h": 352
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q22",
+    "paperId": "064-2025-M",
+    "questionNumber": 22,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q22.webp?v=3eb8e06c2930",
+        "w": 608,
+        "h": 232
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q24",
+    "paperId": "064-2025-M",
+    "questionNumber": 24,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q24.webp?v=e5808703d1a8",
+        "w": 660,
+        "h": 305
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q26",
+    "paperId": "064-2025-M",
+    "questionNumber": 26,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q26.webp?v=fb4ccb056876",
+        "w": 541,
+        "h": 239
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q27",
+    "paperId": "064-2025-M",
+    "questionNumber": 27,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q27.webp?v=62f979668ad2",
+        "w": 655,
+        "h": 487
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q28",
+    "paperId": "064-2025-M",
+    "questionNumber": 28,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q28.webp?v=9e467dcbdcf6",
+        "w": 629,
+        "h": 232
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q29",
+    "paperId": "064-2025-M",
+    "questionNumber": 29,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q29.webp?v=e80f5d6d0fd7",
+        "w": 950,
+        "h": 167
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "064-2025-M-Q30",
+    "paperId": "064-2025-M",
+    "questionNumber": 30,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "A",
+    "status": "active",
+    "images": [
+      {
+        "src": "064-2025-M-Q30.webp?v=191154065008",
+        "w": 1044,
+        "h": 317
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "096-2025-M-Q6",
+    "paperId": "096-2025-M",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "096-2025-M-Q6.webp?v=a54194ca006a",
+        "w": 1054,
+        "h": 513
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "096-2025-M-Q12",
+    "paperId": "096-2025-M",
+    "questionNumber": 12,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "096-2025-M-Q12.webp?v=08e3edbd07de",
+        "w": 660,
+        "h": 371
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "096-2025-M-Q15",
+    "paperId": "096-2025-M",
+    "questionNumber": 15,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "096-2025-M-Q15.webp?v=d4bc94af7a4e",
+        "w": 645,
+        "h": 313
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "125-2024-M-Q84",
+    "paperId": "125-2024-M",
+    "questionNumber": 84,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "125-2024-M-Q84.webp?v=479528884c4c",
+        "w": 803,
+        "h": 205
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "042-2022-M-Q9",
+    "paperId": "042-2022-M",
+    "questionNumber": 9,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "042-2022-M-Q9.webp?v=fd65e6642b20",
+        "w": 660,
+        "h": 545
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "045-2022-M-Q9",
+    "paperId": "045-2022-M",
+    "questionNumber": 9,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "045-2022-M-Q9.webp?v=77eae91a0081",
+        "w": 626,
+        "h": 430
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "041-2021-M-Q4",
+    "paperId": "041-2021-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "B",
+    "status": "active",
+    "images": [
+      {
+        "src": "041-2021-M-Q4.webp?v=091d545873fe",
+        "w": 564,
+        "h": 256
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "041-2021-M-Q5",
+    "paperId": "041-2021-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "D",
+    "status": "active",
+    "images": [
+      {
+        "src": "041-2021-M-Q5.webp?v=3c115ed5d015",
+        "w": 578,
+        "h": 249
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "042-2021-M-Q4",
+    "paperId": "042-2021-M",
+    "questionNumber": 4,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "042-2021-M-Q4.webp?v=b42826aa681a",
+        "w": 634,
+        "h": 211
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "042-2021-M-Q5",
+    "paperId": "042-2021-M",
+    "questionNumber": 5,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "042-2021-M-Q5.webp?v=a6b7a8f48318",
+        "w": 540,
+        "h": 258
+      }
+    ],
+    "medium": "M"
+  },
+  {
+    "id": "117-2021-M-Q6",
+    "paperId": "117-2021-M",
+    "questionNumber": 6,
+    "questionText": "",
+    "optionA": "",
+    "optionB": "",
+    "optionC": "",
+    "optionD": "",
+    "correctAnswer": "C",
+    "status": "active",
+    "images": [
+      {
+        "src": "117-2021-M-Q6.webp?v=0c05a8d9df84",
+        "w": 646,
+        "h": 364
+      }
+    ],
+    "medium": "M"
+  }
+]
