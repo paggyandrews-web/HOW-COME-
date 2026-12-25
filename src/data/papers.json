@@ -3215,5 +3215,27 @@
     "medium": "E",
     "year": "2015",
     "answerKeyStatus": "final"
+  },
+  {
+    "id": "126-2023-M",
+    "paperCode": "126/2023 M",
+    "post": "UP School Teacher (Malayalam Medium)",
+    "dept": "Education",
+    "date": "21-Jul-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "427/2022, 428/2022, 429/2022, 430/2022, 431/2022, 432/2022, 433/2022, 498/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "086-2024-T",
+    "paperCode": "086/2024 T",
+    "post": "UP School Teacher (Tamil Medium)",
+    "dept": "Education",
+    "date": "19-Jul-2024",
+    "medium": "T",
+    "year": "2024",
+    "categoryCode": "306/2023, 316/2023, 317/2023, 318/2023",
+    "answerKeyStatus": "final"
   }
 ]
