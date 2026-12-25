@@ -111,7 +111,7 @@ export default function Topics() {
     <div className="max-w-5xl mx-auto px-4 py-6">
       <h1 className="font-bold text-2xl mb-1">Practice by Topic</h1>
       <p className="text-sm mb-7" style={{ color: 'var(--text2)' }}>
-        27 topics · {questions.length} questions · Official Kerala PSC English Syllabus
+        28 topics · {questions.length} questions · Official Kerala PSC English Syllabus
       </p>
 
       <div className="mb-8">
@@ -137,7 +137,7 @@ export default function Topics() {
       <div>
         <SectionHeader
           title="II. Vocabulary"
-          subtitle={'12 topics · ' + vocabTotal + ' questions'}
+          subtitle={'13 topics · ' + vocabTotal + ' questions'}
           color="#7c3aed"
         />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">

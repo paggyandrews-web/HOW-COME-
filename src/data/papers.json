@@ -2601,5 +2601,213 @@
     "year": "2023",
     "categoryCode": "033/2022",
     "answerKeyStatus": "final"
+  },
+  {
+    "id": "053-2023-E",
+    "paperCode": "053/2023 E",
+    "post": "Instructor in Secretarial Practice and Business Correspondence - Technical Education",
+    "date": "02-Jun-2023",
+    "medium": "E",
+    "year": "2023",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "50-2023-OL-M",
+    "paperCode": "50/2023/OL",
+    "post": "Typist Clerk / LD Typist (Plus Two Level Main Examination 2022)",
+    "dept": "Meat Products of India Ltd",
+    "date": "30-May-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "012/2021",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "48-2023-OL-E",
+    "paperCode": "48/2023/OL",
+    "post": "Assistant Public Prosecutor Grade II",
+    "dept": "Kerala State Assistant Public Prosecutors Service",
+    "date": "29-May-2023",
+    "medium": "E",
+    "year": "2023",
+    "categoryCode": "659/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "35-2023-OL-M",
+    "paperCode": "35/2023/OL",
+    "post": "Women Police Constable (Women Police Battalion) (Plus Two Level Main Examination 2022)",
+    "dept": "Police",
+    "date": "23-May-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "623/2021",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "24-2023-OL-M",
+    "paperCode": "24/2023/OL",
+    "post": "Assistant Salesman (SSLC Level Main Examination)",
+    "dept": "Kerala State Civil Supplies Corporation Ltd",
+    "date": "27-Apr-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "583/2021",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "30-2023-OL-E",
+    "paperCode": "30/2023/OL",
+    "post": "Reporter Grade II (Tamil)",
+    "dept": "Kerala Legislature Secretariat",
+    "date": "15-Feb-2023",
+    "medium": "E",
+    "year": "2023",
+    "categoryCode": "309/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "29-2023-OL-E",
+    "paperCode": "29/2023/OL",
+    "post": "Reporter Grade II (Malayalam) (NCA - SC)",
+    "dept": "Legislature Secretariat",
+    "date": "15-Feb-2023",
+    "medium": "E",
+    "year": "2023",
+    "categoryCode": "172/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "31-2023-OL-E",
+    "paperCode": "31/2023/OL",
+    "post": "Computer Assistant Grade II (Kannada)",
+    "dept": "Law, Kerala Government Secretariat",
+    "date": "15-Feb-2023",
+    "medium": "E",
+    "year": "2023",
+    "categoryCode": "186/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "004-2023-M",
+    "paperCode": "004/2023 M",
+    "post": "LD Typist / Clerk Typist / Typist Clerk - NCC / Sainik Welfare / Various",
+    "date": "19-Jan-2023",
+    "medium": "M",
+    "year": "2023",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "6-2023-OL-E",
+    "paperCode": "6/2023/OL",
+    "post": "Junior Assistant (Accounts) (SR for ST)",
+    "dept": "Travancore Cochin Chemicals Limited",
+    "date": "10-Jan-2023",
+    "medium": "E",
+    "year": "2023",
+    "categoryCode": "213/2019",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "97-2022-OL-TM",
+    "paperCode": "97/2022/OL",
+    "post": "Lower Division Clerk (Tamil and Malayalam Knowing) (NCA - Dheevara) - Various",
+    "date": "07-Dec-2022",
+    "medium": "TM",
+    "year": "2022",
+    "categoryCode": "705/2021",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "91-2022-OL-E",
+    "paperCode": "91/2022/OL",
+    "post": "Food Safety Officer (SR for SC/ST)",
+    "dept": "Food Safety",
+    "date": "18-Nov-2022",
+    "medium": "E",
+    "year": "2022",
+    "categoryCode": "616/2021",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "47-2022-OL-E",
+    "paperCode": "47/2022/OL",
+    "post": "Labour Welfare Officer",
+    "dept": "Travancore Titanium Products Ltd",
+    "date": "19-Jul-2022",
+    "medium": "E",
+    "year": "2022",
+    "categoryCode": "318/2019",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "5-2022-OL-E",
+    "paperCode": "5/2022/OL",
+    "post": "Welfare Organiser",
+    "dept": "Sainik Welfare",
+    "date": "15-Mar-2022",
+    "medium": "E",
+    "year": "2022",
+    "categoryCode": "097/2019",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "141-2021-M",
+    "paperCode": "141/2021 M",
+    "post": "Clerk Typist / Typist Clerk / Stenographer etc.",
+    "date": "31-Dec-2021",
+    "medium": "M",
+    "year": "2021",
+    "categoryCode": "103/2019,104/2019,147/2019,156/2019,215/2019,216/2019,605/2019,606/2019,005/2020,065/2020,097/2020,099/2020,232/2020,233/2020,234/2020,256/2020,257/2020,325/2020,331/2020,491/2020",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "066-2020-M",
+    "paperCode": "066/2020 M",
+    "post": "KAS Officer (Supplementary Examination for Gazetted Teaching Staff in Education Department) (Paper II)",
+    "date": "29-Dec-2020",
+    "medium": "M",
+    "year": "2020",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "11-2020-OL-E",
+    "paperCode": "11/2020/OL",
+    "post": "Dairy Farm Instructor (SR for ST)",
+    "dept": "Kerala Dairy Development",
+    "date": "11-Sep-2020",
+    "medium": "E",
+    "year": "2020",
+    "categoryCode": "153/2019",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "016-2020-M",
+    "paperCode": "016/2020 M",
+    "post": "KAS Officer (Junior Time Scale) Trainee (Paper II)",
+    "date": "22-Feb-2020",
+    "medium": "M",
+    "year": "2020",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "2-2020-OL-E",
+    "paperCode": "2/2020/OL",
+    "post": "Fireman Driver cum Pump Operator (Trainee) NCA",
+    "dept": "Fire and Rescue Services",
+    "date": "18-Jan-2020",
+    "medium": "E",
+    "year": "2020",
+    "categoryCode": "042/2018",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "004-2020-E",
+    "paperCode": "004/2020 E",
+    "post": "Computer Assistant Grade II - Govt Secretariat / KPSC / AG's Office / LFAD / Universities",
+    "date": "11-Jan-2020",
+    "medium": "E",
+    "year": "2020",
+    "answerKeyStatus": "final"
   }
 ]

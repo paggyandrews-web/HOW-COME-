@@ -31,6 +31,7 @@ export const VOCABULARY_TOPICS = [
   { name: 'Spelling',                   emoji: '🔡' },
   { name: 'Idioms',                     emoji: '🗣️' },
   { name: 'Abbreviations',              emoji: '🔠' },
+  { name: 'Reading Comprehension',      emoji: '📖' },
 ]
 
 export const ALL_TOPICS = [...GRAMMAR_TOPICS, ...VOCABULARY_TOPICS]
