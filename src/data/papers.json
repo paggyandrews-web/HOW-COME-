@@ -3026,5 +3026,194 @@
     "medium": "T",
     "year": "2021",
     "answerKeyStatus": "final"
+  },
+  {
+    "id": "43-2019-OL-E",
+    "paperCode": "43/2019/OL",
+    "post": "Welfare Organiser (Ex-Servicemen only)",
+    "dept": "Sainik Welfare",
+    "date": "27-Sep-2019",
+    "medium": "E",
+    "year": "2019",
+    "categoryCode": "553/2017",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "042-2019-E",
+    "paperCode": "042/2019 E",
+    "post": "Translator (Malayalam to English)",
+    "dept": "Advocate General Office",
+    "date": "25-Sep-2019",
+    "medium": "E",
+    "year": "2019",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "38-2019-OL-E",
+    "paperCode": "38/2019/OL",
+    "post": "Welfare Officer (NCA)",
+    "dept": "Plantation Corporation",
+    "date": "20-Aug-2019",
+    "medium": "E",
+    "year": "2019",
+    "categoryCode": "505/2016",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "32-2019-OL-E",
+    "paperCode": "32/2019/OL",
+    "post": "Assistant Jailor Gr I / Superintendent (NCA)",
+    "dept": "Jails",
+    "date": "06-Aug-2019",
+    "medium": "E",
+    "year": "2019",
+    "categoryCode": "099/2018",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "31-2019-OL-E",
+    "paperCode": "31/2019/OL",
+    "post": "Law Officer (Part I, Part II)",
+    "dept": "Kerala State Co-operative Bank Ltd",
+    "date": "01-Aug-2019",
+    "medium": "E",
+    "year": "2019",
+    "categoryCode": "577/2017",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "001-2019-E",
+    "paperCode": "001/2019 E",
+    "post": "Assistant Public Prosecutor Gr II",
+    "dept": "Kerala State Assistant Public Prosecutors Service",
+    "date": "22-Jan-2019",
+    "medium": "E",
+    "year": "2019",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "56-2018-OL-E",
+    "paperCode": "56/2018/OL",
+    "post": "Sergeant",
+    "dept": "Various",
+    "date": "08-Nov-2018",
+    "medium": "E",
+    "year": "2018",
+    "categoryCode": "006/2018",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "060-2018-M",
+    "paperCode": "060/2018 M",
+    "post": "Junior Assistant / Cashier / Assistant Gr II / Clerk Gr I",
+    "dept": "KSFE / KSEB / KSRTC etc.",
+    "date": "05-Aug-2018",
+    "medium": "M",
+    "year": "2018",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "33-2018-OL-E",
+    "paperCode": "33/2018/OL",
+    "post": "Secretary, Block Panchayat",
+    "dept": "Rural Development",
+    "date": "25-Jun-2018",
+    "medium": "E",
+    "year": "2018",
+    "categoryCode": "567/2017",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "16-2018-OL-E",
+    "paperCode": "16/2018/OL",
+    "post": "Caretaker (Male)",
+    "dept": "Social Justice",
+    "date": "13-Mar-2018",
+    "medium": "E",
+    "year": "2018",
+    "categoryCode": "651/2014",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "011-2018-M",
+    "paperCode": "011/2018 M",
+    "post": "Male / Female Warden / Store Issuer Gr II / Store Keeper / Matron Gr I",
+    "dept": "SC Development / KSRTC / KSFDC / Social Justice",
+    "date": "20-Jan-2018",
+    "medium": "M",
+    "year": "2018",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "67-2017-OL-E",
+    "paperCode": "67/2017/OL",
+    "post": "Aeromodelling Helper / Sergeant",
+    "dept": "NCC",
+    "date": "07-Aug-2017",
+    "medium": "E",
+    "year": "2017",
+    "categoryCode": "418/2015",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "26-2017-OL-E",
+    "paperCode": "26/2017/OL",
+    "post": "ICDS Supervisor",
+    "dept": "Social Justice",
+    "date": "25-Mar-2017",
+    "medium": "E",
+    "year": "2017",
+    "categoryCode": "423/2014",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "119-2016-E",
+    "paperCode": "119/2016 E",
+    "post": "Senior Superintendent / Assistant District Lottery Officer / LD Clerk / Assistant Jailor Gr I",
+    "dept": "State Lotteries / Various / Jails",
+    "date": "24-Sep-2016",
+    "medium": "E",
+    "year": "2016",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "010-2016-TM",
+    "paperCode": "010/2016",
+    "post": "LD Clerk (Tamil and Malayalam Knowing) (NCA)",
+    "dept": "Various",
+    "date": "16-Jan-2016",
+    "medium": "TM",
+    "year": "2016",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "008-2016-E",
+    "paperCode": "008/2016 E",
+    "post": "Junior Assistant",
+    "dept": "Plantation Corporation of Kerala Ltd",
+    "date": "14-Jan-2016",
+    "medium": "E",
+    "year": "2016",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "169-2015-E",
+    "paperCode": "169/2015 E",
+    "post": "Sub Inspector of Police (Trainee) / Assistant Jailor Gr I / Excise Inspector",
+    "dept": "Police / Jails / Excise",
+    "date": "12-Sep-2015",
+    "medium": "E",
+    "year": "2015",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "140-2015-E",
+    "paperCode": "140/2015 E",
+    "post": "Assistant Gr II / Senior Superintendent / Clerk / Junior Assistant",
+    "dept": "Various Companies / Corporations",
+    "date": "25-Jul-2015",
+    "medium": "E",
+    "year": "2015",
+    "answerKeyStatus": "final"
   }
 ]
