@@ -177,6 +177,7 @@ export function isDeletedByPsc(q) {
 
 // PSC gave the same 20 questions in 29, 30 and 31/2023/OL (15-Feb-2023). The two
 // later papers keep them on their own pages; topic, quiz and search use only the
-// copy in 29/2023/OL.
-const REPEAT_PAPERS = ['30-2023-OL-E', '31-2023-OL-E']
+// copy in 29/2023/OL. In April 2025, 42/2025/OL repeats 41/2025/OL and 37/2025/OL
+// repeats 36/2025/OL (10 questions each).
+const REPEAT_PAPERS = ['30-2023-OL-E', '31-2023-OL-E', '42-2025-OL-T', '37-2025-OL-T']
 export const isRepeatCopy = q => REPEAT_PAPERS.includes(q.paperId)

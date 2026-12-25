@@ -2809,5 +2809,222 @@
     "medium": "E",
     "year": "2020",
     "answerKeyStatus": "final"
+  },
+  {
+    "id": "71-2026-OL-T",
+    "paperCode": "71/2026/OL",
+    "post": "UP School Teacher (Tamil Medium)",
+    "dept": "Education",
+    "date": "23-Apr-2026",
+    "medium": "T",
+    "year": "2026",
+    "categoryCode": "385/2025, 593/2025",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "58-2026-OL-T",
+    "paperCode": "58/2026/OL",
+    "post": "LP School Teacher (Tamil Medium)",
+    "dept": "Education",
+    "date": "16-Apr-2026",
+    "medium": "T",
+    "year": "2026",
+    "categoryCode": "164/25, 591/25, 592/25, 625/25",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "53-2026-OL-M",
+    "paperCode": "53/2026/OL",
+    "post": "LP School Teacher (Malayalam Medium)",
+    "dept": "Education",
+    "date": "01-Apr-2026",
+    "medium": "M",
+    "year": "2026",
+    "categoryCode": "239/2025, 240/2025, 241/2025, 731/2025",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "41-2025-OL-M",
+    "paperCode": "41/2025/OL",
+    "post": "UP School Teacher (Malayalam Medium)",
+    "dept": "Education",
+    "date": "11-Apr-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "140/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "42-2025-OL-T",
+    "paperCode": "42/2025/OL",
+    "post": "UP School Teacher (Tamil Medium)",
+    "dept": "Education",
+    "date": "11-Apr-2025",
+    "medium": "T",
+    "year": "2025",
+    "categoryCode": "502/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "40-2025-OL-M",
+    "paperCode": "40/2025/OL",
+    "post": "LP School Teacher (Malayalam Medium)",
+    "dept": "Education",
+    "date": "09-Apr-2025",
+    "medium": "M",
+    "year": "2025",
+    "categoryCode": "288/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "36-2025-OL-K",
+    "paperCode": "36/2025/OL",
+    "post": "LP School Teacher (Kannada Medium)",
+    "dept": "Education",
+    "date": "04-Apr-2025",
+    "medium": "K",
+    "year": "2025",
+    "categoryCode": "556/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "37-2025-OL-T",
+    "paperCode": "37/2025/OL",
+    "post": "LP School Teacher (Tamil Medium)",
+    "dept": "Education",
+    "date": "04-Apr-2025",
+    "medium": "T",
+    "year": "2025",
+    "categoryCode": "497/2024",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "166-2024-K",
+    "paperCode": "166/2024 K",
+    "post": "UP School Teacher (Kannada Medium)",
+    "dept": "Education",
+    "date": "25-Nov-2024",
+    "medium": "K",
+    "year": "2024",
+    "categoryCode": "478/2023",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "96-2024-OL-M",
+    "paperCode": "96/2024/OL",
+    "post": "Pre Primary Teacher (Deaf School)",
+    "dept": "General Education",
+    "date": "16-Aug-2024",
+    "medium": "M",
+    "year": "2024",
+    "categoryCode": "070/2023",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "88-2024-OL-T",
+    "paperCode": "88/2024/OL",
+    "post": "LP School Teacher (Tamil Medium)",
+    "dept": "Education",
+    "date": "07-Aug-2024",
+    "medium": "T",
+    "year": "2024",
+    "categoryCode": "611/2023",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "088-2024-M",
+    "paperCode": "088/2024 M",
+    "post": "LP School Teacher (Malayalam Medium)",
+    "dept": "Education",
+    "date": "20-Jul-2024",
+    "medium": "M",
+    "year": "2024",
+    "categoryCode": "212/2023, 213/2023, 214/2023, 215/2023, 491/2023, 513/2023, 514/2023, 610/2023, 709/2023",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "080-2024-M",
+    "paperCode": "080/2024 M",
+    "post": "UP School Teacher (Malayalam Medium)",
+    "dept": "Education",
+    "date": "06-Jul-2024",
+    "medium": "M",
+    "year": "2024",
+    "categoryCode": "707/2023",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "102-2023-OL-K",
+    "paperCode": "102/2023/OL",
+    "post": "UP School Teacher (Kannada Medium)",
+    "dept": "Education",
+    "date": "02-Jul-2023",
+    "medium": "K",
+    "year": "2023",
+    "categoryCode": "283/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "96-2023-OL-M",
+    "paperCode": "96/2023/OL",
+    "post": "LP School Teacher (Malayalam Medium)",
+    "dept": "Education",
+    "date": "26-Jun-2023",
+    "medium": "M",
+    "year": "2023",
+    "categoryCode": "195/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "75-2023-OL-K",
+    "paperCode": "75/2023/OL",
+    "post": "LP School Teacher (Kannada Medium)",
+    "dept": "Education",
+    "date": "09-Jun-2023",
+    "medium": "K",
+    "year": "2023",
+    "categoryCode": "707/2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "76-2023-OL-T",
+    "paperCode": "76/2023/OL",
+    "post": "LP School Teacher (Tamil Medium)",
+    "dept": "Education",
+    "date": "09-Jun-2023",
+    "medium": "T",
+    "year": "2023",
+    "categoryCode": "493/2020",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "045-2022-M",
+    "paperCode": "045/2022 M",
+    "post": "LP School Teacher (Malayalam Medium)",
+    "dept": "Education",
+    "date": "28-Apr-2022",
+    "medium": "M",
+    "year": "2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "042-2022-M",
+    "paperCode": "042/2022 M",
+    "post": "UP School Teacher (Malayalam Medium)",
+    "dept": "Education",
+    "date": "23-Apr-2022",
+    "medium": "M",
+    "year": "2022",
+    "answerKeyStatus": "final"
+  },
+  {
+    "id": "104-2021-T",
+    "paperCode": "104/2021 T",
+    "post": "UP School Teacher (Tamil Medium)",
+    "dept": "Education",
+    "date": "01-Nov-2021",
+    "medium": "T",
+    "year": "2021",
+    "answerKeyStatus": "final"
   }
 ]
