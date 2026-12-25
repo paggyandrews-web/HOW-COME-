@@ -15237,6 +15237,62 @@
     }
   },
   {
+    "id": "173-2025-M-Q61",
+    "paperId": "173-2025-M",
+    "questionNumber": 61,
+    "topic": "Synonyms",
+    "questionText": "Read the passage and answer the question.\nWe walked the short distance in silence, even our foot steps muffled by the fog, and turned into the narrow entrance of an old building. As we mounted the creaking staircase, my nostrils were stung by the sick-sweet odour of illuminating gas. On the upper storey the agitated land lady showed us to a bare little attic where, stretched on a narrow bed, lay the body of a young man.\nWhich of the following options are most similar in meaning to the word, __agitated__ mentioned in the passage?\n(i) worried\n(ii) tranquilized\n(iii) troubled\n(iv) flustered",
+    "optionA": "(i) and (ii)",
+    "optionB": "(i) and (iii)",
+    "optionC": "(i), (iii) and (iv)",
+    "optionD": "All of these",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) (i), (iii) and (iv)\n• agitated = അസ്വസ്ഥയായ, പരിഭ്രമിച്ച.\n• worried (വിഷമിച്ച), troubled (മനസ്സ് കലങ്ങിയ), flustered (പരിഭ്രമിച്ച) എന്നീ മൂന്നും ഈ അർഥത്തോട് ചേരുന്നു.\n• tranquilized എന്നാൽ ശാന്തമാക്കപ്പെട്ട; ഇത് നേർവിപരീതമാണ്.\n• വീട്ടിൽ ഒരു മൃതദേഹം കിടക്കുമ്പോൾ വീട്ടുടമസ്ഥ പരിഭ്രമിക്കുന്നത് സ്വാഭാവികം; സന്ദർഭവും ഇത് ഉറപ്പിക്കുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: AGITATED = worried, troubled, flustered ✗ calm, tranquil\n• tranquil = ശാന്തമായ; tranquilizer = ശാന്തമാക്കുന്ന മരുന്ന്.\n• agitate എന്നതിന് 'പ്രക്ഷോഭം നടത്തുക' എന്നും അർഥമുണ്ട്; agitation = പ്രക്ഷോഭം.\n• Etymology hint: Latin 'agitare' (ഇളക്കുക); മനസ്സ് ഇളകിമറിഞ്ഞ അവസ്ഥ.\n• ⭐ PSC ആവർത്തനം: passage-ലെ വാക്കിന്റെ അർഥം ചോദിക്കുമ്പോൾ ചുറ്റുമുള്ള സംഭവം നോക്കിയാൽ പലപ്പോഴും ഉത്തരം കിട്ടും.\n• ഉദാഹരണ sentences:\n1. She looked agitated. (അവൾ പരിഭ്രമിച്ചതായി തോന്നി)\n2. He was flustered by the questions. (ചോദ്യങ്ങൾ കേട്ട് അയാൾ പരിഭ്രമിച്ചു)\n3. The lake was tranquil. (തടാകം ശാന്തമായിരുന്നു)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) (i) and (ii) — tranquilized വിപരീതാർഥമുള്ള വാക്കായതിനാൽ ഇത് പറ്റില്ല.\n• 🪤 PSC Trap: ആദ്യത്തെ വാക്ക് (worried) ശരിയായതിനാൽ തിരക്കിട്ട് എടുത്തുപോകാം.\n\n• (B) (i) and (iii) — രണ്ടും ശരിതന്നെ; പക്ഷേ flustered എന്നതും ചേരുന്നതിനാൽ പട്ടിക പൂർണമല്ല.\n• 🪤 PSC Trap: flustered-ന്റെ അർഥം അറിയാത്തവരെ വീഴ്ത്തുന്ന പ്രധാന കെണി.\n\n• (D) All of these — എല്ലാം എന്നു പറഞ്ഞാൽ tranquilized കൂടി ഉൾപ്പെടും; അത് തെറ്റ്.\n• 🪤 PSC Trap: പരിചയമില്ലാത്ത വാക്ക് കണ്ടാൽ 'എല്ലാം' എടുക്കാനുള്ള പ്രവണത.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'Agitated ആയ മനസ്സ് തിരയിളകുന്ന കടൽ; Tranquil ആയ മനസ്സ് അനക്കമില്ലാത്ത കുളം!'\n• പരിഭ്രമം: agitated, flustered, troubled, worried; ശാന്തത: calm, tranquil, serene.\n• PSC strategy: ആദ്യം വിപരീതാർഥമുള്ള വാക്ക് (ii) കണ്ടെത്തുക; അതുള്ള A, D എന്നിവ ഉടൻ വെട്ടാം."
+    }
+  },
+  {
+    "id": "173-2025-M-Q62",
+    "paperId": "173-2025-M",
+    "questionNumber": 62,
+    "topic": "Tenses",
+    "subtopic": "Verb Forms",
+    "questionText": "Past tense of the verb, lay is :",
+    "optionA": "lied",
+    "optionB": "laid",
+    "optionC": "lain",
+    "optionD": "none of these",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) laid\n• lay (കിടത്തുക, വെക്കുക) എന്ന ക്രിയയുടെ past tense laid.\n• lay – laid – laid: V2-വും V3-യും ഒന്നുതന്നെ.\n• ശ്രദ്ധിക്കുക: passage-ലെ 'lay the body' എന്നതിലെ lay മറ്റൊരു ക്രിയയായ lie (കിടക്കുക) എന്നതിന്റെ past ആണ്; ചോദ്യം ചോദിക്കുന്നത് lay എന്ന മൂലക്രിയയെക്കുറിച്ചാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: LAY – LAID – LAID (വെക്കുക) | LIE – LAY – LAIN (കിടക്കുക) | LIE – LIED – LIED (നുണ പറയുക)\n• lay-ക്ക് object വേണം: lay the book. lie-ക്ക് object വേണ്ട: lie down.\n• -ing രൂപം: laying (വെക്കുന്നു), lying (കിടക്കുന്നു / നുണ പറയുന്നു).\n• കോഴി മുട്ടയിടുന്നതിനും lay ആണ്: The hen laid an egg.\n• ⭐ PSC ആവർത്തനം: lie, lay എന്നിവയുടെ രൂപങ്ങൾ തമ്മിൽ മാറിപ്പോകുന്നതാണ് ഇവിടെ പരീക്ഷിക്കുന്നത്.\n• ഉദാഹരണ sentences:\n1. She laid the baby on the bed. (കുഞ്ഞിനെ കട്ടിലിൽ കിടത്തി)\n2. He lay on the grass yesterday. (ഇന്നലെ പുല്ലിൽ കിടന്നു)\n3. He lied to his teacher. (അധ്യാപകനോട് നുണ പറഞ്ഞു)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) lied — നുണ പറയുക എന്ന lie-യുടെ past ആണിത്.\n• 🪤 PSC Trap: ഉച്ചാരണത്തിലും എഴുത്തിലുമുള്ള സാമ്യം കൊണ്ടുള്ള കെണി.\n\n• (C) lain — കിടക്കുക എന്ന lie-യുടെ V3 (past participle) ആണിത്.\n• 🪤 PSC Trap: lie – lay – lain എന്ന നിര പകുതി ഓർക്കുന്നവരെ വീഴ്ത്തുന്ന പ്രധാന കെണി.\n\n• (D) none of these — ശരിയായ രൂപം (laid) options-ൽ ഉള്ളതിനാൽ ഇത് പറ്റില്ല.\n• 🪤 PSC Trap: സംശയം തോന്നുമ്പോൾ എടുക്കാനുള്ള പ്രവണത.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'മുട്ടയിട്ടു – LAID; കിടന്നു – LAY; നുണ പറഞ്ഞു – LIED!'\n• വെക്കാൻ ഒരു വസ്തു വേണം: lay; തനിയെ കിടക്കാം: lie.\n• PSC strategy: ചോദ്യത്തിലെ ക്രിയ മൂലരൂപമാണോ past ആണോ എന്ന് ഉറപ്പാക്കിയ ശേഷം മാത്രം പട്ടിക ഓർക്കുക."
+    }
+  },
+  {
+    "id": "173-2025-M-Q65",
+    "paperId": "173-2025-M",
+    "questionNumber": 65,
+    "topic": "Conditionals",
+    "subtopic": "Second Conditional",
+    "questionText": "Which one is correct?",
+    "optionA": "If I were you, I will complete the task on time",
+    "optionB": "If I were you, I would have completed the task on time",
+    "optionC": "If I were you, I would complete the task on time",
+    "optionD": "If I were you, I would completed the task on time",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) If I were you, I would complete the task on time\n• If + were (സാങ്കല്പികം) → would + V1: would complete.\n• 'നിന്റെ സ്ഥാനത്ത് ഞാനായിരുന്നെങ്കിൽ സമയത്തിന് പണി തീർക്കുമായിരുന്നു'.\n• ഉപദേശം നൽകാനാണ് If I were you സാധാരണ ഉപയോഗിക്കുന്നത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: IF I WERE YOU, I WOULD + V1\n• സാങ്കല്പിക വാക്യത്തിൽ I-യോടും he-യോടും were തന്നെ.\n• would കഴിഞ്ഞ് എപ്പോഴും V1; V2 ഒരിക്കലും വരില്ല.\n• If I had been you, I would have completed: ഇത് കഴിഞ്ഞുപോയ കാര്യത്തിന്.\n• ⭐ PSC ആവർത്തനം: If I were you എന്ന തുടക്കം Second Conditional-ന്റെ ഏറ്റവും പരിചിതമായ അടയാളമാണ്.\n• ഉദാഹരണ sentences:\n1. If I were you, I would apologise. (ഞാനായിരുന്നെങ്കിൽ മാപ്പു പറയുമായിരുന്നു)\n2. If he were rich, he would help. (പണക്കാരനായിരുന്നെങ്കിൽ സഹായിച്ചേനെ)\n3. If I had wings, I would fly. (ചിറകുണ്ടായിരുന്നെങ്കിൽ പറന്നേനെ)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) If I were you, I will complete the task on time — were-നോടൊപ്പം will ചേരില്ല.\n• 🪤 PSC Trap: ഭാവിയിലെ കാര്യമായതിനാൽ will വേണമെന്ന തോന്നൽ.\n\n• (B) If I were you, I would have completed the task on time — would have + V3 സാധാരണ had + V3 ഉള്ള Third Conditional-ൽ വരുന്നു; ഇവിടെ അടിസ്ഥാന Second Conditional രൂപമാണ് വേണ്ടത്.\n• 🪤 PSC Trap: would ഉള്ളതിനാലും വാക്യം നീണ്ടതായതിനാലും ശരിയെന്ന് തോന്നുന്ന പ്രധാന കെണി.\n\n• (D) If I were you, I would completed the task on time — would കഴിഞ്ഞ് completed (V2) വരില്ല.\n• 🪤 PSC Trap: C-യുമായി ഒരു അക്ഷരജോടിയുടെ മാത്രം വ്യത്യാസം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'WERE വന്നാൽ WOULD വരും; WOULD-ന്റെ പിന്നിൽ പച്ചയായ V1!'\n• രണ്ട് W ഒരുമിച്ച്: Were – Would.\n• PSC strategy: ആദ്യം will ഉള്ളത് വെട്ടുക, പിന്നെ would + V2 വെട്ടുക; ബാക്കി രണ്ടിൽ if ഭാഗം നോക്കി തീരുമാനിക്കുക."
+    }
+  },
+  {
     "id": "173-2025-M-Q66",
     "paperId": "173-2025-M",
     "questionNumber": 66,
@@ -15703,6 +15759,24 @@
       "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: IF + HAD + V3 (Past Perfect) → WOULD HAVE + V3 (Third Conditional)!\n• Third Conditional ഭൂതകാലത്ത് സംഭവിക്കാത്ത, ഇപ്പോൾ മാറ്റാൻ കഴിയാത്ത ഒരു സാഹചര്യത്തെ സൂചിപ്പിക്കുന്നു — if-clause-ൽ Past Perfect ('had + V3'), main clause-ൽ 'would have + V3' എന്ന ഘടന കൃത്യമായി പാലിക്കണം.\n• Related structure: First Conditional (If + Present, will + V1), Second Conditional (If + Past, would + V1), Third Conditional (If + Past Perfect, would have + V3).\n• ⭐ PSC ആവർത്തനം: Conditional sentences, പ്രത്യേകിച്ച് Third Conditional, PSC-യിൽ ആവർത്തിച്ച് ചോദിക്കുന്ന ഒരു topic ആണ്!\n• ഉദാഹരണ sentences:\n1. If she had studied hard, she would have passed the exam. (നന്നായി പഠിച്ചിരുന്നെങ്കിൽ പാസ്സാകുമായിരുന്നു)\n2. If I had known earlier, I would have helped you. (നേരത്തെ അറിഞ്ഞിരുന്നെങ്കിൽ സഹായിക്കുമായിരുന്നു)\n3. If they had left on time, they would have caught the train. (സമയത്ത് പുറപ്പെട്ടിരുന്നെങ്കിൽ ട്രെയിൻ പിടിക്കുമായിരുന്നു)",
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) If they have played well — 'Have played' Present Perfect ആണ്; Third Conditional-ന് if-clause-ൽ Past Perfect ('had played') വേണം, ഇവിടെ 'have' ഉപയോഗിച്ചത് ഘടനാപരമായ തെറ്റാണ്.\n• (C) If they played well — ഇത് Second Conditional-ന്റെ ഘടനയാണ് ('If + Simple Past'); ഇതിന് main clause-ൽ 'would' (without 'have') മാത്രം ചേരും, എന്നാൽ ഇവിടെ main clause 'would have won' ആയതിനാൽ ഇത് കാലത്തിന്റെ പൊരുത്തക്കേടാണ്.\n• (D) If they play well — ഇത് First Conditional-ന്റെ ഘടനയാണ് ('If + Simple Present'); ഭൂതകാലത്തെക്കുറിച്ചുള്ള സങ്കൽപ്പ സാഹചര്യത്തിന് ഇത് ഒട്ടും ചേരില്ല.\n• 🪤 PSC Trap: Main clause 'would have won' ശ്രദ്ധിക്കാതെ if-clause മാത്രം നോക്കി തിരഞ്ഞെടുക്കുന്നവരെ വീഴ്ത്താനുള്ള കെണിയാണിത് — main clause-ന്റെ ഘടന കണ്ട് conditional തരം തിരിച്ചറിയണം.",
       "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: \"WOULD HAVE WON കണ്ടാൽ HAD PLAYED ഓർക്കുക — അതാണ് THIRD CONDITIONAL!\" — main clause നോക്കി if-clause തീരുമാനിക്കുക.\n• Word family: ഒന്നാം conditional (If+Present, will+V1), രണ്ടാം conditional (If+Past, would+V1), മൂന്നാം conditional (If+Had+V3, would have+V3) — ഈ മൂന്ന് തരങ്ങളും ഒരു table ആയി മനഃപാഠമാക്കുക.\n• PSC exam strategy: Conditional ചോദ്യങ്ങളിൽ ആദ്യം main clause-ന്റെ ഘടന ('would have', 'will', 'would') ശ്രദ്ധിക്കുക — അതിൽ നിന്ന് conditional തരം തിരിച്ചറിഞ്ഞ് ശരിയായ if-clause തിരഞ്ഞെടുക്കുക, ഇത് ഒരിക്കലും miss ആകാത്ത guaranteed mark ആണ്!"
+    }
+  },
+  {
+    "id": "122-2025-M-Q74",
+    "paperId": "122-2025-M",
+    "questionNumber": 74,
+    "topic": "Spelling",
+    "questionText": "Choose the correctly spelt word :",
+    "optionA": "Compassionate",
+    "optionB": "Compasionate",
+    "optionC": "Compationate",
+    "optionD": "Compassionete",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) Compassionate\n• ശരിയായ spelling: COM + PASSION + ATE = Compassionate (അനുകമ്പയുള്ള).\n• നടുവിൽ passion എന്ന വാക്ക് അതേപടി കാണാം; അതിനാൽ ss നിർബന്ധം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: COM + PASSION + ATE = COMPASSIONATE\n• passion – passionate – compassion – compassionate: ഒരേ കുടുംബം.\n• Etymology hint: Latin 'com' (ഒപ്പം) + 'pati' (സഹിക്കുക) = മറ്റൊരാളുടെ വേദനയിൽ ഒപ്പം ചേരുക.\n• -ate അവസാനിക്കുന്ന വിശേഷണങ്ങൾ: affectionate, fortunate, considerate.\n• ⭐ PSC ആവർത്തനം: വാക്കിനുള്ളിലെ ചെറിയ വാക്ക് കണ്ടെത്തുന്നത് spelling ചോദ്യങ്ങൾക്ക് നല്ല മാർഗമാണ്.\n• ഉദാഹരണ sentences:\n1. She is a compassionate nurse. (അനുകമ്പയുള്ള നഴ്സാണ്)\n2. He showed compassion to the poor. (പാവങ്ങളോട് അനുകമ്പ കാട്ടി)\n3. Music is her passion. (സംഗീതം അവളുടെ അഭിനിവേശമാണ്)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (B) Compasionate — ഒരു s വിട്ടുപോയി.\n• 🪤 PSC Trap: ഒറ്റനോട്ടത്തിൽ കാണാത്ത പിഴവായതിനാൽ പ്രധാന കെണി.\n\n• (C) Compationate — ssion-നു പകരം tion എഴുതി.\n• 🪤 PSC Trap: 'ഷൻ' ശബ്ദം കേട്ടാൽ tion എഴുതുന്ന ശീലം.\n\n• (D) Compassionete — അവസാനം -ate-നു പകരം -ete.\n• 🪤 PSC Trap: വാക്കിന്റെ തുടക്കം ശരിയായതിനാൽ അവസാനം ശ്രദ്ധിക്കാതെ പോകാം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'PASSION ഉള്ളിലുണ്ടെങ്കിലേ COMPASSIONATE ആകൂ!'\n• passion കണ്ടോ? അവസാനം ate കണ്ടോ? രണ്ടിനും ഉത്തരം 'ഉണ്ട്' എങ്കിൽ ശരി.\n• PSC strategy: options-ൽ passion എന്ന ഏഴക്ഷരം തിരയുക; പിന്നെ അവസാനത്തെ മൂന്നക്ഷരം ഒത്തുനോക്കുക."
     }
   },
   {
@@ -18353,6 +18427,96 @@
     }
   },
   {
+    "id": "148-2023-M-Q61",
+    "paperId": "148-2023-M",
+    "questionNumber": 61,
+    "topic": "Reading Comprehension",
+    "questionText": "Read the passage and answer the question.\nThe colours you see in flowers come from the DNA of a plant. Genes in a plant's DNA direct cells to produce pigments of various colours. When the flower is red, it means that the cells in the petals have produced a pigment that absorbs all colours but red. When you look at that flower, it reflects red light. So, the flower appears to be red. Flowers are the reproductive parts of plants. They attract insects to pick up pollen and transfer it to other plants and flowers. This helps the plant to reproduce. Some flowers change colour or fade over time. This is an indication to the pollinators that pollination is no longer needed. Many of the actual chemicals in the petals of a flower are called anthocyanins. These are water soluble compounds that belong to a bigger class of chemicals called flavonoids. Anthocyanins are responsible for creating blue, red, pink and purple colours in flowers. Other pigments that produce floral colours include carotene (for red and yellow), chlorophyll (for green in petals and leaves) and xanthophyll (a pigment that produces yellow colours).\nWhich among the following statements is FALSE?",
+    "optionA": "The colours of flowers come from genes in the DNA",
+    "optionB": "Pigments in the genes of colours produce DNA",
+    "optionC": "Genes in the DNA of a plant produce colours",
+    "optionD": "Pigments of various colours are produced by cells of a plant",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) Pigments in the genes of colours produce DNA\n• passage പറയുന്ന ക്രമം: DNA-യിലെ genes → കോശങ്ങൾ → pigments → നിറം.\n• (B) ഈ ക്രമം തലതിരിച്ചു പറയുന്നു: pigments DNA ഉണ്ടാക്കുന്നില്ല. അതിനാൽ FALSE ആയ പ്രസ്താവന (B).",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: DNA → GENES → CELLS → PIGMENTS → COLOUR (തിരിച്ചല്ല)\n• pigment = നിറം നൽകുന്ന വസ്തു, വർണകം; petal = പൂവിതൾ.\n• direct (ക്രിയ) = നിർദേശിക്കുക; Genes direct cells.\n• all colours but red = ചുവപ്പൊഴികെ എല്ലാ നിറങ്ങളും; ഇവിടെ but = except.\n• ⭐ PSC ആവർത്തനം: FALSE, NOT, EXCEPT എന്നീ വാക്കുകൾ ചോദ്യത്തിൽ കണ്ടാൽ അടിവരയിടുക; ശരിയായ പ്രസ്താവന എടുത്തുപോകുന്നതാണ് സാധാരണ പിഴവ്.\n• ഉദാഹരണ sentences:\n1. All but one passed. (ഒരാളൊഴികെ എല്ലാവരും ജയിച്ചു)\n2. The teacher directed us to sit. (ഇരിക്കാൻ അധ്യാപകൻ നിർദേശിച്ചു)\n3. The statement is false. (പ്രസ്താവന തെറ്റാണ്)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) The colours of flowers come from genes in the DNA — പൂക്കളുടെ നിറം DNA-യിൽ നിന്നാണെന്ന് ആദ്യവാക്യം തന്നെ പറയുന്നു; ശരിയായ പ്രസ്താവന.\n• 🪤 PSC Trap: FALSE എന്ന വാക്ക് ശ്രദ്ധിക്കാത്തവർ ആദ്യം കാണുന്ന ശരി എടുക്കും.\n\n• (C) Genes in the DNA of a plant produce colours — genes വഴിയാണ് നിറമുണ്ടാകുന്നത്; passage-നോട് ചേരുന്നു.\n• 🪤 PSC Trap: (B)-യിലെ അതേ വാക്കുകൾ (genes, DNA, colours) ആയതിനാൽ പ്രധാന കെണി.\n\n• (D) Pigments of various colours are produced by cells of a plant — കോശങ്ങളാണ് pigments ഉണ്ടാക്കുന്നത്; ശരിയായ പ്രസ്താവന.\n• 🪤 PSC Trap: passive വാക്യമായതിനാൽ അർഥം മാറിയെന്ന് തോന്നാം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'അച്ഛൻ DNA, മകൻ PIGMENT: മകൻ അച്ഛനെ ഉണ്ടാക്കില്ല!'\n• കാരണം → ഫലം എന്ന അമ്പടയാളം വരച്ചാൽ തലതിരിഞ്ഞ പ്രസ്താവന ഉടൻ കാണാം.\n• PSC strategy: ഓരോ option-നും നേരെ ശരി/തെറ്റ് എന്നെഴുതുക; തെറ്റ് വന്നത് മാത്രം ഉത്തരം."
+    }
+  },
+  {
+    "id": "148-2023-M-Q62",
+    "paperId": "148-2023-M",
+    "questionNumber": 62,
+    "topic": "Reading Comprehension",
+    "questionText": "Read the passage and answer the question.\nThe colours you see in flowers come from the DNA of a plant. Genes in a plant's DNA direct cells to produce pigments of various colours. When the flower is red, it means that the cells in the petals have produced a pigment that absorbs all colours but red. When you look at that flower, it reflects red light. So, the flower appears to be red. Flowers are the reproductive parts of plants. They attract insects to pick up pollen and transfer it to other plants and flowers. This helps the plant to reproduce. Some flowers change colour or fade over time. This is an indication to the pollinators that pollination is no longer needed. Many of the actual chemicals in the petals of a flower are called anthocyanins. These are water soluble compounds that belong to a bigger class of chemicals called flavonoids. Anthocyanins are responsible for creating blue, red, pink and purple colours in flowers. Other pigments that produce floral colours include carotene (for red and yellow), chlorophyll (for green in petals and leaves) and xanthophyll (a pigment that produces yellow colours).\n(i) Flowers are meant for reproduction.\n(ii) Flowers make insects stay away from them.",
+    "optionA": "Only (i) is true",
+    "optionB": "Only (ii) is true",
+    "optionC": "Both (i) and (ii) are true",
+    "optionD": "Both (i) and (ii) are false",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Both (i) and (ii) are true\n• PSC-യുടെ Final Answer Key പ്രകാരം ഉത്തരം (C) ആണ്.\n• എന്നാൽ passage പറയുന്നത് 'They attract insects' എന്നാണ്: പൂക്കൾ പ്രാണികളെ ആകർഷിക്കുന്നു, അകറ്റുന്നില്ല. അതിനാൽ passage അനുസരിച്ച് (ii) തെറ്റാണ്; യുക്തിയനുസരിച്ച് ചേരുന്നത് (A) Only (i) is true.\n• ഈ ചോദ്യത്തിന്റെ key സംശയകരമാണ്; ഇതുപോലൊരു ചോദ്യം വീണ്ടും വന്നാൽ passage പറയുന്നത് തന്നെ പിന്തുടരുക.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: ATTRACT (ആകർഷിക്കുക) ✗ STAY AWAY (അകന്നുനിൽക്കുക)\n• (i) ശരി: Flowers are the reproductive parts of plants.\n• be meant for = ഒരു കാര്യത്തിനായി ഉദ്ദേശിക്കപ്പെട്ടത്.\n• pollination = പരാഗണം; pollen = പൂമ്പൊടി.\n• ⭐ PSC ആവർത്തനം: അപൂർവമായി PSC key-യും passage-ഉം തമ്മിൽ ചേരാതെ വരാം; അത്തരം ചോദ്യം നിയമമായി പഠിക്കരുത്.\n• ഉദാഹരണ sentences:\n1. Flowers attract bees. (പൂക്കൾ തേനീച്ചകളെ ആകർഷിക്കുന്നു)\n2. Stay away from the fire. (തീയിൽ നിന്ന് അകന്നുനിൽക്കുക)\n3. This gift is meant for you. (ഈ സമ്മാനം നിനക്കുള്ളതാണ്)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) Only (i) is true — passage അനുസരിച്ച് യുക്തമായ ഉത്തരം ഇതാണ്; എന്നാൽ PSC-യുടെ Final Key ഇതല്ല നൽകിയത്.\n• 🪤 PSC Trap: passage ശരിയായി വായിച്ചവർ ഇതാകും എടുത്തിരിക്കുക.\n\n• (B) Only (ii) is true — (ii) passage-നോട് ചേരുന്നില്ല; (i) ശരിയുമാണ്.\n• 🪤 PSC Trap: insects എന്ന വാക്ക് passage-ൽ കണ്ടതുകൊണ്ട് മാത്രം എടുക്കരുത്.\n\n• (D) Both (i) and (ii) are false — (i) വ്യക്തമായും ശരിയായതിനാൽ രണ്ടും തെറ്റെന്ന് പറയാനാവില്ല.\n• 🪤 PSC Trap: രണ്ടാമത്തേത് തെറ്റെന്ന് കണ്ട് രണ്ടും തള്ളുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'പൂവ് തേൻ വെച്ച് വിളിക്കുന്നു: വരൂ (ATTRACT)! പോകൂ എന്നല്ല!'\n• attract – ആകർഷിക്കുക; repel – അകറ്റുക: വിപരീതജോടിയായി ഓർക്കുക.\n• PSC strategy: രണ്ട് പ്രസ്താവനയുള്ള ചോദ്യത്തിൽ ഓരോന്നും passage-ലെ വാക്യവുമായി വേറെ വേറെ ഒത്തുനോക്കുക."
+    }
+  },
+  {
+    "id": "148-2023-M-Q63",
+    "paperId": "148-2023-M",
+    "questionNumber": 63,
+    "topic": "Reading Comprehension",
+    "questionText": "Read the passage and answer the question.\nThe colours you see in flowers come from the DNA of a plant. Genes in a plant's DNA direct cells to produce pigments of various colours. When the flower is red, it means that the cells in the petals have produced a pigment that absorbs all colours but red. When you look at that flower, it reflects red light. So, the flower appears to be red. Flowers are the reproductive parts of plants. They attract insects to pick up pollen and transfer it to other plants and flowers. This helps the plant to reproduce. Some flowers change colour or fade over time. This is an indication to the pollinators that pollination is no longer needed. Many of the actual chemicals in the petals of a flower are called anthocyanins. These are water soluble compounds that belong to a bigger class of chemicals called flavonoids. Anthocyanins are responsible for creating blue, red, pink and purple colours in flowers. Other pigments that produce floral colours include carotene (for red and yellow), chlorophyll (for green in petals and leaves) and xanthophyll (a pigment that produces yellow colours).\nWhen the colour of some flowers fade in time, it :",
+    "optionA": "hints that the flowers are going to wither",
+    "optionB": "hints that the cells in the flowers are drying up",
+    "optionC": "hints that pollination is not required",
+    "optionD": "hints that pollinators are going to crowd around it",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) hints that pollination is not required\n• passage: നിറം മങ്ങുന്നത് 'pollination is no longer needed' എന്ന സൂചനയാണ്.\n• no longer needed = not required (ഇനി ആവശ്യമില്ല); option-ൽ അതേ ആശയം മറ്റു വാക്കുകളിൽ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: passage വാക്ക് → option-ലെ പര്യായം: indication = hint, needed = required\n• fade = മങ്ങുക; wither = വാടുക.\n• pollinator = പരാഗണം നടത്തുന്ന ജീവി (തേനീച്ച, ശലഭം).\n• no longer = ഇനിമേൽ ഇല്ല.\n• ⭐ PSC ആവർത്തനം: ഉത്തരം passage-ലെ അതേ വാക്കുകളിലല്ല, പര്യായങ്ങളിലാണ് സാധാരണ നൽകുക.\n• ഉദാഹരണ sentences:\n1. The colour faded. (നിറം മങ്ങി)\n2. He no longer works here. (അയാൾ ഇപ്പോൾ ഇവിടെ ജോലി ചെയ്യുന്നില്ല)\n3. Dark clouds hint at rain. (കാർമേഘം മഴയുടെ സൂചനയാണ്)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) hints that the flowers are going to wither — പൂവ് വാടാൻ പോകുന്നു എന്ന് passage പറയുന്നില്ല.\n• 🪤 PSC Trap: നമ്മുടെ സ്വന്തം അറിവ് വെച്ച് ശരിയെന്ന് തോന്നുന്ന പ്രധാന കെണി.\n\n• (B) hints that the cells in the flowers are drying up — കോശങ്ങൾ ഉണങ്ങുന്നതിനെക്കുറിച്ച് passage-ൽ ഒന്നുമില്ല.\n• 🪤 PSC Trap: cells എന്ന വാക്ക് passage-ൽ ഉള്ളതിനാൽ.\n\n• (D) hints that pollinators are going to crowd around it — നേർവിപരീതം; ഇനി വരേണ്ടതില്ല എന്നാണ് സൂചന.\n• 🪤 PSC Trap: pollinators എന്ന വാക്ക് കണ്ട് എടുക്കുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'പൂവിന്റെ കടയടച്ചു: നിറം മങ്ങിയാൽ പരാഗണം വേണ്ട!'\n• തിളങ്ങുന്ന നിറം – വരൂ; മങ്ങിയ നിറം – ഇനി വേണ്ട.\n• PSC strategy: സ്വന്തം അറിവല്ല, passage-ലെ വാക്യമാണ് തെളിവ്; ആ വാക്യത്തിൽ വിരൽ വെച്ച് ഉത്തരം എടുക്കുക."
+    }
+  },
+  {
+    "id": "148-2023-M-Q64",
+    "paperId": "148-2023-M",
+    "questionNumber": 64,
+    "topic": "Reading Comprehension",
+    "questionText": "Read the passage and answer the question.\nThe colours you see in flowers come from the DNA of a plant. Genes in a plant's DNA direct cells to produce pigments of various colours. When the flower is red, it means that the cells in the petals have produced a pigment that absorbs all colours but red. When you look at that flower, it reflects red light. So, the flower appears to be red. Flowers are the reproductive parts of plants. They attract insects to pick up pollen and transfer it to other plants and flowers. This helps the plant to reproduce. Some flowers change colour or fade over time. This is an indication to the pollinators that pollination is no longer needed. Many of the actual chemicals in the petals of a flower are called anthocyanins. These are water soluble compounds that belong to a bigger class of chemicals called flavonoids. Anthocyanins are responsible for creating blue, red, pink and purple colours in flowers. Other pigments that produce floral colours include carotene (for red and yellow), chlorophyll (for green in petals and leaves) and xanthophyll (a pigment that produces yellow colours).\nAnthocyanins :",
+    "optionA": "are chemicals in the petals of a flower",
+    "optionB": "belong to a bigger class of chemicals called flavonoids",
+    "optionC": "are compounds that are soluble in water",
+    "optionD": "all the above",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) all the above\n• anthocyanins പൂവിതളിലെ രാസവസ്തുക്കളാണ് – (A) ശരി.\n• flavonoids എന്ന വലിയ വിഭാഗത്തിൽ പെടുന്നു – (B) ശരി; വെള്ളത്തിൽ ലയിക്കുന്നു – (C) ശരി.\n• മൂന്നും ശരിയായതിനാൽ ഉത്തരം all the above.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: മൂന്നിൽ രണ്ടെണ്ണം ഉറപ്പായും ശരിയെങ്കിൽ → ALL THE ABOVE\n• water soluble = soluble in water = വെള്ളത്തിൽ ലയിക്കുന്ന.\n• belong to = ഉൾപ്പെടുക; compound = സംയുക്തം.\n• anthocyanins നൽകുന്ന നിറങ്ങൾ: നീല, ചുവപ്പ്, പിങ്ക്, പർപ്പിൾ.\n• ⭐ PSC ആവർത്തനം: ഒരേ വിഷയത്തെക്കുറിച്ച് അടുത്തടുത്തുള്ള രണ്ട് വാക്യങ്ങളിൽ നിന്ന് മൂന്ന് options ഉണ്ടാക്കുന്ന രീതിയാണിത്.\n• ഉദാഹരണ sentences:\n1. Salt is soluble in water. (ഉപ്പ് വെള്ളത്തിൽ ലയിക്കും)\n2. Lions belong to the cat family. (സിംഹം പൂച്ചകുടുംബത്തിൽ പെടുന്നു)\n3. All the above are correct. (മുകളിലുള്ളതെല്ലാം ശരി)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) are chemicals in the petals of a flower — ശരിയാണ്; പക്ഷേ ഇത് മാത്രമല്ല ശരി.\n• 🪤 PSC Trap: ആദ്യം കണ്ട ശരിയിൽ നിർത്തുന്നവരെ വീഴ്ത്തുന്ന പ്രധാന കെണി.\n\n• (B) belong to a bigger class of chemicals called flavonoids — ശരിയാണ്; എന്നാൽ മറ്റുള്ളവയും ശരിയായതിനാൽ പൂർണമായ ഉത്തരമല്ല.\n• 🪤 PSC Trap: flavonoids എന്ന പ്രത്യേക വാക്ക് ഉറപ്പ് തോന്നിക്കും.\n\n• (C) are compounds that are soluble in water — ശരിയാണ്; എന്നാൽ പൂർണമായ ഉത്തരമല്ല.\n• 🪤 PSC Trap: passage-ലെ water soluble നേരിട്ട് ഓർക്കുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ഒന്ന് ശരി, രണ്ട് ശരി: മൂന്നാമത് നോക്കാതെ നിർത്തരുത്!'\n• രാസവസ്തു, വിഭാഗം, ലയിക്കൽ: മൂന്ന് വിവരം, മൂന്നും ശരി.\n• PSC strategy: all the above ഉള്ള ചോദ്യത്തിൽ ഒരു option തെറ്റെന്ന് തെളിയിക്കാൻ ശ്രമിക്കുക; കഴിഞ്ഞില്ലെങ്കിൽ all the above."
+    }
+  },
+  {
+    "id": "148-2023-M-Q65",
+    "paperId": "148-2023-M",
+    "questionNumber": 65,
+    "topic": "Reading Comprehension",
+    "questionText": "Read the passage and answer the question.\nThe colours you see in flowers come from the DNA of a plant. Genes in a plant's DNA direct cells to produce pigments of various colours. When the flower is red, it means that the cells in the petals have produced a pigment that absorbs all colours but red. When you look at that flower, it reflects red light. So, the flower appears to be red. Flowers are the reproductive parts of plants. They attract insects to pick up pollen and transfer it to other plants and flowers. This helps the plant to reproduce. Some flowers change colour or fade over time. This is an indication to the pollinators that pollination is no longer needed. Many of the actual chemicals in the petals of a flower are called anthocyanins. These are water soluble compounds that belong to a bigger class of chemicals called flavonoids. Anthocyanins are responsible for creating blue, red, pink and purple colours in flowers. Other pigments that produce floral colours include carotene (for red and yellow), chlorophyll (for green in petals and leaves) and xanthophyll (a pigment that produces yellow colours).\nCarotene, Chlorophyll and Xanthophyll are :",
+    "optionA": "flowers",
+    "optionB": "pollinators",
+    "optionC": "reproductive parts",
+    "optionD": "pigments",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) pigments\n• passage: 'Other pigments that produce floral colours include carotene, chlorophyll and xanthophyll'.\n• മൂന്നും പൂക്കൾക്കും ഇലകൾക്കും നിറം നൽകുന്ന വർണകങ്ങളാണ്; വർണകം എന്നതിന്റെ ഇംഗ്ലീഷ് വാക്കാണ് pigment.\n• പച്ചനിറം നൽകുന്നത് ഹരിതകം; മറ്റു രണ്ടും പ്രധാനമായി മഞ്ഞനിറം നൽകുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: CAROTENE – ചുവപ്പും മഞ്ഞയും | CHLOROPHYLL – പച്ച | XANTHOPHYLL – മഞ്ഞ\n• include = ഉൾപ്പെടുന്നു; ഇതിനു മുമ്പുള്ള noun (pigments) ആണ് വിഭാഗത്തിന്റെ പേര്.\n• Etymology hint: Greek 'chloros' (പച്ച) + 'phyllon' (ഇല) = chlorophyll.\n• floral = പൂക്കളെ സംബന്ധിച്ച.\n• ⭐ PSC ആവർത്തനം: പേരുകളുടെ പട്ടിക ഏത് വിഭാഗത്തിൽ പെടുന്നുവെന്ന് ചോദിച്ചാൽ include, such as എന്നീ വാക്കുകൾ തിരയുക.\n• ഉദാഹരണ sentences:\n1. Leaves contain chlorophyll. (ഇലകളിൽ ഹരിതകമുണ്ട്)\n2. Fruits such as mangoes are sweet. (മാമ്പഴം പോലുള്ള പഴങ്ങൾ മധുരമുള്ളതാണ്)\n3. The list includes my name. (പട്ടികയിൽ എന്റെ പേരുണ്ട്)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) flowers — ഇവ പൂക്കളല്ല; പൂക്കളിലെ നിറവസ്തുക്കളാണ്.\n• 🪤 PSC Trap: passage മുഴുവൻ പൂക്കളെക്കുറിച്ചായതിനാൽ പ്രധാന കെണി.\n\n• (B) pollinators — പരാഗണം നടത്തുന്നത് പ്രാണികളാണ്.\n• 🪤 PSC Trap: passage-ൽ കണ്ട വാക്ക് മാത്രം.\n\n• (C) reproductive parts — reproductive parts എന്ന് പറഞ്ഞത് പൂക്കളെയാണ്.\n• 🪤 PSC Trap: passage-ലെ വാക്കുകൾ കൂട്ടിക്കുഴയ്ക്കുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'പൂവിന്റെ പെയിന്റ് ഡബ്ബകൾ: CAROTENE, CHLOROPHYLL, XANTHOPHYLL!'\n• പെയിന്റ് = pigment; മൂന്ന് പേരിനും ഒരേ ജോലി, നിറം കൊടുക്കൽ.\n• PSC strategy: ആദ്യത്തെ പേര് (Carotene) passage-ൽ കണ്ടെത്തി തൊട്ടുമുമ്പുള്ള noun വായിക്കുക."
+    }
+  },
+  {
     "id": "148-2023-M-Q66",
     "paperId": "148-2023-M",
     "questionNumber": 66,
@@ -19337,6 +19501,61 @@
       "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: SINCE അല്ലെങ്കിൽ FOR ചേർന്ന തുടർച്ചയായ പ്രവൃത്തിക്ക് → HAVE/HAS BEEN + V-ING (Present Perfect Continuous Tense) വേണം!\n• 'Since' എന്നത് ഒരു നിശ്ചിത സമയബിന്ദുവിനെ സൂചിപ്പിക്കുന്നു (since lunch, since morning പോലെ), 'for' എന്നത് കാലയളവിനെ സൂചിപ്പിക്കുന്നു (for two hours പോലെ) — രണ്ടും Present Perfect Continuous Tense-ന്റെ ക്ലാസിക് സൂചക വാക്കുകൾ (signal words) ആണ്.\n• ബന്ധപ്പെട്ട word group: since lunch, since morning, since 2020, for two hours, for a long time — ഇവയെല്ലാം Present Perfect Continuous Tense-നെ സൂചിപ്പിക്കുന്ന phrases ആണ്, ഇവ കണ്ടാൽ ഉടനെ ഈ tense തിരിച്ചറിയണം.\n• ⭐ PSC ആവർത്തനം: 'Since/for' സൂചക വാക്കുകൾ ഉപയോഗിച്ചുള്ള കാല (tense) ചോദ്യങ്ങൾ PSC-യിൽ ഏറ്റവും കൂടുതൽ ആവർത്തിക്കുന്ന topic ആണ്!\n• ഉദാഹരണ sentences:\n1. She has been reading since morning. (അവൾ രാവിലെ മുതൽ വായിച്ചുകൊണ്ടിരിക്കുന്നു)\n2. They have been waiting for two hours. (അവർ രണ്ട് മണിക്കൂറായി കാത്തിരിക്കുന്നു)\n3. He has been working since 2020. (അവൻ 2020 മുതൽ ജോലി ചെയ്തുകൊണ്ടിരിക്കുന്നു)",
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) write — ഇത് Simple Present ആണ്, ശീലമോ പതിവായ പ്രവൃത്തിയോ സൂചിപ്പിക്കാൻ ഉപയോഗിക്കുന്നു; 'since lunch' എന്ന continuous duration-signal-മായി ചേരില്ല.\n• 🪤 PSC Trap: base verb form കണ്ട് simple present മതി എന്ന് തെറ്റിദ്ധരിക്കുന്നവരെ വീഴ്ത്താനുള്ള കെണിയാണിത്; 'since' signal word ശ്രദ്ധിക്കാതെ പോയാൽ ഈ തെറ്റ് സംഭവിക്കും.\n• (C) have writing — ഇത് ഗ്രാമർ പ്രകാരം തെറ്റായ structure ആണ്; 'have' + V-ing എന്നത് ശരിയായ tense form അല്ല, 'been' ഇടയ്ക്ക് വേണം ('have been writing').\n• (D) has write — 'has' (singular subject-ന്) 'I' എന്ന subject-ന് ചേരില്ല ('I' → 'have' മാത്രം), കൂടാതെ base verb 'write' ഉം ഗ്രാമർ പ്രകാരം തെറ്റാണ്.",
       "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: \"SINCE LUNCH മുതൽ ഇപ്പോൾ വരെ എഴുതിക്കൊണ്ടേയിരിക്കുന്നു — HAVE BEEN WRITING, തുടർച്ച നിർത്തിയിട്ടില്ല!\" — 'been' എന്ന വാക്ക് 'തുടർച്ച' എന്ന ചിത്രം മനസ്സിൽ കൊണ്ടുവരും.\n• Word family: since (point in time), for (duration), have/has been + V-ing (Present Perfect Continuous formula) — ഇവ മൂന്നും ഒരുമിച്ച് ഓർത്തുവെക്കുക.\n• PSC exam strategy: വാക്യത്തിൽ 'since' അല്ലെങ്കിൽ 'for' കണ്ടാൽ ഉടനെ 'have/has been + V-ing' എന്ന formula ഓർക്കുക, subject singular/plural നോക്കി have/has തിരഞ്ഞെടുക്കുക, ഇത് ഓർത്താൽ guaranteed mark!"
+    }
+  },
+  {
+    "id": "081-2023-M-Q61",
+    "paperId": "081-2023-M",
+    "questionNumber": 61,
+    "topic": "Synonyms",
+    "questionText": "Read the passage and answer the question.\nForced to follow an unchanging routine, life sometimes does become dreary and intolerably dull. At such times, having something to look forward to can dispel boredom, tedium or gloom and reignite the spark of enthusiasm in one's life. It can be anything so long as it peps one up - a forthcoming family reunion, a holiday in the hills, a crucial IPL cricket match, a much-publicized movie or the prospect of pursuing a hobby that one's passionate about. Even the exciting thought of reading a book by one's favourite author or checking out a bumper lottery ticket (irrespective of the outcome) can be a mood enhancer. Indeed the very act of looking forward to something exciting is one of life's distinct, though little appreciated and often overlooked, pleasures. The exhilarating sense of expectancy it brings can help banish the blues. Eagerly awaiting or anticipating something can also be an antidote to ennui and gloominess. An avid Agatha Christie fan, I always look forward to pitting my wits against hers while trying to spot the culprit in her whodunits - though she invariably outsmarts me with her devilishly ingenious plots! Yet, the prospect of taking on the renowned crime writer buoys me up even when things are bleak.\nWhich word in the passage is a synonym for the word 'original'?",
+    "optionA": "avid",
+    "optionB": "ingenious",
+    "optionC": "exhilarating",
+    "optionD": "distinct",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) ingenious\n• ingenious = പുതുമയും ബുദ്ധിയും നിറഞ്ഞ, സ്വന്തമായി കണ്ടെത്തിയ; original എന്നതിനോട് ചേരുന്നു.\n• passage-ൽ: 'devilishly ingenious plots' = മറ്റാരും ചിന്തിക്കാത്ത, അതിബുദ്ധിയോടെ മെനഞ്ഞ കഥാതന്തുക്കൾ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: INGENIOUS = clever, inventive, original\n• ingenious (ബുദ്ധിയുള്ള) ✗ ingenuous (നിഷ്കളങ്കമായ): മാറിപ്പോകരുത്.\n• noun: ingenuity = കണ്ടുപിടിത്തശേഷി.\n• Etymology hint: Latin 'ingenium' (ജന്മസിദ്ധമായ കഴിവ്); engine എന്ന വാക്കും ഇതേ വേരിൽ നിന്ന്.\n• ⭐ PSC ആവർത്തനം: spelling-ൽ സാമ്യമുള്ള ingenious, ingenuous ജോടി ഒരുമിച്ച് പഠിച്ചുവെക്കുക.\n• ഉദാഹരണ sentences:\n1. It was an ingenious idea. (അതൊരു ബുദ്ധിപൂർവമായ ആശയമായിരുന്നു)\n2. She has an ingenuous smile. (നിഷ്കളങ്കമായ ചിരിയാണ്)\n3. He is an avid reader. (അതീവതാത്പര്യമുള്ള വായനക്കാരനാണ്)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) avid — avid = അതീവതാത്പര്യമുള്ള.\n• 🪤 PSC Trap: Agatha Christie fan-നൊപ്പം വന്നതിനാൽ ശ്രദ്ധയിൽ പെടും.\n\n• (C) exhilarating — exhilarating = ആവേശം കൊള്ളിക്കുന്ന.\n• 🪤 PSC Trap: അർഥം അറിയാത്ത നീണ്ട വാക്ക് എടുക്കാനുള്ള പ്രവണത.\n\n• (D) distinct — distinct = വ്യത്യസ്തമായ, വ്യക്തമായി വേറിട്ട.\n• 🪤 PSC Trap: 'വേറിട്ടത്' എന്ന അർഥം original-നോട് അടുത്തുനിൽക്കുന്നതിനാൽ പ്രധാന കെണി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'inGENIous-ന്റെ ഉള്ളിൽ GENI(us) ഒളിച്ചിരിക്കുന്നു: ബുദ്ധിയുള്ള പുതിയ ആശയം!'\n• പുതുമ: original, ingenious, inventive, novel.\n• PSC strategy: passage-ലെ നാല് വാക്കിന്റെയും സ്ഥാനത്ത് original വെച്ചുനോക്കുക; original plots എന്നത് മാത്രം സ്വാഭാവികം."
+    }
+  },
+  {
+    "id": "081-2023-M-Q62",
+    "paperId": "081-2023-M",
+    "questionNumber": 62,
+    "topic": "Antonyms",
+    "questionText": "Read the passage and answer the question.\nForced to follow an unchanging routine, life sometimes does become dreary and intolerably dull. At such times, having something to look forward to can dispel boredom, tedium or gloom and reignite the spark of enthusiasm in one's life. It can be anything so long as it peps one up - a forthcoming family reunion, a holiday in the hills, a crucial IPL cricket match, a much-publicized movie or the prospect of pursuing a hobby that one's passionate about. Even the exciting thought of reading a book by one's favourite author or checking out a bumper lottery ticket (irrespective of the outcome) can be a mood enhancer. Indeed the very act of looking forward to something exciting is one of life's distinct, though little appreciated and often overlooked, pleasures. The exhilarating sense of expectancy it brings can help banish the blues. Eagerly awaiting or anticipating something can also be an antidote to ennui and gloominess. An avid Agatha Christie fan, I always look forward to pitting my wits against hers while trying to spot the culprit in her whodunits - though she invariably outsmarts me with her devilishly ingenious plots! Yet, the prospect of taking on the renowned crime writer buoys me up even when things are bleak.\nWhich word in the passage is an antonym for the word 'exciting'?",
+    "optionA": "dreary",
+    "optionB": "passionate",
+    "optionC": "anticipating",
+    "optionD": "invariably",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) dreary\n• dreary = വിരസമായ, മുഷിപ്പിക്കുന്ന; exciting (ആവേശകരമായ) എന്നതിന്റെ വിപരീതം.\n• passage-ൽ: 'life sometimes does become dreary and intolerably dull'; തൊട്ടടുത്തുള്ള dull അർഥം വ്യക്തമാക്കുന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: EXCITING (ആവേശകരം) ✗ DREARY, DULL, BORING, TEDIOUS (വിരസം)\n• and കൊണ്ട് ചേർത്ത വിശേഷണങ്ങൾക്ക് പലപ്പോഴും അടുത്ത അർഥമായിരിക്കും: dreary and dull.\n• tedium, ennui, boredom = മടുപ്പ്; മൂന്നും passage-ലുണ്ട്.\n• dreary → drearily, dreariness.\n• ⭐ PSC ആവർത്തനം: antonym ചോദ്യത്തിൽ പര്യായവും വിപരീതവും ഒരേ passage-ൽ കാണാം; ചോദിച്ചത് ഏതെന്ന് ഉറപ്പാക്കുക.\n• ഉദാഹരണ sentences:\n1. It was a dreary day. (വിരസമായ ദിവസമായിരുന്നു)\n2. The match was exciting. (മത്സരം ആവേശകരമായിരുന്നു)\n3. He is passionate about music. (സംഗീതത്തിൽ അതിതാത്പര്യമുണ്ട്)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (B) passionate — passionate = തീവ്രതാത്പര്യമുള്ള; ആവേശത്തോട് അടുത്ത അർഥം.\n• 🪤 PSC Trap: വിപരീതത്തിനു പകരം സമാനാർഥം എടുക്കുന്നവരെ വീഴ്ത്തുന്ന പ്രധാന കെണി.\n\n• (C) anticipating — anticipating = പ്രതീക്ഷിച്ചിരിക്കുന്ന.\n• 🪤 PSC Trap: passage-ന്റെ മുഖ്യ ആശയമായതിനാൽ.\n\n• (D) invariably — invariably = എല്ലായ്പ്പോഴും, മാറ്റമില്ലാതെ; ഇത് adverb ആണ്.\n• 🪤 PSC Trap: unchanging എന്ന ആശയവുമായി കൂട്ടിക്കുഴയ്ക്കാം.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'DREARY ദിവസം DREAM പോലുമില്ലാത്ത ദിവസം: വിരസം!'\n• മടുപ്പിന്റെ കുടുംബം: dreary, dull, boring, tedious, monotonous.\n• PSC strategy: antonym എന്ന വാക്കിന് അടിവരയിടുക; exciting വിശേഷണമായതിനാൽ ഉത്തരവും വിശേഷണമാകണം."
+    }
+  },
+  {
+    "id": "081-2023-M-Q63",
+    "paperId": "081-2023-M",
+    "questionNumber": 63,
+    "topic": "Tenses",
+    "subtopic": "Verb Forms",
+    "questionText": "The past participle form of the word 'become' is:",
+    "optionA": "became",
+    "optionB": "become",
+    "optionC": "becomes",
+    "optionD": "becoming",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) become\n• become (V1) – became (V2) – become (V3): past participle വീണ്ടും become തന്നെ.\n• അർഥം: ആയിത്തീരുക. ആദ്യരൂപവും മൂന്നാംരൂപവും ഒരുപോലെയാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: BECOME – BECAME – BECOME | COME – CAME – COME (V1 = V3)\n• ഇതേ മാതൃക: run – ran – run; overcome – overcame – overcome.\n• V3 എപ്പോഴും has, have, had, be എന്നിവയ്ക്കൊപ്പം: has become.\n• has became എന്നത് സാധാരണ കാണുന്ന തെറ്റാണ്.\n• ⭐ PSC ആവർത്തനം: V1-ഉം V3-യും ഒന്നായ ക്രിയകളിൽ V2 ഉത്തരമായി എടുക്കുന്നിടത്താണ് പലർക്കും മാർക്ക് പോകുന്നത്.\n• ഉദാഹരണ sentences:\n1. She has become a doctor. (അവൾ ഡോക്ടറായി)\n2. He became angry. (അവൻ ദേഷ്യപ്പെട്ടു)\n3. They have come home. (അവർ വീട്ടിലെത്തി)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) became — ഇത് simple past (V2) ആണ്; past participle അല്ല.\n• 🪤 PSC Trap: past എന്ന വാക്ക് മാത്രം കണ്ട് എടുക്കുന്ന പ്രധാന കെണി.\n\n• (C) becomes — simple present-ൽ singular കർത്താവിനൊപ്പം വരുന്ന രൂപം.\n• 🪤 PSC Trap: become-ന്റെ രൂപം തന്നെയായതിനാൽ.\n\n• (D) becoming — present participle (-ing രൂപം) ആണിത്.\n• 🪤 PSC Trap: participle എന്ന വാക്ക് കണ്ട് എടുക്കുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'COME പോയി CAME ആയി, തിരിച്ചു വന്ന് വീണ്ടും COME ആയി!'\n• പോയി മടങ്ങിവരുന്നവർ: come, become, overcome, run.\n• PSC strategy: has ചേർത്ത് വായിക്കുക: has become ശരി, has became തെറ്റ്."
     }
   },
   {
@@ -21223,6 +21442,60 @@
       "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 എളുപ്പ സൂത്രവാക്യം: RED + PLUMP (ചുവപ്പ് + തടിച്ചത്) = RIPE (പഴുത്തത്) — ഈ physical clues പഴങ്ങളുടെ maturity-യെ സൂചിപ്പിക്കുന്നു!\n• Synonym ചോദ്യങ്ങളിൽ, context-ൽ നൽകിയിരിക്കുന്ന physical/descriptive clues (red, plump പോലുള്ളവ) ശ്രദ്ധിച്ച്, ആ വിവരണത്തിന് ഏറ്റവും കൃത്യമായി യോജിക്കുന്ന വാക്ക് കണ്ടെത്തണം.\n• ബന്ധപ്പെട്ട വാക്ക് കൂട്ടം: ripe (പഴുത്തത്), mature (വളർച്ചയെത്തിയത്), fresh (പുതിയത്), ready to eat (കഴിക്കാൻ പാകമായത്) — എല്ലാം പഴങ്ങളുടെ അവസ്ഥ വിവരിക്കുന്ന related പദങ്ങളാണ്.\n• ⭐ PSC ആവർത്തനം: Descriptive context clues (നിറം, ആകൃതി) ഉപയോഗിച്ച് ശരിയായ synonym കണ്ടെത്തുന്ന ചോദ്യങ്ങൾ PSC പരീക്ഷയിൽ ആവർത്തിച്ചു വരുന്ന ഒരു vocabulary വിഭാഗമാണ്!\n• ഉദാഹരണ വാക്യങ്ങൾ:\n1. The mangoes turned yellow when ripe. (ripe - പഴുത്തത്)\n2. Ripe bananas are sweeter than raw ones. (ripe - പഴുത്തത്)\n3. The fruit looked ripe and juicy. (ripe - പഴുത്തതും നീരുള്ളതും)",
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Sweet — 'sweet' (മധുരമുള്ളത്) ഒരു രുചി വിവരണമാണ്, 'red and plump' എന്ന physical appearance-നെ നേരിട്ട് സൂചിപ്പിക്കുന്ന വാക്കല്ല; പഴുത്ത പഴങ്ങൾ മധുരമുള്ളവയാകാം, പക്ഷേ 'red and plump' എന്നത് നേരിട്ട് 'ripe' എന്നതിനെ വിവരിക്കുന്നു.\n• 🪤 PSC Trap: പഴുത്ത പഴങ്ങൾ പലപ്പോഴും മധുരമുള്ളവയാണ് എന്നതിനാൽ 'sweet' ഒരു ന്യായയുക്തമായ ഓപ്ഷനായി തോന്നാം — എന്നാൽ ചോദ്യം physical appearance (red, plump) ചോദിക്കുന്നതിനാൽ, 'ripe' ആണ് കൂടുതൽ കൃത്യമായ ഉത്തരം.\n• (B) Ready — 'ready' (തയ്യാർ) ഒരു പൊതുവായ വാക്കാണ്, ഇത് പഴങ്ങളുടെ maturity-യെ പ്രത്യേകമായി സൂചിപ്പിക്കുന്ന technical/precise വാക്കല്ല; 'ripe' കൂടുതൽ കൃത്യമായ, പഴങ്ങൾക്ക് പ്രത്യേകമായി ഉപയോഗിക്കുന്ന വാക്കാണ്.\n• (D) Good — 'good' (നല്ലത്) ഒരു അവ്യക്തമായ, പൊതുവായ വിലയിരുത്തൽ വാക്കാണ്; ഇത് 'red and plump' എന്ന specific physical description-നോട് നേരിട്ട് ബന്ധപ്പെടുന്ന കൃത്യമായ വാക്കല്ല.",
       "tip": "💡 HOW COME Tip\n• 🧠 ഓർമ്മ സൂത്രം: \"ചുവപ്പും (RED) തടിച്ചതും (PLUMP) ആയ പഴം എപ്പോഴും RIPE (പഴുത്തത്) ആണ്!\" — ഈ physical clues നേരിട്ട് 'ripe' എന്ന വാക്കിലേക്ക് നയിക്കും.\n• വാക്ക് കുടുംബം: ripe (പഴുത്തത്), unripe/raw (പഴുക്കാത്തത്), mature (വളർച്ചയെത്തിയത്) — പഴങ്ങളുടെ അവസ്ഥ വിവരിക്കുന്ന ഈ പദങ്ങൾ ഒരുമിച്ച് പഠിക്കുക.\n• PSC പരീക്ഷാ തന്ത്രം: synonym ചോദ്യങ്ങളിൽ context-ൽ നൽകിയ specific physical clues (നിറം, ആകൃതി, വലുപ്പം) ശ്രദ്ധിച്ച്, ഏറ്റവും technical/precise ആയ വാക്ക് തിരഞ്ഞെടുക്കുക, പൊതുവായ വാക്കുകൾ (good, ready) ഒഴിവാക്കുക — ഇത് ഓർത്തിരുന്നാൽ guaranteed mark!"
+    }
+  },
+  {
+    "id": "038-2023-M-Q68",
+    "paperId": "038-2023-M",
+    "questionNumber": 68,
+    "topic": "Reading Comprehension",
+    "questionText": "Read the passage and answer the question.\nThe ideal detection dog is extremely energetic with an excessive play drive. These dogs will happily work all day long motivated by the expectation of a ball game as a reward for sample detection. The obsessive, high energy personalities of detection dogs also make them difficult to maintain as pets. As a result they frequently find themselves abundant to animal shelters, facing euthanasia. The program rescues these dogs and offers them a satisfying career in conversation research.\nThe dogs expect ______ as a reward for their hardwork.",
+    "optionA": "Biscuit",
+    "optionB": "Ball game",
+    "optionC": "Energy",
+    "optionD": "Happiness",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) Ball game\n• passage: 'the expectation of a ball game as a reward for sample detection'.\n• സാമ്പിൾ കണ്ടെത്തിയാൽ പ്രതിഫലമായി പന്തുകളി കിട്ടുമെന്ന പ്രതീക്ഷയാണ് നായ്ക്കളെ പ്രചോദിപ്പിക്കുന്നത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: ചോദ്യത്തിലെ expect + reward → passage-ലെ expectation + reward\n• expect (ക്രിയ) → expectation (noun) → expected (വിശേഷണം).\n• reward = പ്രതിഫലം; award = പുരസ്കാരം.\n• motivated by = പ്രചോദിതമായി.\n• ⭐ PSC ആവർത്തനം: ചോദ്യത്തിലെ ക്രിയ passage-ൽ noun രൂപത്തിൽ (expect → expectation) ഒളിച്ചിരിക്കാം.\n• ഉദാഹരണ sentences:\n1. He got a reward for his honesty. (സത്യസന്ധതയ്ക്ക് പ്രതിഫലം കിട്ടി)\n2. I expect a call today. (ഇന്ന് ഒരു വിളി പ്രതീക്ഷിക്കുന്നു)\n3. She was motivated by her teacher. (അധ്യാപിക പ്രചോദനമായി)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) Biscuit — passage-ൽ biscuit എന്ന വാക്കേയില്ല.\n• 🪤 PSC Trap: നായ്ക്കൾക്ക് ബിസ്കറ്റ് കൊടുക്കാറുണ്ടെന്ന പൊതുധാരണ മുതലെടുക്കുന്ന പ്രധാന കെണി.\n\n• (C) Energy — energy നായ്ക്കളുടെ സ്വഭാവമാണ്, പ്രതിഫലമല്ല.\n• 🪤 PSC Trap: energetic എന്ന വാക്ക് passage-ൽ ഉള്ളതിനാൽ.\n\n• (D) Happiness — happily എന്നത് ജോലി ചെയ്യുന്ന രീതിയാണ്.\n• 🪤 PSC Trap: happily കണ്ട് happiness എടുക്കുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'നായയുടെ ശമ്പളം പന്ത്: BALL GAME!'\n• ജോലി: മണം പിടിക്കൽ; ശമ്പളം: പന്തുകളി.\n• PSC strategy: reward എന്ന വാക്ക് passage-ൽ കണ്ടെത്തി അതിനു തൊട്ടുമുമ്പുള്ള noun എടുക്കുക."
+    }
+  },
+  {
+    "id": "038-2023-M-Q69",
+    "paperId": "038-2023-M",
+    "questionNumber": 69,
+    "topic": "One Word Substitutes",
+    "questionText": "The word euthanasia means _______",
+    "optionA": "Dumbness",
+    "optionB": "Loneliness",
+    "optionC": "Painless killing",
+    "optionD": "Happiness",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) Painless killing\n• euthanasia = ദയാവധം; വേദനയില്ലാതെ ജീവൻ അവസാനിപ്പിക്കൽ.\n• ഏറ്റെടുക്കാൻ ആളില്ലാതെ animal shelter-കളിൽ എത്തുന്ന നായ്ക്കൾ ഇത് നേരിടേണ്ടിവരുമെന്നാണ് passage പറയുന്നത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: EUTHANASIA = mercy killing = painless killing = ദയാവധം\n• Etymology hint: Greek 'eu' (നല്ല) + 'thanatos' (മരണം) = ശാന്തമായ മരണം.\n• 'eu' ഉള്ള മറ്റു വാക്കുകൾ: euphony (ഇമ്പമുള്ള ശബ്ദം), eulogy (പ്രശംസാപ്രസംഗം), euphemism (മയപ്പെടുത്തിയ പ്രയോഗം).\n• -cide കുടുംബം: homicide (നരഹത്യ), genocide (വംശഹത്യ), regicide (രാജഹത്യ).\n• ⭐ PSC ആവർത്തനം: Greek വേരുകളുള്ള ഇത്തരം വാക്കുകൾ one word substitute ആയും ചോദിക്കാം; വേര് പഠിച്ചാൽ രണ്ടിനും ഉപകരിക്കും.\n• ഉദാഹരണ sentences:\n1. Euthanasia is a debated topic. (ദയാവധം ചർച്ചാവിഷയമാണ്)\n2. He gave a eulogy for his friend. (സുഹൃത്തിനെ പ്രശംസിച്ച് സംസാരിച്ചു)\n3. The vet explained euthanasia to them. (മൃഗഡോക്ടർ ദയാവധത്തെക്കുറിച്ച് വിശദീകരിച്ചു)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) Dumbness — dumbness = മൂകത.\n• 🪤 PSC Trap: അർഥം അറിയാത്തവർ ഊഹിച്ചെടുക്കുന്ന വാക്ക്.\n\n• (B) Loneliness — loneliness = ഏകാന്തത.\n• 🪤 PSC Trap: shelter-ൽ ഒറ്റപ്പെട്ട നായ എന്ന ചിത്രം മനസ്സിൽ വരുന്നതിനാൽ പ്രധാന കെണി.\n\n• (D) Happiness — happiness = സന്തോഷം.\n• 🪤 PSC Trap: eu എന്നതിന് 'നല്ല' എന്ന് അർഥമുള്ളത് പകുതി ഓർക്കുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'EU = നല്ലത്, THANATOS = മരണം: വേദനയില്ലാത്ത യാത്ര!'\n• eu കണ്ടാൽ 'നല്ല' എന്ന് ആദ്യം ഓർക്കുക; പിന്നെ ബാക്കി വേര് നോക്കുക.\n• PSC strategy: passage-ൽ facing (നേരിടുന്ന) എന്ന് കണ്ടാൽ വരുന്നത് മോശം കാര്യമാണെന്ന് ഊഹിക്കാം; അതോടെ happiness വെട്ടാം."
+    }
+  },
+  {
+    "id": "038-2023-M-Q70",
+    "paperId": "038-2023-M",
+    "questionNumber": 70,
+    "topic": "Reading Comprehension",
+    "questionText": "Read the passage and answer the question.\nThe ideal detection dog is extremely energetic with an excessive play drive. These dogs will happily work all day long motivated by the expectation of a ball game as a reward for sample detection. The obsessive, high energy personalities of detection dogs also make them difficult to maintain as pets. As a result they frequently find themselves abundant to animal shelters, facing euthanasia. The program rescues these dogs and offers them a satisfying career in conversation research.\nThese dogs find career in _______",
+    "optionA": "Animal sheltering",
+    "optionB": "Conversation research",
+    "optionC": "Personality",
+    "optionD": "Motivation",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) Conversation research\n• passage-ന്റെ അവസാനവാക്യം: 'offers them a satisfying career in conversation research'.\n• ശ്രദ്ധിക്കുക: ചോദ്യപേപ്പറിൽ conversation (സംഭാഷണം) എന്നാണ് അച്ചടിച്ചിരിക്കുന്നത്; അർഥം നോക്കിയാൽ ഉദ്ദേശിച്ചത് conservation (സംരക്ഷണം) ആകാനാണ് സാധ്യത. ഉത്തരം മാറുന്നില്ല.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: career IN + മേഖല: a career in research, a career in teaching\n• conversation = സംഭാഷണം ✗ conservation = സംരക്ഷണം: spelling-ലെ ചെറിയ മാറ്റം, അർഥത്തിൽ വലിയ മാറ്റം.\n• passage-ലെ 'abundant to animal shelters' എന്നതും abandoned (ഉപേക്ഷിക്കപ്പെട്ട) എന്നതിന്റെ അച്ചടിപ്പിശകാകാം.\n• career (തൊഴിൽജീവിതം) ✗ carrier (വഹിക്കുന്നത്).\n• ⭐ PSC ആവർത്തനം: വിവരം കണ്ടെത്താനുള്ള ചോദ്യത്തിന്റെ ഉത്തരം passage-ന്റെ അവസാന വരിയിലും വരാം; പകുതിയിൽ വായന നിർത്തരുത്.\n• ഉദാഹരണ sentences:\n1. She has a career in banking. (ബാങ്കിങ് മേഖലയിലാണ് ജോലി)\n2. Forest conservation is important. (വനസംരക്ഷണം പ്രധാനമാണ്)\n3. We had a long conversation. (ഞങ്ങൾ ഏറെനേരം സംസാരിച്ചു)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) Animal sheltering — animal shelter-കളിൽ നിന്ന് അവയെ രക്ഷിക്കുകയാണ് ചെയ്യുന്നത്; അവിടെ ജോലിയല്ല.\n• 🪤 PSC Trap: passage-ൽ animal shelters ഉള്ളതിനാൽ പ്രധാന കെണി.\n\n• (C) Personality — personality നായ്ക്കളുടെ സ്വഭാവമാണ്, തൊഴിൽമേഖലയല്ല.\n• 🪤 PSC Trap: passage-ൽ കണ്ട വാക്ക്.\n\n• (D) Motivation — motivation (പ്രചോദനം) ജോലി ചെയ്യാനുള്ള കാരണമാണ്, മേഖലയല്ല.\n• 🪤 PSC Trap: motivated എന്ന വാക്ക് ഓർക്കുന്നവർക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'ഉപേക്ഷിച്ച നായയ്ക്ക് ഗവേഷണത്തിൽ ജോലി കിട്ടി: CAREER IN RESEARCH!'\n• shelter – രക്ഷിച്ച സ്ഥലം; research – ജോലി കിട്ടിയ സ്ഥലം.\n• PSC strategy: career in എന്ന രണ്ട് വാക്ക് passage-ൽ കണ്ടെത്തി തൊട്ടുപിന്നിലുള്ളത് എടുക്കുക."
     }
   },
   {
@@ -28882,6 +29155,78 @@
       "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: PUT OFF = POSTPONE (event-നെ time-ൽ ദൂരേക്ക് തള്ളിമാറ്റുന്നത്)!\n• Rule statement: Phrasal verbs-ന്റെ meaning literal word meanings-ൽ നിന്ന് വ്യത്യസ്തമായിരിക്കും - ഓരോ phrasal verb-ഉം ഒരു idiomatic unit ആയി പഠിക്കണം.\n• Related word group: 'put' base verb-ൽ നിന്നുള്ള phrasal verbs: put off (postpone), put on (wear/pretend), put out (extinguish), put up with (tolerate), put across (communicate clearly), put down (write/suppress).\n• ⭐ PSC ആവർത്തനം: 'put' phrasal verb family PSC-യിൽ ഏറ്റവും കൂടുതൽ ചോദിക്കുന്ന phrasal verb group-കളിൽ ഒന്നാണ്.\n• ഉദാഹരണ sentences:\n1. The meeting has been put off to next Monday. (യോഗം അടുത്ത തിങ്കളാഴ്ചത്തേക്ക് മാറ്റിവച്ചു)\n2. She put on her new dress for the party. (അവൾ പാർട്ടിക്കായി പുതിയ ഡ്രസ് ധരിച്ചു)\n3. He put out the fire quickly. (അയാൾ വേഗം തീ അണച്ചു)\n• മൂന്ന് ഉദാഹരണങ്ങളിലും 'put' എന്ന ഒരേ base verb-ന് particle മാറുമ്പോൾ meaning പൂർണ്ണമായി മാറുന്നത് ശ്രദ്ധിക്കുക.",
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) put on - 'put on' എന്നാൽ 'ധരിക്കുക (wear)' അല്ലെങ്കിൽ 'നടിക്കുക (pretend)' എന്നർത്ഥം - 'postpone' എന്ന meaning ഇല്ല.\n• 🪤 PSC Trap: 'put' base verb ഒരേ ആയതിനാൽ, particle ('on', 'off', 'out') മാറുന്നത് ശ്രദ്ധിക്കാതെ students തെറ്റായ option തിരഞ്ഞെടുക്കാൻ സാധ്യതയുണ്ട്.\n• (C) put out - 'put out' എന്നാൽ 'അണയ്ക്കുക (extinguish)' അല്ലെങ്കിൽ 'പുറത്തിറക്കുക (publish)' എന്നർത്ഥം - 'postpone' അല്ല.\n• (D) put up with - 'put up with' എന്നാൽ 'സഹിക്കുക, ക്ഷമയോടെ അംഗീകരിക്കുക (tolerate)' എന്നർത്ഥം - ഇവിടെ context-ന് യോജിക്കില്ല.",
       "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: \"OFF ആയാൽ, തള്ളി മാറ്റും\" - 'put off' എന്നാൽ ഒരു സംഭവത്തെ കാലത്തിൽ ദൂരേക്ക് തള്ളിമാറ്റുന്നത് പോലെ മനസ്സിൽ visualize ചെയ്യുക.\n• Word family ഒരുമിച്ച് പഠിക്കുക: put off (മാറ്റിവയ്ക്കുക), put on (ധരിക്കുക), put out (അണയ്ക്കുക), put up with (സഹിക്കുക) - ഈ നാലും ഒരു table ആയി മനഃപാഠമാക്കുക.\n• PSC exam strategy: Phrasal verb ചോദ്യങ്ങളിൽ sentence-ലെ time reference ('till next year', 'immediately' തുടങ്ങിയവ) ശ്രദ്ധിച്ചാൽ ശരിയായ particle എളുപ്പത്തിൽ കണ്ടെത്താം."
+    }
+  },
+  {
+    "id": "022-2022-T-Q61",
+    "paperId": "022-2022-T",
+    "questionNumber": 61,
+    "topic": "Reading Comprehension",
+    "questionText": "Read the passage and answer the question.\nI was feeling drowsy myself and was wondering if I should go to pond for a swim, when I saw a huge black cobra gliding out of a clump of cactus. At the same time a mongoose emerged from the bushes and went straight for the cobra.\nWhy did the speaker think of going to the pond?",
+    "optionA": "felt lonely",
+    "optionB": "felt drowsy",
+    "optionC": "felt sad",
+    "optionD": "everyone went indoor",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) felt drowsy\n• passage: 'I was feeling drowsy myself and was wondering if I should go to pond for a swim'.\n• drowsy = ഉറക്കം തൂങ്ങുന്ന; മയക്കം മാറ്റാനാണ് കുളത്തിൽ നീന്താൻ ആലോചിച്ചത്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: WHY ചോദ്യം → തീരുമാനത്തിന് തൊട്ടുമുമ്പുള്ള വികാരം/കാരണം തിരയുക\n• drowsy = sleepy; drowsiness = മയക്കം.\n• wonder if = ചെയ്താലോ എന്ന് ആലോചിക്കുക.\n• drown (മുങ്ങിമരിക്കുക) എന്നതുമായി മാറിപ്പോകരുത്.\n• ⭐ PSC ആവർത്തനം: കാരണം ചോദിക്കുമ്പോൾ because ഇല്ലെങ്കിലും അടുത്തുള്ള വാക്യഭാഗം തന്നെ കാരണം പറയും.\n• ഉദാഹരണ sentences:\n1. This medicine makes me drowsy. (ഈ മരുന്ന് കഴിച്ചാൽ ഉറക്കം വരും)\n2. I wonder if it will rain. (മഴ പെയ്യുമോ എന്ന് ആലോചിക്കുന്നു)\n3. She felt lonely in the city. (നഗരത്തിൽ ഒറ്റപ്പെട്ടതായി തോന്നി)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) felt lonely — ഏകാന്തതയെക്കുറിച്ച് passage പറയുന്നില്ല.\n• 🪤 PSC Trap: ഒറ്റയ്ക്കുള്ള ആളെന്ന തോന്നൽ.\n\n• (C) felt sad — ദുഃഖത്തെക്കുറിച്ചും പരാമർശമില്ല.\n• 🪤 PSC Trap: felt എന്ന ഘടന ഒന്നായതിനാൽ.\n\n• (D) everyone went indoor — എല്ലാവരും അകത്തുപോയെന്ന് ഈ ഭാഗത്ത് ഇല്ല.\n• 🪤 PSC Trap: കഥ മുഴുവൻ വായിച്ചിട്ടുള്ളവർ മറ്റു ഭാഗം ഓർത്ത് എടുക്കാവുന്ന പ്രധാന കെണി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'DROWSY ആയാൽ കുളത്തിൽ ചാടൂ, ഉറക്കം പമ്പ കടക്കും!'\n• drowsy, sleepy: ഉറക്കം; lonely, sad: വികാരം.\n• PSC strategy: pond എന്ന വാക്ക് കണ്ടെത്തി അതേ വാക്യത്തിന്റെ തുടക്കം വായിക്കുക."
+    }
+  },
+  {
+    "id": "022-2022-T-Q62",
+    "paperId": "022-2022-T",
+    "questionNumber": 62,
+    "topic": "Synonyms",
+    "questionText": "Read the passage and answer the question.\nI was feeling drowsy myself and was wondering if I should go to pond for a swim, when I saw a huge black cobra gliding out of a clump of cactus. At the same time a mongoose emerged from the bushes and went straight for the cobra.\nPick a word from the passage which means 'move out and become visible' :",
+    "optionA": "straight",
+    "optionB": "gliding",
+    "optionC": "drowsy",
+    "optionD": "emerge",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) emerge\n• emerge = പുറത്തുവരുക, പ്രത്യക്ഷപ്പെടുക.\n• passage-ൽ: 'a mongoose emerged from the bushes' = കീരി പൊന്തയിൽ നിന്ന് പുറത്തുവന്നു.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: EMERGE = come out + become visible = പുറത്തുവന്ന് ദൃശ്യമാകുക\n• emerge from = ... നിന്ന് പുറത്തുവരുക; preposition from.\n• വിപരീതം: disappear, vanish (അപ്രത്യക്ഷമാകുക); submerge = വെള്ളത്തിൽ മുങ്ങുക.\n• emergence = ആവിർഭാവം; emergency = അടിയന്തരാവസ്ഥ (പെട്ടെന്ന് ഉണ്ടാകുന്നത്).\n• ⭐ PSC ആവർത്തനം: അർഥം തന്ന് passage-ൽ നിന്ന് വാക്ക് കണ്ടെത്താൻ പറയുമ്പോൾ മൂലരൂപത്തിലാകാം option നൽകുക (emerged → emerge).\n• ഉദാഹരണ sentences:\n1. The sun emerged from the clouds. (മേഘങ്ങൾക്കിടയിൽ നിന്ന് സൂര്യൻ പുറത്തുവന്നു)\n2. New facts emerged. (പുതിയ വസ്തുതകൾ പുറത്തുവന്നു)\n3. The submarine submerged. (അന്തർവാഹിനി മുങ്ങി)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) straight — straight = നേരെ.\n• 🪤 PSC Trap: went straight എന്ന പ്രയോഗം ചലനത്തെ കാണിക്കുന്നതിനാൽ.\n\n• (B) gliding — gliding = തെന്നിനീങ്ങുന്ന; ചലനരീതി മാത്രം, ദൃശ്യമാകൽ എന്ന അർഥമില്ല.\n• 🪤 PSC Trap: 'gliding out' എന്ന് passage-ൽ ഉള്ളതിനാൽ പ്രധാന കെണി.\n\n• (C) drowsy — drowsy = ഉറക്കം തൂങ്ങുന്ന.\n• 🪤 PSC Trap: passage-ൽ ഉള്ള വാക്ക്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'EMERGE = പൊന്തയിൽ നിന്ന് കീരിയുടെ മാസ് എൻട്രി!'\n• E-merge: Exit ചെയ്ത് മുന്നിൽ വരുന്നു; sub-merge: താഴെ മുങ്ങുന്നു.\n• PSC strategy: അർഥത്തിലെ രണ്ട് ഭാഗവും (പുറത്തുവരുക, ദൃശ്യമാകുക) ചേരുന്ന വാക്ക് മാത്രം എടുക്കുക."
+    }
+  },
+  {
+    "id": "022-2022-T-Q63",
+    "paperId": "022-2022-T",
+    "questionNumber": 63,
+    "topic": "Synonyms",
+    "questionText": "Read the passage and answer the question.\nI was feeling drowsy myself and was wondering if I should go to pond for a swim, when I saw a huge black cobra gliding out of a clump of cactus. At the same time a mongoose emerged from the bushes and went straight for the cobra.\nFind the word that can be used as a synonym for 'Clump' :",
+    "optionA": "thicket",
+    "optionB": "branch",
+    "optionC": "leaf",
+    "optionD": "sapling",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) thicket\n• clump = കൂട്ടമായി വളരുന്ന ചെടികൾ, പൊന്ത; thicket = തിങ്ങിവളരുന്ന കുറ്റിക്കാട്.\n• 'a clump of cactus' = കള്ളിച്ചെടിക്കൂട്ടം.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: CLUMP = THICKET = ചെടിക്കൂട്ടം, പൊന്ത\n• കൂട്ടത്തെ കാണിക്കുന്ന വാക്കുകൾ: clump of trees, bunch of flowers, cluster of stars.\n• thick (തിങ്ങിയ) + et = thicket; വാക്കിൽ തന്നെ അർഥമുണ്ട്.\n• ticket (ടിക്കറ്റ്) എന്നതുമായി spelling മാറിപ്പോകരുത്.\n• ⭐ PSC ആവർത്തനം: ചെടിയുടെ ഭാഗങ്ങളും (branch, leaf) ചെടിക്കൂട്ടവും (clump, thicket) തമ്മിലുള്ള വ്യത്യാസമാണ് ചോദ്യത്തിന്റെ കാതൽ.\n• ഉദാഹരണ sentences:\n1. A tiger hid in the thicket. (കടുവ പൊന്തയിൽ ഒളിച്ചു)\n2. A clump of bamboo stood there. (മുളങ്കൂട്ടം അവിടെയുണ്ടായിരുന്നു)\n3. He planted a sapling. (തൈ നട്ടു)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (B) branch — branch = കൊമ്പ്; മരത്തിന്റെ ഒരു ഭാഗം.\n• 🪤 PSC Trap: ചെടിയുമായി ബന്ധമുള്ളതിനാൽ.\n\n• (C) leaf — leaf = ഇല; ഒരു ഭാഗം മാത്രം.\n• 🪤 PSC Trap: പരിചിതമായ വാക്ക്.\n\n• (D) sapling — sapling = തൈ; ഒരൊറ്റ ചെറിയ മരം, കൂട്ടമല്ല.\n• 🪤 PSC Trap: thicket അറിയാത്തവർ എടുക്കാൻ സാധ്യതയുള്ള പ്രധാന കെണി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'THICK ആയി വളർന്നത് THICKET; കൂട്ടമായി നിന്നത് CLUMP!'\n• ഒറ്റയ്ക്ക്: sapling, leaf, branch; കൂട്ടത്തിൽ: clump, thicket, grove.\n• PSC strategy: ഒറ്റയായതും കൂട്ടമായതും വേർതിരിക്കുക; കൂട്ടത്തെ കാണിക്കുന്നത് ഒന്നേയുള്ളൂ."
+    }
+  },
+  {
+    "id": "022-2022-T-Q64",
+    "paperId": "022-2022-T",
+    "questionNumber": 64,
+    "topic": "Reading Comprehension",
+    "questionText": "Read the passage and answer the question.\nI was feeling drowsy myself and was wondering if I should go to pond for a swim, when I saw a huge black cobra gliding out of a clump of cactus. At the same time a mongoose emerged from the bushes and went straight for the cobra.\nWhere did the cobra come from?",
+    "optionA": "bushes",
+    "optionB": "indoors",
+    "optionC": "from the pond",
+    "optionD": "from a clump of cactus",
+    "correctAnswer": "D",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (D) from a clump of cactus\n• passage: 'a huge black cobra gliding out of a clump of cactus'.\n• മൂർഖൻ വന്നത് കള്ളിച്ചെടിക്കൂട്ടത്തിൽ നിന്ന്; പൊന്തയിൽ (bushes) നിന്ന് വന്നത് കീരിയാണ്.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: COBRA ← clump of cactus | MONGOOSE ← bushes\n• out of = ... നിന്ന് പുറത്തേക്ക്; into = ... ഉള്ളിലേക്ക്.\n• mongoose-ന്റെ plural mongooses; mongeese അല്ല.\n• glide = തെന്നിനീങ്ങുക.\n• ⭐ PSC ആവർത്തനം: രണ്ട് കഥാപാത്രങ്ങളും രണ്ട് സ്ഥലങ്ങളും തന്ന് അവ തമ്മിൽ മാറ്റിക്കുഴയ്ക്കുന്ന ചോദ്യരീതിയാണിത്.\n• ഉദാഹരണ sentences:\n1. The bird flew out of the cage. (പക്ഷി കൂട്ടിൽ നിന്ന് പുറത്തേക്ക് പറന്നു)\n2. The snake glided into the grass. (പാമ്പ് പുല്ലിലേക്ക് ഇഴഞ്ഞുപോയി)\n3. Two mongooses were playing. (രണ്ട് കീരികൾ കളിക്കുകയായിരുന്നു)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) bushes — bushes-ൽ നിന്ന് വന്നത് കീരിയാണ്, മൂർഖനല്ല.\n• 🪤 PSC Trap: passage-ൽ തൊട്ടടുത്ത വാക്യത്തിൽ ഉള്ളതിനാൽ പ്രധാന കെണി.\n\n• (B) indoors — indoors എന്ന് passage-ൽ ഇല്ല.\n• 🪤 PSC Trap: മറ്റൊരു ചോദ്യത്തിലെ വാക്ക് ഓർക്കുന്നവർക്ക്.\n\n• (C) from the pond — പറയുന്നയാൾ പോകാൻ ആലോചിച്ച സ്ഥലമാണ് pond.\n• 🪤 PSC Trap: passage-ൽ കണ്ട സ്ഥലപ്പേര്.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'C-ക്ക് C: COBRA – CACTUS – CLUMP!'\n• മൂർഖൻ കള്ളിച്ചെടിയിൽ, കീരി പൊന്തയിൽ, കഥ പറയുന്നയാൾ കുളത്തിലേക്ക്.\n• PSC strategy: cobra എന്ന വാക്ക് കണ്ടെത്തി അതിനു പിന്നിലെ out of ഭാഗം മാത്രം വായിക്കുക."
     }
   },
   {
@@ -58013,6 +58358,24 @@
     }
   },
   {
+    "id": "115-2024-E-Q88",
+    "paperId": "115-2024-E",
+    "questionNumber": 88,
+    "topic": "Reading Comprehension",
+    "questionText": "Read the passage and answer the question.\nWhat is archaeological record? It does not consist of isolated monuments rising from the level field or stray bits of stone, metal or earthenware turned up by a plough or bulldozer. Such are only potential archaeological documents. By themselves they would be of little use. It is only because we find lost trifles, scrapes in house floors, mortuary offerings in graves or relics in some other kind of context that they can become archaeological data. In fact the outlandish names and mystic figures are really just conventional labels for serialized divisions of archaeological time.\nWhich of the following statements is correct about archaeological records?",
+    "optionA": "Archaeological records consist of monuments, stray bits of stone, metal or earthenware found in some kind of context",
+    "optionB": "In piecing together the past pottery and broken earthenware are misleading",
+    "optionC": "The interpretation of archaeological data is child's play",
+    "optionD": "None of the above",
+    "correctAnswer": "A",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (A) Archaeological records consist of monuments, stray bits of stone, metal or earthenware found in some kind of context\n• ഒറ്റപ്പെട്ടു കിടക്കുന്ന സ്മാരകമോ കല്ലോ മൺപാത്രമോ മാത്രമായാൽ പുരാവസ്തു രേഖയാകില്ലെന്ന് passage പറയുന്നു.\n• ഒരു സന്ദർഭത്തിൽ (context) കണ്ടെത്തുമ്പോഴാണ് അവ archaeological data ആകുന്നത്; (A)-യിലെ 'found in some kind of context' ഇതുതന്നെ.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: രേഖ = വസ്തു + CONTEXT (കണ്ടെത്തിയ സാഹചര്യം)\n• archaeology = പുരാവസ്തുശാസ്ത്രം; relic = തിരുശേഷിപ്പ്, പഴയകാല അവശിഷ്ടം.\n• mortuary offerings = ശവക്കുഴിയിൽ വെക്കുന്ന കാഴ്ചവസ്തുക്കൾ; trifle = നിസ്സാരവസ്തു.\n• potential = സാധ്യത മാത്രമുള്ള; ഇനിയും ആയിക്കഴിഞ്ഞിട്ടില്ലാത്ത.\n• ⭐ PSC ആവർത്തനം: ശരിയായ പ്രസ്താവന ചോദിക്കുമ്പോൾ passage-ലെ only, not എന്നീ ചെറിയ വാക്കുകളാണ് അർഥം തീരുമാനിക്കുന്നത്.\n• ഉദാഹരണ sentences:\n1. The coin was found in a grave. (നാണയം ശവക്കുഴിയിൽ നിന്ന് കിട്ടി)\n2. Read the word in its context. (സന്ദർഭത്തിൽ വാക്ക് വായിക്കുക)\n3. He is a potential winner. (ജയിക്കാൻ സാധ്യതയുള്ളയാളാണ്)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (B) In piecing together the past pottery and broken earthenware are misleading — മൺപാത്രങ്ങൾ തെറ്റിദ്ധരിപ്പിക്കുമെന്ന് passage ഒരിടത്തും പറയുന്നില്ല.\n• 🪤 PSC Trap: earthenware എന്ന വാക്ക് passage-ലും ഉള്ളതിനാൽ ശരിയെന്ന് തോന്നാം.\n\n• (C) The interpretation of archaeological data is child's play — child's play എന്നാൽ വളരെ എളുപ്പമുള്ള കാര്യം; അങ്ങനെയൊരു സൂചന passage-ൽ ഇല്ല.\n• 🪤 PSC Trap: പരിചിതമായ idiom കൊണ്ടുള്ള ശ്രദ്ധതിരിക്കൽ.\n\n• (D) None of the above — (A) ശരിയായതിനാൽ ഇത് പറ്റില്ല.\n• 🪤 PSC Trap: passage-ന്റെ തുടക്കത്തിലെ 'does not consist of' മാത്രം വായിച്ച് (A) തെറ്റെന്ന് കരുതുന്നവരെ വീഴ്ത്തുന്ന പ്രധാന കെണി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'വഴിയിൽ കിടന്ന കല്ല് വെറും കല്ല്; ശവക്കുഴിയിൽ കിടന്ന കല്ല് ചരിത്രം!'\n• വസ്തു മാത്രം പോരാ, എവിടെ, എന്തിനൊപ്പം എന്നതും വേണം: അതാണ് context.\n• PSC strategy: ഓരോ option-ഉം passage-ലെ ഒരു വാക്യവുമായി ചേർത്തുനോക്കുക; പിന്തുണയില്ലാത്തത് വെട്ടുക."
+    }
+  },
+  {
     "id": "115-2024-E-Q89",
     "paperId": "115-2024-E",
     "questionNumber": 89,
@@ -58084,6 +58447,44 @@
       "rule": "📌 വ്യാകരണ നിയമം\n• 🔑 Quick Formula: Passive = Object → Subject + be + V3 (+ by agent).\n• Simple past active (called) → was/were + called.\n• 'call, name, elect, make' പോലുള്ള verb-കൾക്ക് രണ്ട് object ഉണ്ടാകും (him + a liar); passive-ൽ ആദ്യത്തെ object subject ആകും, രണ്ടാമത്തേത് അതേപടി നിൽക്കും.\n• ⭐ PSC ആവർത്തനം: 'pick out the passive voice' മാതൃകയും active → passive മാറ്റവും PSC സ്ഥിരമായി ചോദിക്കുന്നു.\n• ഉദാഹരണ sentences:\n1. They elected him captain. → He was elected captain. (അവനെ ക്യാപ്റ്റനായി തിരഞ്ഞെടുത്തു)\n2. People call her a genius. → She is called a genius. (അവളെ ഒരു പ്രതിഭ എന്ന് വിളിക്കുന്നു)\n3. The police arrested the thief. → The thief was arrested by the police. (കള്ളനെ പോലീസ് അറസ്റ്റ് ചെയ്തു)",
       "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) They called him a liar — subject 'They' സ്വയം പ്രവൃത്തി ചെയ്യുന്നു; ഇത് active voice ആണ്.\n• 🪤 PSC Trap: (A)-യും (B)-യും ഒരേ ആശയം പറയുന്നതിനാൽ ഏതാണ് passive എന്ന് ശ്രദ്ധയില്ലാത്തവർ കുഴയും — 'be + V3' നോക്കിയാൽ മതി.\n• (C) He lied — 'lie' (നുണ പറയുക) intransitive verb ആണ്, object ഇല്ല; അതിനാൽ passive രൂപം തന്നെ സാധ്യമല്ല. ഇത് active.\n• (D) None of the above — (A) ശരിയായ passive ആയതിനാൽ ഇത് തെറ്റ്.",
       "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'BE + V3 കണ്ടാൽ PASSIVE — subject വെറുതെ ഇരിക്കുന്നു, പണി കിട്ടുന്നതേയുള്ളൂ!' 😴\n• ഒരുമിച്ച് പഠിക്കേണ്ടവ: is/am/are + V3 (present) | was/were + V3 (past) | will be + V3 (future) | has been + V3 (perfect).\n• PSC strategy: options-ൽ 'be verb + V3' ഘടന തിരയുക; object ഇല്ലാത്ത verb (lie, go, sleep) ഉള്ള വാക്യം passive ആകില്ലെന്ന് ഓർക്കുക — ഒരിക്കലും miss ആകില്ല!"
+    }
+  },
+  {
+    "id": "115-2024-E-Q94",
+    "paperId": "115-2024-E",
+    "questionNumber": 94,
+    "topic": "Correction of Sentences",
+    "subtopic": "Spot the Error",
+    "questionText": "The sentence has three parts marked (A), (B) and (C). Find the part with the error.\nSome teachers believe (A) / that punishment is the only way (B) / to resolved classroom management issues (C) / no error (D)",
+    "optionA": "Some teachers believe",
+    "optionB": "that punishment is the only way",
+    "optionC": "to resolved classroom management issues",
+    "optionD": "no error",
+    "correctAnswer": "C",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (C) to resolved classroom management issues\n• 'the only way to' കഴിഞ്ഞ് V1 വേണം: to resolve.\n• ശരിയായ വാക്യം: Some teachers believe that punishment is the only way to resolve classroom management issues.\n• 'ക്ലാസിലെ അച്ചടക്കപ്രശ്നങ്ങൾ പരിഹരിക്കാൻ ശിക്ഷ മാത്രമാണ് വഴിയെന്ന് ചില അധ്യാപകർ വിശ്വസിക്കുന്നു'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: TO + V1 (to resolve ✓, to resolved ✗)\n• way, chance, time, ability എന്നിവയ്ക്കു ശേഷം to + V1.\n• to + V-ing വരുന്ന ചിലത്: look forward to, be used to, object to.\n• resolve = പരിഹരിക്കുക; resolution = പരിഹാരം, ദൃഢനിശ്ചയം.\n• ⭐ PSC ആവർത്തനം: to കഴിഞ്ഞ് -ed ചേർത്ത രൂപം കാണിച്ച് പിഴവ് കണ്ടെത്താൻ പറയുന്നത് എളുപ്പം മാർക്ക് നേടാവുന്ന ചോദ്യമാണ്.\n• ഉദാഹരണ sentences:\n1. This is the best way to learn. (പഠിക്കാൻ ഏറ്റവും നല്ല വഴി)\n2. They tried to resolve the dispute. (തർക്കം പരിഹരിക്കാൻ ശ്രമിച്ചു)\n3. I need time to think. (ആലോചിക്കാൻ സമയം വേണം)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) Some teachers believe — Some teachers (plural) + believe ശരിയായ ചേർച്ചയാണ്.\n• 🪤 PSC Trap: believes വേണ്ടേ എന്ന സംശയം.\n\n• (B) that punishment is the only way — punishment (singular) + is ശരി; the only way എന്നതും ശരി.\n• 🪤 PSC Trap: the only എന്ന പ്രയോഗത്തിൽ സംശയം തോന്നുന്ന പ്രധാന കെണി.\n\n• (D) no error — ഭാഗം (C)-യിൽ വ്യക്തമായ പിഴവുള്ളതിനാൽ ഇത് പറ്റില്ല.\n• 🪤 PSC Trap: വേഗത്തിൽ വായിച്ചാൽ resolved-ലെ d കാണാതെ പോകും.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'TO എന്ന വാതിൽ കടക്കാൻ -ED എന്ന ചെരിപ്പ് അഴിക്കണം!'\n• to resolve, to solve, to settle: മൂന്നും V1.\n• PSC strategy: വാക്യത്തിലെ ഓരോ to-യുടെയും പിന്നിലെ ക്രിയ ആദ്യം പരിശോധിക്കുക."
+    }
+  },
+  {
+    "id": "115-2024-E-Q95",
+    "paperId": "115-2024-E",
+    "questionNumber": 95,
+    "topic": "Correction of Sentences",
+    "subtopic": "Spot the Error",
+    "questionText": "The sentence has three parts marked (A), (B) and (C). Find the part with the error.\nRachael Carson's \"Silent Spring\" (A) / exposed destruction of wildlifes (B) / through the widespread use of pesticides (C) / no error (D)",
+    "optionA": "Rachael Carson's \"Silent Spring\"",
+    "optionB": "exposed destruction of wildlifes",
+    "optionC": "through the widespread use of pesticides",
+    "optionD": "no error",
+    "correctAnswer": "B",
+    "explanation": {
+      "correct": "✅ ശരിയുത്തരം: (B) exposed destruction of wildlifes\n• wildlife (വന്യജീവികൾ) uncountable noun ആണ്; wildlifes എന്ന plural രൂപമില്ല.\n• ശരിയായ രൂപം: exposed (the) destruction of wildlife.\n• 'കീടനാശിനികളുടെ അമിതോപയോഗം വന്യജീവികളെ നശിപ്പിക്കുന്നത് Silent Spring തുറന്നുകാട്ടി'.",
+      "rule": "📌 വ്യാകരണ നിയമം\n\n• 🔑 Quick Formula: UNCOUNTABLE noun + S ✗: wildlife, furniture, information, advice, luggage\n• life-ന്റെ plural lives; എന്നാൽ wildlife-ന് അത് ബാധകമല്ല.\n• wildlife-ന് singular verb: Wildlife is protected here.\n• Silent Spring (1962) പരിസ്ഥിതി പ്രസ്ഥാനത്തിന് പ്രചോദനമായ പുസ്തകമാണ്; രചയിതാവ് Rachel Carson.\n• ⭐ PSC ആവർത്തനം: uncountable noun-ന് -s ചേർത്ത് പിഴവ് ഒളിപ്പിക്കുന്നത് ഈ ചോദ്യരീതിയിൽ പതിവാണ്.\n• ഉദാഹരണ sentences:\n1. Wildlife is in danger. (വന്യജീവികൾ അപകടത്തിലാണ്)\n2. He gave me some advice. (എനിക്ക് ഉപദേശം തന്നു)\n3. All the furniture is new. (ഫർണിച്ചറെല്ലാം പുതിയതാണ്)",
+      "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n\n• (A) Rachael Carson's \"Silent Spring\" — ഉടമസ്ഥത കാണിക്കുന്ന 's ശരിയാണ്; വ്യാകരണപ്പിഴവില്ല. പേരിന്റെ സാധാരണ spelling 'Rachel' ആണെങ്കിലും ഇവിടെ പരീക്ഷിക്കുന്നത് അതല്ല.\n• 🪤 PSC Trap: പേരിന്റെ spelling അറിയുന്നവർ ഇത് എടുത്തുപോകാം.\n\n• (C) through the widespread use of pesticides — widespread use of pesticides ശരിയായ പ്രയോഗമാണ്; pesticide countable ആയതിനാൽ -s വരാം.\n• 🪤 PSC Trap: രണ്ട് -s വാക്കുകളിൽ ഏതാണ് തെറ്റെന്ന ആശയക്കുഴപ്പം.\n\n• (D) no error — ഭാഗം (B)-യിൽ പിഴവുള്ളതിനാൽ പറ്റില്ല.\n• 🪤 PSC Trap: knife – knives പോലെ wildlife-നും plural ഉണ്ടെന്ന് കരുതുന്നവരെ വീഴ്ത്തുന്ന പ്രധാന കെണി.",
+      "tip": "💡 HOW COME Tip\n\n• 🧠 Memory trick: 'കാട് ഒന്ന്, WILDLIFE ഒന്ന്: S വേണ്ട!'\n• എണ്ണാനാവാത്തവരുടെ സംഘം: wildlife, advice, information, furniture, luggage.\n• PSC strategy: -s അവസാനിക്കുന്ന ഓരോ noun-ഉം എണ്ണാവുന്നതാണോ എന്ന് ചോദിച്ചുനോക്കുക."
     }
   },
   {
