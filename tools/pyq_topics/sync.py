@@ -2,7 +2,8 @@
 
 Reads the same data the PDF books are built from (COMBINED PDF/_tools/topic_tags) and adds the
 questions that are NOT already in the app (Full 100, English section, Malayalam section):
-    only as typed text, where a hand-checked retyped version exists (<slug>_text.py of the English-medium books).
+    only as typed text, where a hand-checked retyped version exists (<slug>_text.py of the English-medium books,
+    ml_text.json here for Malayalam questions typed for the app only: {id: {q, A, B, C, D}}).
 Questions that exist only as a cutting of the question paper are left out (owner's rule, 2026-12-24).
 The answer is always the Final Key letter stored in <slug>_blocks.json. Cancelled questions are left out.
 
@@ -113,6 +114,8 @@ def main():
                 exec(open(tp, encoding='utf-8').read(), ns)
                 typed.update({k: (f, v) for k, v in ns['Q'].items()})
 
+    ml = load(os.path.join(HERE, 'ml_text.json'))
+
     out = {s: [] for s in slugs}
     papers, seen, letters = {}, {}, {}
     n = dict(text=0, picture=0, cancelled=0, in_app=0)
@@ -147,6 +150,12 @@ def main():
                     for l, o in zip('ABCD', opts):
                         q['option' + l] = plain(str(o))
                     q['medium'] = 'E'
+                    n['text'] += 1
+                elif qid in ml:
+                    q['questionText'] = ml[qid]['q']
+                    for l in 'ABCD':
+                        q['option' + l] = ml[qid][l]
+                    q['medium'] = ml[qid].get('medium', 'M')
                     n['text'] += 1
                 else:                               # only a cutting of the paper exists: not for the app (owner, 2026-12-24)
                     n['picture'] += 1
