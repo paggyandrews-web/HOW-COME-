@@ -174,3 +174,9 @@ export const subtopicFromSlug = (topicName, slug) =>
 export function isDeletedByPsc(q) {
   return typeof q.questionText === 'string' && /deleted by psc/i.test(q.questionText)
 }
+
+// PSC gave the same 20 questions in 29, 30 and 31/2023/OL (15-Feb-2023). The two
+// later papers keep them on their own pages; topic, quiz and search use only the
+// copy in 29/2023/OL.
+const REPEAT_PAPERS = ['30-2023-OL-E', '31-2023-OL-E']
+export const isRepeatCopy = q => REPEAT_PAPERS.includes(q.paperId)

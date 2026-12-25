@@ -1,11 +1,14 @@
 import { useState, useMemo, useEffect } from 'react'
 import { useSearchParams, useLocation, Link } from 'react-router-dom'
-import questions from '../data/questions.json'
+import allQuestions from '../data/questions.json'
 import papers from '../data/papers.json'
 import modelQuestions from '../data/modelQuestions.json'
 import modelPapers from '../data/modelPapers.json'
 import SignupGate from '../components/SignupGate'
 import { useAuth } from '../contexts/AuthContext'
+import { isRepeatCopy } from '../data/topics'
+
+const questions = allQuestions.filter(q => !isRepeatCopy(q))
 
 const paperMap = {}
 papers.forEach(p => { paperMap[p.id] = p })

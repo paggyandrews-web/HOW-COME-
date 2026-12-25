@@ -5,7 +5,7 @@ import SignupGate from '../components/SignupGate'
 import PracticeSet, { paperTime } from '../components/PracticeSet'
 import SubtopicList from '../components/SubtopicList'
 import { useAuth } from '../contexts/AuthContext'
-import { topicFromSlug, subtopicsOf, subtopicFromSlug, isDeletedByPsc } from '../data/topics'
+import { topicFromSlug, subtopicsOf, subtopicFromSlug, isDeletedByPsc, isRepeatCopy } from '../data/topics'
 
 export default function TopicDetail() {
   const { slug, sub } = useParams()
@@ -17,7 +17,7 @@ export default function TopicDetail() {
   const topicPool = useMemo(() => {
     if (!topic) return []
     return questions
-      .filter(q => q.topic === topic.name && !isDeletedByPsc(q))
+      .filter(q => q.topic === topic.name && !isDeletedByPsc(q) && !isRepeatCopy(q))
       .sort((a, b) => paperTime(b.paperId) - paperTime(a.paperId) || (a.questionNumber || 0) - (b.questionNumber || 0))
   }, [topic])
 

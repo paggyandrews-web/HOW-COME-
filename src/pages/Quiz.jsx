@@ -16,6 +16,7 @@ import { useStreak, isStreakMilestone } from '../hooks/useStreak'
 import { unlockAudio, playChime } from '../utils/sound'
 import { tap } from '../utils/haptics'
 import { paperInfo } from '../utils/paperInfo'
+import { isRepeatCopy } from '../data/topics'
 
 /* "025/2024 M · 17-Feb-2024 · Q30 · Women Civil Excise Officer" — same line
  * the PDF books print above each question. Nothing for mock-test questions. */
@@ -512,7 +513,7 @@ function QuizSetup({ onStart, needsSignup }) {
   const allTopics = useMemo(() => {
     const map = {}
     questions.forEach(q => {
-      if (!q.topic) return
+      if (!q.topic || isRepeatCopy(q)) return
       if (year && paperYear[q.paperId] !== year) return
       map[q.topic] = (map[q.topic] || 0) + 1
     })
@@ -565,7 +566,7 @@ function QuizSetup({ onStart, needsSignup }) {
       return stripDeleted(ALL_QUESTIONS.filter(q => mistakeIds.includes(q.id)))
     }
     return stripDeleted(questions.filter(q =>
-      (!paperId || q.paperId === paperId) &&
+      (paperId ? q.paperId === paperId : !isRepeatCopy(q)) &&
       (!year || paperYear[q.paperId] === year) &&
       (!topicId || q.topic === topicId)
     ))

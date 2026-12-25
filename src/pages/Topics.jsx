@@ -1,10 +1,12 @@
 import { useMemo, useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import questions from '../data/questions.json'
+import allQuestions from '../data/questions.json'
 import SignupGate from '../components/SignupGate'
 import { useAuth } from '../contexts/AuthContext'
 import { useResults } from '../hooks/useResults'
-import { GRAMMAR_TOPICS, VOCABULARY_TOPICS, topicSlug, subtopicsOf } from '../data/topics'
+import { GRAMMAR_TOPICS, VOCABULARY_TOPICS, topicSlug, subtopicsOf, isRepeatCopy } from '../data/topics'
+
+const questions = allQuestions.filter(q => !isRepeatCopy(q))
 
 function TopicCard({ topic, count, practiced = 0 }) {
   const pct = count ? Math.round((practiced / count) * 100) : 0
