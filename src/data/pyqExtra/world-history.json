@@ -2132,6 +2132,19 @@
     "medium": "E"
   },
   {
+    "id": "101-2024-E-Q2",
+    "paperId": "101-2024-E",
+    "questionNumber": 2,
+    "questionText": "Which revolution can be considered as the result of intellectual Enlightenment?",
+    "optionA": "French Revolution",
+    "optionB": "Revolution in England",
+    "optionC": "Chinese Revolution",
+    "optionD": "Russian Revolution",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "166-2026-OL-Q3",
     "paperId": "166-2026-OL",
     "questionNumber": 3,

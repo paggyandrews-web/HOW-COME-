@@ -4641,6 +4641,19 @@
     "medium": "E"
   },
   {
+    "id": "101-2024-E-Q26",
+    "paperId": "101-2024-E",
+    "questionNumber": 26,
+    "questionText": "Which initiative in Kerala focuses on providing free health care services to the underprivileged?",
+    "optionA": "Arogya Keralam",
+    "optionB": "Ayushman Bharat",
+    "optionC": "Nava Kerala Mission",
+    "optionD": "Kudumbashree",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "166-2026-OL-Q60",
     "paperId": "166-2026-OL",
     "questionNumber": 60,

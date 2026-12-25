@@ -4888,6 +4888,45 @@
     "medium": "E"
   },
   {
+    "id": "081-2024-E-Q87",
+    "paperId": "081-2024-E",
+    "questionNumber": 87,
+    "questionText": "R/21 Matrix M vaccine is developed for prevention of which disease?",
+    "optionA": "Malaria",
+    "optionB": "Dengue",
+    "optionC": "Chicken pox",
+    "optionD": "Mumps",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "101-2024-E-Q25",
+    "paperId": "101-2024-E",
+    "questionNumber": 25,
+    "questionText": "Which vitamin is involved in the regulation of calcium and phosphorus homeostasis in the body?",
+    "optionA": "Vitamin K",
+    "optionB": "Vitamin D",
+    "optionC": "Vitamin B12",
+    "optionD": "Vitamin E",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "101-2024-E-Q27",
+    "paperId": "101-2024-E",
+    "questionNumber": 27,
+    "questionText": "Which cells are responsible for producing the myelin sheath in the central nervous system and peripheral nervous system?\n(i) Schwann cells\n(ii) Oligodendrocytes\n(iii) Neuron\n(iv) Microglia",
+    "optionA": "Only (i) and (iv)",
+    "optionB": "Only (i)",
+    "optionC": "Only (i) and (ii)",
+    "optionD": "Only (ii)",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "069-2026-M-Q37",
     "paperId": "069-2026-M",
     "questionNumber": 37,

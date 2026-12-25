@@ -3,7 +3,7 @@
   "slug": "kerala-history",
   "name": "Kerala History",
   "group": "History",
-  "n": 3041,
+  "n": 3053,
   "topics": 9,
   "subtopics": 44
  },
@@ -19,7 +19,7 @@
   "slug": "world-history",
   "name": "World History",
   "group": "History",
-  "n": 295,
+  "n": 296,
   "topics": 8,
   "subtopics": 13
  },
@@ -35,7 +35,7 @@
   "slug": "india-geography",
   "name": "Indian Geography",
   "group": "Geography",
-  "n": 1144,
+  "n": 1145,
   "topics": 14,
   "subtopics": 28
  },
@@ -43,7 +43,7 @@
   "slug": "world-geography",
   "name": "Physical and World Geography",
   "group": "Geography",
-  "n": 590,
+  "n": 593,
   "topics": 12,
   "subtopics": 25
  },
@@ -51,7 +51,7 @@
   "slug": "indian-constitution",
   "name": "Indian Constitution",
   "group": "Polity, Governance and Economy",
-  "n": 2645,
+  "n": 2660,
   "topics": 8,
   "subtopics": 47
  },
@@ -59,7 +59,7 @@
   "slug": "kerala-administration",
   "name": "Kerala Administration",
   "group": "Polity, Governance and Economy",
-  "n": 924,
+  "n": 925,
   "topics": 11,
   "subtopics": 39
  },
@@ -75,7 +75,7 @@
   "slug": "important-laws",
   "name": "Important Laws",
   "group": "Polity, Governance and Economy",
-  "n": 1022,
+  "n": 1026,
   "topics": 6,
   "subtopics": 0
  },
@@ -83,7 +83,7 @@
   "slug": "economics",
   "name": "Economics",
   "group": "Polity, Governance and Economy",
-  "n": 1575,
+  "n": 1583,
   "topics": 9,
   "subtopics": 26
  },
@@ -91,7 +91,7 @@
   "slug": "physics",
   "name": "Physics",
   "group": "Science",
-  "n": 781,
+  "n": 783,
   "topics": 9,
   "subtopics": 45
  },
@@ -99,7 +99,7 @@
   "slug": "chemistry",
   "name": "Chemistry",
   "group": "Science",
-  "n": 813,
+  "n": 815,
   "topics": 4,
   "subtopics": 26
  },
@@ -107,7 +107,7 @@
   "slug": "biology-public-health",
   "name": "Biology and Public Health",
   "group": "Science",
-  "n": 1557,
+  "n": 1560,
   "topics": 8,
   "subtopics": 31
  },
@@ -115,7 +115,7 @@
   "slug": "science-and-technology",
   "name": "Science and Technology",
   "group": "Science",
-  "n": 610,
+  "n": 612,
   "topics": 7,
   "subtopics": 22
  },
@@ -123,7 +123,7 @@
   "slug": "arts-sports-literature-culture",
   "name": "Arts, Sports, Literature & Culture",
   "group": "More subjects",
-  "n": 1938,
+  "n": 1943,
   "topics": 25,
   "subtopics": 41
  },
@@ -131,7 +131,7 @@
   "slug": "computer-science",
   "name": "Computer - Basic Information",
   "group": "More subjects",
-  "n": 1894,
+  "n": 1897,
   "topics": 16,
   "subtopics": 22
  },
@@ -139,7 +139,7 @@
   "slug": "current-affairs",
   "name": "Current Affairs",
   "group": "More subjects",
-  "n": 1217,
+  "n": 1224,
   "topics": 16,
   "subtopics": 29
  },
@@ -147,7 +147,7 @@
   "slug": "simple-arithmetic-mental-ability",
   "name": "Maths & Mental Ability",
   "group": "More subjects",
-  "n": 2855,
+  "n": 2865,
   "topics": 26,
   "subtopics": 28
  },

@@ -6201,6 +6201,58 @@
     "medium": "E"
   },
   {
+    "id": "107-2024-E-Q86",
+    "paperId": "107-2024-E",
+    "questionNumber": 86,
+    "questionText": "The Right to Information to the applicant is sought concern the life and liberty of a person it shall supplied within",
+    "optionA": "24 Hours",
+    "optionB": "30 Days",
+    "optionC": "48 Hours",
+    "optionD": "45 Days",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "107-2024-E-Q88",
+    "paperId": "107-2024-E",
+    "questionNumber": 88,
+    "questionText": "Food grains under National Food Security Act (NFSA) were to be made available at subsidized prices of ________ per kg for rice, wheat and coarse grains respectively for an initial period of 3 years from the date of commencement of the Act.",
+    "optionA": "Rs. 3/2/1 per kg",
+    "optionB": "Rs. 5/4/2 per kg",
+    "optionC": "Rs. 7/5/3 per kg",
+    "optionD": "Rs. 9/7/4 per kg",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "107-2024-E-Q89",
+    "paperId": "107-2024-E",
+    "questionNumber": 89,
+    "questionText": "The Environment Protection Act of 1986 was enacted under which article of the Indian Constitution?",
+    "optionA": "Article 283",
+    "optionB": "Article 293",
+    "optionC": "Article 263",
+    "optionD": "Article 253",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "101-2024-E-Q17",
+    "paperId": "101-2024-E",
+    "questionNumber": 17,
+    "questionText": "Which act was passed in 2012 deals with issues of sexual offenses against children?",
+    "optionA": "POCSO",
+    "optionB": "POSCO",
+    "optionC": "POXCO",
+    "optionD": "POCXO",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "069-2026-M-Q34",
     "paperId": "069-2026-M",
     "questionNumber": 34,

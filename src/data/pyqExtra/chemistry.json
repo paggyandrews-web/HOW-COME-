@@ -2990,6 +2990,32 @@
     "medium": "E"
   },
   {
+    "id": "101-2024-E-Q22",
+    "paperId": "101-2024-E",
+    "questionNumber": 22,
+    "questionText": "Which of the following functional group is present in an alkaloid structure?",
+    "optionA": "Amine",
+    "optionB": "Carboxylic acid",
+    "optionC": "Amide",
+    "optionD": "Ketone",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "101-2024-E-Q23",
+    "paperId": "101-2024-E",
+    "questionNumber": 23,
+    "questionText": "What is the constant in ideal gas equation?",
+    "optionA": "Pressure constant",
+    "optionB": "Boltzmann constant",
+    "optionC": "Temperature constant",
+    "optionD": "Universal Gas constant",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "069-2026-M-Q49",
     "paperId": "069-2026-M",
     "questionNumber": 49,

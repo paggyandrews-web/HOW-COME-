@@ -5876,6 +5876,19 @@
     "medium": "E"
   },
   {
+    "id": "081-2024-E-Q86",
+    "paperId": "081-2024-E",
+    "questionNumber": 86,
+    "questionText": "Which of the below Indian states Pincode starts with 2?",
+    "optionA": "Rajasthan",
+    "optionB": "Maharashtra",
+    "optionC": "Madhya Pradesh",
+    "optionD": "Uttar Pradesh",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "043-2026-M-Q11",
     "paperId": "043-2026-M",
     "questionNumber": 11,

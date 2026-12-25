@@ -4212,6 +4212,32 @@
     "medium": "E"
   },
   {
+    "id": "101-2024-E-Q3",
+    "paperId": "101-2024-E",
+    "questionNumber": 3,
+    "questionText": "Who provided Solar Panel Substrates for Chandrayan-3?",
+    "optionA": "SAC, Ahmedabad",
+    "optionB": "NRSC, Hyderabad",
+    "optionC": "VSSC, Trivandrum",
+    "optionD": "ISTRAC, Bangalore",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "101-2024-E-Q21",
+    "paperId": "101-2024-E",
+    "questionNumber": 21,
+    "questionText": "What is the approximate distance of the periodic Halo orbit of the Aditya-L1 spacecraft from Earth?",
+    "optionA": "1.5 Million kilometres",
+    "optionB": "1.5 Billion kilometres",
+    "optionC": "1.5 Trillion kilometres",
+    "optionD": "1.5 Quadrillion kilometres",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "043-2026-M-Q46",
     "paperId": "043-2026-M",
     "questionNumber": 46,

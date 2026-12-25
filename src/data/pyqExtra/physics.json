@@ -2691,6 +2691,32 @@
     "medium": "E"
   },
   {
+    "id": "101-2024-E-Q19",
+    "paperId": "101-2024-E",
+    "questionNumber": 19,
+    "questionText": "What do you mean by an attosecond?",
+    "optionA": "10⁻¹⁸ second",
+    "optionB": "10⁻¹⁶ second",
+    "optionC": "10⁻¹⁴ second",
+    "optionD": "10⁻¹² second",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "101-2024-E-Q20",
+    "paperId": "101-2024-E",
+    "questionNumber": 20,
+    "questionText": "Which type of force given below is the weakest force?",
+    "optionA": "Strong Nuclear Force",
+    "optionB": "Weak Nuclear Force",
+    "optionC": "Electromagnetic Force",
+    "optionD": "Gravitational Force",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "069-2026-M-Q45",
     "paperId": "069-2026-M",
     "questionNumber": 45,

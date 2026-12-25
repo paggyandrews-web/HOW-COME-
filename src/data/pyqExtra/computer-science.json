@@ -12558,6 +12558,45 @@
     "medium": "E"
   },
   {
+    "id": "101-2024-E-Q28",
+    "paperId": "101-2024-E",
+    "questionNumber": 28,
+    "questionText": "Which is the merit of Dot Matrix Printer?",
+    "optionA": "Other language print",
+    "optionB": "Not expensive",
+    "optionC": "Used Widely",
+    "optionD": "All of them",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "101-2024-E-Q29",
+    "paperId": "101-2024-E",
+    "questionNumber": 29,
+    "questionText": "Device that helps prevent congestion and data collisions:",
+    "optionA": "Hub",
+    "optionB": "Gateway",
+    "optionC": "Switch",
+    "optionD": "Proxy Server",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "101-2024-E-Q30",
+    "paperId": "101-2024-E",
+    "questionNumber": 30,
+    "questionText": "Which of the following DDoS in mobile systems wait for the owner to trigger the cyber attack?",
+    "optionA": "Worms",
+    "optionB": "Virus",
+    "optionC": "Botnets",
+    "optionD": "Programs",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "043-2026-M-Q41",
     "paperId": "043-2026-M",
     "questionNumber": 41,

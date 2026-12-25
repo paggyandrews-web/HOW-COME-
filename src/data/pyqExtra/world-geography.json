@@ -3406,6 +3406,45 @@
     "medium": "E"
   },
   {
+    "id": "081-2024-E-Q82",
+    "paperId": "081-2024-E",
+    "questionNumber": 82,
+    "questionText": "Which of the following statement is not correct about Equinoxes?",
+    "optionA": "Equal day and night experiences in both hemispheres",
+    "optionB": "Equinoxes happens on March 21 and September 23",
+    "optionC": "Equinoxes happens on June 21 and December 22",
+    "optionD": "Direct rays of the Sun fall on the equator",
+    "correctAnswer": "C",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "101-2024-E-Q4",
+    "paperId": "101-2024-E",
+    "questionNumber": 4,
+    "questionText": "Which one of the following statement is/are correct about Inversion of Temperature?\n(i) There is an increase in temperature with an increase of elevation\n(ii) Absence of winds and clear skies are ideal for a Temperature Inversion\n(iii) Cold dry air is an ideal condition for a Temperature Inversion\n(iv) Snow covered earth is not an ideal condition for a Temperature Inversion",
+    "optionA": "(i) and (iv) only are correct",
+    "optionB": "(i) and (ii) are not correct",
+    "optionC": "(iii) and (iv) are correct",
+    "optionD": "(i), (ii) and (iii) are correct",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
+    "id": "101-2024-E-Q5",
+    "paperId": "101-2024-E",
+    "questionNumber": 5,
+    "questionText": "Match the following and find correct option:\nA | B\n(i) The central mass of Earth | Nife\n(ii) The outer rock shell of Earth | Lithosphere\n(iii) Discontinuity between Crust and Mantle | Mohorovicic\n(iv) Sima Layer | Pyrosphere",
+    "optionA": "(i), (ii) and (iv) are correct",
+    "optionB": "(ii), (iii) and (iv) are correct",
+    "optionC": "(i) and (iii) are correct",
+    "optionD": "All the above options are correct",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "043-2026-M-Q12",
     "paperId": "043-2026-M",
     "questionNumber": 12,
