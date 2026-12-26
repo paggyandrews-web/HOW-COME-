@@ -18,8 +18,8 @@ APP = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 TAGS = 'C:/CORNER STONE/COMBINED PDF/_tools/topic_tags'
 OUT = os.path.join(APP, 'src', 'data', 'pyqTopics.json')
 
-# (slug, group) in the order the Subjects screen shows them. English and Malayalam also have
-# their own sections with explanations; here they carry the topic-wise book's questions.
+# (slug, group) in the order the Subjects screen shows them. English and Malayalam are
+# left out: they have their own sections. Typewriting is left out too (owner, 2026-12-26).
 SUBJECTS = [
     ('kerala-history', 'History'), ('indian-history', 'History'), ('world-history', 'History'),
     ('kerala-geography', 'Geography'), ('india-geography', 'Geography'), ('world-geography', 'Geography'),
@@ -30,8 +30,7 @@ SUBJECTS = [
     ('science-and-technology', 'Science'),
     ('arts-sports-literature-culture', 'More subjects'), ('computer-science', 'More subjects'),
     ('current-affairs', 'More subjects'), ('simple-arithmetic-mental-ability', 'More subjects'),
-    ('general-english', 'Languages'), ('regional-language', 'Languages'),
-    ('si-special', 'Post-wise special topics'), ('special-topics-typewriting', 'Post-wise special topics'),
+    ('si-special', 'Post-wise special topics'),
 ]
 EXTRA = os.path.join(APP, 'src', 'data', 'pyqExtra')
 

@@ -152,35 +152,11 @@
   "subtopics": 28
  },
  {
-  "slug": "general-english",
-  "name": "English",
-  "group": "Languages",
-  "n": 1196,
-  "topics": 28,
-  "subtopics": 96
- },
- {
-  "slug": "regional-language",
-  "name": "Malayalam",
-  "group": "Languages",
-  "n": 1320,
-  "topics": 14,
-  "subtopics": 35
- },
- {
   "slug": "si-special",
   "name": "SI of Police - Special Topics",
   "group": "Post-wise special topics",
   "n": 1564,
   "topics": 16,
   "subtopics": 91
- },
- {
-  "slug": "special-topics-typewriting",
-  "name": "Typewriting",
-  "group": "Post-wise special topics",
-  "n": 126,
-  "topics": 11,
-  "subtopics": 5
  }
 ]
