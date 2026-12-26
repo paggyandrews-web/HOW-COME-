@@ -3055,6 +3055,19 @@
     "medium": "E"
   },
   {
+    "id": "085-2025-OL-Q12",
+    "paperId": "085-2025-OL",
+    "questionNumber": 12,
+    "questionText": "Which National Park in Kerala has emerged as the highest - scoring individual protected area in the Management Effectiveness Evaluation carried out by the Union Ministry of Environment, forest and climate change for 2020-2025?",
+    "optionA": "Silent Valley",
+    "optionB": "Eravikulam",
+    "optionC": "Mathikettan Shola",
+    "optionD": "Anamudi Shola",
+    "correctAnswer": "B",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "056-2025-M-Q15",
     "paperId": "056-2025-M",
     "questionNumber": 15,

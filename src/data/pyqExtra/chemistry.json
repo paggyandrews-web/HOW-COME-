@@ -1914,7 +1914,7 @@
     "id": "126-2026-OL-Q44",
     "paperId": "126-2026-OL",
     "questionNumber": 44,
-    "questionText": "Match the items in Column X with those in Column Y.\nColumn X:\n1. Alkali metals\n2. Moseley\n3. Ionization enthalpy\n4. Transition metals\n5. Chlorine\nColumn Y:\nK. Decreases across a period\nL. Variable oxidation states\nM. Strong oxidizing agent\nN. Periodic law based on atomic mass\nO. Good reducing agents\nP. Partially filled valence shell\nQ. Increases across a period\nR. Periodic law based on atomic number",
+    "questionText": "Match the items in Column X with those in Column Y.\nX | Y\n1. Alkali metals | K Decreases across a period\n2. Moseley | L Variable oxidation states\n3. Ionization enthalpy | M Strong oxidizing agent\n4. Transition metals | N Periodic law based on atomic mass\n5. Chlorine | O Good reducing agents\n|  | P Partially filled valence shell\n|  | Q Increases across a period\n|  | R Periodic law based on atomic number",
     "optionA": "1-M, 2-N, 3-K, 4-P, 5-O",
     "optionB": "1-O, 2-R, 3-Q, 4-L, 5-M",
     "optionC": "1-M, 2-R, 3-K, 4-L, 5-O",

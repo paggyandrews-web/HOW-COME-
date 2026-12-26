@@ -4927,6 +4927,19 @@
     "medium": "E"
   },
   {
+    "id": "041-2023-OL-Q81",
+    "paperId": "041-2023-OL",
+    "questionNumber": 81,
+    "questionText": "The role of Accredited Social Health Activist (ASHA) is\ni. Facilitating access to health care services.\nii. Building awareness about health care entitlements.\niii. Promoting healthy behaviour and mobilising collective actions.\niv. Meeting curative care needs.",
+    "optionA": "All the above",
+    "optionB": "(i, ii and iii)",
+    "optionC": "(i, ii and iv)",
+    "optionD": "(i, iii and iv)",
+    "correctAnswer": "A",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "060-2025-M-Q33",
     "paperId": "060-2025-M",
     "questionNumber": 33,

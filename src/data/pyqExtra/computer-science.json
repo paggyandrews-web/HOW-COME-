@@ -12597,6 +12597,19 @@
     "medium": "E"
   },
   {
+    "id": "068-2026-OL-Q10",
+    "paperId": "068-2026-OL",
+    "questionNumber": 10,
+    "questionText": "Which of the following statements about the Internet and World Wide Web are correct?\n(i) Vint Cerf and Bob Kahn are regarded as the fathers of the Internet.\n(ii) Tim Berners-Lee is the founder of the World Wide Web.\n(iii) Jerry Yang and David Fib started a directory of web pages called Yahoo.\n(iv) PageRank, developed by Larry Page and Sergey Brin, later evolved into what became known as Google.",
+    "optionA": "Only (i) and (ii)",
+    "optionB": "Only (ii) and (iv)",
+    "optionC": "Only (ii), (iii) and (iv)",
+    "optionD": "All the above",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "043-2026-M-Q41",
     "paperId": "043-2026-M",
     "questionNumber": 41,

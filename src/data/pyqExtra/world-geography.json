@@ -3445,6 +3445,19 @@
     "medium": "E"
   },
   {
+    "id": "063-2019-E-Q33",
+    "paperId": "063-2019-E",
+    "questionNumber": 33,
+    "questionText": "The second inter-glacial period belonged to which period?",
+    "optionA": "10,00,000 - 8,00,000 B.C.",
+    "optionB": "10,00,000 - 6,00,000 B.C.",
+    "optionC": "40,00,000 - 20,00,000 B.C.",
+    "optionD": "4,00,000 - 2,00,000 B.C.",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "043-2026-M-Q12",
     "paperId": "043-2026-M",
     "questionNumber": 12,

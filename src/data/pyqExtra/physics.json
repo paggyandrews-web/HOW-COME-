@@ -2743,6 +2743,19 @@
     "medium": "E"
   },
   {
+    "id": "029-2019-E-Q9",
+    "paperId": "029-2019-E",
+    "questionNumber": 9,
+    "questionText": "Which one the star is nearest to earth?",
+    "optionA": "Sirius",
+    "optionB": "Arcturus",
+    "optionC": "Procyon",
+    "optionD": "Proxima Centauri",
+    "correctAnswer": "D",
+    "status": "active",
+    "medium": "E"
+  },
+  {
     "id": "056-2025-M-Q47",
     "paperId": "056-2025-M",
     "questionNumber": 47,

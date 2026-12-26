@@ -69,7 +69,8 @@ def question_text(parts):
             out.append(plain(p))
         elif p[0] == 'match':
             for a, b, c, d in p[1]:
-                out.append(f'{a} {plain(b)}'.strip() + ' | ' + f'{c} {plain(d)}'.strip())
+                left = f'{a} {plain(b)}'.strip()
+                out.append((left or '| ') + ' | ' + f'{c} {plain(d)}'.strip())   # empty left cell: the app drops a bare leading one
         else:
             out += [f'{label(p[0], i)} {plain(t)}' for i, t in enumerate(p[1])]
     return '\n'.join(out)
