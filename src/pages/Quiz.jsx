@@ -16,6 +16,7 @@ import { useStreak, isStreakMilestone } from '../hooks/useStreak'
 import { unlockAudio, playChime } from '../utils/sound'
 import { tap } from '../utils/haptics'
 import { paperInfo } from '../utils/paperInfo'
+import { fixOrdinals } from '../utils/malayalam'
 import { isRepeatCopy } from '../data/topics'
 
 /* "025/2024 M · 17-Feb-2024 · Q30 · Women Civil Excise Officer" — same line
@@ -81,7 +82,7 @@ function formatQuestion(text) {
 }
 
 function renderWithUnderlines(text) {
-  const parts = text.split(/((?<![_])__[^_]+__(?![_])|~~[^~]+~~)/)
+  const parts = fixOrdinals(text).split(/((?<![_])__[^_]+__(?![_])|~~[^~]+~~)/)
   return parts.map((part, i) => {
     if (part.startsWith('__') && part.endsWith('__') && !part.slice(2, -2).includes('_')) {
       const word = part.slice(2, -2)
@@ -208,7 +209,7 @@ function ExplanationText({ text }) {
   if (!text) return null
   return (
     <div className="text-sm leading-relaxed">
-      {text.split('\n').map((line, i) => {
+      {fixOrdinals(text).split('\n').map((line, i) => {
         const trimmed = line.trim()
         if (!trimmed) return <div key={i} className="h-2" />
         const isHeader = /^[✅📌❌💡]/.test(trimmed)
@@ -231,7 +232,7 @@ function ExplanationBlock({ explanation }) {
   if (typeof explanation !== 'object') {
     return (
       <div className="p-4" style={{ background: 'var(--bg2)', color: 'var(--text)' }}>
-        💡 {explanation}
+        💡 {fixOrdinals(explanation)}
       </div>
     )
   }

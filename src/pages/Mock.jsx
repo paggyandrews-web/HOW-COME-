@@ -17,6 +17,7 @@ import { STATUS_META, DUE_COLOR, DUE_BG, daysAgo, matchesRevisionBucket, revisio
 import { getRevisionGapsPref, isRevisionScheduleEnabled, activeRevisionStages } from '../utils/revisionSchedule'
 import { unlockAudio, playChime } from '../utils/sound'
 import { tap } from '../utils/haptics'
+import { fixOrdinals } from '../utils/malayalam'
 import { enablePushNotifications, getNotificationPermission, isPushSupported } from '../utils/notifications'
 
 const NEGATIVE_MARK = 1 / 3
@@ -64,7 +65,7 @@ function isPublished(paper) {
 
 /* ── Question text renderer: supports \n line breaks and __underline__ ── */
 function renderWithUnderlines(line) {
-  const parts = line.split(/((?<!_)__[^_]+__(?!_))/)
+  const parts = fixOrdinals(line).split(/((?<!_)__[^_]+__(?!_))/)
   return parts.map((part, i) => {
     if (part.startsWith('__') && part.endsWith('__')) {
       return (
@@ -102,7 +103,7 @@ function ExplanationBlock({ explanation }) {
       {order.map(key => explanation[key] && (
         <div key={key} className="rounded-lg p-3 text-sm leading-relaxed whitespace-pre-wrap"
           style={{ background: 'var(--bg2)', border: '1px solid var(--border)' }}>
-          {explanation[key]}
+          {fixOrdinals(explanation[key])}
         </div>
       ))}
     </div>
@@ -516,7 +517,7 @@ function ExamScreen({ paper, questions, onSubmit, practice = false }) {
                   cursor: revealed ? 'default' : 'pointer',
                 }}>
                 <OmrBubble letter={letter} state={bubbleState({ chosen, isRight, revealed })} />
-                <span className="leading-snug">{q['option' + letter]}</span>
+                <span className="leading-snug">{fixOrdinals(q['option' + letter])}</span>
                 {revealed && isRight && <span className="ml-auto shrink-0" style={{ color: 'var(--accent-green)' }}>✓</span>}
                 {revealed && chosen && !isRight && <span className="ml-auto shrink-0" style={{ color: '#ef4444' }}>✗</span>}
               </button>
@@ -873,7 +874,7 @@ function ResultScreen({ paper, questions, answers, timeTaken, onRetake, onExit, 
                       border: '1px solid ' + (isCorrect ? 'var(--accent-green)' : isChosen ? '#ef4444' : 'var(--border)'),
                     }}>
                     <OmrBubble small letter={letter} state={bubbleState({ chosen: isChosen, isRight: isCorrect, revealed: true })} />
-                    <span>{q['option' + letter]}</span>
+                    <span>{fixOrdinals(q['option' + letter])}</span>
                     {isCorrect && <span className="ml-auto shrink-0" style={{ color: 'var(--accent-green)' }}>✓</span>}
                     {isChosen && !isCorrect && <span className="ml-auto shrink-0" style={{ color: '#ef4444' }}>✗</span>}
                   </div>

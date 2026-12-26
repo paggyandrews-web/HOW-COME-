@@ -16,6 +16,7 @@ import { usePaperProgress } from '../hooks/usePaperProgress'
 import { STATUS_META, DUE_COLOR, daysAgo, matchesRevisionBucket, revisionBucket, parsePaperDate } from '../utils/paperStatus'
 import { getDraft, saveDraft, clearDraft, getAllDrafts, draftAttemptedCount } from '../utils/fullHundredDraft'
 import { getFull100LangPref } from '../utils/full100Lang'
+import { fixOrdinals } from '../utils/malayalam'
 import { getRevisionGapsPref, isRevisionScheduleEnabled, activeRevisionStages } from '../utils/revisionSchedule'
 
 const NEGATIVE_MARK = 1 / 3
@@ -105,7 +106,7 @@ function renderMathText(str, keyPrefix) {
    correctly — plus fraction detection (above) inside both plain and
    underlined text. */
 function renderWithUnderlines(line) {
-  const parts = String(line || '').split(/((?<!_)__[^_]+__(?!_))/)
+  const parts = fixOrdinals(line || '').split(/((?<!_)__[^_]+__(?!_))/)
   return parts.map((part, i) => {
     if (part.startsWith('__') && part.endsWith('__')) {
       return (
