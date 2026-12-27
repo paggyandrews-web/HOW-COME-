@@ -11,14 +11,26 @@ const STORE = 'cs-pace-clock'
 const NEGATIVE_MARK = 1 / 3
 const LENGTHS = [75, 90, 120]
 const TOTAL_Q = 100
-const REVIEW_MIN = 10
+const OWN_MIN = 10, OWN_MAX = 300
 
-const FRESH = { minutes: 90, endsAt: null, leftMs: 90 * 60000, at: 1 }
+// Minutes kept at the end to check the OMR sheet: 10, or less when the chosen time is under an hour
+const reviewMin = minutes => Math.min(10, Math.floor(minutes / 6))
+
+// own: the "My time" option is chosen; ownMinutes: the time last set there
+const FRESH = { minutes: 90, endsAt: null, leftMs: 90 * 60000, at: 1, own: false, ownMinutes: 60 }
 
 function readClock() {
   try {
     const c = JSON.parse(localStorage.getItem(STORE))
-    if (c && LENGTHS.includes(c.minutes) && c.leftMs >= 0 && c.at >= 1) return { ...FRESH, ...c }
+    const ok = c && Number.isInteger(c.minutes) && c.minutes >= OWN_MIN && c.minutes <= OWN_MAX && c.leftMs >= 0 && c.at >= 1
+    if (ok) {
+      const clock = { ...FRESH, ...c }
+      // Time ran out while the app was closed: show it as finished, with Reset
+      if (clock.endsAt != null && clock.endsAt <= Date.now()) return { ...clock, endsAt: null, leftMs: 0 }
+      // Already finished last time: start again with the full time
+      if (clock.endsAt == null && clock.leftMs === 0) return { ...clock, leftMs: clock.minutes * 60000, at: 1 }
+      return clock
+    }
   } catch { /* private mode or damaged entry */ }
   return FRESH
 }
@@ -55,6 +67,34 @@ function StepButton({ label, onClick, disabled, children }) {
   )
 }
 
+/** Minutes box for "My time". Typing is free; the value is corrected to the allowed range on leaving the box. */
+function OwnTime({ minutes, onChange }) {
+  const [text, setText] = useState(String(minutes))
+  useEffect(() => { setText(String(minutes)) }, [minutes])
+  const clamp = n => Math.min(OWN_MAX, Math.max(OWN_MIN, n))
+  return (
+    <div className="mt-3">
+      <div className="flex items-center gap-2">
+        <StepButton label="5 minutes less" onClick={() => onChange(clamp(minutes - 5))} disabled={minutes <= OWN_MIN}>−</StepButton>
+        <input type="text" inputMode="numeric" aria-label="My time in minutes" value={text}
+          onChange={e => {
+            const t = e.target.value.replace(/\D/g, '').slice(0, 3)
+            setText(t)
+            const n = parseInt(t, 10)
+            if (n >= OWN_MIN && n <= OWN_MAX) onChange(n)
+          }}
+          onBlur={() => { const n = clamp(parseInt(text, 10) || minutes); setText(String(n)); if (n !== minutes) onChange(n) }}
+          onFocus={e => e.target.select()}
+          className="text-center text-lg font-bold rounded-xl"
+          style={{ width: 72, height: 44, background: 'var(--bg2)', border: '1px solid var(--border)', color: 'var(--text)' }} />
+        <StepButton label="5 minutes more" onClick={() => onChange(clamp(minutes + 5))} disabled={minutes >= OWN_MAX}>+</StepButton>
+        <span className="text-sm" style={{ color: 'var(--text2)' }}>minutes</span>
+      </div>
+      <p className="text-xs mt-1.5" style={{ color: 'var(--text2)' }}>Any time from {OWN_MIN} to {OWN_MAX} minutes.</p>
+    </div>
+  )
+}
+
 function PaceClock() {
   const [clock, setClock] = useState(readClock)
   const [now, setNow] = useState(Date.now)
@@ -64,6 +104,7 @@ function PaceClock() {
   const used = total - left
   const over = left <= 0
   const started = running || clock.leftMs < total
+  const review = reviewMin(clock.minutes)
 
   useEffect(() => {
     try { localStorage.setItem(STORE, JSON.stringify(clock)) } catch { /* private mode */ }
@@ -88,7 +129,7 @@ function PaceClock() {
     return () => { off = true; document.removeEventListener('visibilitychange', ask); lock?.release().catch(() => {}) }
   }, [running])
 
-  // Chime when 30 and 10 minutes are left, and at the end
+  // Chime when 30 and 10 minutes are left (sooner to the end for short times), and at the end
   const lastLeft = useRef(left)
   useEffect(() => {
     const before = lastLeft.current
@@ -97,11 +138,11 @@ function PaceClock() {
     if (before > 0 && left <= 0) {
       playChime('big'); tap(200)
       setClock(c => ({ ...c, endsAt: null, leftMs: 0 }))
-    } else if ([30, 10].some(m => before > m * 60000 && left <= m * 60000)) { playChime('fire'); tap(80) }
-  }, [left, running])
+    } else if ([review * 3, review].some(m => before > m * 60000 && left <= m * 60000)) { playChime('fire'); tap(80) }
+  }, [left, running, review])
 
-  // Even pace that finishes every question with 10 minutes left to check the OMR sheet
-  const paceMs = total - REVIEW_MIN * 60000
+  // Even pace that finishes every question with the review minutes left to check the OMR sheet
+  const paceMs = total - review * 60000
   const due = Math.min(TOTAL_Q, Math.floor((used / paceMs) * TOTAL_Q) + 1)
   const diff = clock.at - due
   const reviewing = used >= paceMs
@@ -112,17 +153,19 @@ function PaceClock() {
     setClock(c => ({ ...c, endsAt: Date.now() + c.leftMs }))
   }
   function pause() { tap(20); setClock(c => ({ ...c, endsAt: null, leftMs: Math.max(0, c.endsAt - Date.now()) })) }
-  function reset(minutes = clock.minutes) { setClock({ minutes, endsAt: null, leftMs: minutes * 60000, at: 1 }) }
+  function reset(minutes = clock.minutes, own = clock.own) {
+    setClock(c => ({ minutes, endsAt: null, leftMs: minutes * 60000, at: 1, own, ownMinutes: own ? minutes : c.ownMinutes }))
+  }
   function move(n) {
     tap(10)
     setClock(c => ({ ...c, at: Math.min(TOTAL_Q, Math.max(1, c.at + n)) }))
   }
 
   const R = 92, C = 2 * Math.PI * R
-  const color = left <= 10 * 60000 ? 'var(--bad)' : left <= 30 * 60000 ? '#f59e0b' : 'var(--accent)'
+  const color = left <= review * 60000 ? 'var(--bad)' : left <= review * 3 * 60000 ? '#f59e0b' : 'var(--accent)'
   const status = !started ? null
     : over ? "Time's up. Pen down!"
-    : reviewing ? 'Last 10 minutes: check your OMR sheet.'
+    : reviewing ? `Last ${review} ${review === 1 ? 'minute' : 'minutes'}: check your OMR sheet.`
     : diff <= -3 ? `${-diff} questions behind. Skip the hard one and move on.`
     : diff >= 3 ? `${diff} questions ahead. Good pace!`
     : 'Right on time.'
@@ -131,11 +174,13 @@ function PaceClock() {
     <section className="card rounded-2xl p-5" aria-labelledby="pace-heading">
       <h2 id="pace-heading" className="font-bold text-lg">Pace clock</h2>
       <p className="text-sm mt-1" style={{ color: 'var(--text2)' }}>
-        For practice with a printed question paper: 100 questions, finishing 10 minutes early.
+        For practice with a printed question paper: 100 questions, finishing {review} {review === 1 ? 'minute' : 'minutes'} early.
       </p>
       <div className="flex gap-2 mt-3 flex-wrap">
-        {LENGTHS.map(m => <Pill key={m} active={clock.minutes === m} disabled={started} onClick={() => reset(m)}>{m} min</Pill>)}
+        {LENGTHS.map(m => <Pill key={m} active={!clock.own && clock.minutes === m} disabled={started && !over} onClick={() => reset(m, false)}>{m} min</Pill>)}
+        <Pill active={clock.own} disabled={started && !over} onClick={() => reset(clock.ownMinutes, true)}>My time</Pill>
       </div>
+      {clock.own && !started && <OwnTime minutes={clock.minutes} onChange={m => reset(m, true)} />}
 
       <div className="mx-auto mt-5" style={{ position: 'relative', width: 212, height: 212 }}>
         <svg width="212" height="212" viewBox="0 0 212 212" style={{ transform: 'rotate(-90deg)' }} aria-hidden="true">
@@ -204,8 +249,8 @@ function CountField({ id, label, value, max, onChange, color }) {
 }
 
 function MarksCalculator() {
-  const [right, setRight] = useState(60)
-  const [wrong, setWrong] = useState(15)
+  const [right, setRight] = useState(0)
+  const [wrong, setWrong] = useState(0)
   const lost = wrong * NEGATIVE_MARK
   const marks = Math.max(0, right - lost)
   const blank = TOTAL_Q - right - wrong
