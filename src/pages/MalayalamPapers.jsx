@@ -48,7 +48,7 @@ export default function MalayalamPapers() {
   }, [progress, effectiveStages, year])
 
   if (!user) {
-    return <SignupGate title="Sign up to practise Malayalam papers" subtitle="Malayalam section PYQs with verified explanations need an account." />
+    return <SignupGate title="Sign up to practise Malayalam papers" subtitle="Malayalam section PYQs with PSC final key answers need an account." />
   }
   const list = mlPapers.filter(p =>
     (!year || mlPaperYear(p.id) === year) &&

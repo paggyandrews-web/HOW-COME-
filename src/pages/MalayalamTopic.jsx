@@ -36,7 +36,7 @@ export default function MalayalamTopic() {
       exitLabel="Back to this topic"
       wholeSet="Practise every question in this topic"
       title={<h1 className="display" style={{ fontSize: '1.6rem', lineHeight: 1.2 }}>{topic.name}</h1>}
-      subtitle={`${pool.length} PSC questions${year ? ` from ${year}` : ''} with verified Malayalam explanations`}
+      subtitle={`${pool.length} PSC questions${year ? ` from ${year}` : ''}, answers from the PSC final key`}
     />
   )
 }

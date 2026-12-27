@@ -24,7 +24,7 @@ export default function MalayalamPaper() {
     )
   }
   if (!user) {
-    return <SignupGate title="Sign up to practise Malayalam papers" subtitle="Malayalam section PYQs with verified explanations need an account." />
+    return <SignupGate title="Sign up to practise Malayalam papers" subtitle="Malayalam section PYQs with PSC final key answers need an account." />
   }
   return (
     <PracticeSet

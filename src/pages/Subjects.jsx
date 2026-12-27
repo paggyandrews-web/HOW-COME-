@@ -100,7 +100,7 @@ export default function Subjects() {
           <span style={{ flex: 1, minWidth: 0 }}>
             <span style={{ display: 'block', fontSize: 22, fontWeight: 700 }}>മലയാളം</span>
             <span style={{ display: 'block', fontSize: 13, color: 'var(--text2)', marginTop: 4, lineHeight: 1.45 }}>
-              Malayalam section PYQs — every answer checked against the PSC final key, explained in Malayalam.
+              Malayalam section PYQs — every answer checked against the PSC final key.
             </span>
             <span style={{ display: 'inline-block', marginTop: 10, fontSize: 14, fontWeight: 600, color: '#f59e0b' }}>
               {mlQuestions.length} questions · Start →
