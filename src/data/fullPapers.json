@@ -2676,5 +2676,31 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2024-10-25 146-2024 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "92-2026-M",
+    "paperCode": "92/2026/M",
+    "post": "VILLAGE FIELD ASSISTANT 571/2025 (ALP,KTM,TSR,KKD,KZD)",
+    "categoryCode": "571/2025",
+    "date": "17-Oct-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2026-10-17 092-2026 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "94-2026-M",
+    "paperCode": "94/2026/M",
+    "post": "VILLAGE FIELD ASSISTANT 571/2025 (KLM,EKM,PKD,KNR)",
+    "categoryCode": "571/2025",
+    "date": "31-Oct-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2026-10-31 094-2026 KEY.pdf",
+    "status": "published"
   }
 ]
