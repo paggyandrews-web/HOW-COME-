@@ -3170,5 +3170,70 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2024-04-18 041-2024 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "126-2026-OL-M",
+    "paperCode": "126/2026/OL",
+    "post": "Traffic Superintendent / Junior Assistant",
+    "categoryCode": "361/2025, 496/2025",
+    "date": "07-Jul-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — online exam, 126/2026/OL",
+    "status": "published"
+  },
+  {
+    "id": "135-2026-OL-M",
+    "paperCode": "135/2026/OL",
+    "post": "Assistant Compiler",
+    "categoryCode": "231/2025",
+    "date": "23-Jul-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — online exam, 135/2026/OL",
+    "status": "published"
+  },
+  {
+    "id": "174-2026-OL-M",
+    "paperCode": "174/2026/OL",
+    "post": "Receptionist",
+    "categoryCode": "745/2025",
+    "date": "05-Nov-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — online exam, 174/2026/OL",
+    "status": "published"
+  },
+  {
+    "id": "38-2026-OL-M",
+    "paperCode": "38/2026/OL",
+    "post": "Security Officer",
+    "categoryCode": "316/2024",
+    "date": "05-Mar-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — online exam, 38/2026/OL",
+    "status": "published"
+  },
+  {
+    "id": "51-2026-OL-M",
+    "paperCode": "51/2026/OL",
+    "post": "Ticket Issuer Cum Master",
+    "categoryCode": "200/2025",
+    "date": "31-Mar-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — online exam, 51/2026/OL",
+    "status": "published"
   }
 ]
