@@ -17,9 +17,9 @@ export const SET_ID = 'en-ml-set-2026'   // ₹299 English & Malayalam set (2026
 
 // Store on the Home page: false = "coming soon" for everyone without a purchase (members with a gift
 // or paid order still see "My PDF"). Flip to true once Razorpay live keys are in (2026-12-01).
-// 2026-12-23: closed while the new, bigger topic-wise edition is prepared. To reopen, also set the
-// product's "on_sale" to true in functions/products.json, restore public/pricing.html and deploy the functions.
-export const STORE_OPEN = false
+// 2026-12-23: closed; reopened 2026-12-27. To close or reopen, also change the product's "on_sale" in
+// functions/products.json and public/pricing.html, and deploy the functions.
+export const STORE_OPEN = true
 
 // Inside the Android (Play Store) app we don't sell anything: Google Play requires its own
 // billing for digital goods. Detection lives in platform.js.

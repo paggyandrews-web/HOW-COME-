@@ -176,6 +176,7 @@ def public_order(o):
 # ------------------------------------------------------------------ coupons (2026-12-06)
 # Firestore coupons/{CODE}: amountOff (₹), productIds (list, empty = any), email (optional, only that buyer),
 # used (bool). A coupon is single-use: it is marked used when an order with it is paid.
+# multi (bool, 2026-12-27): many buyers can use it; it is never marked used, only counted in "uses".
 def find_coupon(raw, pid, email):
     code = re.sub(r"\s+", "", str(raw or "")).upper()
     if not code:
@@ -184,7 +185,7 @@ def find_coupon(raw, pid, email):
     c = snap.to_dict() if snap.exists else None
     if not c or c.get("disabled"):
         raise err("NOT_FOUND", "This coupon code is not valid.")
-    if c.get("used"):
+    if c.get("used") and not c.get("multi"):
         raise err("FAILED_PRECONDITION", "This coupon code has already been used.")
     if c.get("productIds") and pid not in c["productIds"]:
         raise err("FAILED_PRECONDITION", "This coupon code is not valid for this book.")
@@ -280,7 +281,10 @@ def mark_paid(code, payment):
             upd = {"status": "paid", "paidAt": now(), "rzpPaymentId": payment.get("id"), "method": payment.get("method")}
             t.update(ref, upd)
             if csnap is not None and csnap.exists:
-                t.update(cref, {"used": True, "usedOrder": code, "usedAt": now()})
+                if csnap.to_dict().get("multi"):
+                    t.update(cref, {"uses": firestore.Increment(1), "usedAt": now()})
+                else:
+                    t.update(cref, {"used": True, "usedOrder": code, "usedAt": now()})
             o.update(upd)
         return o
     return tx(db().transaction())
