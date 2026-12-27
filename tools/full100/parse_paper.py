@@ -26,6 +26,8 @@ def parse(path, qx_max=None):
                 or (y>=yhi[p]-20 and 200<x<400)): continue   # page number
         if p in cover: continue
         m=re.match(r'^(\d{1,3})\s*\.\s*(.*)$',s)
+        if not m and x<qx_max and cur and len(cur["opts"])==4:   # misprinted numbers: ". 7. text" and "29 text"
+            m=re.match(r'^\.\s*(\d{1,3})\s*\.\s*(.*)$',s) or re.match(r'^(\d{1,3})\s+([ഀ-ൿ].{15,})$',s)
         if m and int(m[1])==1 and x<qx_max and qs and not any(q["opts"] for q in qs.values()):
             qs={}; nxt=1; cur=None   # what we had were numbered instructions, not questions
         is_q = bool(m and int(m[1])==nxt and x<qx_max)

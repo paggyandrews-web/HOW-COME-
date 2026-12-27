@@ -1497,6 +1497,348 @@
         "C": "കരിമ്പുലി, പൂമ്പൊടി, ഇലച്ചാർത്ത്, പുളിങ്കുരു",
         "D": "കൈത്തൊഴിൽ, വരികെടോ, പോയെങ്കിൽ, പെരുങ്കായം"
       }
+    },
+    "11": {
+      "q": "Consider the following statements :\n1. If you increase the storage capacity of the RAM, the processing speed of the computer will increase.\n2. If you increase the storage capacity of the RAM, the storage capacity of the permanent memory will increase.\n3. RAM is a Primary Memory\nWhich of the statements given above is/are correct?",
+      "opts": {
+        "A": "1, 2 and 3",
+        "B": "1 and 2 only",
+        "C": "1 and 3 only",
+        "D": "2 and 3 only"
+      }
+    },
+    "15": {
+      "q": "Consider the following pairs :\n1. Mother board | Expansion slots\n2. CPU | Accumulator\n3. Computer Peripherals | Memory Address Register\n4. Secondary Memory | Cache Memory\nWhich of the pairs given above are correctly matched?",
+      "opts": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 4 only",
+        "D": "1, 2, 3 and 4"
+      }
+    },
+    "16": {
+      "q": "Consider the following statements :\n1. E-mails can be accessed using websites like gmail.com, hotmail.com., etc. that provide web applications. Such a facility is referred to as web mail.\n2. In some emails provision of file attachment is not possible.\n3. An e-mail address consists of three parts separated by @ symbol.\n4. E-mails can be accessed using e-mail client software that is installed in our computers.\nWhich of the statements given above is/are correct?",
+      "opts": {
+        "A": "1, 2 and 3",
+        "B": "1 and 2 only",
+        "C": "1 and 4 only",
+        "D": "2 and 4 only"
+      }
+    },
+    "17": {
+      "q": "Consider the following pairs :\nSocial Media Types | Example\n1. Social blogs | Facebook.com\n2. Microblogs | Twitter.com\n3. Internet forums | Wikipedia.org\n4. Content communities | Youtube.com\nWhich of the pairs given above are correctly matched?",
+      "opts": {
+        "A": "1 and 2 only",
+        "B": "1 and 3 only",
+        "C": "3 and 4 only",
+        "D": "2 and 4 only"
+      }
+    },
+    "23": {
+      "q": "Consider the following two statements :\nStatement 1 : In MS Word, Software program’s interface window contains tool bar that contains buttons that give quick access to commonly used features such as opening, closing, saving and printing document. Statement 2 : Status Bar are that appear on the right side of the interface window of the MS Word. It appears automatically when you are working on certain tasks and displays shortcuts to common functions. Which of the statements given above is/are correct/wrong?",
+      "opts": {
+        "A": "Statement 1 is correct and Statement 2 is wrong",
+        "B": "Statement 2 is correct and Statement 1 is wrong",
+        "C": "Statement 1 and Statement 2 are correct",
+        "D": "Statement 1 and Statement 2 are wrong"
+      }
+    },
+    "24": {
+      "q": "Consider the following pairs :\nIn MS Word Software\nFor Doing This | Do This\n1. To select a single word | Double click anywhere in the word\n2. To select the entire document | [Ctrl]+C\n3. To select multiple lines | Drag while holding down the mouse\n4. To delete text | Press delete button on keyboard\nWhich of the pairs given above are correctly matched?",
+      "opts": {
+        "A": "1 and 2 only",
+        "B": "1 and 3 only",
+        "C": "2, 3 and 4 only",
+        "D": "1, 3 and 4 only"
+      }
+    },
+    "30": {
+      "q": "Following are the steps for resizing a picture in MS Word but the steps are not in the proper order.\n1. Notice that the mouse cursor has changed.\n2. Drag one of the corners with the pointer to reduce its size and eliminate it.\n3. Select the inserted picture by clicking once on it.\n4. Click the Cropping tool on the Picture toolbar.\nSelect the correct order for resizing a picture",
+      "opts": {
+        "A": "Order 1, 2, 3, 4 is correct",
+        "B": "Order 1, 3, 4, 2 is correct",
+        "C": "Order 3, 4, 2, 1 is correct",
+        "D": "Order 3, 4, 1, 2 is correct"
+      }
+    },
+    "61": {
+      "q": "Read the following passage and answer the questions given below :\nI was feeling drowsy myself and was wondering if I should go to pond for a swim, when I saw a huge black cobra gliding out of a clump of cactus. At the same time a mongoose emerged from the bushes and went straight for the cobra.\nWhy did the speaker think of going to the pond?",
+      "opts": {
+        "A": "felt lonely",
+        "B": "felt drowsy",
+        "C": "felt sad",
+        "D": "everyone went indoor"
+      }
+    },
+    "64": {
+      "q": "Where did the cobra come from?",
+      "opts": {
+        "A": "bushes",
+        "B": "indoors",
+        "C": "from the pond",
+        "D": "from a clump of cactus"
+      }
+    },
+    "65": {
+      "q": "Choose the idiom that completes the sentence meaningfully :\nOnly a few contestants —————— for the competition. :",
+      "opts": {
+        "A": "turned in",
+        "B": "turned on",
+        "C": "turned up",
+        "D": "turned to"
+      }
+    },
+    "66": {
+      "q": "Choose the idiom that completes the sentence meaningfully :\nThe film crew —————— requesting the people to clear the field. :",
+      "opts": {
+        "A": "went for",
+        "B": "went in",
+        "C": "went on",
+        "D": "went to"
+      }
+    },
+    "67": {
+      "q": "Choose the correctly spelt word :",
+      "opts": {
+        "A": "Oppertunity",
+        "B": "Oppartunity",
+        "C": "Opportunity",
+        "D": "Oppurtunity"
+      }
+    },
+    "68": {
+      "q": "Fill in the blanks with suitable article :\nThis is a school for —————— blind.",
+      "opts": {
+        "A": "a",
+        "B": "an",
+        "C": "no article needed",
+        "D": "the"
+      }
+    },
+    "69": {
+      "q": "Fill in the blanks with suitable article :\nThe train was going at eighty kilometers —————— hour :",
+      "opts": {
+        "A": "the",
+        "B": "an",
+        "C": "a",
+        "D": "no article required"
+      }
+    },
+    "70": {
+      "q": "Complete the sentence using appropriate preposition :\nThe rule is applicable —————— everyone :",
+      "opts": {
+        "A": "for",
+        "B": "to",
+        "C": "with",
+        "D": "among"
+      }
+    },
+    "71": {
+      "q": "Complete the sentence using appropriate preposition :\nThere is some misunderstanding —————— Mr. Lal and Mr. Roy :",
+      "opts": {
+        "A": "among",
+        "B": "between",
+        "C": "of",
+        "D": "from"
+      }
+    },
+    "72": {
+      "q": "Complete the sentences using correct tense form :\nHe —————— the bell for five minutes. But no one opened the door :",
+      "opts": {
+        "A": "has been ringing",
+        "B": "have been ringing",
+        "C": "had been ringing",
+        "D": "is been ringing"
+      }
+    },
+    "73": {
+      "q": "Complete the sentences using correct tense form :\nWhen we reached the bus station, the bus :",
+      "opts": {
+        "A": "is already left",
+        "B": "have already left",
+        "C": "has already left",
+        "D": "had already left"
+      }
+    },
+    "74": {
+      "q": "Complete the sentences using correct tense form :\nSrilanka —————— to the South of India :",
+      "opts": {
+        "A": "lay",
+        "B": "lie",
+        "C": "lies",
+        "D": "laid"
+      }
+    },
+    "75": {
+      "q": "Unscramble the following sentence to make it meaningful :\nCentury/His/disappearance/is/of the/one of the greatest/unsolved mysteries/twenty first/ :\n(i) His unsolved mysteries is one of the greatest disappearance of the twenty first century.\n(ii) His disappearance is one of the greatest unsolved mysteries of the twenty first century.",
+      "opts": {
+        "A": "Option (i)",
+        "B": "Option (i) & (ii)",
+        "C": "Option (i), (ii) & (iii)",
+        "D": "Option (ii)"
+      }
+    },
+    "76": {
+      "q": "Complete the sentence using relative clause. :\nA fire fighter is a person",
+      "opts": {
+        "A": "which puts out fire",
+        "B": "when puts out fire",
+        "C": "will put out fire",
+        "D": "who puts out fire"
+      }
+    },
+    "77": {
+      "q": "Convert the sentence to Passive Voice :\nOur girls can win the match.",
+      "opts": {
+        "A": "The match can be won by our boys",
+        "B": "The match can be won by our girls",
+        "C": "The match is won by our girls",
+        "D": "The match is won by boys"
+      }
+    },
+    "78": {
+      "q": "Change the sentences to Reported Speech :\nHe said, “I don’t like this film”:\n(i) He said that he don’t like the film\n(ii) He said that he didn’t like the film.",
+      "opts": {
+        "A": "Option (i)",
+        "B": "Option (ii)",
+        "C": "Option (i) and (ii)",
+        "D": "Option (i), (ii) and (iii)"
+      }
+    },
+    "79": {
+      "q": "Change the sentences to Reported Speech :\nHe said, “I can do it myself ” :\n(i) He said that he could do it myself.\n(ii) He said that he could do it himself.",
+      "opts": {
+        "A": "Option (i)",
+        "B": "Option (ii) and (iii)",
+        "C": "Option (i), (ii) and (iii)",
+        "D": "Option (ii)"
+      }
+    },
+    "80": {
+      "q": "Punctuate the sentence and edit suitably :\nwhat a spectacular sight",
+      "opts": {
+        "A": "what, a Spectacular Sight.",
+        "B": "what a spectacular Sight!",
+        "C": "What a spectacular sight!",
+        "D": "What a spectacular sight"
+      }
+    },
+    "82": {
+      "q": "“സമൂഹത്തിന് __ദിശാബോധം__ നൽകുന്നതിനും ഗുണപരമായ മാറ്റങ്ങൾ വരുത്തുന്നതിനും പത്രങ്ങൾ നിർണ്ണായകമായ പങ്കുവഹിച്ചുകൊണ്ടിരിക്കുന്നു.” അടിവരയിട്ട പദത്തിന്റെ സമാനപദം കണ്ടെത്തുക :",
+      "opts": {
+        "A": "അർത്ഥബോധം",
+        "B": "മിഥ്യാബോധം",
+        "C": "ലക്ഷ്യബോധം",
+        "D": "കുറ്റബോധം"
+      }
+    },
+    "83": {
+      "q": "ഒ.എൻ.വി. കുറുപ്പിനെ പോലെതന്നെ റഫീക്ക് അഹമ്മദിനും നിരവധി പുരസ്കാരങ്ങൾ ലഭിച്ചിട്ടുണ്ട്. അതിനാൽ ഇരുവരെയും ——————— എന്നു വിളിക്കാം.",
+      "opts": {
+        "A": "പുരസ്കാരിതർ",
+        "B": "പുരസ്കൃതർ",
+        "C": "പുരസ്കാരകർ",
+        "D": "പുരസ്കരൻമാർ"
+      }
+    },
+    "84": {
+      "q": "താഴെ കൊടുത്തിരിക്കുന്നവയിൽ അടിവരയിട്ട പദങ്ങളിൽ ശരിയായത് ഏത്?",
+      "opts": {
+        "A": "കോവിഡ് കാലത്ത് വീടുകളിൽ __അഥിതി__കളെ സ്വീകരിക്കുന്നത് അത്ര സുരക്ഷിതമല്ല",
+        "B": "സ്വാതന്ത്ര്യദിനാഘോഷത്തിന് ഒരു വിദേശരാഷ്ട്രത്തലവനെ __അതിഥി__യായി ക്ഷണിക്കാറുണ്ട്.",
+        "C": "‘__അദിതി__ ദേവോഭവഃ’ എന്നാണല്ലോ ഭാരതീയ പാരമ്പര്യം",
+        "D": "__അധിഥി__കളായെത്തിയവർ കാര്യക്കാരായിത്തീർന്നതാണല്ലോ നമ്മുടെ നാട് ഏറെ നാൾ അടിമത്തത്തിലായിത്തീരാൻ കാരണം"
+      }
+    },
+    "86": {
+      "q": "“പുത്രമിത്രാർത്ഥകളത്രാദിസംഗമ-\nമെത്രയുമൽപ്പകാലസ്ഥിതമോർക്കനീ”\n- ധനം എന്ന അർത്ഥത്തിൽ ഇവിടെ പ്രയോഗിച്ചിരിക്കുന്ന പദം ഏത്?",
+      "opts": {
+        "A": "സ്ഥിതം",
+        "B": "കളത്രം",
+        "C": "അർത്ഥം",
+        "D": "സംഗമം"
+      }
+    },
+    "87": {
+      "q": "“ചെറിയ കുറ്റത്തിന് വലിയ ശിക്ഷ നൽകുന്ന നിയമവ്യവസ്ഥ മാത്രമല്ല, തെറ്റുകുറ്റങ്ങൾക്ക് മാപ്പു നൽകുന്ന സ്നേഹത്തിന്റെ വ്യവസ്ഥ കൂടി ലോകത്തുണ്ടെന്ന് ഴാങ് തിരിച്ചറിയുന്നതപ്പോഴാണ്.” ഈ വാക്യത്തിൽ ഉപയോഗിച്ചിരിക്കുന്ന ബഹുവചനപ്രത്യയം ചേർന്ന പദം ഏത്?",
+      "opts": {
+        "A": "നിയമവ്യവസ്ഥ",
+        "B": "തെറ്റുകുറ്റങ്ങൾ",
+        "C": "ശിക്ഷ",
+        "D": "ഇതൊന്നുമല്ല"
+      }
+    },
+    "88": {
+      "q": "“__കവി__കൾക്ക് ലോകമെമ്പാടും\nഒരു ഭാഷയേയുള്ളൂ;\nഇലകൾക്കും തത്തകൾക്കും\nഗൗളികൾക്കുമെന്നപോലെ”\nഅടിവരയിട്ട പദത്തിന്റെ എതിർലിംഗപദം തെരഞ്ഞെടുക്കുക :",
+      "opts": {
+        "A": "കവിയത്രി",
+        "B": "കവിയിത്രി",
+        "C": "കവയിത്രി",
+        "D": "ഇതൊന്നുമല്ല"
+      }
+    },
+    "89": {
+      "q": "“റിയോയിലും ടോക്കിയോയിലും വഴുതിമാറിയ സ്വർണ്ണത്തെ പാരിസ് ഒളിമ്പിക്സിലൂടെ __വരുതിയിലാക്കുമെന്ന്__ പി.വി. സിന്ധു.”\nഅടിവരയിട്ട ഭാഗത്തിന് പകരമായി ഉപയോഗിക്കാവുന്ന പദം തെരഞ്ഞെടുക്കുക :",
+      "opts": {
+        "A": "അനുധാവനം ചെയ്യുമെന്ന്",
+        "B": "പിന്തുടരുമെന്ന്",
+        "C": "നേടിയെടുക്കുമെന്ന്",
+        "D": "നിയന്ത്രിക്കുമെന്ന്"
+      }
+    },
+    "91": {
+      "q": "“William Wordsworth (1770-1850) was a major English __Romantic Poet__.\nഅടിവരയിട്ട ഭാഗത്തിന് യോജിച്ചത് തെരഞ്ഞെടുക്കുക :",
+      "opts": {
+        "A": "ആധുനിക കവി",
+        "B": "യഥാതഥ കവി",
+        "C": "കാല്പനിക കവി",
+        "D": "പ്രാചീന കവി"
+      }
+    },
+    "94": {
+      "q": "“ഭാരതം ദർശിച്ച മഹാന്മാരായ മനീഷികളിൽ ഒരാളാണ് വിവേകാനന്ദസ്വാമികൾ” - ഈ വാക്യത്തിൽ പൂജകബഹുവചനം ചേർന്നുവരുന്ന പദം ഏത്?",
+      "opts": {
+        "A": "മനീഷികൾ",
+        "B": "മഹാന്മാരായ",
+        "C": "അഗ്രഗണ്യൻ",
+        "D": "വിവേകാനന്ദസ്വാമികൾ"
+      }
+    },
+    "95": {
+      "q": "“പരസ്പരം __ചെണ്ടകൊട്ടിക്കുക__യല്ല ഭരണപക്ഷവും പ്രതിപക്ഷവും ചെയ്യേണ്ടത്.”\nഅടിവരയിട്ട പദത്തിന് യോജിച്ചത് തെരഞ്ഞെടുക്കുക :",
+      "opts": {
+        "A": "വിമർശിക്കുക",
+        "B": "കളിയാക്കുക",
+        "C": "എതിർക്കുക",
+        "D": "പ്രശംസിക്കുക"
+      }
+    },
+    "97": {
+      "q": "“ദേശീയപാതാവികസനം : പ്രധാനമന്ത്രിക്ക് മുഖ്യമന്ത്രിയുടെ കത്ത്.” ഇവിടെ പ്രധാനമന്ത്രി സ്വീകർത്താവാണ്. എങ്കിൽ മുഖ്യമന്ത്രിയെ സൂചിപ്പിക്കാൻ ഉപയോഗിക്കാവുന്ന പദം ഏത്?",
+      "opts": {
+        "A": "പ്രേക്ഷകൻ",
+        "B": "പ്രേഷിതൻ",
+        "C": "പ്രേഷകൻ",
+        "D": "പ്രേക്ഷിതൻ"
+      }
+    },
+    "98": {
+      "q": "“The question came from the homeopath. The topic came up when we were discussing snakes. We listened attentively as the doctor continued with the tale”. ഡോക്ടർ എന്തുചെയ്യുകയായിരുന്നു?",
+      "opts": {
+        "A": "ചികിത്സിക്കുകയായിരുന്നു",
+        "B": "പാമ്പിനെ അന്വേഷിക്കുകയായിരുന്നു",
+        "C": "ശ്രദ്ധിക്കുകയായിരുന്നു",
+        "D": "ഒരു കഥ വിവരിക്കുകയായിരുന്നു"
+      }
+    },
+    "99": {
+      "q": "ഒറ്റ വാക്യമായി മാറ്റിയെഴുതുക :\n“രാത്രിയിൽ നടക്കുന്ന വ്യാപാരത്തെ പരസ്യപ്പെടുത്തിയാലെന്ത്? നെല്ലുകൂലി കിട്ടിയില്ലെങ്കിൽ ജോലിക്കുപോകാതിരുന്നാലെന്ത്? കോരൻ ചിന്തിച്ചു.”",
+      "opts": {
+        "A": "രാത്രിയിൽ നടക്കുന്ന വ്യാപാരത്തെ പരസ്യപ്പെടുത്തിയാലെന്തെന്നും നെല്ലുകൂലി കിട്ടിയില്ലെങ്കിൽ ജോലിക്കു പോകാതിരുന്നാലെന്തെന്ന് കോരൻ ചിന്തിച്ചു",
+        "B": "രാത്രിയിൽ നടക്കുന്ന വ്യാപാരത്തെ പരസ്യപ്പെടുത്തിയാലെന്തെന്നും നെല്ലുകൂലി കിട്ടിയില്ലെങ്കിൽ ജോലിക്കു പോകാതിരുന്നാലെന്തെന്നും കോരൻ ചിന്തിച്ചു",
+        "C": "രാത്രിയിൽ നടക്കുന്ന വ്യാപാരത്തെ പരസ്യപ്പെടുത്തിയാലെന്തെന്ന് നെല്ലുകൂലി കിട്ടിയില്ലെങ്കിൽ ജോലിക്കു പോകാതിരുന്നാലെന്തെന്നും കോരൻ ചിന്തിച്ചു",
+        "D": "രാത്രിയിൽ നടക്കുന്ന വ്യാപാരത്തെ പരസ്യപ്പെടുത്തിയാലെന്തെന്ന് നെല്ലുകൂലി കിട്ടിയില്ലെങ്കിൽ ജോലിക്കു പോകാതിരുന്നാലെന്തെന്ന് കോരൻ ചിന്തിച്ചു"
+      }
     }
   },
   "110-2021": {
@@ -1523,7 +1865,154 @@
     "75": {
       "opts": {
         "A": "Too much of anything is good for nothing",
-        "B": "Slow and steady wins the race"
+        "B": "Slow and steady wins the race",
+        "C": "United we stand, divided we fall",
+        "D": "Too many cooks spoil the broth"
+      },
+      "q": "‘ആളേറിയാൽ പാമ്പ് ചാകില്ല’ - എന്നതിന് സമാനമായ ഇംഗ്ലീഷ് പ്രയോഗം ഏത്?"
+    },
+    "8": {
+      "q": "‘Kochi Rajya Charitram’ (1912) was written by :",
+      "opts": {
+        "A": "K.P. Padmanabha Menon",
+        "B": "Attur Krishna Pisharadi",
+        "C": "K. Damodaran",
+        "D": "P.C. Manavikraman Raja"
+      }
+    },
+    "13": {
+      "q": "Which among the following are involved in the process of heating of the atmosphere?\n(i) Conduction\n(ii) Advection\n(iii) Convection\n(iv) Infiltration",
+      "opts": {
+        "A": "(i) and (ii) only",
+        "B": "(i) and (iii) only",
+        "C": "(i), (ii) and (iii) only",
+        "D": "All the above"
+      }
+    },
+    "15": {
+      "q": "Which among the following pairs are correctly matched?\nNuclear power station | State\n(i) Narora | Uttar Pradesh\n(ii) Rawatbhata | Madhya Pradesh\n(iii) Tarapur | Maharashtra\n(iv) Kaiga | Karnataka",
+      "opts": {
+        "A": "(i), (ii) and (iii)",
+        "B": "(i), (iii) and (iv)",
+        "C": "(ii), (iii) and (iv)",
+        "D": "All the above"
+      }
+    },
+    "17": {
+      "q": "Which of the following programme was/were related to the Green revolution in India?\n(i) Intensive Agriculture District Programme (IAUP)\n(ii) Intensive Agricultural Area Programme (IAAP)\n(iii) High Yielding Varieties Programme (HYVP)\n(iv) Structural Adjustment Programme (SAP)",
+      "opts": {
+        "A": "Only (i), (ii) and (iv)",
+        "B": "Only (i), (iii) and (iv)",
+        "C": "Only (i), (ii) and (iii)",
+        "D": "Only (ii), (iii) and (iv)"
+      }
+    },
+    "18": {
+      "q": "Which among the following income tax rate is applicable to a normal resident individual other than senior and super senior citizen in India at present?\n(i) Up to Rs. 2,50,000 – Nil\n(ii) Rs. 2,50,000 to Rs. 5,00,000 – 5%\n(iii) Rs. 5,00,000 to Rs. 10,00,000 – 10%\n(iv) Above Rs. 10,00,000 – 20%",
+      "opts": {
+        "A": "Only (i) and (ii)",
+        "B": "Only (i), (iii) and (iv)",
+        "C": "Only (iii), (iv)",
+        "D": "All the above"
+      }
+    },
+    "19": {
+      "q": "The strategy of industrialization of the second five year plan had the following element/s :\n(i) Increase the rate of investment as the development depends upon the rate of investment.\n(ii) Rapid expansion of productive power by increasing the proportion of investment in heavy and capital goods sectors.\n(iii) Providing more conducive atmosphere to the private sector.\n(iv) Increasing the scope and importance of public sector.",
+      "opts": {
+        "A": "(i), (ii) and (iii)",
+        "B": "(ii), (iii) and (iv)",
+        "C": "(i), (ii) and (iv)",
+        "D": "(i), (iii) and (iv)"
+      }
+    },
+    "44": {
+      "q": "Two masses M₁ = M and M₂ = 4M possess equal amount of kinetic energy, then the ratio of their momenta p₁ : p₂ is :",
+      "opts": {
+        "A": "1 : 4",
+        "B": "4 : 1",
+        "C": "2 : 1",
+        "D": "1 : 2"
+      }
+    },
+    "45": {
+      "q": "Escape velocity of an object of mass M from the surface of earth is v m/s. Then the value of escape velocity of a mass 2M from a planet of diameter 4 times that of earth is :",
+      "opts": {
+        "A": "√2 v m/s",
+        "B": "v m/s",
+        "C": "2 v m/s",
+        "D": "4 v m/s"
+      }
+    },
+    "49": {
+      "q": "The ratio of HCl to HNO₃ in aqua regia is :",
+      "opts": {
+        "A": "3 : 1",
+        "B": "1 : 3",
+        "C": "1 : 1",
+        "D": "2 : 1"
+      }
+    },
+    "56": {
+      "q": "What would come at the place of question mark in the number series?\n2,10,30,68,?",
+      "opts": {
+        "A": "140",
+        "B": "120",
+        "C": "130",
+        "D": "135"
+      }
+    },
+    "61": {
+      "q": "Change into affirmative sentence :\n“I do not deny the fact”.",
+      "opts": {
+        "A": "I do deny the fact.",
+        "B": "I am not denying the fact.",
+        "C": "I accept the fact.",
+        "D": "I am accepting the fact."
+      }
+    },
+    "78": {
+      "q": "പിരിച്ചെഴുതുക : വെഞ്ചാമരം",
+      "opts": {
+        "A": "വെ + ചാമരം",
+        "B": "വെൻ + ചാമരം",
+        "C": "വെൺ + ചാമരം",
+        "D": "വെഞ് + ചാമരം"
+      }
+    },
+    "79": {
+      "q": "( , ) - വലയത്തിനുള്ളിൽ കൊടുത്തിരിക്കുന്ന ചിഹ്നത്തിന്റെ പേരെന്ത്?",
+      "opts": {
+        "A": "കാകു",
+        "B": "പൂർണ്ണവിരാമം",
+        "C": "വിക്ഷേപിണി",
+        "D": "അങ്കുശം"
+      }
+    },
+    "84": {
+      "q": "Which HTTP method used in the following URL?\nwww.example.com?lang=ML&page=2",
+      "opts": {
+        "A": "POST",
+        "B": "GET",
+        "C": "PUT",
+        "D": "HEADER"
+      }
+    },
+    "87": {
+      "q": "What is the value of sum after the execution of the following code?\nint sum=0;\nfor (int i = –5; i<=5; i++)\n{\nif (!i) break;\nsum += i;\n}",
+      "opts": {
+        "A": "0",
+        "B": "–5",
+        "C": "–15",
+        "D": "15"
+      }
+    },
+    "24": {
+      "q": "“Article-32 is the heart and soul of the Indian Constitution” :",
+      "opts": {
+        "A": "Dr. B.R. Ambedkar",
+        "B": "Dr. Ram Manohar Lohya",
+        "C": "Dr. Rajendra Prasad",
+        "D": "Dr. S. Radhakrishnan"
       }
     }
   },
@@ -2500,15 +2989,385 @@
         "B": "1/10",
         "C": "100",
         "D": "1/100"
-      }
+      },
+      "q": "Y-യെക്കാൾ 10 മടങ്ങ് വേഗത്തിൽ X വ്യാപിക്കുകയാണെങ്കിൽ, X : Y എന്ന തന്മാത്രാ ഭാരം അനുപാതം എന്തായിരിക്കും?"
     },
     "74": {
-      "q": "A company sells a product with a marked price of ₹ 120/-. They offer a 15% discount and another 10% discount. What is the final selling price?",
+      "q": "ഒരു കമ്പനി 120 എന്ന വിലയിൽ ഒരു ഉൽപ്പന്നം വിൽക്കുന്നു. അവർ 15% കിഴിവും മറ്റൊരു 10% കിഴിവും വാഗ്ദാനം ചെയ്യുന്നു. അന്തിമ വിൽപ്പന വില എത്രയാണ്?",
       "opts": {
         "A": "₹ 84",
         "B": "₹ 91.8",
         "C": "₹ 96.7",
         "D": "₹ 102"
+      }
+    },
+    "1": {
+      "q": "യൂറോപ്യന്മാരുടെ കേരളത്തിലെ വരവ് സംബന്ധിച്ച് താഴെ പറയുന്നവയിൽ ഏതാണ് തെറ്റ്?\n(i) കേരളത്തിലെ പോർച്ചുഗീസുകാരുടെ മതനയം ഉദാരവും പ്രബുദ്ധവുമായിരുന്നു\n(ii) 1741-ൽ കുളച്ചൽ യുദ്ധത്തിൽ മാർത്താണ്ഡവർമ്മ ഡച്ചുകാരെ പരാജയപ്പെടുത്തി\n(iii) ഹൈദരാലിയും ഇംഗ്ലീഷ് ഈസ്റ്റ് ഇന്ത്യാ കമ്പനിയും തമ്മിൽ ശ്രീരംഗപട്ടണം ഉടമ്പടി ഒപ്പുവച്ചു\n(iv) ഇംഗ്ലീഷുകാർക്കെതിരെ പോരാടിയ പാലിയത്തച്ചനായിരുന്നു കൊച്ചിയിലെ മുഖ്യമന്ത്രി\nചുവടെ നൽകിയിരിക്കുന്ന കോഡുകളിൽ നിന്ന് ശരിയായ ഉത്തരം തെരഞ്ഞെടുക്കുക :",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(i), (ii), (iv) മാത്രം",
+        "C": "(i), (iii) മാത്രം",
+        "D": "(ii), (iv)"
+      }
+    },
+    "2": {
+      "q": "കൊച്ചിൻ സ്റ്റേറ്റ് മാന്വലിന്റെ രചയിതാവ് ആരാണ്?",
+      "opts": {
+        "A": "സി. അച്യുതമേനോൻ",
+        "B": "കെ.പി. പത്മനാഭ മേനോൻ",
+        "C": "വി. നാഗം അയ്യ",
+        "D": "ടി.കെ. വേലുപ്പിള്ള"
+      }
+    },
+    "5": {
+      "q": "താഴെപ്പറയുന്ന വിപ്ലവങ്ങൾ അവയുടെ സംഭവത്തിന്റെ ക്രമത്തിൽ ക്രമീകരിക്കുക :\n(i) ഫ്രഞ്ച് വിപ്ലവം\n(ii) ഇംഗ്ലണ്ടിലെ മഹത്തായ വിപ്ലവം\n(iii) ചൈനീസ് വിപ്ലവം\n(iv) റഷ്യൻ വിപ്ലവം\nചുവടെ നൽകിയിരിക്കുന്ന കോഡുകളിൽ നിന്ന് ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക",
+      "opts": {
+        "A": "(i), (ii), (iii), (iv)",
+        "B": "(iv), (iii), (ii), (i)",
+        "C": "(ii), (i), (iv), (iii)",
+        "D": "(i), (ii), (iv), (iii)"
+      }
+    },
+    "6": {
+      "q": "അടുത്തിടെ, ഇന്ത്യയിലെ ക്രിമിനൽ നീതിന്യായ വ്യവസ്ഥയെ പൂർണ്ണമായും മാറ്റിമറിച്ചു. ഇതിന്റെ അടിസ്ഥാനത്തിൽ താഴെ പറയുന്നവയിൽ ഏതാണ് ശരി?\n(i) ഇന്ത്യൻ പീനൽ കോഡിന് പകരം ഭാരതീയ ന്യായ സംഹിത എന്ന നിയമമാണ് നിലവിൽ വന്നത്\n(ii) ക്രിമിനൽ പ്രൊസീജ്യർ കോഡിന് പകരം ഭാരതീയ നഗ്രിക് സുരക്ഷാ സംഹിത\n(iii) ഇന്ത്യൻ എവിഡൻസ് ആക്ടിന് പകരം ഭാരതീയ സാക്ഷ്യ അധീനിയം നിലവിൽ വന്നു\n(iv) പുതിയ പരിഷ്കാരം 2024 ജൂലൈ 1 മുതൽ പ്രാബല്യത്തിൽ വന്നു\nചുവടെ നൽകിയിരിക്കുന്ന കോഡുകളിൽ നിന്ന് ശരിയായ ഉത്തരം തെരഞ്ഞെടുക്കുക",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(i), (iii), (iv) മാത്രം",
+        "C": "(i), (iii) മാത്രം",
+        "D": "(i), (ii), (iii), (iv)"
+      }
+    },
+    "8": {
+      "q": "ദുർബലവും കഠിനവുമായ പാറകളാൽ ചുറ്റപ്പെട്ട, പക്വമായി വിഘടിച്ച താഴികക്കുട ഘടനകളിൽ സാധാരണയായി കാണപ്പെടുന്ന ഡ്രെയിനേജ് പാറ്റേണിന്റെ തരം :",
+      "opts": {
+        "A": "സെൻട്രിപെറ്റൽ പാറ്റേൺ",
+        "B": "ആനുലാർ പാറ്റേൺ",
+        "C": "പാരലൽ പാറ്റേൺ",
+        "D": "റേഡിയൽ പാറ്റേൺ"
+      }
+    },
+    "10": {
+      "q": "ഇന്ത്യൻ മൺസൂണിന്റെ സംഭവങ്ങളെക്കുറിച്ച് താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?\n(i) ഹിമാലയവും ടിബറ്റൺ പീഠഭൂമികളും ഭൗതിക തടസ്സങ്ങളായും ഉയർന്ന തോതിലുള്ള താപത്തിന്റെ ഉറവിടമായും പ്രവർത്തിക്കുന്നു\n(ii) ഏഷ്യൻ ഭൂപ്രദേശത്തെയും ഇന്ത്യൻ മഹാസമുദ്രത്തെയും വ്യത്യസ്തമായ ചൂടാക്കലും തണുപ്പിക്കലും\n(iii) ഒരു നെഗറ്റീവ് തെക്കൻ ആന്ദോളനം",
+      "opts": {
+        "A": "(i), (iii) മാത്രം",
+        "B": "(i), (ii) മാത്രം",
+        "C": "(ii), (iii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "11": {
+      "q": "കേരളത്തിലെ താഴെപ്പറയുന്ന നദികളെ അതിന്റെ നീളം അനുസരിച്ച് ഏറ്റവും ഉയരമുള്ളതു മുതൽ താഴെയുള്ളതു വരെ ക്രമീകരിക്കുക :\n(i) ചന്ദ്രഗിരി\n(ii) ചാലിയാർ\n(iii) പമ്പ\n(iv) ഭാരതപ്പുഴ",
+      "opts": {
+        "A": "(ii), (iv), (i), (iii)",
+        "B": "(iv), (iii), (ii), (i)",
+        "C": "(iv), (i), (ii), (iii)",
+        "D": "(iv), (iii), (i), (ii)"
+      }
+    },
+    "12": {
+      "q": "ആഗോള സംഗീത പ്രകടനത്തിനുള്ള 66-ാമത് ഗ്രാമി അവാർഡിൽ മൂന്ന് അംഗീകാരങ്ങൾ നേടിയത് ആരാണ്?",
+      "opts": {
+        "A": "ഗണേഷ് രാജഗോപാലൻ",
+        "B": "ശങ്കർ മഹാദേവൻ",
+        "C": "ഉസ്താദ് സക്കീർ ഹുസൈൻ",
+        "D": "രാകേഷ് ചൗരാസ്യ"
+      }
+    },
+    "13": {
+      "q": "ഇന്ത്യയിലെ ആസൂത്രണ കമ്മീഷനുമായി ബന്ധപ്പെട്ട തെറ്റായ പ്രസ്താവന ഏതാണ്?",
+      "opts": {
+        "A": "പഞ്ചവത്സര ആസൂത്രണ കമ്മീഷനു പകരം 2014-ൽ NITI ആയോഗ് നിലവിൽ വന്നു",
+        "B": "ആദ്യ പഞ്ചവത്സര പദ്ധതിയിൽ ഹരിതവിപ്ലവം നടപ്പിലാക്കി",
+        "C": "1966-69 വർഷങ്ങൾ ഇന്ത്യൻ സമ്പദ് വ്യവസ്ഥയ്ക്ക് അവധിക്കാലമായിരുന്നു",
+        "D": "രണ്ടാം പഞ്ചവത്സര പദ്ധതിയിൽ മഹലനോബിസ് മാതൃക പിന്തുടർന്നു"
+      }
+    },
+    "20": {
+      "q": "ഇന്ത്യൻ ഭരണഘടനയുടെ ആമുഖത്തെ സംബന്ധിച്ച് താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?\n(i) 42-ാം ഭരണഘടനാ ഭേദഗതി നിയമത്തിലൂടെ സോഷ്യലിസ്റ്റ്, സെക്യുലർ, ഡെമോക്രാറ്റിക്, ഇന്റഗ്രിറ്റി എന്നീ നാല് പുതിയ വാക്കുകൾ ചേർത്തു\n(ii) ഭരണഘടനാ നിർമ്മാണ സഭയിൽ ജവഹർലാൽ നെഹ്റു അവതരിപ്പിച്ച ‘ലക്ഷ്യ പ്രമേയം’ അടിസ്ഥാനമാക്കിയുള്ളതാണ് ആമുഖം\n(iii) ഭരണഘടനയുടെ ‘അടിസ്ഥാനഘടന’ നശിപ്പിക്കാതെ പാർലമെന്റിന് ആമുഖം ഭേദഗതി ചെയ്യാമെന്ന് സുപ്രീം കോടതി വ്യക്തമാക്കി",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii), (iii) മാത്രം",
+        "C": "(ii) മാത്രം",
+        "D": "എല്ലാം ((i), (ii), (iii)) ശരിയാണ്"
+      }
+    },
+    "21": {
+      "q": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് ഇന്ത്യൻ തിരഞ്ഞെടുപ്പ് കമ്മീഷനെ സംബന്ധിച്ച് ശരിയായത്?\n(i) തിരഞ്ഞെടുപ്പ് കമ്മീഷണർമാർ ആറ് വർഷത്തെ കാലാവധിയോ അല്ലെങ്കിൽ 62 വയസ്സ് തികയുന്നത് വരെയോ, ഏതാണ് നേരത്തെയുള്ളത്\n(ii) പഞ്ചായത്തുകളിലേക്കും മുനിസിപ്പാലിറ്റികളിലേക്കും തിരഞ്ഞെടുപ്പ് നടത്തുന്നത് സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷനുകളാണ്\n(iii) മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മീഷണർക്കും മറ്റ് തിരഞ്ഞെടുപ്പ് കമ്മീഷണർമാർക്കും തുല്യ അധികാരവും തുല്യ ശമ്പളവും ലഭിക്കും",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(ii), (iii) മാത്രം",
+        "C": "(ii) മാത്രം",
+        "D": "എല്ലാം ((i), (ii), (iii)) ശരിയാണ്"
+      }
+    },
+    "23": {
+      "q": "നിയമം/സ്കീം ഭരണഘടനാ വിരുദ്ധമാണെന്ന് ബെഞ്ച് കണ്ടെത്തിയതിനാൽ 2024 ഫെബ്രുവരി 15-ന് സുപ്രീം കോടതിയുടെ അഞ്ചംഗ ഭരണഘടനാ ബെഞ്ച് ഏകകണ്ഠമായി റദ്ദാക്കിയ കേന്ദ്ര സർക്കാർ നിയമം/പദ്ധതി :",
+      "opts": {
+        "A": "ഫിസ്ക്കൽ റെസ്പോൺസിബിലിറ്റി ആൻഡ് ബഡ്ജറ്റ് മാനേജ്മെന്റ് ആക്ട്, 2003",
+        "B": "മണി ലാൻഡറിംഗ് പ്രിവൻഷൻ നിയമം, 2002",
+        "C": "2017-18 ലെ കേന്ദ്ര ബജറ്റിൽ 2017-ൽ ധനകാര്യ ബില്ലിൽ അവതരിപ്പിച്ച ഇലക്ടറൽ ബോണ്ട് പദ്ധതി",
+        "D": "2022-ൽ കേന്ദ്ര സർക്കാർ കൊണ്ടുവന്ന അഗ്നിപഥ് പദ്ധതി"
+      }
+    },
+    "24": {
+      "q": "സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷനുകളെ കുറിച്ച് താഴെ പറയുന്നവയിൽ ഏതാണ് ശരിയായത്?\n(i) മനുഷ്യാവകാശ ലംഘനം നടന്ന് ഒരു വർഷത്തിനു ശേഷം കമ്മീഷന് അന്വേഷിക്കാൻ കഴിയില്ല\n(ii) ഗവർണർ നിയമിച്ചാലും, കമ്മീഷനിലെ ചെയർപേഴ്സണെയും അംഗങ്ങളെയും ഇന്ത്യൻ പ്രസിഡന്റിന് മാത്രമേ നീക്കം ചെയ്യാൻ കഴിയൂ\n(iii) മനുഷ്യാവകാശങ്ങൾ ലംഘിക്കുന്നവരെ ശിക്ഷിക്കാൻ കമ്മീഷന് അധികാരമില്ല",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(i), (ii) മാത്രം",
+        "C": "(ii), (iii) മാത്രം",
+        "D": "എല്ലാം ((i), (ii), (iii)) ശരിയാണ്"
+      }
+    },
+    "25": {
+      "q": "2011-ലെ സെൻസസ് പ്രകാരം ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരിയായത്?\n(i) കേരളത്തിലെ ഏറ്റവും ജനസാന്ദ്രതയുള്ള ജില്ല എറണാകുളമാണ്\n(ii) മലപ്പുറം ഒഴികെ കേരളത്തിലെ എല്ലാ ജില്ലകളിലും സ്ത്രീകളുടെ എണ്ണം പുരുഷന്മാരേക്കാൾ കൂടുതലാണ്\n(iii) കേരളത്തിൽ ഏറ്റവും കൂടുതൽ സ്ത്രീ-പുരുഷ അനുപാതം ഉള്ള ജില്ലയാണ് കണ്ണൂർ",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(ii), (iii) മാത്രം",
+        "C": "(i), (iii) മാത്രം",
+        "D": "(iii) മാത്രം"
+      }
+    },
+    "26": {
+      "q": "2011-ലെ ഇന്ത്യൻ സെൻസസ് പ്രകാരം കേരളത്തിലെ സാക്ഷരതാ നിരക്കുമായി ബന്ധപ്പെട്ട് ഇനിപ്പറയുന്നവയിൽ ഏതാണ് ശരി ?\n(i) കേരളത്തിൽ ഏറ്റവും ഉയർന്ന സാക്ഷരതാ നിരക്ക് തിരുവനന്തപുരമാണ്\n(ii) ഏറ്റവും കുറഞ്ഞ സാക്ഷരതാ നിരക്ക് ഇടുക്കിയിലാണ്\n(iii) കേരളത്തിന്റെ സാക്ഷരതാ നിരക്ക് 86 ശതമാനമാണ്",
+      "opts": {
+        "A": "(ii), (iii) മാത്രം",
+        "B": "(i), (iii) മാത്രം",
+        "C": "(i) മാത്രം",
+        "D": "ശരിയല്ല ((i), (ii), (iii))"
+      }
+    },
+    "27": {
+      "q": "കേരളത്തിലെ വയോമിത്രം പദ്ധതി നടപ്പിലാക്കുന്നതിനെ സംബന്ധിച്ച് ഏതാണ് ശരി?\n(i) ഗ്രാമപ്രദേശങ്ങളിൽ താമസിക്കുന്ന 70 വയസ്സിന് മുകളിലുള്ള പ്രായമായവരെ ഇത് പരിപാലിക്കുന്നു\n(ii) പദ്ധതി 2017-ൽ പ്രവർത്തനം ആരംഭിച്ചു\n(iii) പദ്ധതിക്ക് കീഴിൽ സേവനങ്ങൾ ലഭിക്കുന്നതിന് സാമ്പത്തിക മാനദണ്ഡ ങ്ങളൊന്നുമില്ല",
+      "opts": {
+        "A": "(ii), (iii) മാത്രം",
+        "B": "(iii) മാത്രം",
+        "C": "(i) മാത്രം",
+        "D": "ശരിയല്ല ((i), (ii), (iii))"
+      }
+    },
+    "30": {
+      "q": "ജോലിസ്ഥലത്തെ ലൈംഗികാതിക്രമം കൈകാര്യം ചെയ്യുന്ന സുപ്രധാന വിധി പുറപ്പെടുവിക്കുകയും കൈകാര്യം ചെയ്യുന്നതിനുള്ള മാർഗ്ഗനിർദ്ദേശങ്ങൾ നൽകുകയും ചെയ്ത രാജാസ്ഥാനിലെ വിശാഖ ആൻഡ് ഓർ. വേ. സ്റ്റേറ്റ് ഓഫ് രാജസ്ഥാൻ (1997) സുപ്രീം കോടതി ബെഞ്ചിന് നേതൃത്വം നല്കിയത് ആരാണ്?",
+      "opts": {
+        "A": "ശ്രീ. ജസ്റ്റിസ് ആർ.എം. ലോധ",
+        "B": "ശ്രീ. ജസ്റ്റിസ് ജെ.എസ്. വർമ്മ",
+        "C": "ശ്രീ. ജസ്റ്റിസ് ദീപക് മിശ്ര",
+        "D": "ശ്രീ. ജസ്റ്റിസ് രഞ്ജൻ ഗൊഗോയ്"
+      }
+    },
+    "32": {
+      "q": "വിവരാവകാശ നിയമം, 2005 സംബന്ധിച്ച് താഴെ പറയുന്നവയിൽ ഏതാണ് തെറ്റ്?\n(i) അത്തരം വിവരങ്ങൾ വെളിപ്പെടുത്തുന്നത് ഒരു കുറ്റകൃത്യത്തിന് പ്രേരിപ്പിക്കുന്നതിലേക്ക് നയിച്ചാൽ, ആവശ്യപ്പെടുന്ന വിവരങ്ങൾ പബ്ലിക് ഇൻഫർമേഷൻ ഓഫീസർമാർ നിരസിച്ചേക്കാം.\n(ii) പബ്ലിക് ഇൻഫർമേഷൻ ഓഫീസർമാർ ഒരു വ്യക്തിയുടെ ജീവനും സ്വാതന്ത്ര്യവും സംബന്ധിച്ച വിവരങ്ങൾ അന്വേഷിക്കുന്നുണ്ടെങ്കിൽ, വിവരങ്ങൾക്കായുള്ള അപേക്ഷ ലഭിച്ച് 48 മണിക്കൂറിനുള്ളിൽ വിവരങ്ങൾ നൽകേണ്ടതുണ്ട്.\n(iii) ദാരിദ്ര്യരേഖയ്ക്ക് താഴെയുള്ള (ബിപിഎൽ) പൗരന്മാരെ നിയമത്തിന് കീഴിൽ വിവരങ്ങൾ തേടുമ്പോൾ അടിസ്ഥാന അപേക്ഷാ ഫീസ് അടയ്ക്കുന്നതിൽ നിന്ന് ഒഴിവാക്കിയിരിക്കുന്നു",
+      "opts": {
+        "A": "(ii) മാത്രം",
+        "B": "(i) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "തെറ്റില്ല ((i), (ii), (iii))"
+      }
+    },
+    "34": {
+      "q": "മഹാത്മാഗാന്ധി ദേശീയ ഗ്രാമീണ തൊഴിലുറപ്പ് നിയമം, 2005 (MGNREGA) ഇനിപ്പറയുന്നവയിൽ ഏതാണ് നിർബന്ധമാക്കുന്നത്?\n(i) ഗ്രാമപഞ്ചായത്ത് സെക്രട്ടറി മഹാത്മാഗാന്ധി NREGS ന് കീഴിൽ രജിസ്ട്രേഷൻ ഓഫീസറാണ്.\n(ii) ഗ്രാമീണ മേഖലയിലെ എല്ലാ വീടുകൾക്കും ഒരു സാമ്പത്തിക വർഷത്തിൽ തൊഴിലുറപ്പ് തൊഴിലായി ഇരുനൂറ് ദിവസത്തിൽ കുറയാത്ത അവിദഗ്ധർക്ക് ജോലി നൽകുക\n(iii) പദ്ധതിയുടെ നൂറ് ശതമാനം നടപ്പാക്കൽ ഗ്രാമപഞ്ചായത്ത് തലത്തിലാണ്",
+      "opts": {
+        "A": "(ii) മാത്രം",
+        "B": "(iii) മാത്രം",
+        "C": "(i), (ii) മാത്രം",
+        "D": "(ii), (iii) മാത്രം"
+      }
+    },
+    "35": {
+      "q": "കൊച്ചി വാട്ടർ മെട്രോ പദ്ധതിയെക്കുറിച്ചുള്ള തെറ്റായ പ്രസ്താവന തിരഞ്ഞെടുക്കുക :",
+      "opts": {
+        "A": "വാട്ടർ മെട്രോ പദ്ധതിയിൽ ഉപയോഗിക്കുന്ന ഡീസൽ ബോട്ടുകൾ നിർമ്മിക്കുന്നത് കൊച്ചിൻ ഷിപ്പ്‌യാർഡ് ലിമിറ്റഡ് ആണ്",
+        "B": "വാട്ടർ മെട്രോ പദ്ധതിയുള്ള ഇന്ത്യയിലെ ആദ്യത്തെ നഗരമാണ് കൊച്ചി",
+        "C": "കൊച്ചി വാട്ടർ മെട്രോ പദ്ധതി 33000 ദ്വീപുകാർക്ക് പ്രയോജനം ചെയ്യുന്ന 78 കിലോമീറ്റർ ദൈർഘ്യമുള്ള റൂട്ടുകളുടെ ശൃംഖലയിലൂടെ 10 ദ്വീപുകളെ ബന്ധിപ്പിക്കാൻ പദ്ധതിയിടുന്നു",
+        "D": "പദ്ധതിയുടെ ഒരു പ്രധാന ഭാഗം ഇന്തോ-ജർമ്മൻ സാമ്പത്തിക സഹകരണത്തിന് കീഴിൽ 85 ദശലക്ഷത്തിന്റെ ദീർഘകാല വായ്പാ കരാറിൽ ധനസഹായം നൽകുന്നു"
+      }
+    },
+    "39": {
+      "q": "ലീഷ്മാനിയാസിസിനുള്ള വെക്റ്റർ ഓർഗാനിസം :",
+      "opts": {
+        "A": "കൊതുക്",
+        "B": "എലി",
+        "C": "പന്നി",
+        "D": "സാന്റ് ഫ്ലൈ"
+      }
+    },
+    "40": {
+      "q": "കേരള സർക്കാർ ആരോഗ്യവകുപ്പ് നടപ്പിലാക്കിയ ’ആർദ്രം മിഷൻ’ - ന്റെ ലക്ഷ്യം :",
+      "opts": {
+        "A": "സംസ്ഥാനത്ത് മെഡിക്കൽ ടൂറിസം വികസിപ്പിക്കുക",
+        "B": "സർക്കാർ ആശുപത്രികളെ കൂടുതൽ രോഗീ സൗഹൃദമാക്കുക",
+        "C": "സ്വകാര്യ ആരോഗ്യ സംരക്ഷണ നിക്ഷേപം പ്രോത്സാഹിപ്പിക്കുക",
+        "D": "പരമ്പരാഗത വൈദ്യശാസ്ത്ര രീതികൾ പ്രോത്സാഹിപ്പിക്കുക"
+      }
+    },
+    "45": {
+      "q": "ഭൂമിയുടെ ഉപരിതലത്തിൽ 196 N ഭാരമുണ്ടെങ്കിൽ ചന്ദ്രന്റെ ഉപരിതലത്തിലുള്ള ഒരു വസ്തുവിന്റെ ഭാരം എത്രയായിരിക്കും?",
+      "opts": {
+        "A": "35 N",
+        "B": "98 N",
+        "C": "33 N",
+        "D": "100 N"
+      }
+    },
+    "48": {
+      "q": "ഏത് ബഹിരാകാശ ഏജൻസിയാണ് INFUSE റോക്കറ്റ് ദൗത്യം വിക്ഷേപിച്ചത്?",
+      "opts": {
+        "A": "റഷ്യൻ ബഹിരാകാശ ഏജൻസി",
+        "B": "ഇന്ത്യൻ ബഹിരാകാശ ഗവേഷണ സ്ഥാപനം",
+        "C": "നാഷണൽ എയറോനോട്ടിക്സ് ആൻഡ് സ്പേസ് അഡ്മിനിസ്ട്രേഷൻ",
+        "D": "യൂറോപ്യൻ ബഹിരാകാശ ഏജൻസി"
+      }
+    },
+    "53": {
+      "q": "ഇന്റർനാഷണൽ ഒളിമ്പിക് കമ്മിറ്റിയുടെ (IOC) ഒളിമ്പിക് ഓർഡർ അവാർഡ് പരിഗണിക്കുമ്പോൾ ഇനിപ്പറയുന്നവയിൽ ഏതാണ് ശരി?\n(i) 2024 ലെ ഇന്ത്യയുടെ ഷൂട്ടിംഗ് ഇതിഹാസമായ അഭിനവ് ബിന്ദ്രയ്ക്ക് അന്താരാഷ്ട്ര ഒളിമ്പിക് കമ്മിറ്റിയുടെ പരമോന്നത ബഹുമതി ലഭിച്ചു.\n(ii) പാരീസിൽ നടന്ന 142-ാമത് അന്താരാഷ്ട്ര ഒളിമ്പിക് കമ്മിറ്റി സെഷനിൽ അദ്ദേഹത്തിന് ഒളിമ്പിക് ഓർഡർ ലഭിച്ചു",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(i), (ii) ഇവ രണ്ടും",
+        "D": "(i) ഉം അല്ല (ii) ഉം അല്ല"
+      }
+    },
+    "54": {
+      "q": "താഴെപ്പറയുന്ന മലയാളം നോവലുകൾ അവയുടെ പ്രസിദ്ധീകരണ വർഷങ്ങളോടൊപ്പം കാലക്രമത്തിൽ ക്രമീകരിക്കുക :\n(i) ചെമ്മീൻ - തകഴി ശിവശങ്കരപ്പിള്ള\n(ii) ബാല്യകാലസഖി - വൈക്കം മുഹമ്മദ് ബഷീർ\n(iii) ഓടയിൽ നിന്ന് - പി. കേശവദേവ്\n(iv) ഉമ്മാച്ചു - ഉറൂബ്",
+      "opts": {
+        "A": "(ii), (iii), (i), (iv)",
+        "B": "(iii), (ii), (iv), (i)",
+        "C": "(iii), (ii), (i), (iv)",
+        "D": "(i), (iii), (ii), (iv)"
+      }
+    },
+    "55": {
+      "q": "മലയാളം കഥാപ്രസംഗം പരിഗണിക്കുമ്പോൾ ഇനിപ്പറയുന്നവയിൽ ഏതാണ് ശരി?\n(i) 2024 കഥാപ്രസംഗത്തിന്റെ ശതാബ്ദി വർഷമാണ്.\n(ii) കുമാരനാശാന്റെ ചണ്ഡാലഭിക്ഷുകിയെ തന്റെ ആദ്യ പ്രമേയമാക്കിയ കഥാപ്രസംഗത്തിന്റെ ഉപജ്ഞാതാവ് സി എ സത്യദേവനായിരുന്നു\n(iii) വടക്കൻ പറവൂരിനടുത്ത് വടക്കിൻപുരം കേളപ്പനാശാൻ തുറന്ന വിദ്യാലയമാണ് കഥാപ്രസംഗം എന്ന പുതിയ കലാരൂപം അവതരിപ്പിക്കുന്നതിനുള്ള ആദ്യ വേദി.",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(ii), (iii) മാത്രം",
+        "C": "(i), (iii) മാത്രം",
+        "D": "എല്ലാം ((i), (ii), (iii)) ശരിയാണ്"
+      }
+    },
+    "56": {
+      "q": "ഇനിപ്പറയുന്ന ലിസ്റ്റ് A (സിനിമ സംവിധായകർ) ലിസ്റ്റ് B (മുസ്ലീം സംസ്കാരമുള്ള മലയാളം സിനിമകൾ) യുമായി പൊരുത്തപ്പെടുത്തുക :\nലിസ്റ്റ് A | ലിസ്റ്റ് B\n(a) ടി.ആർ. സുന്ദരം | (i) മണിയറ\n(b) എം. കൃഷ്ണൻ നായർ | (ii) കണ്ടംബെച്ച കോട്ട്\n(c) പി. ഭാസ്കരൻ | (iii) കുപ്പിവള\n(d) എസ്.എസ്. രാജൻ | (iv) തുറക്കാത്ത വാതിൽ",
+      "opts": {
+        "A": "(a)-(iii), (b)-(i) (c)-(ii), (d)-(iv)",
+        "B": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+        "C": "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+        "D": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)"
+      }
+    },
+    "60": {
+      "q": "സിപിയുവിനും പ്രധാന മെമ്മറിക്കുമിടയിൽ സ്ഥാപിച്ചിരിക്കുന്ന ചെറുതും വലുതുമായ മെമ്മറി :",
+      "opts": {
+        "A": "ROM",
+        "B": "CACHE",
+        "C": "BUS",
+        "D": "USB"
+      }
+    },
+    "63": {
+      "q": "“AI യുടെ പിതാവ്” എന്നറിയപ്പെടുന്നത് :",
+      "opts": {
+        "A": "ഫിഷർ അഡ",
+        "B": "അലൻ ടൂറിംഗ്",
+        "C": "ജോൺ മക്കാർത്തി",
+        "D": "അലൻ ന്യൂവെൽ"
+      }
+    },
+    "65": {
+      "q": "ഏത് പ്രസ്താവനകളാണ് ശരിയെന്ന് കണ്ടെത്തുക :\n(i) ഉപഭോക്തൃ സംരക്ഷണ നിയമം 2019 അനുസരിച്ച്, ചരക്കുകളുടെയോ സേവനങ്ങളുടെയോ മൂല്യം ഇരുപത് ലക്ഷത്തിൽ താഴെയുള്ള പരാതികൾ പരിഗണിക്കാൻ ജില്ലാ കമ്മീഷന് അധികാരമുണ്ട്.\n(ii) 2016 ലെ വികലാംഗരുടെ അവകാശ നിയമങ്ങൾ പ്രകാരമുള്ള രക്ഷാകർതൃത്വത്തിനുള്ള വ്യവസ്ഥകൾ രക്ഷാകർതൃത്വത്തിന്റെ സ്ഥിരമായ സ്വഭാവമാണ്\n(iii) ഗാർഹിക പീഡനത്തിൽ നിന്നുള്ള സ്ത്രീകളുടെ സംരക്ഷണ നിയമം 2005 പ്രകാരം, ഒരു ഗാർഹിക ബന്ധത്തിലുള്ള ഒരു സ്ത്രീക്ക് പങ്കിട്ട കുടുംബത്തിന് എന്തെങ്കിലും അവകാശമോ ശീർഷകമോ പ്രയോജനകരമായ താൽപ്പര്യമോ ഉണ്ടെങ്കിൽ അവർക്ക് അതിൽ അവകാശമുണ്ട്.\n(iv) എസ്സി/എസ്ടിക്ക് വേണ്ടിയുള്ള കേരള സ്റ്റേറ്റ് കമ്മീഷൻ അധ്യക്ഷനെ എസ്സി, എസ്ടി അംഗങ്ങളിൽ നിന്ന് നാമനിർദ്ദേശം ചെയ്യും.",
+      "opts": {
+        "A": "എല്ലാ പ്രസ്താവനകളും ശരിയാണ്",
+        "B": "പ്രസ്താവന (iv) മാത്രമാണ് ശരി",
+        "C": "പ്രസ്താവനകൾ (ii) ഉം (iv) ഉം ശരിയാണ്",
+        "D": "പ്രസ്താവനകൾ (i), (ii), (iii) എന്നിവ ശരിയാണ്"
+      }
+    },
+    "67": {
+      "q": "ഇനിപ്പറയുന്നവയിൽ നിന്ന് ശരിയായ ഓപ്ഷനുകൾ കണ്ടെത്തുക :\n(i) SC/ST (പ്രിവൻഷൻ ഓഫ് അട്രോസിറ്റി) ആക്ട് 1989 പ്രകാരം സൃഷ്ടിച്ച പ്രത്യേക കോടതികൾക്ക് ഹൈക്കോടതിയുടെ പദവിയുണ്ട്\n(ii) മാതാപിതാക്കളുടെയും മുതിർന്ന പൗരന്മാരുടെയും പരിപാലനവും ക്ഷേമവും നിയമം 2007 പ്രകാരം കുട്ടികളില്ലാത്ത മുതിർന്ന പൗരന് അവകാശമില്ല\n(iii) മെയിന്റനൻസ് ട്രിബ്യൂണലിന് മുമ്പാകെ ഒരു പാർട്ടിക്കും നിയമപരമായ പ്രാതിനിധ്യത്തിന് അവകാശമില്ല\n(iv) ഭരണഘടനയുടെ 42-ാമത് ഭേദഗതി പ്രകാരമാണ് അഡ്മിനിസ്ട്രേറ്റീവ് ട്രിബ്യൂണൽ സ്ഥാപിതമായത്",
+      "opts": {
+        "A": "എല്ലാ പ്രസ്താവനകളും ശരിയാണ്",
+        "B": "(i) ഉം (ii) ഉം മാത്രമാണ് ശരി",
+        "C": "(iii), (iv) എന്നീ പ്രസ്താവനകൾ മാത്രമാണ് ശരി",
+        "D": "പ്രസ്താവനകൾ (ii) ഉം (iii) ഉം ശരിയാണ്"
+      }
+    },
+    "69": {
+      "q": "ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?\n(i) പരിഗണനയ്ക്കായി സാധനങ്ങൾ വാങ്ങുകയും വാണിജ്യ ആവശ്യങ്ങൾക്കായി ഉപയോഗിക്കുകയും ചെയ്യുന്ന ഒരു വ്യക്തി ഒരു ഉപഭോക്താവല്ല\n(ii) മയക്കുമരുന്ന് ദുരുപയോഗത്തിലേക്കോ കടത്തിലേക്കോ വിധേയമാകാൻ സാധ്യതയുള്ള, ദുർബലരാണെന്ന് കണ്ടെത്തുന്ന ഒരു കുട്ടിയെ സംരക്ഷണം ആവശ്യമുള്ള കുട്ടിയായി കണക്കാക്കുന്നു.\n(iii) ഒരു സ്ത്രീയ്ക്കെതിരെ ആസിഡ് പ്രയോഗം മൂലം ഗുരുതരമായ മുറിവുണ്ടാക്കുന്നതിന് ഐപിസിയിൽ നൽകിയിരിക്കുന്ന ഏറ്റവും കുറഞ്ഞ ശിക്ഷ ഏഴ് വർഷമാണ്\n(iv) തൊട്ടുകൂടായ്മ (കുറ്റകൃത്യങ്ങൾ) നിയമം 1989-ലെ എസ്സി, എസ്ടി (അതിക്രമങ്ങൾ തടയൽ) ആക്റ്റ് എന്ന് പുനർനാമകരണം ചെയ്തു.",
+      "opts": {
+        "A": "പ്രസ്താവനകൾ (i) ഉം (ii) ഉം ശരിയാണ്",
+        "B": "എല്ലാ പ്രസ്താവനകളും ശരിയാണ്",
+        "C": "പ്രസ്താവനകൾ (i), (ii), (iv) എന്നിവ ശരിയാണ്",
+        "D": "പ്രസ്താവനകൾ (ii), (iii), (iv) എന്നിവ ശരിയാണ്"
+      }
+    },
+    "71": {
+      "q": "ഒരു പലചരക്ക് കടയിൽ ഒരു റൊട്ടിയുടെ വില 25% വർദ്ധിക്കുന്നു. തുടർന്ന് പുതിയ വില 25% കുറയ്ക്കുന്നു. യഥാർത്ഥ വിലയുമായി താരതമ്യം ചെയ്യുമ്പോൾ ബ്രെഡിന്റെ അവസാന വില എത്രയാണ്?",
+      "opts": {
+        "A": "യഥാർത്ഥ വിലയ്ക്ക് തുല്യമാണ്",
+        "B": "യഥാർത്ഥ വിലയേക്കാൾ കൂടുതലാണ്",
+        "C": "യഥാർത്ഥ വിലയേക്കാൾ കുറവാണ്",
+        "D": "നിർണ്ണയിക്കാൻ കഴിയില്ല"
+      }
+    },
+    "73": {
+      "q": "ഒരു സാധാരണ ഷഡ്ഭുജം 6 സെന്റീമീറ്റർ ദൂരമുള്ള ഒരു വൃത്തത്തിൽ ആലേഖനം ചെയ്തിരിക്കുന്നു. ഷഡ്ഭുജത്താൽ ചുറ്റപ്പെട്ട പ്രദേശം കണ്ടെത്തുക :",
+      "opts": {
+        "A": "18√3 സെ.മീ.²",
+        "B": "36√3 സെ.മീ.²",
+        "C": "54√3 സെ.മീ.²",
+        "D": "72√3 സെ.മീ.²"
+      }
+    },
+    "76": {
+      "q": "ഒരു ജ്യാമിതീയ പുരോഗതിയിൽ, 5-ആം പദം ആദ്യ പദത്തിന്റെ 16 മടങ്ങാണ്. ആദ്യ പദം 2 ആണെങ്കിൽ ഏഴാമത്തെ പദം കണ്ടെത്തുക :",
+      "opts": {
+        "A": "128",
+        "B": "256",
+        "C": "512",
+        "D": "1024"
+      }
+    },
+    "79": {
+      "q": "നിങ്ങൾ കിഴക്കോട്ട് തിരിഞ്ഞ് 270 ഡിഗ്രി എതിർ ഘടികാരദിശയിൽ തിരിയുകയാണെങ്കിൽ, നിങ്ങൾ ഇപ്പോൾ ഏത് ദിശയിലേക്കാണ് അഭിമുഖീകരിക്കുന്നത്?",
+      "opts": {
+        "A": "വടക്ക്",
+        "B": "തെക്ക്",
+        "C": "കിഴക്ക്",
+        "D": "പടിഞ്ഞാറ്"
+      }
+    },
+    "80": {
+      "q": "അസമത്വം പരിഹരിക്കുക : –3x < 15",
+      "opts": {
+        "A": "x > –5",
+        "B": "x < –5",
+        "C": "x > 5",
+        "D": "x < 5"
+      }
+    },
+    "100": {
+      "q": "അവിവേകം കാട്ടരുത് എന്ന അർത്ഥത്തിൽ വരുന്ന പഴഞ്ചൊല്ലേത്?",
+      "opts": {
+        "A": "അടി തെറ്റിയാൽ ആനയും വീഴും",
+        "B": "അങ്കവും കാണാം താളിയും ഒടിക്കാം",
+        "C": "ആടറിയുമോ അങ്ങാടി വാണിഭം",
+        "D": "ഇരിയ്ക്കുന്ന കൊമ്പ് മുറിയ്ക്കരുത്"
+      }
+    },
+    "83": {
+      "q": "Antonym of the word “lasting” is :",
+      "opts": {
+        "A": "Perpetual",
+        "B": "Momentary",
+        "C": "Infinite",
+        "D": "Eternal"
+      }
+    },
+    "85": {
+      "q": "When does the class commence? The meaning of the word “Commence” is :",
+      "opts": {
+        "A": "end",
+        "B": "continue",
+        "C": "conclude",
+        "D": "start"
       }
     }
   },
@@ -12032,6 +12891,1598 @@
         "B": "ഘടകം",
         "C": "അനുപ്രയോഗം",
         "D": "വ്യാക്ഷേപകം"
+      }
+    }
+  },
+  "156-2024": {
+    "20": {
+      "q": "ദാദാഭായ് നവറോജിയുടെ ഡ്രെയിൻ സിദ്ധാന്തവുമായി ബന്ധപ്പെട്ട് താഴെ പറയുന്ന നിർദ്ദേശങ്ങൾ പരിഗണിക്കുക :\n(i) ഇന്ത്യ ഇംഗ്ലണ്ടിൽ നിന്ന് കനത്ത വ്യാവസായിക യന്ത്രങ്ങളും ഭക്ഷണ സാധനങ്ങളും വളരെ ഉയർന്ന വിലയ്ക്ക് ഇറക്കുമതി ചെയ്തു\n(ii) ഇന്ത്യയെ വികസിപ്പിക്കുന്നതിന് ഇന്ത്യ ഇംഗ്ലണ്ടിന് ഹോം ചാർജുകൾ നൽകി\n(iii) ബ്രിട്ടീഷ് വ്യാവസായിക വിപ്ലവത്തിന് ആവശ്യമായ അസംസ്കൃത വസ്തുക്കൾ വളരെ കുറഞ്ഞ നിരക്കിൽ ഇന്ത്യ കയറ്റുമതി ചെയ്തു\n(iv) ബ്രിട്ടീഷ് ഭരണാധികാരികൾ തങ്ങളുടെ സമ്പാദ്യത്തിന്റെ ഭൂരിഭാഗവും ഇന്ത്യയിൽ ഉപയോഗിക്കാതെ ഇംഗ്ലണ്ടിലേക്ക് തിരിച്ചയച്ചു\nതാഴെപ്പറയുന്നവയിൽ ഏതാണ് ശരി?",
+      "opts": {
+        "A": "നാലും",
+        "B": "(i), (iii), (iv)",
+        "C": "(ii), (iv)",
+        "D": "(ii), (iii), (iv)"
+      }
+    },
+    "45": {
+      "q": "ഡിജി സക്ഷമിനെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക :\n(i) തൊഴിൽ മന്ത്രാലയത്തിന്റെയും മൈക്രോസോഫ്റ്റ് ഇന്ത്യയുടെയും സംയുക്ത സംരംഭമാണിത്\n(ii) യുവാക്കളുടെ തൊഴിലവസരം വർധിപ്പിക്കാൻ ഇത് ലക്ഷ്യമിടുന്നു\n(iii) പദ്ധതി പ്രത്യേകിച്ച് ഗ്രാമീണ മേഖലകളിൽ ശ്രദ്ധ കേന്ദ്രീകരിക്കുന്നു",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(i) മാത്രം",
+        "C": "(ii), (iii) മാത്രം",
+        "D": "(i), (ii), (iii)"
+      }
+    },
+    "17": {
+      "q": "2011-ലെ സെൻസസ് പ്രകാരം പട്ടിക I, പട്ടിക II മായി പൊരുത്തപ്പെടുത്തുക :\nപട്ടിക I | പട്ടിക II\n(i) പശ്ചിമ ബംഗാൾ | (1) ഏറ്റവും ഉയർന്ന ജനസംഖ്യ സാന്ദ്രത\n(ii) ബീഹാർ | (2) പട്ടികജാതി ജനസംഖ്യയുടെ രണ്ടാമത്തെ ഉയർന്ന പങ്ക്\n(iii) മഹാരാഷ്ട്ര | (3) ഏറ്റവും ഉയർന്ന ശിശുമരണ നിരക്ക് (IMR)\n(iv) ഛത്തീസ്ഗഡ് | (4) ഏറ്റവും ജനസംഖ്യയുള്ള രണ്ടാമത്തെ സംസ്ഥാനം\nതാഴെപ്പറയുന്നവയിൽ ഏതാണ് ശരി?",
+      "opts": {
+        "A": "(i)-(1), (ii)-(2), (iii)-(3), (iv)-(4)",
+        "B": "(i)-(2), (ii)-(1), (iii)-(4), (iv)-(3)",
+        "C": "(i)-(4), (ii)-(1), (iii)-(3), (iv)-(2)",
+        "D": "(i)-(1), (ii)-(3), (iii)-(4), (iv)-(2)"
+      }
+    },
+    "19": {
+      "q": "1969-ലെ MRTP നിയമത്തിന് താഴെപ്പറയുന്നവയിൽ ശരിയല്ലാത്തത് ഏതാണ്?",
+      "opts": {
+        "A": "മത്സരവും ന്യായമായ വ്യാപാരവും അപകടത്തിലാക്കാൻ സാധ്യതയുള്ള പ്രവർത്തനങ്ങളെ നിയന്ത്രിക്കാൻ ഈ നിയമം ലക്ഷ്യമിടുന്നു",
+        "B": "വൻകിട വ്യവസായ സ്ഥാപനങ്ങളുടെ കുത്തക അധികാരം നിയന്ത്രിക്കാൻ ലക്ഷ്യമിട്ടുള്ള നിയമം",
+        "C": "ഈ നിയമം ആസ്സാം ഒഴികെയുള്ള എല്ലാ സംസ്ഥാനങ്ങളെയും ഉൾക്കൊള്ളുന്നു",
+        "D": "ഇന്ത്യയുടെ സാമ്പത്തിക ഉദാരവൽക്കരണത്തിന് ശേഷം ഈ നിയമം നിർത്തലാക്കപ്പെട്ടു"
+      }
+    },
+    "21": {
+      "q": "നീതി ആയോഗിന്റെ പ്രധാന ലക്ഷ്യങ്ങളായി താഴെപ്പറയുന്നവയിൽ ഏതാണ് പരിഗണിക്കാത്തത്?",
+      "opts": {
+        "A": "സംസ്ഥാനങ്ങളുടെ സജീവമായ പങ്കാളിത്തത്തോടെ ദേശീയ വികസന മുൻഗണനകൾ, മേഖലകൾ, തന്ത്രങ്ങൾ എന്നിവയുടെ പങ്കിട്ട കാഴ്ചപ്പാട് വികസിപ്പിക്കുക",
+        "B": "ശക്തമായ സംസ്ഥാനം ശക്തമായ ഒരു രാഷ്ട്രമാക്കുന്നുവെന്ന് തിരിച്ചറിഞ്ഞ്, തുടർച്ചയായി സംസ്ഥാനങ്ങളുമായുള്ള ഘടനാപരമായ പിന്തുണാ സംരംഭങ്ങളിലൂടെയും സംവിധാനങ്ങളിലൂടെയും സഹകരണ ഫെഡറലിസം വളർത്തുക",
+        "C": "പഞ്ചവത്സര പദ്ധതികളിൽ സർക്കാരിന്റെ നിക്ഷേപ പദ്ധതികൾ നിർദ്ദേശിക്കുക",
+        "D": "ദേശീയ സുരക്ഷയുടെ താൽപ്പര്യങ്ങൾ സാമ്പത്തിക തന്ത്രത്തിലും നയത്തിലും ഉൾപ്പെടുത്തിയിട്ടുണ്ട് എന്ന് പ്രത്യേകം പരാമർശിച്ചിരിക്കുന്ന മേഖലകളിൽ ഉറപ്പാക്കാൻ"
+      }
+    },
+    "23": {
+      "q": "ഇന്ത്യയിലെ ഹരിത വിപ്ലവം :\n(i) നെല്ലിന്റെ വിളവ് മുരടിച്ചെങ്കിലും ഗോതമ്പിന്റെ വിളവ് ഗണ്യമായി മെച്ചപ്പെടുത്തി\n(ii) കീടനാശിനികളുടെ അമിത ഉപയോഗം\n(iii) HYV വിത്തുകൾ ഭൂഗർഭജലത്തിന്റെ ഒപ്റ്റിമൈസ് ഉപയോഗം\n(iv) കാർഷിക മേഖലയിലെ വർദ്ധിച്ച അസമത്വം\nതാഴെപ്പറയുന്നവയിൽ ഏതാണ് ശരി?",
+      "opts": {
+        "A": "എല്ലാം ശരിയാണ്",
+        "B": "(i), (ii), (iii) ശരി, (iv) തെറ്റ്",
+        "C": "(i), (ii) ശരി, (iii), (iv) തെറ്റ്",
+        "D": "(i), (ii), (iv) ശരി, (iii) തെറ്റ്"
+      }
+    },
+    "24": {
+      "q": "ഇന്ത്യയിലെ താഴെപ്പറയുന്ന കേന്ദ്രാവിഷ്കൃത പദ്ധതികൾ പരിഗണിക്കുക :\n(i) സമ്പൂർണ ശുചിത്വ കാമ്പയിൻ\n(ii) ബേട്ടി ബച്ചാവോ ബേഫി പഠാവോ\n(iii) നാഷണൽ റൂറൽ ഹെൽത്ത് മിഷൻ\n(iv) ആയുഷ്മാൻ ഭാരത്\nഈ സ്കീമുകളുടെ കാലക്രമം നൽകിയിരിക്കുന്നത്",
+      "opts": {
+        "A": "(i), (iii), (ii), (iv)",
+        "B": "(iii), (i), (ii), (iv)",
+        "C": "(i), (iii), (iv), (ii)",
+        "D": "(iii), (i), (iv), (ii)"
+      }
+    },
+    "25": {
+      "q": "ഇന്ത്യയിലെ ഭൂപരിഷ്കരണത്തിന്റെ ഭാഗിക പരാജയത്തിന് പിന്നിലെ പ്രധാന കാരണങ്ങൾ :\n(i) ഭൂവുടമസ്ഥതയുടെ വിശ്വസനീയമായ രേഖകളുടെ അഭാവം\n(ii) പല സംസ്ഥാനങ്ങളിലും രാഷ്ട്രീയ ഇച്ഛാശക്തിയുടെ അഭാവം\n(iii) നിരീക്ഷണവും മൂല്യനിർണ്ണയവും നടത്തുന്നതിനുള്ള സാമ്പത്തിക പിന്തുണയുടെ അഭാവം\n(iv) ബ്ലൂ പ്രിന്റിന്റെ അഭാവം എന്തുചെയ്യണമെന്നും എങ്ങനെ ചെയ്യണമെന്നും ഉദ്യോഗസ്ഥർക്ക് നിശ്ചയമില്ലായിരുന്നു\nഇവയിൽ ഏതാണ് ശരിയല്ലാത്തത്?",
+      "opts": {
+        "A": "(i)",
+        "B": "(iv)",
+        "C": "(i), (iv)",
+        "D": "(ii), (iv)"
+      }
+    },
+    "29": {
+      "q": "I ഉം II ഉം ലിസ്റ്റുകൾ പരിഗണിച്ച് ശരിയായ ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക :\nലിസ്റ്റ് I | ലിസ്റ്റ് II\n(i) അരവിന്ദ് പനഗരിയ | (1) നീതി ആയോഗ്\n(ii) എം.എസ്. സ്വാമിനാഥൻ | (2) ധനകാര്യ കമ്മീഷൻ\n(iii) വർഗീസ് കുര്യൻ | (3) ഹരിത വിപ്ലവം\n(iv) ബി.വി.ആർ. സുബ്രഹ്മണ്യം | (4) ധവളവിപ്ലവം\nശരിയായ ഒപ്ഷൻ :",
+      "opts": {
+        "A": "(i)-(1), (ii)-(2), (iii)-(3), (iv)-(4)",
+        "B": "(i)-(4), (ii)-(3), (iii)-(1), (iv)-(2)",
+        "C": "(i)-(1), (ii)-(3), (iii)-(2), (iv)-(4)",
+        "D": "(i)-(2), (ii)-(3), (iii)-(4), (iv)-(1)"
+      }
+    },
+    "31": {
+      "q": "ലഖ്പതി ദീദി സ്കീമുമായി ബന്ധപ്പെട്ട് താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക :\n(i) സഹകരണ സ്ഥാപനങ്ങളിലെ സ്ത്രീകളുടെ സ്ഥാനം ശക്തിപ്പെടുത്തുന്നതിലാണ് പദ്ധതി പ്രാഥമികമായി ബന്ധപ്പെട്ടിരിക്കുന്നത്\n(ii) പദ്ധതിയുടെ വിവിധ വശങ്ങൾ വിശദമാക്കുന്ന മാർഗ്ഗനിർദ്ദേശ രേഖയാണ് ലഖ്പതി മാർഗദർശിക\n(iii) സാധ്യതയുള്ള ലഖ്പതി ദിദികളെ തിരിച്ചറിയുകയും അവർ വിവിധ ഉപജീവന മാതൃകകളുമായി സമ്പർക്കം പുലർത്തുകയും ചെയ്യുന്നു.\nമുകളിൽ പറഞ്ഞ പ്രസ്താവനകളിൽ ഏതാണ് തെറ്റ്?",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(i), (ii) മാത്രം",
+        "C": "(ii), (iii) മാത്രം",
+        "D": "(i), (ii), (iii)"
+      }
+    },
+    "34": {
+      "q": "അന്ത്യോദയ മിഷനെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക:\n(i) വിവിധ സർക്കാർ പദ്ധതികൾ ഗ്രാമപഞ്ചായത്തുകളുമായി സംയോജിപ്പിച്ച് വിഭവങ്ങളുടെ ഫലപ്രദമായ ഉപയോഗം ഉറപ്പാക്കാൻ ഇത് ലക്ഷ്യമിടുന്നു.\n(ii) 2022-23-ൽ ദാരിദ്ര്യരഹിത ഇന്ത്യ എന്ന കാഴ്ചപ്പാട് സാക്ഷാത്കരിക്കാൻ ഇത് ശ്രമിക്കുന്നു\n(iii) ഗ്രാമപ്രദേശങ്ങളിലുടനീളമുള്ള വികസന പ്രക്രിയയിലെ പുരോഗതി നിരീക്ഷിക്കുന്നതിന് ഗ്രാമപഞ്ചായത്ത് തലത്തിൽ ഉണ്ടാവുന്ന ഫലങ്ങളെക്കുറിച്ച് വാർഷിക സർവേ നടത്താനും ഇത് നിർബന്ധമാക്കുന്നു.\nമുകളിൽ പറഞ്ഞിരിക്കുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(i), (iii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "(i), (ii), (iii)"
+      }
+    },
+    "35": {
+      "q": "പ്രധാൻ മന്ത്രി ജൻജാതി ആദിവാസി ന്യായ മഹാ അഭിയാന്റെ (PM-JANMAN) ഭാഗം താഴെപ്പറയുന്നവയിൽ ഏതാണ്?\n(i) PRI ശക്തിപ്പെടുത്തൽ\n(ii) റോഡുകളിൽ അടിസ്ഥാന സൗകര്യങ്ങൾ\n(iii) ഹോസ്റ്റലുകളുടെ നിർമ്മാണം\n(iv) മൊബൈൽ ടവറുകൾ സ്ഥാപിക്കൽ\n(v) സാമ്പത്തിക സാക്ഷരതയുടെ വ്യാപനത്തിൽ ശ്രദ്ധ കേന്ദ്രീകരിക്കുക\n(vi) അങ്കണവാടികളുടെ നിർമ്മാണം",
+      "opts": {
+        "A": "(i), (ii), (iv), (v)",
+        "B": "(ii), (iii), (iv), (v)",
+        "C": "(ii), (iii), (iv), (vi)",
+        "D": "(i), (ii), (iii), (vi)"
+      }
+    },
+    "40": {
+      "q": "താഴെപ്പറയുന്നവ പരിഗണിക്കുക :\n(i) റീജിയണൽ റൂറൽ ബാങ്കുകൾ | (1) \"ലാഭമില്ല, നഷ്ടവുമില്ല\" എന്ന അടിസ്ഥാനത്തിലാണ് പ്രവർത്തിക്കുന്നത്\n(ii) സഹകരണ ബാങ്കുകൾക്ക് | (2) ഡെബിറ്റ് കാർഡുകൾ നൽകാമെങ്കിലും ക്രെഡിറ്റ് കാർഡുകൾ നൽകാനാവില്ല\n(iii) വാണിജ്യ ബാങ്കുകൾ | (3) ലാഭം ലക്ഷ്യമാക്കി സൃഷ്ടിച്ചതാണ്\n(iv) പേയ്മെന്റ് ബാങ്കുകൾ | (4) ഒരു പൊതുമേഖലാ ബാങ്ക് സ്ഥാപിച്ചത്\nതാഴെപ്പറയുന്നതിൽ നിന്ന് ശരിയായ ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക :",
+      "opts": {
+        "A": "(i)-(4), (ii)-(1), (iii)-(3), (iv)-(2)",
+        "B": "(i)-(2), (ii)-(4), (iii)-(3), (iv)-(1)",
+        "C": "(i)-(2), (ii)-(1), (iii)-(3), (iv)-(4)",
+        "D": "(i)-(1), (ii)-(3), (iii)-(4), (iv)-(2)"
+      }
+    },
+    "43": {
+      "q": "ഇന്ത്യയിലെ മൈക്രോ ഫിനാൻസിനെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക :\n(i) സമ്പാദ്യം, ക്രെഡിറ്റ്, ഇൻഷുറൻസ്, ബിസിനസ് സേവനങ്ങൾ, ആവശ്യമുള്ള കടം വാങ്ങുന്നയാൾക്ക് നൽകുന്ന സാങ്കേതിക പിന്തുണ എന്നിവ ഉൾപ്പെടുന്ന ഒരു ചെറിയ സാമ്പത്തിക ഇടനിലയാണ് മൈക്രോ ഫിനാൻസ്.\n(ii) വരാൻ പോകുന്ന വായ്പക്കാരന്റെ ആഗിരണ ശേഷിയെ അടിസ്ഥാനമാക്കി ഒന്നിലധികം ഡോസുകളിൽ ഉൽപ്പാദനവും ഉപഭോഗ ക്രെഡിറ്റും ചാനൽ ചെയ്യുക എന്നതാണ് മൈക്രോ ഫിനാൻസ് സംരംഭത്തിന്റെ വിശ്വാസം.\n(iii) ഇത് 'ചാരിറ്റി ബേസി'സിൽ നിന്ന് 'ത്രിഫ്റ്റ് ബേസി'സിലേക്കും ഒടുവിൽ 'ട്രസ്റ്റ് ആൻഡ് ക്രെഡിറ്റ് വർത്തിനസ് മോഡലിലേക്കും' പരിണമിച്ചു\n(iv) ബംഗ്ലാദേശിൽ നിന്നാണ് ഇന്ത്യ മൈക്രോ ഫിനാൻസ് എന്ന ആശയം സ്വീകരിച്ചത്.\nഈ പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "opts": {
+        "A": "(i), (ii), (iii) മാത്രം",
+        "B": "(ii), (iii), (iv) മാത്രം",
+        "C": "(i), (iii), (iv) മാത്രം",
+        "D": "(i), (ii), (iii), (iv)"
+      }
+    },
+    "44": {
+      "q": "പിആർഐയുടെ ത്രിതല ഘടന ആദ്യമായി അവതരിപ്പിക്കുന്നതിന് താഴെപ്പറയുന്നവയിൽ ഏത് കമ്മിറ്റിയാണ് ശുപാർശ ചെയ്തത്?",
+      "opts": {
+        "A": "അശോക് മേത്ത കമ്മിറ്റി",
+        "B": "ബൽവന്ത് റായ് മേത്ത കമ്മിറ്റി",
+        "C": "ഗാഡ്ഗിൽ കമ്മിറ്റി",
+        "D": "എൽ.എം. സിഗ്വി കമ്മിറ്റി"
+      }
+    },
+    "46": {
+      "q": "ഗ്രാമസഭയെ സംബന്ധിച്ച് താഴെ പറയുന്നവയിൽ ഏതാണ് ശരിയായത്?\n(i) പ്രാദേശിക ഭരണത്തിൽ പൗര പങ്കാളിത്തത്തിന് ഒരു പ്ലാറ്റ്ഫോം നൽകുക\n(ii) ഗ്രാമപഞ്ചായത്തിന്റെ സേവന വിതരണത്തെ ക്രിയാത്മകമായി സ്വാധീനിക്കുക\n(iii) വിവിധ ഇന്ത്യൻ സംസ്ഥാനങ്ങൾക്കിടയിൽ പുരുഷന്മാക്കും സ്ത്രീകൾക്കും സാമൂഹിക ഗ്രൂപ്പുകൾക്കും പങ്കാളിത്തം അസമമാണ്.",
+      "opts": {
+        "A": "(ii), (iii) മാത്രം",
+        "B": "(i), (ii) മാത്രം",
+        "C": "മുകളിൽ പറഞ്ഞവയെല്ലാം ((i), (ii), (iii))",
+        "D": "(i), (iii) മാത്രം"
+      }
+    },
+    "47": {
+      "q": "ജനാധിപത്യപരവും അക്രമരഹിതവുമായ ഒരു ഇന്ത്യയെ വിജയകരമായി വികസിപ്പിക്കുന്നതിൽ ആദ്യം പഴയ പഞ്ചായത്ത് സംവിധാനം പുനഃസ്ഥാപിക്കേണ്ടതുണ്ട്. അവിടെ അധികാരപ്രയോഗം \"അടിത്തറയിൽ നിന്ന് ആരംഭിക്കണം [അവിടെ] ഓരോ ഗ്രാമവും ഒരു റിപ്പബ്ലിക്ക് ആകും\" അതിന് ഒരു ഏകീകൃത ഫെഡറൽ ഇന്ത്യയുടെ ഭാഗമായി പൂർണ്ണ അധികാരങ്ങളുണ്ടാകും. ഇത് വിഭാവനം ചെയ്യുന്നത് :",
+      "opts": {
+        "A": "ജവഹർലാൽ നെഹ്റു",
+        "B": "മഹാത്മാഗാന്ധി",
+        "C": "ഡോ. ബി. ആർ. അംബേദ്കർ",
+        "D": "സുഭാഷ് ചന്ദ്രബോസ്"
+      }
+    },
+    "48": {
+      "q": "താഴെപ്പറയുന്നവ യോജിപ്പിച്ച് ശരിയായ ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക :\nകോളം A (നിബന്ധനകൾ) | കോളം B (നിർവചനങ്ങൾ/വിവരണങ്ങൾ)\n(i) ഗ്രാമ സ്വരാജ് | (1) പഞ്ചായത്തുകളെ ശാക്തീകരിക്കാൻ ഉദ്ദേശിച്ചുള്ള ഒരു ഭരണഘടനാ പരിഷ്കരണ സീരീസ്\n(ii) 73-ആം ഭേദഗതി | (2) അധികാരം കേന്ദ്ര-സംസ്ഥാന സർക്കാരുകളിൽ നിന്ന് പ്രാദേശിക സർക്കാരുകൾക്ക് കൈമാറുന്ന പ്രക്രിയ\n(iii) വികേന്ദ്രീകരണം | (3) ഗ്രാമ സ്വയംഭരണം\n(iv) പഞ്ചായത്തിരാജ് | (4) ഉപ-സംസ്ഥാന തലത്തിലുള്ള സർക്കാരിന്റെ മൂന്നാം നിര",
+      "opts": {
+        "A": "(i)-(3), (ii)-(1), (iii)-(2), (iv)-(4)",
+        "B": "(i)-(3), (ii)-(4), (iii)-(2), (iv)-(1)",
+        "C": "(i)-(2), (ii)-(1), (iii)-(4), (iv)-(3)",
+        "D": "(i)-(3), (ii)-(2), (iii)-(1), (iv)-(4)"
+      }
+    },
+    "51": {
+      "q": "കേരള ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് ലോക്കൽ അഡ്മിനിസ്ട്രേഷന്റെ പ്രധാന പ്രവർത്തനം എന്താണ്?",
+      "opts": {
+        "A": "പ്രാദേശിക ഭരണത്തെക്കുറിച്ചുള്ള മികച്ച രീതികൾ പ്രചരിപ്പിക്കുന്നതിനായി രേഖപ്പെടുത്തുക",
+        "B": "ദാരിദ്ര്യ നിർമാർജന പരിപാടികൾ നടപ്പിലാക്കുക",
+        "C": "സ്ത്രീ ശാക്തീകരണം പ്രോത്സാഹിപ്പിക്കുക",
+        "D": "വിദ്യാഭ്യാസ വികസനം"
+      }
+    },
+    "54": {
+      "q": "താഴെപ്പറയുന്നവ പൊരുത്തപ്പെടുത്തി ശരിയായ ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക :\nകോളം A (കമ്മീഷൻ/ കമ്മിറ്റി) | കോളം B (ശുപാർശ)\n(i) ബൽവന്തറായി മേത്ത കമ്മീഷൻ | (1) ബ്ലോക്ക് ഡെവലപ്മെന്റ് ഓഫീസ് (BDO) ഗ്രാമീണ വികസന പരിപാടികൾ ആസൂത്രണം ചെയ്യുന്നതിനും നടപ്പിലാക്കുന്നതിനും നിരീക്ഷിക്കുന്നതിനുമുള്ള വിശാലമായ അധികാരങ്ങൾ ഏറ്റെടുക്കണം\n(ii) അശോക മേത്ത കമ്മിറ്റി | (2) പഞ്ചായത്ത് ഘടന ജില്ലാ, ബ്ലോക്ക് (സമിതി) തലങ്ങളിൽ നടപ്പിലാക്കുക\n(iii) ജി.വി.കെ. റാവു കമ്മിറ്റി | (3) പഞ്ചായത്തുകൾക്കും സംസ്ഥാന പഞ്ചായത്തീരാജ് ധനകാര്യ കോർപ്പറേഷനുകൾ സ്ഥാപിക്കുന്നതിനും പരിമിതമായ വരുമാനം വർദ്ധിപ്പിക്കുന്നതിനുള്ള അധികാരങ്ങൾ\n(iv) കെ. സന്താനം കമ്മിറ്റി | (4) പിആർഐ ഘടനയിൽ ജില്ല ഭരണപരമായ യൂണിറ്റായി പ്രവർത്തിക്കുന്നു",
+      "opts": {
+        "A": "(i)-(3), (ii)-(1), (iii)-(2), (iv)-(4)",
+        "B": "(i)-(2), (ii)-(4), (iii)-(1), (iv)-(3)",
+        "C": "(i)-(2), (ii)-(1), (iii)-(3), (iv)-(4)",
+        "D": "(i)-(3), (ii)-(4), (iii)-(2), (iv)-(1)"
+      }
+    },
+    "55": {
+      "q": "ഇന്ത്യയിലെ വികേന്ദ്രീകൃത ഗവൺമെന്റിനെക്കുറിച്ച് താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?\n(i) ഓരോ അഞ്ച് വർഷത്തിലും നിർബന്ധിത തിരഞ്ഞെടുപ്പ്\n(ii) സ്ത്രീകൾക്കും പിന്നോക്ക വിഭാഗങ്ങൾക്കും സീറ്റ് സംവരണം\n(iii) വികസന പദ്ധതികളുടെ കേന്ദ്രീകൃത ആസൂത്രണവും നടപ്പാക്കലും\n(iv) പൗരപങ്കാളിത്തത്തിനായി ഗ്രാമസഭയുടെ വ്യവസ്ഥ",
+      "opts": {
+        "A": "(ii), (iii) മാത്രം",
+        "B": "(i), (ii) മാത്രം",
+        "C": "(i), (ii), (iii) മാത്രം",
+        "D": "(i), (ii), (iv) മാത്രം"
+      }
+    },
+    "60": {
+      "q": "ഇന്ത്യയിലെ വികേന്ദ്രീകരണ പരിഷ്കാരങ്ങളെ കുറിച്ച് താഴെ പറയുന്നവയിൽ ഏതാണ് ശരിയായത്?\n(i) കേന്ദ്രീകൃത നിയന്ത്രണം വർദ്ധിപ്പിക്കുന്നതിന്\n(ii) സാമ്പത്തിക വളർച്ച പ്രോത്സാഹിപ്പിക്കുന്നതിന്\n(iii) സേവനങ്ങളുടെ ഫലപ്രദവും നീതിയുക്തവുമായ വിതരണവും സമഗ്ര വികസനവും കൈവരിക്കുന്നതിന്\n(iv) സർക്കാർ ചെലവ് കുറയ്ക്കുക",
+      "opts": {
+        "A": "(i) മാത്രം ശരി",
+        "B": "(ii), (iv) മാത്രം ശരി",
+        "C": "(iii) മാത്രം ശരി",
+        "D": "(ii), (iii) മാത്രം ശരി"
+      }
+    },
+    "61": {
+      "q": "താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക :\n(i) പത്താം പഞ്ചവത്സര പദ്ധതി പ്രകാരം, കേരളത്തിലെ വികേന്ദ്രീകരണ പരിപാടി പുനഃക്രമീകരിക്കുകയും \"കേരള വികസന പദ്ധതി\" എന്ന് പുനർനാമകരണം ചെയ്യുകയും ചെയ്തു\n(ii) 1992-ലെ കേരള പഞ്ചായത്ത് രാജ് നിയമത്തിലെ ഭേദഗതി സർക്കാരിന്റെ മൂന്നാം സ്ട്രാറ്റം തലത്തിൽ പ്രവർത്തനപരവും സാമ്പത്തികവും ഭരണപരവുമായ സ്വയംഭരണം സൃഷ്ടിക്കുന്നതിനുള്ള നിയമപരമായ ചട്ടക്കൂട് നൽകി.\n(iii) പതിനൊന്നാം പഞ്ചവത്സര പദ്ധതി കാലഘട്ടത്തിൽ 'പീപ്പിൾസ് പ്ലാനിംഗ്' എന്ന ആശയത്തിന് ഊന്നൽ നൽകി കേന്ദ്രീകരണത്തിന്റെ മുഴുവൻ പ്രക്രിയയും നവീകരിച്ചു.\nമേൽപ്പറഞ്ഞ പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(ii), (iii) മാത്രം",
+        "C": "(i), (iii) മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയെല്ലാം"
+      }
+    },
+    "63": {
+      "q": "‘Rurban’ എന്ന പുതിയ കേരള നാണയം സൂചിപ്പിക്കുന്നത് :",
+      "opts": {
+        "A": "അധികാരവികേന്ദ്രീകരണത്തിന്റെ സ്വാധീനം സംബന്ധിച്ച് കേരളത്തിലെ ഗ്രാമങ്ങളും നഗരങ്ങളും തമ്മിലുള്ള വ്യത്യാസം",
+        "B": "രാജ്യത്തിന്റെ മറ്റ് ഭാഗങ്ങളെ അപേക്ഷിച്ച് കേരളത്തിലെ ഗ്രാമ-നഗര പ്രദേശങ്ങൾ തമ്മിലുള്ള വ്യത്യാസം കുറവാണ്",
+        "C": "മെച്ചപ്പെട്ട തൊഴിൽ അവസരങ്ങൾ തേടി ഗ്രാമപ്രദേശങ്ങളിൽ നിന്ന് കേരളത്തിലെ നഗരപ്രദേശങ്ങളിലേക്ക് വിദഗ്ധ തൊഴിലാളികളുടെ കുടിയേറ്റം",
+        "D": "പൊതു സേവനങ്ങളുടെ വിതരണവുമായി ബന്ധപ്പെട്ട് കേരളത്തിലെ ഗ്രാമങ്ങളും നഗരങ്ങളും തമ്മിലുള്ള വ്യത്യാസം"
+      }
+    },
+    "64": {
+      "q": "വികേന്ദ്രീകരണ സമിതിയുടെ റിപ്പോർട്ട് പ്രകാരം വികേന്ദ്രീകൃത ആസൂത്രണത്തിന്റെ അടിസ്ഥാന തത്വങ്ങളിൽ താഴെപ്പറയുന്നവയിൽ ഉൾപ്പെട്ടിട്ടില്ലാത്തത് ഏതാണ്?\n(i) സ്വയംഭരണം\n(ii) സബ്സിഡിയറിറ്റി\n(iii) സ്വയം പര്യാപ്തത\n(iv) ഉത്തരവാദിത്തം\n(v) സുതാര്യത",
+      "opts": {
+        "A": "(i), (ii), (iv) മാത്രം",
+        "B": "(i), (ii), (v) മാത്രം",
+        "C": "(ii), (iv), (v) മാത്രം",
+        "D": "(i), (iii), (v) മാത്രം"
+      }
+    },
+    "65": {
+      "q": "താഴെപ്പറയുന്നവയിൽ, കേരളത്തിലെ തദ്ദേശ സ്ഥാപനങ്ങൾക്ക് സർക്കാർ നൽകിയ കണ്ടെത്തലിന്റെ മൂന്ന് പ്രധാന ഘടകങ്ങൾ ഏതാണ്?\n(i) പൊതുമേഖലാ പദ്ധതി (GSP)\n(ii) പലിശ സബ്വെൻഷൻ ഫണ്ട് (ISF)\n(iii) പട്ടികജാതിക്കാർക്കുള്ള പ്രത്യേക ഘടക പദ്ധതി (SCP for SCs)\n(iv) കാലാവസ്ഥാ വ്യതിയാന ഫണ്ട് (CCF)\n(v) ട്രൈബൽ സബ്-പ്ലാൻ ഫണ്ട് (TSP)",
+      "opts": {
+        "A": "(i), (ii), (v) മാത്രം",
+        "B": "(i), (iv), (v) മാത്രം",
+        "C": "(i), (iii), (v) മാത്രം",
+        "D": "(iii), (iv), (v) മാത്രം"
+      }
+    },
+    "66": {
+      "q": "താഴെപ്പറയുന്ന ജോഡികൾ പരിഗണിക്കുക :\nഇവന്റുകൾ/കമ്മിറ്റി | വർഷം\n(i) ജില്ലാ കൗൺസിൽ ബിൽ | 1996\n(ii) ‘ഉള്ളൂർ മോഡൽ’ | 1958\n(iii) സെൻ കമ്മിറ്റി | 1990\nമുകളിലെ ജോഡികളിൽ ഏതാണ് ശരിയായി പൊരുത്തപ്പെടുന്നത്?",
+      "opts": {
+        "A": "(i), (iii) മാത്രം",
+        "B": "(ii), (iii) മാത്രം",
+        "C": "മുകളിൽ പറഞ്ഞവയെല്ലാം",
+        "D": "ഇവയൊന്നുമല്ല"
+      }
+    },
+    "67": {
+      "q": "ജില്ലാ ആസൂത്രണ സമിതിയെ (DPC) കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക :\n(i) ജില്ലാ കളക്ടറാണ് ഇതിന് നേതൃത്വം നൽകുന്നത്\n(ii) എംപിമാരും എംഎൽഎമാരും അതിന്റെ സ്ഥിരം ക്ഷണിതാക്കളാണ്\n(iii) അതിൽ 15 അംഗങ്ങൾ ഉൾപ്പെടുന്നു, ഇതിന്റെ മെമ്പർ സെക്രട്ടറിയെ അംഗങ്ങൾ തിരഞ്ഞെടുക്കുന്നു\n(iv) പഞ്ചായത്തുകളും മുനിസിപ്പാലിറ്റികളും തയ്യാറാക്കിയ പദ്ധതികൾ ഈ കമ്മിറ്റി ഏകീകരിക്കുന്നു\nതാഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(ii), (iii), (iv) മാത്രം",
+        "C": "(i), (ii), (iv) മാത്രം",
+        "D": "(ii), (iv) മാത്രം"
+      }
+    },
+    "69": {
+      "q": "അയ്യങ്കാളി നഗര തൊഴിലുറപ്പ് പദ്ധതിയെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക :\n(i) ഇത് നഗരപ്രദേശങ്ങളിൽ താമസിക്കുന്ന എല്ലാ ആളുകൾക്കും കുറഞ്ഞത് 100 ദിവസത്തെ തൊഴിൽ ഉറപ്പ് നൽകുന്നു\n(ii) ശാരീരിക അദ്ധ്വാനം ചെയ്യാൻ തയ്യാറുള്ള നഗരങ്ങളിലെ വൈദഗ്ധ്യമില്ലാത്ത, പക്വതയുള്ള വ്യക്തികൾക്ക് ഇത് കുറഞ്ഞത് 100 ദിവസത്തെ തൊഴിൽ ഉറപ്പ് നൽകുന്നു.\n(iii) എല്ലാ നഗര വീടുകളിലും താമസിക്കുന്ന വൈദഗ്ധ്യമുള്ളവർക്കും അവിദഗ്ധർക്കും ഇത് കുറഞ്ഞത് 100 ദിവസത്തെ തൊഴിൽ ഉറപ്പ് നൽകുന്നു\n(iv) MGNREGS-ന് കീഴിൽ സാധാരണയായി ചെയ്യുന്ന എല്ലാ ജോലികളും ഇത് ഏറ്റെടുക്കുന്നു\nമേൽപ്പറഞ്ഞ പ്രസ്താവനകളിൽ ഏതാണ് ശരിയല്ലാത്തത്?",
+      "opts": {
+        "A": "(ii) ഉം (iv) മാത്രം",
+        "B": "(ii) ഉം (iii) മാത്രം",
+        "C": "(i), (ii), (iii) മാത്രം",
+        "D": "(iii), (iv) മാത്രം"
+      }
+    },
+    "70": {
+      "q": "താഴെപ്പറയുന്ന പ്രസ്താവന പരിഗണിക്കുക :\n(i) 1961-ൽ കേരള പഞ്ചായത്ത് രാജ് നിയമം പാസാക്കി, അത് കേരളത്തിൽ തദ്ദേശ സ്ഥാപനങ്ങൾ സ്ഥാപിക്കുന്നതിലേക്ക് നയിച്ചു.\n(ii) 1981-ൽ കേരളത്തിൽ ജില്ലാ കൗൺസിലുകൾ സ്ഥാപിക്കപ്പെട്ടു, ഇത് ജില്ലാ തലത്തിൽ ഭരണ വികേന്ദ്രീകരണത്തിലേക്ക് നയിച്ചു.\n(iii) കേരള പഞ്ചായത്ത് രാജ് നിയമം പാസാക്കി രണ്ട് വർഷത്തിന് ശേഷമാണ് കേരളത്തിൽ ജനകീയ പദ്ധതി കാമ്പയിൻ ആരംഭിച്ചത്\nമുകളിൽ പറഞ്ഞ പ്രസ്താവനകളിൽ ഏതാണ് ശരിയല്ലാത്തത്?",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "ഇവയൊന്നുമല്ല"
+      }
+    },
+    "71": {
+      "q": "ആസൂത്രണ പ്രക്രിയയിൽ, വർക്കിംഗ് ഗ്രൂപ്പുകളുടെയും സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളുടെയും ഒരു ഘടനയുണ്ട്. വർക്കിംഗ് ഗ്രൂപ്പുകളുടെയും സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളുടെയും വ്യത്യസ്ത ജോഡികൾ ചുവടെ നൽകിയിരിക്കുന്നു :\nവർക്കിംഗ് ഗ്രൂപ്പുകൾ | സ്റ്റാൻഡിംഗ് കമ്മിറ്റി\n(i) കാർഷിക വികസനം | വികസനം\n(ii) സ്ത്രീ വികസനം | വികസനം\n(iii) കാലാവസ്ഥാ മാറ്റം | ക്ഷേമം\n(iv) വികസനത്തിനായുള്ള ആസൂത്രണം പട്ടികജാതി-പട്ടികവർഗക്കാർക്ക് | ക്ഷേമം\nമേൽപ്പറഞ്ഞ ജോഡികളിൽ ഏതാണ് ശരിയായി പൊരുത്തപ്പെടുന്നത്?",
+      "opts": {
+        "A": "(i), (iii) മാത്രം",
+        "B": "(ii), (iv) മാത്രം",
+        "C": "(i), (iv) മാത്രം",
+        "D": "(iii), (iv) മാത്രം"
+      }
+    },
+    "72": {
+      "q": "അധികാരവികേന്ദ്രീകരണത്തിന്റെ ആദ്യ ദശകത്തിൽ കേരളത്തിലെ LSG-കളുടെ ഫണ്ട് വിനിയോഗവുമായി ബന്ധപ്പെട്ട് താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക :\n(i) LSG-കൾക്കുള്ള ഗ്രാന്റ്-ഇൻ എയ്ഡിന്റെ ശതമാനം 1997-1998 ലെ സംസ്ഥാന പദ്ധതി വിഹിതത്തിന്റെ 20.23 ശതമാനത്തിൽ നിന്ന് 2006-2007 ൽ 22.64 ശതമാനമായി കുതിച്ചുയർന്നു.\n(ii) 1997-1998 ലെ 42.15 ശതമാനത്തിൽ നിന്ന് 2006-2007 ലെ സംസ്ഥാന പദ്ധതി വിഹിതത്തിന്റെ 18.23 ശതമാനമായി LSG-കൾക്കുള്ള ഗ്രാന്റ്-ഇൻ എയ്ഡിന്റെ ശതമാനം കുറഞ്ഞു.\n(iii) 1997-1998 ലെ സംസ്ഥാന പദ്ധതി വിഹിതത്തിന്റെ 26.23 ശതമാനത്തിൽ നിന്ന് 2006-2007 ൽ 22.54 ശതമാനമായി LSG-കൾക്കുള്ള സഹായത്തിന്റെ ശതമാനം കുറഞ്ഞു.\nമുകളിൽ പറഞ്ഞ പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "ഇവയൊന്നുമല്ല"
+      }
+    },
+    "73": {
+      "q": "മഹാത്മാഗാന്ധി ദേശീയ ഗ്രാമീണ തൊഴിലുറപ്പ് പദ്ധതി (MGNREGS) ഗ്രാമപ്രദേശങ്ങളിൽ മാത്രമായി പരിമിതപ്പെടുത്തിയിരിക്കുന്നത് എന്തുകൊണ്ട്?",
+      "opts": {
+        "A": "ഗ്രാമപ്രദേശങ്ങളിൽ കൂലി വർദ്ധിപ്പിക്കുക",
+        "B": "കാരണം നഗരപ്രദേശങ്ങളിൽ തൊഴിൽ ക്ഷാമം ഇല്ല",
+        "C": "കാരണം നഗരപ്രദേശങ്ങളിൽ ദാരിദ്ര്യം ഇല്ല",
+        "D": "ഗ്രാമീണ നഗര കുടിയേറ്റം കുറയ്ക്കുന്നതിന്"
+      }
+    },
+    "74": {
+      "q": "പട്ടിക 1. കേരളത്തിലെ വിദ്യാഭ്യാസ നിലവാരമനുസരിച്ച് 15 മുതൽ 59 വയസ്സുവരെയുള്ള സ്ത്രീകളുടെ തൊഴിൽ :\nവിദ്യാഭ്യാസ നിലവാരം | 2004 | 2011 | 2018 | 2021 | 2018 നും 2021 നും ഇടയിൽ മാറ്റം\nപത്താം ക്ലാസ്സിൽ താഴെ | 35.15 | 30.61 | 31.00 | 38.29 | +7.29\nപത്താം ക്ലാസ്സ് പൂർത്തിയാക്കി | 24.34 | 25.34 | 23.49 | 29.23 | +8.49\nപ്ലസ് 2 പൂർത്തിയാക്കി | 27.55 | 24.60 | 20.74 | 29.44 | +8.7\nബിരുദം | 45.42 | 39.64 | 36.44 | 41.68 | +6.93\n| ആകെ | 33.93 | 29.95 | 28.51 | 35.48 | |\nഉറവിടം, ദേശീയ സാമ്പിൾ സർവേ, 2004, 2011, ആനുകാലിക തൊഴിൽ സേന സർവേ, 2018, 2021\nസ്ത്രീകളുടെ വിദ്യാഭ്യാസവും തൊഴിലും തമ്മിലുള്ള ബന്ധത്തെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?",
+      "opts": {
+        "A": "വിദ്യാഭ്യാസത്തോടൊപ്പം സ്ത്രീകളുടെ തൊഴിൽ വർദ്ധിക്കുന്നു",
+        "B": "ഏറ്റവും താഴ്ന്ന വിദ്യാഭ്യാസ നിലവാരമുള്ള സ്ത്രീകൾക്ക് ഏറ്റവും ഉയർന്ന തൊഴിലവസരമുണ്ട്",
+        "C": "ബിരുദം സ്ത്രീകൾക്ക് ജോലി ചെയ്യാനുള്ള സാധ്യത മെച്ചപ്പെടുത്തുന്നു",
+        "D": "കാലക്രമേണ സ്ത്രീകളുടെ തൊഴിൽ വർദ്ധിച്ചുവരുന്ന പ്രവണത കാണിക്കുന്നു"
+      }
+    },
+    "75": {
+      "q": "മുകളിലുള്ള പട്ടിക 1-ൽ, കാണിച്ചിരിക്കുന്ന കാലയളവിലുടനീളം വിദ്യാഭ്യാസത്തിന്റെ മധ്യനിരയിലുള്ളവരുമായി താരതമ്യപ്പെടുത്തുമ്പോൾ ഏറ്റവും താഴ്ന്നതും ഉയർന്നതുമായ വിദ്യാഭ്യാസമുള്ള സ്ത്രീകൾക്ക് ഉയർന്ന തൊഴിലവസരങ്ങളുണ്ട്. 2018-നും 2021-നും ഇടയിൽ, എല്ലാ ഗ്രൂപ്പുകൾക്കും തൊഴിൽ വർധിച്ചു, എന്നാൽ മിക്കവരും മധ്യനിര വിദ്യാഭ്യാസമുള്ളവർക്കാണ്. ഈ കാലയളവിലെ മൊത്തത്തിലുള്ള സാമ്പത്തിക സ്ഥിതിയുടെ വീക്ഷണത്തിൽ, വർദ്ധനവ് ഏറ്റവും നന്നായി വിശദീകരിക്കുന്നത് എന്താണ്?",
+      "opts": {
+        "A": "ഇടത്തരം വിദ്യാഭ്യാസമുള്ള സ്ത്രീകൾക്ക് പ്രത്യേകമായി തൊഴിൽ സൃഷ്ടിക്കൽ",
+        "B": "മധ്യനിര വിദ്യാഭ്യാസമുള്ള സ്ത്രീകൾക്കുള്ള നൈപുണ്യ വികസന പരിപാടികൾ",
+        "C": "ഗാർഹിക തലത്തിൽ കടുത്ത സാമ്പത്തിക പ്രതിസന്ധി",
+        "D": "പുതിയ തൊഴിലവസരങ്ങൾ സൃഷ്ടിക്കുന്നതിലേക്ക് നയിക്കുന്ന സാമ്പത്തിക കുതിപ്പ്"
+      }
+    },
+    "80": {
+      "q": "വിമൻ ഇൻ ഡെവലപ്മെന്റ് (WID) സമീപനം 1970-കളിലെ സ്ത്രീകളുടെ വികസനത്തിന് പിന്തുണ നൽകുന്ന ആഗോള വാദത്തിന്റെയും ഗവേഷണത്തിന്റെയും പ്രവർത്തനത്തിന്റെയും ഫലമായിരുന്നു. താഴെപ്പറയുന്നവയിൽ ഏതാണ് നിങ്ങൾ WID സമീപനവുമായി ബന്ധപ്പെടുത്തുന്നത്?",
+      "opts": {
+        "A": "സർക്കാർ ജോലികളിൽ സ്ത്രീകൾക്കുള്ള സംവരണം",
+        "B": "സ്ത്രീകൾക്ക് തൊഴിൽ വിപണിയിൽ പ്രവേശിക്കുന്നതിനുള്ള പരിശീലനം",
+        "C": "സ്ത്രീകൾക്ക് പണമിടപാട് നൽകൽ",
+        "D": "ലിംഗപരമായ വീക്ഷണകോണിൽ നിന്നുള്ള വികസനത്തിന്റെ വിമർശനം"
+      }
+    },
+    "85": {
+      "q": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് നീതി ആയോഗിന്റെ സംരംഭങ്ങൾ?\n(i) ഇ-അമൃത്\n(ii) മെഥനോൾ സമ്പദ്വ്യവസ്ഥ\n(iii) പരിസ്ഥിതിക്ക് വേണ്ടിയുള്ള ജീവിതശൈലി\n(iv) ജനകീയ പദ്ധതി പ്രചാരണം",
+      "opts": {
+        "A": "മുകളിൽ പറഞ്ഞവയെല്ലാം ((i), (ii), (iii), (iv))",
+        "B": "(i), (ii), (iii) മാത്രം",
+        "C": "(i), (ii), (iv) മാത്രം",
+        "D": "(i), (iii), (iv) മാത്രം"
+      }
+    },
+    "86": {
+      "q": "ഹരിതകേരളം മിഷനെക്കുറിച്ചുള്ള താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരിയല്ലാത്തത്?\n(i) കേരള സർക്കാർ ആരംഭിച്ച നവകേരള മിഷന്റെ കീഴിലുള്ള നാല് മിഷനുകളിൽ ഒന്നാണിത്.\n(ii) ജലസംരക്ഷണം, മാലിന്യ സംസ്കരണം, കൃഷി, കാലാവസ്ഥാ വ്യതിയാനം എന്നിവ കൈകാര്യം ചെയ്യാൻ നാല് സബ് മിഷനുകളുണ്ട്.\n(iii) ഹരിതകേരളം മിഷന്റെ തരിശുനിലങ്ങൾ ഹരിതാഭമാക്കാനുള്ള ഒരു സംരംഭമാണ് പച്ചത്തുരുത്ത് പദ്ധതി.\n(iv) ഹരിതകേരളം മിഷൻ തയ്യാറാക്കിയ കർമപദ്ധതിയാണ് മാലിന്യമുക്ത നവകേരളം",
+      "opts": {
+        "A": "(ii), (iii) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "(iv) മാത്രം"
+      }
+    },
+    "87": {
+      "q": "മുനിസിപ്പാലിറ്റികൾ കൈകാര്യം ചെയ്യേണ്ട പന്ത്രണ്ടാം ഷെഡ്യൂളിലെ പതിനെട്ട് ഇനങ്ങളുടെ ഭാഗം താഴെപ്പറയുന്നവയിൽ ഏതാണ്?\n(i) റോഡുകളും പാലങ്ങളും\n(ii) നഗര കുറ്റകൃത്യം\n(iii) ജനന മരണ രജിസ്ട്രേഷൻ\n(iv) പാരമ്പര്യേതര ഊർജ്ജ സ്രോതസ്സുകൾ",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(i), (ii), (iii) മാത്രം",
+        "C": "(i), (iii) മാത്രം",
+        "D": "(i), (iii), (iv) മാത്രം"
+      }
+    },
+    "88": {
+      "q": "കേരള സംസ്ഥാനത്തിലെ ഇ-ഗവേണൻസ് സംരംഭങ്ങളെ സംബന്ധിച്ച്, ഏത് പ്രസ്താവനയാണ് ശരി?\n(i) മൊബൈൽ ആപ്ലിക്കേഷൻ വഴി കേരള സർക്കാരിന്റെ എല്ലാ ഓൺലൈൻ സേവനങ്ങളും ലഭ്യമാക്കുന്നതിനുള്ള ഒരൊറ്റ പ്ലാറ്റ്ഫോമാണ് ഇ-സേവനം\n(ii) നല്ല ഭരണം ഉറപ്പാക്കുന്ന കേരളത്തിലെ LSGI-കൾക്കുള്ള ഒരു ഡാറ്റാ സെൻട്രിക് സൊല്യൂഷനാണ് കെ സ്മാർട്ട്\n(iii) സിറ്റിസൺ ഓൺലൈൻ പോർട്ടൽ ഗ്രാമ പഞ്ചായത്തുകളുമായി ബന്ധപ്പെട്ട സേവനങ്ങൾ നൽകുന്നു\n(iv) തദ്ദേശസ്വയംഭരണ സ്ഥാപനങ്ങൾ ബിൽഡിംഗ് പെർമിറ്റുകൾ അനുവദിക്കുന്നതിനുള്ള ഒരു സോഫ്റ്റ്‌വെയർ ആണ് സങ്കേതം",
+      "opts": {
+        "A": "(i), (ii), (iii) മാത്രം",
+        "B": "(i), (ii), (iv) മാത്രം",
+        "C": "(ii), (iii), (iv) മാത്രം",
+        "D": "(i), (iii), (iv) മാത്രം"
+      }
+    },
+    "89": {
+      "q": "താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?\nകൗൺസിലർമാരുടെ സീറ്റുകളുടെ എണ്ണം ആയിരിക്കും\n(i) 25, മുനിസിപ്പൽ കൗൺസിലിലെ ജനസംഖ്യ 20000 കവിയാത്തിടത്ത്\n(ii) ഒരു മുനിസിപ്പൽ കൗൺസിലിനായി, ആദ്യത്തെ 20000-ത്തിന് 25 പേരും 20000-ത്തിൽ കൂടുതലുള്ള ഓരോ 2500 ജനസംഖ്യയ്ക്കും ഓരോന്നും, പരമാവധി 50-ന് വിധേയമായി\n(iii) 50, ഒരു മുനിസിപ്പൽ കോർപ്പറേഷന്റെ ജനസംഖ്യ നാല് ലക്ഷം കവിയാത്തിടത്ത്\n(iv) ആദ്യത്തെ നാല് ലക്ഷത്തിന് 50 പേരും നാല് ലക്ഷത്തിൽ കൂടുതലുള്ള ഓരോ പതിനായിരത്തിനും ഒരാൾ വീതവും ഒരു മുനിസിപ്പൽ കോർപ്പറേഷനിൽ പരമാവധി 100 കൗൺസിലർമാർക്ക് വിധേയമായി",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(i), (iv) മാത്രം",
+        "C": "(iii), (iv) മാത്രം",
+        "D": "(ii), (iv) മാത്രം"
+      }
+    },
+    "90": {
+      "q": "വാർഡ് കമ്മിറ്റിയെക്കുറിച്ചുള്ള ഏത് പ്രസ്താവനയാണ് ശരി?\n(i) ഒരു ലക്ഷത്തിലധികം ജനസംഖ്യയുള്ള മുനിസിപ്പാലിറ്റിയിലെ ഓരോ വാർഡിനും വാർഡ് കമ്മിറ്റി രൂപീകരിച്ചിട്ടുണ്ട്.\n(ii) വാർഡിലെ കൗൺസിലറാണ് വാർഡ് കമ്മിറ്റിയുടെ ചെയർമാൻ.\n(iii) മുനിസിപ്പാലിറ്റിയിൽ രജിസ്റ്റർ ചെയ്തിട്ടുള്ള ആ വാർഡിലെ റസിഡന്റ്സ് അസോസിയേഷൻ അംഗങ്ങളിൽ നിന്ന് 20 പേർ തിരഞ്ഞെടുക്കപ്പെടുന്നു\n(iv) ആ വാർഡിൽ പ്രവർത്തിക്കുന്ന സാംസ്കാരിക സംഘടനകൾ, സന്നദ്ധ സംഘടനകൾ, വിദ്യാഭ്യാസ സ്ഥാപനങ്ങൾ, വ്യവസായ, വാണിജ്യ സ്ഥാപനങ്ങൾ എന്നിവയെ പ്രതിനിധീകരിക്കുന്ന വ്യക്തികളിൽ നിന്ന് 20 പേരെ നാമനിർദ്ദേശം ചെയ്യുന്നു.",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(ii), (iii) മാത്രം",
+        "C": "(iii), (iv) മാത്രം",
+        "D": "(ii), (iii), (iv) മാത്രം"
+      }
+    },
+    "91": {
+      "q": "താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?\n(i) ജലവിതരണം, മലിനജലം, ഗതാഗതം, പാർക്കുകൾ തുടങ്ങിയ അടിസ്ഥാന നാഗരിക സൗകര്യങ്ങൾ ലഭ്യമാക്കുന്നതിനാണ് അമൃത് മിഷൻ ആരംഭിച്ചത്\n(ii) ആത്മനിർഭർ ഭാരതിന് കീഴിൽ ജലസുരക്ഷിത നഗരങ്ങൾ വികസിപ്പിക്കുന്നതിനായി 2022-ൽ അമൃത് 2.0 ആരംഭിച്ചു\n(iii) 500 നഗരങ്ങളിൽ നിന്ന് 1000 നിയമാനുസൃത നഗരങ്ങളിലേക്ക് ജലവിതരണത്തിൽ സാർവത്രിക കവറേജ് മിഷൻ ഉയർത്തും\n(iv) ഇത് ഒരു കേന്ദ്രാവിഷ്കൃത പദ്ധതിയാണ്",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(i), (ii), (iv) മാത്രം",
+        "C": "(i), (iii), (iv) മാത്രം",
+        "D": "(i), (iv) മാത്രം"
+      }
+    },
+    "92": {
+      "q": "ജില്ലാ ആസൂത്രണ സമിതിയെ സംബന്ധിച്ചിടത്തോളം, ഏത് പ്രസ്താവനയാണ് ശരി?\n(i) ഒരു ജിലയ്ലിലെ പഞ്ചായത്തുകളും മുനിസിപ്പാലിറ്റികളും തയ്യാറാക്കിയ പദ്ധതികൾ DPC ഏകീകരിക്കുകയും ജില്ലയ്ക്കായി ഒരു കരട് വികസന പദ്ധതി തയ്യാറാക്കുകയും ചെയ്യുന്നു.\n(ii) ജില്ലാ കളക്ടർ എക്സ് ഒഫീഷ്യോയും കമ്മിറ്റിയുടെ സെക്രട്ടറിയുമാണ്\n(iii) ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റാണ് ഡിപിസി ചെയർമാൻ.\n(iv) ജില്ലാ ആസൂത്രണ സമിതി ഗവൺമെന്റ് ജില്ലയ്ക്ക് പെർസ്പെക്റ്റീവ് പ്ലാൻ അനുവദിച്ച തീയതി മുതൽ 12 മാസത്തിനുള്ളിൽ ജില്ലയ്ക്കായി ഒരു എക്സിക്യൂഷൻ പ്ലാൻ തയ്യാറാക്കണം",
+      "opts": {
+        "A": "(i), (ii) മാത്രം",
+        "B": "(i), (ii), (iii) മാത്രം",
+        "C": "(i), (iii), (iv) മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയെല്ലാം ((i), (ii), (iii), (iv))"
+      }
+    },
+    "94": {
+      "q": "വികേന്ദ്രീകൃത ആസൂത്രണം, പുരോഗതി റിപ്പോർട്ടിംഗ്, ജോലി അടിസ്ഥാനമാക്കിയുള്ള അക്കൗണ്ടിംഗ് ഇവയിൽ മികച്ച സുതാര്യത കൊണ്ടുവന്ന് രാജ്യത്തുടനീളമുള്ള പഞ്ചായത്തിരാജ് സ്ഥാപനങ്ങളിൽ (പിആർഐ) ഇ-ഗവേണൻസ് ശക്തിപ്പെടുത്തുകയെന്ന ലക്ഷ്യത്തോടെ ഇന്ത്യാ ഗവൺമെന്റ് ആരംഭിച്ച പഞ്ചായത്തീരാജ് മന്ത്രാലയം ആണ് –––––––––––– വെബ് പോർട്ടൽ.",
+      "opts": {
+        "A": "e-Taal",
+        "B": "eGramSahaay",
+        "C": "eGramSeva",
+        "D": "eGramSwaraj"
+      }
+    },
+    "97": {
+      "q": "ഒരു ഇ-ഗവേണൻസ് സംവിധാനം നടപ്പിലാക്കുന്നതിനായി ഗവൺമെന്റ് പ്രോസസ് റീ-എൻജിനീയറിംഗ് പരിഗണിക്കുമ്പോൾ __________ സമയം, ചെലവ്, സങ്കീർണ്ണത, സുതാര്യത, പൗരാനുഭവം എന്നിവ കണക്കിലെടുക്കേണ്ട ഘടകങ്ങളാണ്.",
+      "opts": {
+        "A": "സേവന നിലവാരം",
+        "B": "വിശ്വാസ്യത",
+        "C": "ബന്ധത്തിന്റെ ഗുണനിലവാരം",
+        "D": "ഇടപഴകൽ നിലവാരം"
+      }
+    },
+    "100": {
+      "q": "ഒരു നിർദ്ദിഷ്ട ഇ-ഗവേണൻസ് സിസ്റ്റത്തിന്റെ മൊത്തത്തിലുള്ള ലക്ഷ്യങ്ങൾ ഉപയോക്താക്കൾക്ക് സെർച്ച് എഞ്ചിനുകൾ, ഡൗൺലോഡ് ചെയ്യുന്നതിനുള്ള ഫോമുകൾ, ഡോക്യുമെന്റുകൾ, ബന്ധപ്പെട്ട വകുപ്പുമായി ബന്ധപ്പെടുന്നതിനുള്ള ഇമെയിൽ സൗകര്യം എന്നിവ പോലുള്ള ഉപകരണങ്ങൾ നൽകുമ്പോൾ, അത് ലക്ഷ്യമിടുന്നത് –––––––––– ഇ-ഗവേണൻസ് മെച്യൂരിറ്റി മോഡലിന്റെ നിലവാരമാണ്.",
+      "opts": {
+        "A": "വിവരങ്ങൾ",
+        "B": "ഇടപെടൽ",
+        "C": "ഇടപാട്",
+        "D": "രൂപാന്തരം"
+      }
+    }
+  },
+  "041-2024": {
+    "3": {
+      "q": "ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസിന്റെ താഴെപ്പറയുന്ന പ്രസിഡന്റുമാരെ അവരുടെ പ്രസിഡന്റിഷിപ്പിന്റെ വർഷങ്ങളുമായി പൊരുത്തപ്പെടുത്തുക.\nList – I | List – II\na) ഹക്കിം അജ്മൽ ഖാൻ | 1) 1924\nb) അബുൾ കലാം ആസാദ് | 2) 1921\nc) മഹാത്മാഗാന്ധി | 3) 1931\nd) വല്ലഭായ് പട്ടേൽ | 4) 1923",
+      "opts": {
+        "A": "a – 1, b – 3, c – 2, d – 4",
+        "B": "a – 3, b – 1, c – 4, d – 2",
+        "C": "a – 4, b – 3, c – 1, d – 2",
+        "D": "a – 2, b – 4, c – 1, d – 3"
+      }
+    },
+    "4": {
+      "q": "ഇന്ത്യൻ പത്രങ്ങളും അതിന്റെ സ്ഥാപകരും താഴെ കൊടുക്കുന്നു. അവരിൽ നിന്ന് തെറ്റായ ജോഡി കണ്ടെത്തുക.\n1) ബംഗാൾ ഗസറ്റ് – ജെയിംസ് അഗസ്റ്റസ് ഹിക്കി\n2) സംവാദ് കൗമുദി – രാജാറാം മോഹൻ റോയ്\n3) ഹിന്ദു പാട്രിയട്ട് – മധുസൂദൻ റേ\n4) മിറാത്ത്-ഉൽ-അക്ബർ – ഫിറോസ് ഷാ മേത്ത",
+      "opts": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      }
+    },
+    "5": {
+      "q": "അവകാശവാദം (A) : പാണ്ടകളെ സമ്മാനിച്ചുകൊണ്ട് സൗഹൃദത്തിന്റെയും സൗഹാർദ്ദത്തിന്റെയും പ്രതീകമായി ചൈന യു. എസ്. എ. യും യൂറോപ്പുമായും ‘പാണ്ട നയതന്ത്രം’ പ്രഖ്യാപിച്ചു.\nകാരണം (R) : യു. എസ്. എ.യുമായി ഔദ്യോഗിക നയതന്ത്ര ബന്ധം സ്ഥാപിക്കാൻ ചൈന ‘പിംഗ് പോങ് നയതന്ത്രം’ പ്രഖ്യാപിക്കുകയും ടേബിൾ ടെന്നീസ് ടീമിനെ അയക്കുകയും ചെയ്തു.",
+      "opts": {
+        "A": "വാദവും (A) കാരണവും (R) ശരിയാണ്, (R) എന്നത് (A) യുടെ ശരിയായ വിശദീകരണമാണ്",
+        "B": "(A), (R) എന്നിവ ശരിയാണ്, എന്നാൽ (A) യുടെ ശരിയായ വിശദീകരണം (R) അല്ല",
+        "C": "(A) ശരിയും (R) തെറ്റുമാണ്",
+        "D": "(A) തെറ്റും (R) ശരിയുമാണ്"
+      }
+    },
+    "12": {
+      "q": "ഖഗോള സ്രോതസ്സുകളിൽ നിന്നുള്ള എക്സ്-റേ ഉദ്വമനത്തിന്റെ ബഹിരാകാശത്തെ അടിസ്ഥാനമാക്കിയുള്ള ധ്രുവീകരണ അളവുകളിൽ ഗവേഷണം നടത്താൻ 2024 ജനുവരി 1-ന് ISRO വിക്ഷേപിച്ച ശാസ്ത്രീയ ഉപഗ്രഹം തിരിച്ചറിയുക.",
+      "opts": {
+        "A": "DS-SAR",
+        "B": "XPoSat",
+        "C": "Aditya-L1",
+        "D": "RISAT-2BR1"
+      }
+    },
+    "16": {
+      "q": "ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥയിൽ കൊണ്ട് വന്ന പുതിയ സാമ്പത്തിക നയം ഇന്ത്യയിൽ ആഗോള വൽക്കരണം നേരിടുന്ന വെല്ലുവിളികളെ സ്വീകരിച്ചു കൊണ്ടാണ്. അന്താരാഷ്ട്ര ക്രമീകരണങ്ങൾക്കായി ഇന്ത്യൻ രൂപയുടെ മൂല്യത്തകർച്ച സംബന്ധിച്ച് ഏത് പ്രസ്താവനയാണ് ശരി ?\ni) ഏകദേശം 20 ശതമാനം.\nii) 5 ശതമാനം മുതൽ 15 ശതമാനം വരെ.\niii) 20 ശതമാനത്തിലധികം.",
+      "opts": {
+        "A": "Only (i and ii)",
+        "B": "Only (i)",
+        "C": "Only (ii and iii)",
+        "D": "Only (i and iii)"
+      }
+    },
+    "20": {
+      "q": "ചേരുംപടി ചേർക്കുക.\n1) ആർട്ടിക്കിൾ 356 | a) സംസ്ഥാനങ്ങളിൽ രാഷ്ട്രപതിഭരണം\n2) ആർട്ടിക്കിൾ 325 | b) സാർവത്രിക മുതിർന്നവരുടെ ഫ്രാഞ്ചൈസി\n3) ആർട്ടിക്കിൾ 76 | c) ഇന്ത്യയുടെ അറ്റോർണി ജനറൽ\n4) ആർട്ടിക്കിൾ 368 | d) ഭരണഘടനാ ഭേദഗതി നടപടിക്രമം\nതാഴെ നിന്ന് ശരിയായ കോഡുകൾ തെരഞ്ഞെടുക്കുക.",
+      "opts": {
+        "A": "1-a, 2-b, 3-c, 4-d",
+        "B": "1-a, 2-c, 3-d, 4-b",
+        "C": "1-c, 2-a, 3-b, 4-d",
+        "D": "1-d, 2-b, 3-c, 4-a"
+      }
+    },
+    "21": {
+      "q": "താഴെ കൊടുത്തിട്ടുള്ളതിൽ ശരിയായി യോജിക്കുന്ന വസ്തുതകൾ തിരിച്ചറിയുക.\n1) 44-ാം ഭരണഘടനാ ഭേദഗതി നിയമം – സ്വത്തവകാശം\n2) 86-ാം ഭരണഘടനാ ഭേദഗതി നിയമം – വിദ്യാഭ്യാസത്തിനുള്ള അവകാശം\n3) 42-ാം ഭരണഘടനാ ഭേദഗതി നിയമം – മിനി ഭരണഘടന\n4) 91-ാം ഭരണഘടനാ ഭേദഗതി നിയമം – കൂറുമാറ്റ വിരുദ്ധ നിയമം",
+      "opts": {
+        "A": "Only (1)",
+        "B": "Only (1) and (2)",
+        "C": "Only (1), (2) and (3)",
+        "D": "എല്ലാം ശരിയാണ്"
+      }
+    },
+    "22": {
+      "q": "ഏത് ഭരണഘടനാ ഭേദഗതി നിയമത്തിലാണ് ദേശീയ തലസ്ഥാന പ്രദേശമായ ഡൽഹിയിലെ ലോക്സഭയിലും സംസ്ഥാന നിയമസഭകളിലും എല്ലാ സീറ്റുകളുടെയും മൂന്നിലൊന്ന് സ്ത്രീകൾക്കായി നീക്കിവച്ചിരിക്കുന്നത് ?",
+      "opts": {
+        "A": "ഭരണഘടന 106-ാം ഭേദഗതി നിയമം, 2023",
+        "B": "ഭരണഘടന 104-ാം ഭേദഗതി നിയമം, 2019",
+        "C": "ഭരണഘടന 101-ാം ഭേദഗതി നിയമം, 2016",
+        "D": "ഭരണഘടന 103-ാം ഭേദഗതി നിയമം, 2019"
+      }
+    },
+    "25": {
+      "q": "കേരള അഡ്മിനിസ്ട്രേറ്റീവ് സർവീസു (KAS) മായി ബന്ധപ്പെട്ട താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുകയും ഇവയിൽ ഏതാണ് ശരിയെന്ന് കണ്ടെത്തുകയും ചെയ്യുക.\n1) ഗവൺമെന്റ് നയങ്ങളും പരിപാടികളും ഫലപ്രദമായി നടപ്പിലാക്കുന്നതിനായി ഗവൺമെന്റിന്റെ മാനേജർ കഴിവുകളുടെ രണ്ടാം നിരയായി പൊതുസേവകരുടെ ഒരു കേഡർ ഉണ്ടാക്കുക എന്നതാണ് KAS ന്റെ ലക്ഷ്യം.\n2) KAS – ൽ KAS ഓഫീസർ (Junior Time Scale) KAS ഓഫീസർ (Selection Grade Scale) KAS ഓഫീസർ (Super Time Scale) എന്നീ ഉദ്യോഗസ്ഥർ ഉൾപ്പെടുന്നു.\n3) KAS – ൽ ചേരുന്ന ഒരു ഉദ്യോഗസ്ഥൻ സംസ്ഥാന സർവീസിൽ ജൂനിയർ ടൈം സ്കെയിൽ ട്രെയി നിയായി കരിയർ ആരംഭിക്കും.",
+      "opts": {
+        "A": "Only (1)",
+        "B": "Only (2)",
+        "C": "ഇവയെല്ലാം ശരിയാണ്",
+        "D": "Only (2) and (3)"
+      }
+    },
+    "26": {
+      "q": "1957 ലെ കേരള സ്റ്റേ ഓഫ് എവിക്ഷൻ പ്രൊസീഡിംഗ്സ് ആക്ടിന്റെ പ്രാഥമിക ലക്ഷ്യം _____ആയിരുന്നു.",
+      "opts": {
+        "A": "കർഷകർക്ക് കാർഷിക സഹായം നൽകാൻ",
+        "B": "ജന്മികൾക്ക് ആശ്വാസം നൽകാൻ",
+        "C": "കാർഷിക പരിഷ്കാരങ്ങൾ മൂലം ഭൂമി നഷ്ടപ്പെടുന്ന ഭൂവുടമകൾക്ക് നഷ്ടപരിഹാരം നൽകാൻ",
+        "D": "കുടിയാന്മാർ, കുടിക്കിടപ്പുകാർ, ഭൂമി കൃഷി ചെയ്യുന്ന മറ്റ് ചില വിഭാഗങ്ങൾ എന്നിവരെ കുടിയൊഴിപ്പിക്കുന്നത് സ്റ്റേ ചെയ്യാൻ"
+      }
+    },
+    "28": {
+      "q": "കേരള സംസ്ഥാന ദുരന്ത നിവാരണ അതോറിറ്റി ______ ടെ അധ്യക്ഷതയിലുള്ള ഒരു നിയമാനുസൃതമല്ലാത്ത സ്വയംഭരണ സ്ഥാപനമാണ്.",
+      "opts": {
+        "A": "കേരള ഗവർണർ",
+        "B": "കേരളത്തിന്റെ മുഖ്യമന്ത്രി",
+        "C": "KSDMA കമ്മീഷണർ",
+        "D": "കേരള ഫയർഫോഴ്സ് DGP"
+      }
+    },
+    "31": {
+      "q": "ചേരുംപടി ചേർക്കുക.\n1) ഭരണഘടനയുടെ XI-ാം ഷെഡ്യൂൾ | a) മുനിസിപ്പാലിറ്റികൾ നിർവ്വഹിക്കേണ്ട പ്രവർത്തനങ്ങളുടെ പട്ടിക\n2) ഭരണഘടനയുടെ XII-ാം ഷെഡ്യൂൾ | b) PRI കൾ നിർവഹിക്കേണ്ട പ്രവർത്തനങ്ങളുടെ പട്ടിക\n3) ആർട്ടിക്കിൾ 243 A | c) സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ\n4) ആർട്ടിക്കിൾ 243 K | d) ഗ്രാമസഭ",
+      "opts": {
+        "A": "1-c, 2-d, 3-b, 4-a",
+        "B": "1-b, 2-d, 3-a, 4-c",
+        "C": "1-a, 2-b, 3-c, 4-d",
+        "D": "1-b, 2-a, 3-d, 4-c"
+      }
+    },
+    "38": {
+      "q": "കേരളത്തിലെ ആർദ്രം മിഷനുമായി ബന്ധപ്പെട്ട പ്രസ്താവന(കളി)ൽ ഏതാണ് ശരി ?\ni) നിലവിലുള്ള PHCകളെ FHCകളാക്കി ഉയർത്താനാണ് ഇത് ലക്ഷ്യമിടുന്നത്.\nii) കേരളത്തിലെ എല്ലാ ആളുകൾക്കും കോവിഡ്-19 വാക്സിൻ നൽകാനാണ് ഇത് ലക്ഷ്യമിടുന്നത്.\niii) NCD, CD ആരോഗ്യ പ്രശ്നങ്ങളെക്കുറിച്ചും മാനേജ്മെന്റിനെക്കുറിച്ചും ഫീൽഡ് സ്റ്റാഫിന് പരിശീലനം നൽകാനാണ് ഇത് ലക്ഷ്യമിടുന്നത്.\niv) ഫിറ്റ്നസിനും യോഗയ്ക്കുമുള്ള സൗകര്യങ്ങൾ വികസിപ്പിക്കുകയാണ് ലക്ഷ്യം.",
+      "opts": {
+        "A": "Only (i, iii and iv)",
+        "B": "Only (i, ii and iv)",
+        "C": "Only (ii and iii)",
+        "D": "മുകളിലുള്ളവയെല്ലാം"
+      }
+    },
+    "40": {
+      "q": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് വിറ്റാമിൻ A യുടെ കാര്യത്തിൽ ശരി ?",
+      "opts": {
+        "A": "വിറ്റാമിൻ A യുടെ അമിതമായ ഉപയോഗം മൈക്രോസിസ്റ്റിക് അനീമിയയ്ക്കും വിനാശകരമായ അനീമിയയ്ക്കും കാരണമാകുന്നു.",
+        "B": "ഹൈപ്പോവിറ്റമിനോസിസ് A യുമായി ബന്ധപ്പെട്ട രണ്ട് പ്രധാന ലക്ഷണങ്ങളാണ് പെല്ലഗ്രയും വിഷാദവും.",
+        "C": "വിറ്റാമിൻ A യുടെ കുറവ് രാത്രി അന്ധതയ്ക്കും സീറോഫ്താൽമിയയ്ക്കും കാരണമാകുന്നു.",
+        "D": "ഹൈപ്പർവിറ്റമിനോസിസ് A കുട്ടികളിൽ അസ്ഥികളെ മൃദുവാക്കുന്നു."
+      }
+    },
+    "42": {
+      "q": "മനുഷ്യരിലെ ജീവിതശൈലി രോഗങ്ങളുടെ ശരിയായ കാരണം തിരഞ്ഞെടുക്കുക.\ni) മോശം ഭക്ഷണ ശീലങ്ങൾ\nii) ശാരീരിക നിഷ്ക്രിയത്വം\niii) അസ്വസ്ഥമായ ജൈവ ഘടികാരം\niv) തെറ്റായ ശരീര ഭാവം",
+      "opts": {
+        "A": "Only (ii and iii)",
+        "B": "Only (i and iii)",
+        "C": "Only (i, ii and iv)",
+        "D": "മുകളിലുള്ളവയെല്ലാം"
+      }
+    },
+    "46": {
+      "q": "ഒരു പ്രിസത്തിലൂടെ കടന്നുപോകുമ്പോൾ പ്രകാശത്തെ അതിന്റെ ഘടക നിറങ്ങളിലേക്ക് വേർതിരിക്കുന്നത് വിശദീകരിക്കുന്ന പ്രതിഭാസം ______ ആണ്.",
+      "opts": {
+        "A": "പ്രതിഫലനം",
+        "B": "അപവർത്തനം",
+        "C": "വിസരണം",
+        "D": "ഡിഫ്രാക്ഷൻ"
+      }
+    },
+    "53": {
+      "q": "താഴെപ്പറയുന്നവയിൽ നിന്ന് ശരിയായ ജോഡികൾ കണ്ടെത്തുക.\nI) കൂടിയാട്ടം – മണി മാധവ ചാക്യാർ\nII) മോഹിനിയാട്ടം – മൂഴിക്കൽ പങ്കജാക്ഷി\nIII) കേരള നടനം – ഗുരു ഗോപിനാഥ്",
+      "opts": {
+        "A": "I and II",
+        "B": "II and III",
+        "C": "I and III",
+        "D": "I, II and III"
+      }
+    },
+    "54": {
+      "q": "താഴെപ്പറയുന്നവയിൽ നിന്ന് ശരിയായി പൊരുത്തപ്പെടുന്ന ജോഡി നോവലുകളും അനുബന്ധ പ്രധാന കഥാപാത്രങ്ങളും കണ്ടെത്തുക.\nI) ഭീമൻ – രണ്ടാമൂഴം\nII) മുജീബ് – ആടുജീവിതം\nIII) ചേതന – ആരാച്ചാർ\nIV) അപ്പു – ഓടയിൽ നിന്ന്",
+      "opts": {
+        "A": "II and III",
+        "B": "I and III",
+        "C": "I, II and III",
+        "D": "I, III and IV"
+      }
+    },
+    "55": {
+      "q": "എഴുത്തുകാരന്റെ യഥാർത്ഥ പേര് അവരുടെ തൂലികാനാമവുമായി ശരിയായി പൊരുത്തപ്പെടുന്ന ജോഡികൾ കണ്ടെത്തുക.\nI) നന്ദനാർ – പി.സി. രാമചന്ദ്രൻ\nII) ആനന്ദ് – കെ. സച്ചിദാനന്ദൻ\nIII) ടി. ഉബൈദ് – അബ്ദുൾ റഹ്മാൻ\nIV) വിലാസിനി – എം. കെ. മേനോൻ",
+      "opts": {
+        "A": "I and II",
+        "B": "II, III and IV",
+        "C": "III and IV",
+        "D": "II and IV"
+      }
+    },
+    "56": {
+      "q": "വിവിധ കായിക ഇനങ്ങളുടെ പേരും കളിക്കാരുടെ എണ്ണവും നൽകിയിരിക്കുന്നു. താഴെപ്പറയുന്നവയുമായി പൊരുത്തപ്പെടുത്തുക.\na) പോളോ | k) 9\nb) റഗ്ബി | l) 15\nc) വോളിബോൾ | m) 4\nd) ബേസ്ബോൾ | n) 6",
+      "opts": {
+        "A": "a – m, b – l, c – n, d – k",
+        "B": "a – l, b – m, c – k, d – n",
+        "C": "a – k, b – n, c – l, d – m",
+        "D": "a – n, b – k, c – l, d – m"
+      }
+    },
+    "57": {
+      "q": "താഴെപ്പറയുന്നവയിൽ നിന്ന് ബ്രഹ്മാനന്ദ ശിവയോഗിയുടെ കൃതികൾ തിരഞ്ഞെടുക്കുക.\nI) മോക്ഷപ്രദീപം\nII) ആത്മവിദ്യ\nIII) അതവിദ്യലേഖമാല\nIV) ബ്രഹ്മസങ്കീർത്തനം",
+      "opts": {
+        "A": "I and III",
+        "B": "I and II",
+        "C": "II and III",
+        "D": "I and IV"
+      }
+    },
+    "58": {
+      "q": "2023-ലെ നൊബേൽ സമ്മാന ജേതാക്കളുടെ ശരിയായ ജോഡി കണ്ടെത്തുക.\nI) ഭൗതികശാസ്ത്രം – പിയറി അഗോസ്റ്റിനി, ഫെറൻക് ക്രൗസ്, ആനി എൽ. ഹുല്ലിയർ\nII) രസതന്ത്രം – കരോലിൻ ആർ. ബെർട്ടോസി, മോർട്ടൻ മെൽഡൽ, കെ. ബാരി ഷാർപ്ലെസ്\nIII) സാഹിത്യം – ജോൺ ഫോസ്\nIV) ശരീരശാസ്ത്രം – സ്വാന്തെ പാബോ",
+      "opts": {
+        "A": "I, II and III",
+        "B": "I, II and IV",
+        "C": "I, III and IV",
+        "D": "I, II, III and IV"
+      }
+    },
+    "59": {
+      "q": "2024-ലെ പത്മ പുരസ്കാര ജേതാക്കളുടെ പേരുകൾ നൽകിയിരിക്കുന്നു. തെറ്റായ ഓപ്ഷനുകൾ കണ്ടെത്തുക.\nI) ഫാത്തിമ ബീവി\nII) മിഥുൻ ചക്രവർത്തി\nIII) സീതാറാം ജിൻഡാൽ\nIV) ഉമാശങ്കർ പാണ്ഡെ",
+      "opts": {
+        "A": "I and II",
+        "B": "III Only",
+        "C": "IV Only",
+        "D": "III and IV"
+      }
+    },
+    "67": {
+      "q": "2007-ലെ മാതാപിതാക്കളുടെയും മുതിർന്ന പൗരന്മാരുടെയും പരിപാലനവും ക്ഷേമവും എന്ന നിയമം സംബന്ധിച്ച പ്രസ്താവന(കളി)ൽ ഏതാണ്/ഏതൊക്കെയാണ് ശരി ?\ni) 2007-ലെ മാതാപിതാക്കളുടെയും മുതിർന്ന പൗരന്മാരുടെയും പരിപാലനവും ക്ഷേമവും നിയമപ്രകാരം രൂപീകരിച്ച ട്രൈബ്യൂണൽ മുൻസിഫ് മജിസ്ട്രേറ്റിന്റെ റാങ്കിൽ കുറയാത്ത ഒരു ഉദ്യോഗസ്ഥൻ അധ്യക്ഷനാകും.\nii) ഏതെങ്കിലും മുതിർന്ന പൗരനോ, രക്ഷിതാവിനോ, ട്രിബ്യൂണലിന്റെ ഒരു ഉത്തരവിനാൽ വിഷമ മുണ്ടായേക്കാം. ഉത്തരവിന്റെ തീയതി മുതൽ അറുപത് ദിവസത്തിനുള്ളിൽ, ട്രിബ്യൂണലിൽ അപ്പീൽ നൽകാം.\niii) നിയമ പ്രകാരം രൂപീകരിക്കപ്പെട്ട, ഒരു ട്രിബ്യൂണലിനു മുമ്പാകെയുള്ള ഒരു നടപടിയിലെ ഒരു കക്ഷിയെയും നിയമ പ്രാക്ടീഷണർമാർ പ്രതിനിധീകരിക്കുന്നതല്ല.",
+      "opts": {
+        "A": "Only (ii and iii)",
+        "B": "Only (i and ii)",
+        "C": "മുകളിലുള്ളവയെല്ലാം (i, ii and iii)",
+        "D": "Only (i and iii)"
+      }
+    },
+    "68": {
+      "q": "1999-ലെ കേരള ലോകായുക്ത നിയമത്തെക്കുറിച്ചുള്ള പ്രസ്താവന(കളി)ൽ ഏതാണ്/ ഏതൊക്കെയാണ് ശരി ?\ni) കമ്മീഷൻ ഓഫ് എൻക്വയറി ആക്ട്, 1952 പ്രകാരം അന്വേഷണത്തിന് റഫർ ചെയ്ത വിഷയത്തിൽ എന്തെങ്കിലും നടപടിയെടുക്കാൻ നിയമപ്രകാരം ലോകായുക്തയ്ക്ക് അധികാരമില്ല.\nii) ലോകായുക്ത അതിന്റെ പ്രവർത്തനങ്ങളുടെ പ്രകടനത്തെക്കുറിച്ചുള്ള ഏകീകൃത റിപ്പോർട്ട് എല്ലാ വർഷവും സർക്കാരിന്റെ ചീഫ് സെക്രട്ടറിക്ക് സമർപ്പിക്കേണ്ടതുണ്ട്.\niii) ലോകായുക്ത നിയമത്തിലെ വ്യവസ്ഥകൾക്കനുസൃതമായി അന്വേഷണത്തിനും, വിചാരണയ്ക്കും വേണ്ടി ലോകായുക്ത എന്നറിയപ്പെടുന്ന ഒരാളെ കേരള മുഖ്യമന്ത്രി നിയമിക്കും.",
+      "opts": {
+        "A": "Only (i and iii)",
+        "B": "Only (ii)",
+        "C": "Only (i)",
+        "D": "മുകളിലുള്ളവയെല്ലാം (i, ii and iii)"
+      }
+    },
+    "69": {
+      "q": "ജോലിസ്ഥലത്ത് സ്ത്രീകൾക്കെതിരായ ലൈംഗിക പീഡനം (തടയൽ, നിരോധനം, പരിഹാരം) നിയമം 2013 സംബന്ധിച്ച് താഴെ പറയുന്നവയിൽ ഏതാണ് ശരി ?\ni) പ്രിസൈഡിംഗ് ഓഫീസറും ഇന്റേണൽ പരാതി കമ്മറ്റിയിലെ അംഗങ്ങളും നാമനിർദ്ദേശം ചെയ്ത തീയതി മുതൽ മൂന്ന് വർഷത്തിൽ കൂടാത്ത പദവി വഹിക്കും.\nii) സീനിയർ തലത്തിൽ ജോലി ചെയ്യുന്ന ഒരു സ്ത്രീയായിരിക്കേണ്ട ഒരു പ്രിസൈഡിംഗ് ഓഫീസറെ ബന്ധപ്പെട്ട സംസ്ഥാന സർക്കാർ നാമനിർദ്ദേശം ചെയ്യും.\niii) പീഡനത്തിനിരയായ ഏതൊരു സ്ത്രീക്കും കഴിഞ്ഞ സംഭവം നടന്ന തീയതി മുതൽ ഒരു മാസത്തിനുള്ളിൽ ജോലി സ്ഥലത്തെ ലൈംഗികാതിക്രമം സംബന്ധിച്ച് ആന്തരിക പരാതി കമ്മിറ്റിക്ക് പരാതി നൽകാം.",
+      "opts": {
+        "A": "Only (i)",
+        "B": "Only (iii)",
+        "C": "Only (i and ii)",
+        "D": "മുകളിലുള്ളവയെല്ലാം (i, ii and iii)"
+      }
+    },
+    "70": {
+      "q": "ഭരണഘടന (നൂറ്റിഅഞ്ചാം ഭേദഗതി) നിയമം 2021 സംബന്ധിച്ച് താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി ?",
+      "opts": {
+        "A": "പിന്നാക്ക വിഭാഗങ്ങൾക്കായുള്ള ദേശീയ കമ്മീഷന്റെ ഘടന, പ്രവർത്തനങ്ങൾ, അധികാരങ്ങൾ എന്നിവയുമായി ബന്ധപ്പെട്ട ഭേദഗതി.",
+        "B": "സാമൂഹികമായും വിദ്യാഭ്യാസപരമായും പിന്നാക്കം നിൽക്കുന്ന വിഭാഗങ്ങളുടെ പട്ടിക തയ്യാറാക്കാനും പരിപാലിക്കാനും സംസ്ഥാന സർക്കാരുകൾക്കും കേന്ദ്രഭരണ പ്രദേശങ്ങൾക്കും ഈ ഭേദഗതി അധികാരം നൽകുന്നു.",
+        "C": "ലോക്സഭയിലും സംസ്ഥാന അസംബ്ലികളിലും എസ്സി, എസ്ടി സീറ്റുകളുടെ സംവരണം 70 വർഷത്തിൽ നിന്ന് 80 വർഷമായി നീട്ടുന്നതാണ് ഭേദഗതി. കൂടാതെ ലോക്സഭയിലും സംസ്ഥാന അസംബ്ലികളിലും ആംഗ്ലോ ഇന്ത്യൻ കമ്മ്യൂണിറ്റിക്കായി സംവരണം ചെയ്ത സീറ്റുകൾ നീക്കം ചെയ്യാനായി.",
+        "D": "നിലവിലുള്ള സംവരണത്തിന് പുറമേ, ഉന്നത വിദ്യാഭ്യാസ സ്ഥാപനങ്ങളിൽ പരമാവധി 10 ശതമാനം സംവരണവും സാമ്പത്തികമായി പിന്നാക്കം നിൽക്കുന്ന വിഭാഗങ്ങൾക്ക് സർക്കാർ തസ്തികകളിൽ പ്രാരംഭ റിക്രൂട്ട്മെന്റും ഭേദഗതിയിൽ നിർദ്ദേശിക്കുന്നു. 2 2 − ന്റെ മൂല്യം."
+      }
+    },
+    "71": {
+      "q": "(37² – 3²)/34 ന്റെ മൂല്യം.",
+      "opts": {
+        "A": "34",
+        "B": "36",
+        "C": "38",
+        "D": "40"
+      }
+    },
+    "72": {
+      "q": "4 4/11 ÷ 16/11 – [2 – 3 – (1 – 2)] + x = 0 ആണെങ്കിൽ, x ന്റെ മൂല്യം എന്താണ് ?",
+      "opts": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      }
+    },
+    "73": {
+      "q": "x എന്നത് y യുടെ 125% ആണ്. x + y = 90 ആണെങ്കിൽ, 2x – y യുടെ മൂല്യം ഏതിന് തുല്യമാണ് ?",
+      "opts": {
+        "A": "40",
+        "B": "50",
+        "C": "60",
+        "D": "70"
+      }
+    },
+    "77": {
+      "q": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ, EDUCATION എന്നത് JHPFBNRDB എന്നാണ് എഴുതിയിരിക്കുന്നത്. ആ കോഡ് ഭാഷയിൽ MEDICINES എങ്ങനെ എഴുതാം ?",
+      "opts": {
+        "A": "ZJHRXRBJM",
+        "B": "YJHRXRBJP",
+        "C": "ZJHRXRBJL",
+        "D": "XJHRXRBJN"
+      }
+    },
+    "80": {
+      "q": "സമയം 3:20 ആയിരിക്കുമ്പോൾ ക്ലോക്കിന്റെ മിനിറ്റ് സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോൺ",
+      "opts": {
+        "A": "20°",
+        "B": "30°",
+        "C": "40°",
+        "D": "50°"
+      }
+    },
+    "81": {
+      "q": "Fill in the blank using correct tense form of the verb given in bracket.\nI ________ (stay) here till Sunday.",
+      "opts": {
+        "A": "will stay",
+        "B": "will have stayed",
+        "C": "will be staying",
+        "D": "stay"
+      }
+    },
+    "82": {
+      "q": "Choose the right option that suggests change in voice of the sentence.\nPlease draw the figure.",
+      "opts": {
+        "A": "You are instructed to draw the figure.",
+        "B": "You are requested to draw the figure.",
+        "C": "You are ordered to draw the figure.",
+        "D": "You are implored to draw the figure."
+      }
+    },
+    "83": {
+      "q": "Fill in the blank using suitable preposition.\nI ________walk ten miles without getting tired.",
+      "opts": {
+        "A": "must",
+        "B": "should",
+        "C": "can",
+        "D": "will"
+      }
+    },
+    "84": {
+      "q": "Complete the following sentence using appropriate question tag.\nIt is not raining, _______",
+      "opts": {
+        "A": "is it ?",
+        "B": "isn’t it ?",
+        "C": "will it ?",
+        "D": "wont it ?"
+      }
+    },
+    "85": {
+      "q": "Combine the two sentences using suitable correlative conjunction.\nIt is not useful. It is not ornamental.",
+      "opts": {
+        "A": "not only...but also",
+        "B": "both...and",
+        "C": "neither...nor",
+        "D": "either...or"
+      }
+    },
+    "86": {
+      "q": "Choose the synonym of the word italicised in the sentence from the given options.\nHe was __killed__ in the battlefield.",
+      "opts": {
+        "A": "Confiscate",
+        "B": "Slain",
+        "C": "Outnumbered",
+        "D": "Defeated"
+      }
+    },
+    "87": {
+      "q": "Fill in the blank using appropriate gerund form of the word given in bracket.\nDo you mind ________ (share) some pictures of your trip on Facebook ?",
+      "opts": {
+        "A": "to share",
+        "B": "sharing",
+        "C": "being shared",
+        "D": "to sharing"
+      }
+    },
+    "88": {
+      "q": "Substitute the words underlined with a suitable phrasal verb.\nThe Director __summoned__ me and asked for an explanation.",
+      "opts": {
+        "A": "send down",
+        "B": "send for",
+        "C": "send in",
+        "D": "send on"
+      }
+    },
+    "89": {
+      "q": "Fill in the blank using suitable preposition.\nHe felt no qualms ________ borrowing money from his friends.",
+      "opts": {
+        "A": "to",
+        "B": "about",
+        "C": "for",
+        "D": "no preposition needed"
+      }
+    },
+    "91": {
+      "q": "താഴെ കൊടുത്തിരിക്കുന്ന പദങ്ങളിൽ ശരിയായവ ഏതെല്ലാം ?\ni) അടിമത്തം\nii) ഐശ്ചികം\niii) ആജാനബാഹു",
+      "opts": {
+        "A": "(i) മാത്രം ശരി",
+        "B": "(i) ഉം (ii) ഉം ശരി",
+        "C": "മൂന്നും തെറ്റ്",
+        "D": "മൂന്നും ശരി"
+      }
+    },
+    "93": {
+      "q": "താഴെക്കൊടുത്തിരിക്കുന്ന ശൈലിയുടെ മികച്ച മലയാള വിവർത്തനം ഏത് ?\nLittle drops of water make the mighty ocean",
+      "opts": {
+        "A": "ചെറിയ വെള്ളത്തുള്ളികൾ ശക്തമായ സമുദ്രത്തെ സൃഷ്ടിക്കുന്നു",
+        "B": "പലതുള്ളി പെരുവെള്ളം",
+        "C": "പയ്യത്തിന്നാൽ പനയും തിന്നാം",
+        "D": "ചെറിയ വെള്ളത്തുള്ളികൾ ചേർന്നാൽ വലിയ സമുദ്രം"
+      }
+    },
+    "6": {
+      "q": "2023 മെയ് മാസത്തിൽ ഡൽഹിയിലെ നാഷണൽ ഗാലറി ഓഫ് മോഡേൺ ആർട്ടിൽ നടന്ന ഒരു തീമാറ്റിക് എക്സിബിഷനാണ് “ജനശക്തി : എ കളക്റ്റീവ് പവർ”. ഇതിനെ സംബന്ധിച്ച് ഏത് പ്രസ്താവന (കൾ) തെറ്റാണ് ?\ni) പ്രധാനമന്ത്രിയുടെ പ്രതിമാസ റേഡിയോ പ്രക്ഷേപണ പരിപാടിയായ ‘മൻ കി ബാത്തി’ന്റെ 150-ാം എപ്പിസോഡായിരുന്നു ഇത്.\nii) എക്സിബിഷൻ ഇന്ത്യയുടെ കലാ വൈവിധ്യത്തെ ആഘോഷിക്കുന്നു.\niii) “സ്വച്ഛ് ഭാരത് ” തീം ‘ഒരു കല’ ആയി ചിത്രീകരിച്ച് അവിടെ പ്രദർശിപ്പിച്ചു.\niv) 20 തീമുകളുടെ കലാപരമായ പ്രതിനിധാനം അവിടെ പ്രദർശിപ്പിച്ചു.",
+      "opts": {
+        "A": "i and iv",
+        "B": "ii and iii",
+        "C": "i and ii",
+        "D": "iii and iv"
+      }
+    },
+    "29": {
+      "q": "അക്ഷയയെ സംബന്ധിച്ച് താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരിയല്ലാത്തത് ?",
+      "opts": {
+        "A": "വിവര സമ്പന്നരും വിവര ദരിദ്രരും തമ്മിലുള്ള വിടവ് നികത്തുക എന്നതാണ് അക്ഷയയുടെ ദൗത്യം.",
+        "B": "പൊതു-സ്വകാര്യ പങ്കാളിത്തത്തിലൂടെ സർക്കാർ മുതൽ പൗരന്മാർ വരെയുള്ള സേവനങ്ങൾക്ക് അക്ഷയ ഒരു വേദി നൽകുന്നു.",
+        "C": "തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളുടെ റിക്രൂട്ട്മെന്റ് ഏജൻസിയായി ഇത് പ്രവർത്തിക്കുന്നു.",
+        "D": "ICTവഴി പൗരന്മാർക്ക് കാര്യക്ഷമമായ സുതാര്യവും സൗകര്യപ്രദവുമായ സേവനങ്ങൾ അക്ഷയ നൽകുന്നു."
+      }
+    },
+    "65": {
+      "q": "വിവരാവകാശ നിയമം, 2005 അനുസരിച്ച്, “മൂന്നാം കക്ഷി” എന്ന പദത്തിന് നൽകിയിരിക്കുന്ന നിർവചനം",
+      "opts": {
+        "A": "അവൻ അല്ലെങ്കിൽ അവൾ അന്വേഷിക്കുന്ന വിവരങ്ങളുമായി നേരിട്ട് ബന്ധമില്ലാത്ത ഒരു പൊതു ഓഫീസിൽ നിന്ന് വിവരങ്ങൾ തേടുന്ന ഒരു പൗരൻ.",
+        "B": "വിവരത്തിനായി അഭ്യർത്ഥന നടത്തുന്ന പൗരൻ ഒഴികെയുള്ള ഒരു വ്യക്തി, കൂടാതെ ഒരു പൊതു അധികാരവും ഉൾപ്പെടുന്നു.",
+        "C": "ഒരു വ്യക്തി മറ്റൊരു വ്യക്തിയുടെ സ്വകാര്യ വിവരങ്ങൾ അല്ലെങ്കിൽ ഏതെങ്കിലും സ്ഥാപനത്തിന്റെ രഹസ്യ വിവരങ്ങൾ അഭ്യർത്ഥിക്കുന്നു.",
+        "D": "മുകളിൽ പറഞ്ഞവയൊന്നുമല്ല"
+      }
+    }
+  },
+  "155-2024": {
+    "1": {
+      "q": "സങ്കീർണ്ണ മരീചികയായ ഫാറ്റ മോർഗനയെ പരിഗണിക്കുമ്പോൾ താഴെപ്പറയുന്നവയിൽ ഏതാണ് ശരി?\n(i) ഫാറ്റ മോർഗാനയ്ക്ക് ഒബ്ജക്റ്റുകളുടെ ഒന്നിലധികം അടുക്കിയിരിക്കുന്ന ചിത്രങ്ങൾ നിർമ്മിക്കാൻ കഴിയും, അവ ചക്രവാളത്തിന് മുകളിൽ പൊങ്ങിക്കിടക്കുന്നതോ ഉയരുന്നതോ പോലെ ദൃശ്യമാക്കുന്നു.\n(ii) ഫാറ്റ മോർഗന, മിഥ്യാധാരണകളും മന്ത്രവാദങ്ങളും സൃഷ്ടിക്കുമെന്ന് വിശ്വസിക്കപ്പെട്ടിരുന്ന മോർഗൻ ലെ ഫെയുടെ ആർതൂറിയൻ ഇതിഹാസത്തിൽ നിന്നാണ് ഈ പേര് ഉരുത്തിരിഞ്ഞത്.",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(i) ഉം (ii) ഉം",
+        "D": "(i) ഉം അല്ല (ii) ഉം അല്ല"
+      }
+    },
+    "2": {
+      "q": "താഴെപ്പറയുന്ന ലിസ്റ്റ് A (യുഎൻഒയുടെ ഏജൻസികൾ) ലിസ്റ്റ് B (ആസ്ഥാനം) യുമായി പൊരുത്തപ്പെടുത്തുക :\nലിസ്റ്റ് A | ലിസ്റ്റ് B\n(i) FAO | (1) വാഷിംഗ്ടൺ\n(ii) IBRD | (2) റോം\n(iii) UNESCO | (3) ജനീവ\n(iv) WHO | (4) പാരീസ്",
+      "opts": {
+        "A": "(i)-(3) (ii)-(1) (iii)-(2) (iv)-(4)",
+        "B": "(i)-(2) (ii)-(1) (iii)-(4) (iv)-(3)",
+        "C": "(i)-(3) (ii)-(1) (iii)-(4) (iv)-(2)",
+        "D": "(i)-(2) (ii)-(3) (iii)-(1) (iv)-(4)"
+      }
+    },
+    "4": {
+      "q": "ഇന്ത്യയുടെ സ്വാതന്ത്ര്യ സമര കാലത്ത് ഇന്ത്യൻ വിപ്ലവകാരികളുടെ താഴെപ്പറയുന്ന സംഭവങ്ങൾ/പ്രവർത്തനങ്ങൾ കാലക്രമത്തിൽ ക്രമീകരിക്കുക :\n(i) കാകോരി റെയിൽവേ സ്റ്റേഷന് സമീപം എച്ച്ആർഎ വഴി ഒരു ട്രെയിൻ കൊള്ളയടിച്ചു.\n(ii) ജതിൻ ദാസ് അറുപത്തിനാല് ദിവസത്തെ നിരാഹാരത്തിന് ശേഷം ജയിലിൽ വെച്ച് മരിച്ചു.\n(iii) ഭഗത് സിങ്ങും ബടുകേശ്വർ ദത്തും കേന്ദ്ര നിയമസഭയിൽ ബോംബ് വർഷിച്ചു.\n(iv) ലാഹോറിലെ ബ്രിട്ടീഷ് പോലീസ് ഉദ്യോഗസ്ഥനായ സോണ്ടേഴ്സിന്റെ കൊലപാതകം.",
+      "opts": {
+        "A": "(ii), (iii), (i), (iv)",
+        "B": "(iii), (ii), (iv), (i)",
+        "C": "(i), (iv), (iii), (ii)",
+        "D": "(i), (iii), (ii), (iv)"
+      }
+    },
+    "9": {
+      "q": "കേരളത്തിലെ ജർമ്മൻ വ്യാപാരം പരിഗണിക്കുമ്പോൾ ഏത് പ്രസ്താവനയാണ് ശരി?\n(i) 1680 CE-ൽ ജർമ്മൻകാർക്ക് മാഹിയിൽ (മയ്യഴി) ഒരു വ്യാപാര വാസസ്ഥലം ഉണ്ടായിരുന്നു.\n(ii) ജർമ്മൻകാർക്ക് കൊച്ചിയിൽ സെന്റ് ബർത്തലോമിയോയുടെ പേരിൽ ഒരു പള്ളിയുണ്ടായിരുന്നു.",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(i) ഉം (ii) ഉം",
+        "D": "(i) ഉം അല്ല (ii) ഉം അല്ല"
+      }
+    },
+    "11": {
+      "q": "കേരളത്തിലെ താഴെപ്പറയുന്ന സാമൂഹിക പരിഷ്കർത്താക്കളുടെ ജന്മദിനം കാലക്രമത്തിൽ ക്രമീകരിക്കുക :\n(i) പണ്ഡിറ്റ് കെ.പി. കറുപ്പൻ\n(ii) വക്കം മൗലവി\n(iii) സഹോദരൻ അയ്യപ്പൻ\n(iv) വി.ടി. ഭട്ടതിരിപ്പാട്",
+      "opts": {
+        "A": "(ii), (iii), (i), (iv)",
+        "B": "(ii), (i), (iii), (iv)",
+        "C": "(i), (iv), (iii), (ii)",
+        "D": "(i), (iii), (iv), (ii)"
+      }
+    },
+    "12": {
+      "q": "തിരുവിതാംകൂർ മഹാരാജാവ് സ്വാതിതിരുനാളിനെപ്പറ്റി താഴെ പറയുന്നവയിൽ ഏതാണ് ശരിയായത്?\n(i) സ്വാതിതിരുനാളിന്റെ കൊട്ടാരത്തിലെ പ്രശസ്ത സംഗീതജ്ഞനായ മേരുസ്വാമി അറിയപ്പെട്ടിരുന്നത് കോകില കാണ്ഡ.\n(ii) മോഹനകല്യാണി എന്ന രാഗം സൃഷ്ടിച്ചത് സ്വാതി തിരുനാൾ ആണ്.\n(iii) ശുചീന്ദ്രം ക്ഷേത്രത്തിൽ നടത്തിയ സത്യപരീക്ഷ (പരീക്ഷണത്തിലൂടെയുള്ള വിചാരണ) സ്വാതി തിരുനാൾ നിരോധിച്ചു.\n(iv) ത്യാഗരാജ സ്വാമികളുടെ ശിഷ്യനായ കണ്ണയ്യ ഭാഗവതർ സ്വാതിതിരുനാളിന്റെ കൊട്ടാരം പ്രമാണിയായിരുന്നു.",
+      "opts": {
+        "A": "(i), (ii) കൂടാതെ (iii) മാത്രം",
+        "B": "(ii) ഉം (iii) ഉം മാത്രം",
+        "C": "(i) ഉം (iii) ഉം മാത്രം",
+        "D": "എല്ലാം ശരിയാണ് ((i), (ii), (iii), (iv))"
+      }
+    },
+    "17": {
+      "q": "ഹിമാലയൻ പർവതനിരകളുടെ രൂപീകരണത്തിന് കാരണമായ ഭൗമശാസ്ത്ര പ്രക്രിയ?",
+      "opts": {
+        "A": "ഹിമാനികൾ മൂലമുണ്ടാകുന്ന മണ്ണൊലിപ്പ്",
+        "B": "യുറേഷ്യൻ പ്ലേറ്റിന് താഴെയുള്ള പസഫിക് പ്ലേറ്റിന്റെ കീഴടക്കൽ",
+        "C": "ഇന്ത്യൻ പ്ലേറ്റും യുറേഷ്യൻ പ്ലേറ്റും തമ്മിലുള്ള കൂട്ടിമുട്ടൽ",
+        "D": "സമുദ്രത്തിന്റെ മധ്യഭാഗത്തുള്ള അഗ്നിപർവ്വത പ്രവർത്തനം"
+      }
+    },
+    "25": {
+      "q": "ഏതിന്റെ അടിസ്ഥാനത്തിലാണ് ഇന്ത്യയിൽ ഫാസ്റ്റ് ട്രാക്ക് കോടതികൾ സ്ഥാപിച്ചത്?\n(i) 11-ആം ധനകാര്യ കമ്മീഷന്റെ ശുപാർശ\n(ii) ഇന്ത്യൻ രാഷ്ട്രപതിയുടെ ശുപാർശ\n(iii) സുപ്രീം കോടതിയുടെ കൊളീജിയത്തിന്റെ ശുപാർശ",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+      }
+    },
+    "26": {
+      "q": "ഭരണഘടനാ അസംബ്ലി ചർച്ചകളിൽ, \"ഈ ഗ്രാമ റിപ്പബ്ലിക്കുകൾ ഇന്ത്യയുടെ നാശമാണെന്ന് ഞാൻ കരുതുന്നു\". ആരാണ് ഈ അഭിപ്രായം പറഞ്ഞത്?\n(i) കെ.എം. മുൻഷി\n(ii) സർദാർ കെ.എം. പണിക്കർ\n(iii) ഡോ. ബി.ആർ. അംബേദ്കർ",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയെല്ലാം"
+      }
+    },
+    "27": {
+      "q": "സംസ്ഥാന സർക്കാരിന്റെ നിയമോപദേശകൻ അറിയപ്പെടുന്നത് :\n(i) പവർ ഓഫ് അറ്റോർണി\n(ii) അഡ്വക്കേറ്റ് ജനറൽ\n(iii) അറ്റോർണി ജനറൽ",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയെല്ലാം"
+      }
+    },
+    "28": {
+      "q": "താഴെപ്പറയുന്ന കമ്മിറ്റികളെ കാലക്രമത്തിൽ ക്രമീകരിക്കുക :\n(i) ബൽവന്തറായ് മേത്ത കമ്മിറ്റി\n(ii) എൽ.എം. സിംഗ്വി കമ്മിറ്റി\n(iii) അശോക മേത്ത കമ്മിറ്റി",
+      "opts": {
+        "A": "(i), (ii), (iii)",
+        "B": "(iii), (ii), (i)",
+        "C": "(iii), (i), (ii)",
+        "D": "(i), (iii), (ii)"
+      }
+    },
+    "29": {
+      "q": "ഇന്ദിരാഗാന്ധി സർക്കാറിയ കമ്മീഷനെ നിയമിച്ചു. ആരായിരുന്നു അതിന്റെ ചെയർമാൻ?\n(i) രഞ്ജിത്ത് സിംഗ് സർക്കാറിയ\n(ii) ഗുണ സിംഗ് സർക്കാറിയ\n(iii) നാനാവതി സിംഗ് സർക്കാറിയ",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "മേൽപ്പറഞ്ഞവയെല്ലാം"
+      }
+    },
+    "30": {
+      "q": "ലൈംഗിക കുറ്റകൃത്യങ്ങളിൽനിന്ന് കുട്ടികളെ സംരക്ഷിക്കുന്നതിനുള്ള നിയമം, 2012 നിലവിൽ വന്നത് ഇവയെ അടിസ്ഥാനമാക്കിയാണ് :\n(i) ആർട്ടിക്കിൾ 14\n(ii) ആർട്ടിക്കിൾ 21എ\n(iii) ആർട്ടിക്കിൾ 15(3)",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "31": {
+      "q": "ഏത് സാഹചര്യത്തിൽ, മൗലികാവകാശങ്ങളുമായി ബന്ധപ്പെട്ട മൂന്നാം ഭാഗം ഉൾപ്പെടെ ഭരണഘടനയുടെ എല്ലാ ഭാഗങ്ങളും ഭേദഗതി ചെയ്യാനുള്ള പാർലമെന്റിന്റെ അധികാരം ഉയർത്തിപ്പിടിച്ചുകൊണ്ട് സുപ്രീം കോടതി അതിന്റെ മുൻ തീരുമാനങ്ങൾ നേരിയ ഭൂരിപക്ഷത്തിൽ റദ്ദാക്കി :\n(i) കേശവാനന്ത ഭാരതി കേസ്\n(ii) ഗോലക് നാഥ് കേസ്\n(iii) മിനർവ മിൽസ് കേസ്",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "32": {
+      "q": "കേരള നിയമസഭയിലെ ആദ്യത്തെ സ്പീക്കറും ഡെപ്യൂട്ടി സ്പീക്കറും ആരാണ്?\n(i) സി.എച്ച്. മുഹമ്മദ് കോയ\n(ii) ഒ.കെ. ആയിഷ ബായി\n(iii) ശങ്കര നാരായണൻ തമ്പി\n(iv) കെ.എം. സീതി സാഹിബ്",
+      "opts": {
+        "A": "(i) ഉം (iii) ഉം മാത്രം",
+        "B": "(ii) ഉം (iii) ഉം മാത്രം",
+        "C": "(iii) ഉം (iv) ഉം മാത്രം",
+        "D": "(ii) ഉം (iv) ഉം മാത്രം"
+      }
+    },
+    "33": {
+      "q": "ആർട്ടിക്കിൾ 326 അനുസരിച്ച് താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി :\n(i) യൂണിവേഴ്സൽ അഡൾട്ട് ഫ്രാഞ്ചൈസിയുടെ അടിസ്ഥാന തത്വം\n(ii) മുതിർന്നവരുടെ വോട്ടവകാശത്തിന്റെ അടിസ്ഥാനത്തിൽ ജനസഭയിലേക്കുള്ള തിരഞ്ഞെടുപ്പ്\n(iii) മുതിർന്നവരുടെ വോട്ടവകാശത്തിന്റെ അടിസ്ഥാനത്തിൽ നിയമസഭയിലേക്കുള്ള തിരഞ്ഞെടുപ്പ്",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(i) ഉം (ii) ഉം മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "34": {
+      "q": "_________ ൽ പരാമർശിച്ചിരിക്കുന്ന \"ഇന്ത്യയുടെ പരമാധികാരത്തിന്റെയും അഖണ്ഡതയുടെയും\" താൽപ്പര്യാർത്ഥം മൗലികാവകാശങ്ങൾക്ക് സംസാര സ്വാതന്ത്ര്യത്തിനും ആവിഷ്കാര സ്വാതന്ത്ര്യത്തിനും അനുവദനീയമായ ന്യായമായ നിയന്ത്രണങ്ങളുണ്ട് :\n(i) ആർട്ടിക്കിൾ 12(2)\n(ii) ആർട്ടിക്കിൾ 19(2)\n(iii) ആർട്ടിക്കിൾ 18(1)",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "35": {
+      "q": "എൽ. ചന്ദ്രകുമാർ കേസിൽ (1997) സ്ഥാപിച്ച വിധി :\n(i) ട്രിബ്യൂണലുകൾ സുപ്രീം കോടതിക്കും ഹൈക്കോടതികൾക്കും പകരമല്ല, എന്നാൽ അവയുടെ പ്രവർത്തനങ്ങൾ അനുബന്ധമാണ്.\n(ii) ട്രിബ്യൂണലുകളുടെ തീരുമാനങ്ങൾ ഹൈക്കോടതിയുടെ ഡിവിഷൻ ബെഞ്ചിന് മുമ്പാകെ സൂക്ഷ്മപരിശോധനയ്ക്ക് വിധേയമാണ്.\n(iii) ഇത് ആർട്ടിക്കിൾ 323A, 323B യുടെ സാധുത സ്ഥാപിച്ചു.",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "36": {
+      "q": "ഒരു ഇന്റീരിയർ കോടതിയുടെയോ ജുഡീഷ്യൽ അല്ലെങ്കിൽ അർദ്ധ-ജുഡീഷ്യൽ ശേഷിയിൽ പ്രവർത്തിക്കുന്ന ഒരു ബോഡിയുടെയോ രേഖകൾ ആവശ്യപ്പെടുന്നതിനുള്ള ഒരു സുപ്പീരിയർ കോടതിയുടെ ഒരു പ്രത്യേക റിട്ട് ആണ് :\n(i) ഹേബിയസ് കോർപ്പസ്\n(ii) മാൻഡമസ്\n(iii) സെർട്ടിയോററി\n(iv) ക്വോ-വാറൻറോ",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+      }
+    },
+    "37": {
+      "q": "ഇന്ത്യൻ ഭരണഘടനയുടെ ആർട്ടിക്കിൾ 315 സംബന്ധിച്ച ശരിയായ പ്രസ്താവനകൾ കണ്ടെത്തുക :\n(i) യൂണിയന് വേണ്ടി ഒരു യൂണിയൻ പബ്ലിക് സർവീസ് കമ്മീഷൻ ഉണ്ടായിരിക്കും.\n(ii) രണ്ടോ അതിലധികമോ സംസ്ഥാനങ്ങൾ, ആ സംസ്ഥാനങ്ങളുടെ ഗ്രൂപ്പിനായി ഒരു പബ്ലിക് സർവീസ് കമ്മീഷൻ ഉണ്ടായിരിക്കുമെന്ന് സമ്മതിച്ചേക്കാം.\n(iii) പബ്ലിക് സർവീസ് കമ്മീഷനിലെ ഒരു അംഗം ആറ് വർഷത്തേക്ക് അധികാരത്തിലായിരിക്കും.",
+      "opts": {
+        "A": "(i) ഉം (ii) ഉം മാത്രം",
+        "B": "(ii) ഉം (iii) ഉം മാത്രം",
+        "C": "(iii) ഉം (i) ഉം മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "38": {
+      "q": "73-ആം ഭേദഗതി നിയമങ്ങൾ ചേർത്തു :\n(i) പഞ്ചായത്ത് രാജ് സ്ഥാപനങ്ങൾക്ക് ഭരണഘടനാ പദവി\n(ii) ഇത് 11-ആം ഷെഡ്യൂൾ ഭരണഘടനയിൽ ചേർത്തു\n(iii) നിയമം ഭരണഘടനയുടെ ഭാഗം IX ചേർത്തു",
+      "opts": {
+        "A": "(i) ഉം (ii) ഉം മാത്രം",
+        "B": "(ii) ഉം (iii) ഉം മാത്രം",
+        "C": "(i) ഉം (iii) ഉം മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "39": {
+      "q": "ആർട്ടിക്കിൾ 350 ബി നൽകുന്നു :\n(i) രാഷ്ട്രപതിക്ക് ഭാഷാ ന്യൂനപക്ഷങ്ങൾക്കായി ഒരു പ്രത്യേക ഓഫീസറെ നിയമിക്കാം\n(ii) ഭാഷാ ന്യൂനപക്ഷങ്ങൾക്കായുള്ള കമ്മീഷണർ രാജ്യസഭയ്ക്ക് ഒരു റിപ്പോർട്ട് അയച്ചു\n(iii) ഭാഷാ ന്യൂനപക്ഷ കമ്മീഷണർ ഭാഷാപരമായ കാര്യങ്ങളിൽ രാഷ്ട്രപതിക്ക് റിപ്പോർട്ട് ചെയ്യുന്നു",
+      "opts": {
+        "A": "(i) ഉം (ii) ഉം മാത്രം",
+        "B": "(ii) ഉം (iii) ഉം മാത്രം",
+        "C": "(i) ഉം (iii) ഉം മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "40": {
+      "q": "2024 ഒക്ടോബർ 4-ന്, ഇന്ത്യൻ ഭരണഘടനയുടെ 23-ആം ആർട്ടിക്കിൾ ലംഘിക്കുന്ന ജാതി വേർതിരിവ് ഇന്ത്യൻ ജയിലിൽ നിലനിൽക്കുന്നുണ്ടെന്ന് സുപ്രീം കോടതി കണ്ടെത്തി, അവ :\n(i) അധ്വാനത്തെ തരംതാഴ്ത്തുന്നു\n(ii) അടിച്ചമർത്തൽ രീതികൾ നിർബന്ധിത ജോലിക്കെതിരായ അവകാശത്തെ ലംഘിക്കുന്നു\n(iii) ആർട്ടിക്കിൾ 17 ന്റെ ലംഘനം",
+      "opts": {
+        "A": "(i) ഉം (ii) ഉം മാത്രം",
+        "B": "(ii) ഉം (iii) ഉം മാത്രം",
+        "C": "(i) ഉം (iii) ഉം മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "41": {
+      "q": "ഇന്ത്യൻ ഭരണഘടനയുടെ 104-ആം ഭേദഗതി അവതരിപ്പിച്ചു :\n(i) പാർലമെന്റിലെയും സംസ്ഥാന നിയമസഭകളിലെയും SC, ST സംവരണ സീറ്റുകളുടെ സമയപരിധി നീട്ടി\n(ii) EWS-നുള്ള സംവരണം\n(iii) ലോക്സഭയിലും സംസ്ഥാന നിയമസഭകളിലും ആംഗ്ലോ-ഇന്ത്യൻ കമ്മ്യൂണിറ്റിയുടെ സംവരണ സീറ്റുകൾ നീക്കം ചെയ്തു",
+      "opts": {
+        "A": "(i) ഉം (iii) ഉം മാത്രം",
+        "B": "(i) ഉം (ii) ഉം മാത്രം",
+        "C": "(iii) ഉം (ii) ഉം മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "42": {
+      "q": "ഇന്ത്യൻ പ്രസിഡന്റുമായി ബന്ധപ്പെട്ട് താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി?\n(i) രാഷ്ട്രപതി ലോക്സഭാ സ്പീക്കർക്ക് രാജിക്കത്ത് സമർപ്പിച്ചു\n(ii) രാഷ്ട്രപതി തന്റെ രാജിക്കത്ത് ഇന്ത്യയുടെ ഉപരാഷ്ട്രപതിക്ക് സമർപ്പിച്ചു\n(iii) അദ്ദേഹത്തെ അധികാരത്തിൽ നിന്ന് നീക്കം ചെയ്യുന്നത് ഭരണഘടനയുടെ 61-ആം ആർട്ടിക്കിളിൽ നിർദ്ദേശിച്ചിട്ടുള്ള നടപടിക്രമങ്ങൾക്കനുസൃതമായിരിക്കണം",
+      "opts": {
+        "A": "(i) ഉം (iii) ഉം മാത്രം",
+        "B": "(ii) ഉം (iii) ഉം മാത്രം",
+        "C": "(i) ഉം (ii) ഉം മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞ എല്ലാം ((i), (ii), (iii))"
+      }
+    },
+    "43": {
+      "q": "ഇന്ത്യയുടെ പതിനാറാം ധനകാര്യ കമ്മീഷൻ അധ്യക്ഷനെ കണ്ടെത്തുക?\n(i) ആനി ജോർജ്ജ് മാത്യു\n(ii) അജയ് നാരായൺ ഝാ\n(iii) ഡോ. അരവിന്ദ് പനഗരിയ",
+      "opts": {
+        "A": "(i) മാത്രം",
+        "B": "(ii) മാത്രം",
+        "C": "(iii) മാത്രം",
+        "D": "(ii) ഉം (iii) ഉം മാത്രം"
+      }
+    },
+    "49": {
+      "q": "PHEIC എന്താണ് സൂചിപ്പിക്കുന്നത്?",
+      "opts": {
+        "A": "പോപ്പുലേഷൻ ഹെൽത്ത് ആൻഡ് എൻവിറോൺമെന്റൽ ഇംപാക്ട് കമ്മിറ്റി",
+        "B": "പബ്ലിക് ഹെൽത്ത് ഇവാല്വേഷൻ ആൻഡ് ഇൻസിഡന്റ് കൺട്രോൾ",
+        "C": "പ്രിവന്റീവ് ഹെൽത്ത് ആൻഡ് എമർജൻസി ഇൻഫർമേഷൻ സെന്റർ",
+        "D": "പബ്ലിക് ഹെൽത്ത് എമർജൻസി ഓഫ് ഇന്റർനാഷണൽ കൺസേൺ"
+      }
+    },
+    "57": {
+      "q": "ഫോട്ടോഇലക്ട്രിക് ഇഫക്റ്റിന്റെ കാര്യത്തിൽ, ഒരു ലോഹത്തിൽ പ്രകാശത്തിന്റെ ആവൃത്തി വർദ്ധിപ്പിച്ചാൽ, ഫലം :\n(i) ഫോട്ടോ ഇലക്ട്രോണുകളുടെ ഗതികോർജ്ജത്തിന്റെ വർദ്ധനവ്\n(ii) ലോഹത്തിന്റെ വർക്ക് പ്രവർത്തനത്തിലെ വർദ്ധനവ്\n(iii) ഫോട്ടോ ഇലക്ട്രോണുകളുടെ എണ്ണത്തിൽ വർദ്ധനവ്\n(iv) നിർത്താനുള്ള സാധ്യതയുടെ വർദ്ധനവ്\nശരിയായ പ്രസ്താവന(കൾ) തിരഞ്ഞെടുക്കുക :",
+      "opts": {
+        "A": "(i) മാത്രമാണ് ശരി",
+        "B": "(ii) മാത്രമാണ് ശരി",
+        "C": "(i) ഉം (iii) ഉം ശരിയാണ്",
+        "D": "(i) ഉം (iv) ഉം ശരിയാണ്"
+      }
+    },
+    "58": {
+      "q": "വായുവിലെ ശബ്ദത്തിന്റെ വേഗത സംബന്ധിച്ച് ശരിയായ പ്രസ്താവന(കൾ) തിരഞ്ഞെടുക്കുക :\n(i) താപനില വർദ്ധിക്കുന്നതിനനുസരിച്ച് വർദ്ധിക്കുന്നു.\n(ii) മർദ്ദം കൂടുന്നതിനനുസരിച്ച് കുറയുന്നു.\n(iii) സമ്മർദ്ദത്തിൽ നിന്ന് സ്വതന്ത്രമാണ്.\n(iv) സാന്ദ്രത കൂടുന്നതിനനുസരിച്ച് വർദ്ധിക്കുന്നു.",
+      "opts": {
+        "A": "(i) ഉം (iii) ഉം ശരിയാണ്",
+        "B": "(i) ഉം (iv) ഉം ശരിയാണ്",
+        "C": "(i), (ii), (iii) എന്നിവ ശരിയാണ്",
+        "D": "(i), (ii), (iv) എന്നിവ ശരിയാണ്"
+      }
+    },
+    "59": {
+      "q": "ഭാരമുള്ള വസ്തുക്കളെ ഉയർത്താൻ ഉപയോഗിക്കുന്ന ഉപകരണമായ ഹൈഡ്രോളിക് ലിഫ്റ്റിന്റെ പ്രവർത്തന തത്വം _________ അടിസ്ഥാനമാക്കിയുള്ളതാണ് :",
+      "opts": {
+        "A": "ആർക്കിമിഡീസ് തത്വം",
+        "B": "ബെർണോലിയുടെ സമവാക്യം",
+        "C": "പാസ്കലിന്റെ നിയമം",
+        "D": "ബ്യൂയൻസി"
+      }
+    },
+    "61": {
+      "q": "പട്ടികയിൽ നിന്ന് ശരിയായ കോമ്പിനേഷൻ തിരഞ്ഞെടുക്കുക :\nപ്രശ്നം | ജോലി\n(i) ഒരു ചെരിഞ്ഞ തലം താഴേക്ക് തെറിക്കുന്ന ബോഡി ഘർഷണ ബലം ചെയ്യുന്ന ജോലി | (1) പൂജ്യം\n(ii) പ്രയോഗിച്ച ബലത്തിന്റെ ദിശയിലേക്ക് ഒരു മേശ തള്ളിക്കൊണ്ട് ഒരാൾ ചെയ്യുന്ന ജോലി | (2) പോസിറ്റീവ്\n(iii) ചലിക്കുന്ന ചാർജുള്ള കണികയിൽ കാന്തികക്ഷേത്രം നടത്തുന്ന പ്രവർത്തനം | (3) നെഗറ്റീവ്",
+      "opts": {
+        "A": "(i) – (1); (ii) – (2); (iii) – (3)",
+        "B": "(i) – (3); (ii) – (2); (iii) – (1)",
+        "C": "(i) – (2); (ii) – (3), (iii) – (1)",
+        "D": "(i) – (2); (ii) – (1), (iii) – (3)"
+      }
+    },
+    "69": {
+      "q": "ഗ്രീൻ കെമിസ്ട്രിയെ സംബന്ധിച്ച് താഴെ പറയുന്നവയിൽ ഏതാണ് ശരി?",
+      "opts": {
+        "A": "അപകടകരമായ വസ്തുക്കളുടെ ഉപയോഗം അല്ലെങ്കിൽ ഉൽപാദനം ഇല്ലാതാക്കുക",
+        "B": "രാസവസ്തുക്കളുടെയും അനുബന്ധ ഉൽപന്നങ്ങളുടെയും നിർമ്മാണത്തിലെ മാലിന്യങ്ങൾ കുറയ്ക്കുക",
+        "C": "യഥാർത്ഥ ലോക പാരിസ്ഥിതിക പ്രശ്നങ്ങൾക്ക് നൂതനമായ ശാസ്ത്രീയ പരിഹാരങ്ങൾ പ്രയോഗിക്കുന്നു",
+        "D": "മുകളിൽ പറഞ്ഞിരിക്കുന്ന എല്ലാ പ്രസ്താവനകളും ശരിയാണ്"
+      }
+    },
+    "70": {
+      "q": "സുസ്ഥിര ഊർജ്ജ സ്രോതസ്സായി ഹൈഡ്രജന്റെ ആവശ്യകത വർദ്ധിക്കുന്നതിനുള്ള പ്രധാന കാരണങ്ങളിലൊന്ന് എന്താണ്?",
+      "opts": {
+        "A": "സുലഭമായി കിട്ടാവുന്ന ഏറ്റവും വിലകുറഞ്ഞ ഊർജ്ജ സ്രോതസ്സാണിത്",
+        "B": "ഫോസിൽ ഇന്ധനങ്ങളെ ആശ്രയിക്കുന്നത് കുറയ്ക്കുന്നതിലൂടെ പുനരുപയോഗിക്കാവുന്ന സ്രോതസ്സുകളിൽ നിന്ന് ഇത് ഉത്പാദിപ്പിക്കാൻ കഴിയും",
+        "C": "ഇതിന് ഊർജ്ജത്തിന്റെ ഉള്ളടക്കം ഇല്ല, മാത്രമല്ല ഇത് വ്യാവസായിക ആവശ്യങ്ങൾക്കായി മാത്രം ഉപയോഗിക്കുന്നു",
+        "D": "ഇലക്ട്രിക് വാഹനങ്ങൾക്കുള്ള ബാറ്ററികളിലാണ് ഇത് പ്രാഥമികമായി ഉപയോഗിക്കുന്നത്"
+      }
+    },
+    "72": {
+      "q": "അരുണിന് 80 ദിവസം കൊണ്ട് ഒരു ജോലി ചെയ്യാൻ കഴിയും. അവൻ 10 ദിവസം അതിൽ ജോലി ചെയ്യുന്നു, തുടർന്ന് ബാക്കിയുള്ള ജോലി അനിൽ മാത്രം 42 ദിവസം കൊണ്ട് പൂർത്തിയാക്കുന്നു. അരുണും അനിലും ചേർന്ന് ജോലി ചെയ്താൽ എത്ര സമയത്തിനുള്ളിൽ ജോലി പൂർത്തിയാക്കും?",
+      "opts": {
+        "A": "30",
+        "B": "48",
+        "C": "42",
+        "D": "60"
+      }
+    },
+    "74": {
+      "q": "താഴെ തന്ന സമവാക്യം ശരിയാക്കുന്നതിന് ഏതൊക്കെ ചിഹ്നങ്ങൾ പരസ്പര മാറ്റം ചെയ്യണം?\n100 + 100 × 50 – 2 ÷ 3 = 51",
+      "opts": {
+        "A": "– ഉം × ഉം",
+        "B": "+ ഉം ÷ ഉം",
+        "C": "+ ഉം × ഉം",
+        "D": "+ ഉം – ഉം"
+      }
+    },
+    "75": {
+      "q": "താഴെപ്പറയുന്ന ശ്രേണിയിൽ ഉൾപ്പെടാത്ത നമ്പർ തിരിച്ചറിയുക :\n2, 6, 14, 30, 62, 126, 250",
+      "opts": {
+        "A": "14",
+        "B": "62",
+        "C": "126",
+        "D": "250"
+      }
+    },
+    "76": {
+      "q": "2002 ജൂൺ 4 ആഴ്ചയിലെ ദിവസം ഏതാണ്?",
+      "opts": {
+        "A": "ഞായറാഴ്ച",
+        "B": "തിങ്കളാഴ്ച",
+        "C": "ചൊവ്വാഴ്ച",
+        "D": "ബുധനാഴ്ച"
+      }
+    },
+    "77": {
+      "q": "(25√5)ˣ = (∛5)ˣ⁺¹, x തുല്യമായത് ഏതാണ്?",
+      "opts": {
+        "A": "1/5",
+        "B": "2/13",
+        "C": "2/15",
+        "D": "5/3"
+      }
+    },
+    "81": {
+      "q": "Neither food nor water –––––––––– to be found there. Fill in the blank space\n(i) were\n(ii) was\n(iii) have\n(iv) none of the above",
+      "opts": {
+        "A": "(i)",
+        "B": "(iii)",
+        "C": "(ii)",
+        "D": "(iv)"
+      }
+    },
+    "82": {
+      "q": "Locate the synonym of sesquipedalian from the following :\n(i) Short tempered\n(ii) One who loves cycling\n(iii) Using pompous language\n(iv) One who writes lengthy poem",
+      "opts": {
+        "A": "(i)",
+        "B": "(iii)",
+        "C": "(ii)",
+        "D": "(iv)"
+      }
+    },
+    "83": {
+      "q": "Antonym of clockwise is :\n(i) inclockwise\n(ii) unclockwise\n(iii) counter clockwise\n(iv) none of the above",
+      "opts": {
+        "A": "(iv)",
+        "B": "(i)",
+        "C": "(iii)",
+        "D": "(ii)"
+      }
+    },
+    "84": {
+      "q": "Identify the correct spelling?\n(i) inveterate\n(ii) invertarate\n(iii) invetarate\n(iv) inverterate",
+      "opts": {
+        "A": "(iv)",
+        "B": "(ii)",
+        "C": "(iii)",
+        "D": "(i)"
+      }
+    },
+    "85": {
+      "q": "Identify the meaning of the italicized words.\nHe will never __set the Thames on fire__\n(i) think deeply\n(ii) get ruined\n(iii) achieve something unusually good\n(iv) None of the above",
+      "opts": {
+        "A": "(iii)",
+        "B": "(i)",
+        "C": "(ii)",
+        "D": "(iv)"
+      }
+    },
+    "86": {
+      "q": "Add proper question tag from the following options.\nNone of those customers were happy, ––––––––––?\n(i) isn’t it?\n(ii) were they?\n(iii) hasn’t it?\n(iv) weren’t they?",
+      "opts": {
+        "A": "(iii)",
+        "B": "(i)",
+        "C": "(iv)",
+        "D": "(ii)"
+      }
+    },
+    "87": {
+      "q": "Convert the following statement into indirect speech.\nHe said, “Let us wait for the award”.\n(i) He tells us to wait for the award\n(ii) He tells him to wait for the award\n(iii) He proposes that he should wait for the award\n(iv) He proposed that they should wait for the award",
+      "opts": {
+        "A": "(iv)",
+        "B": "(i)",
+        "C": "(ii)",
+        "D": "(iii)"
+      }
+    },
+    "88": {
+      "q": "Choose the correct preposition from the following.\nThe public are cautioned –––––––––– pickpockets\n(i) of\n(ii) against\n(iii) about\n(iv) on",
+      "opts": {
+        "A": "(i)",
+        "B": "(ii)",
+        "C": "(iv)",
+        "D": "(iii)"
+      }
+    },
+    "89": {
+      "q": "I speak the truth. I am not afraid of it.\nCombine the sentences using infinitive\n(i) I am not afraid to speak the truth\n(ii) I am not afraid of speaking the truth\n(iii) I speak the truth as I am not afraid of it\n(iv) None of the above",
+      "opts": {
+        "A": "(iv)",
+        "B": "(ii)",
+        "C": "(iii)",
+        "D": "(i)"
+      }
+    },
+    "90": {
+      "q": "Time we live ought not to be computed by number of years, but by use that has been made of them. Insert articles where necessary :\n(i) The, the\n(ii) The, the, the\n(iii) A, the, the\n(iv) A, the",
+      "opts": {
+        "A": "(i)",
+        "B": "(iii)",
+        "C": "(ii)",
+        "D": "(iv)"
+      }
+    },
+    "93": {
+      "q": "താഴെപ്പറയുന്നവയിൽ ശരിയായവ തിരഞ്ഞെടുക്കുക :\n(i) ക്രമേണ – കുറേനാൾ കഴിയുമ്പോൾ\n(ii) ക്രമപ്പെടുത്തുക - ക്രമത്തിലാക്കുക\n(iii) ക്രമികം – ക്രമമില്ലാത്ത വിധത്തിൽ\n(iv) ക്രമാൽ - ബലം പ്രയോഗിച്ച്",
+      "opts": {
+        "A": "(i), (iii) മാത്രം",
+        "B": "(i), (ii) മാത്രം",
+        "C": "(iii), (iv) മാത്രം",
+        "D": "(i) മാത്രം"
+      }
+    },
+    "8": {
+      "q": "ഫ്രഞ്ച് വിപ്ലവകാലത്തെ നേതാക്കളുടെ അഭിപ്രായങ്ങളോ ഉദ്ധരണികളോ പരിഗണിക്കുമ്പോൾ താഴെപ്പറയുന്ന ശ്രേണികളിൽ ഏതാണ് ശരിയല്ല?",
+      "opts": {
+        "A": "\"ഓ! സ്വാതന്ത്ര്യം, നിങ്ങളുടെ പേരിൽ എന്ത് കുറ്റകൃത്യങ്ങൾ നടക്കുന്നു\" : മാഡം റോളണ്ട്",
+        "B": "\"ഒരു ഭ്രാന്തൻ നായ! ഞാൻ ആയിരിക്കാം! എന്നാൽ എന്നെ തിരഞ്ഞെടുക്കൂ, സ്വേച്ഛാധിപത്യവും പദവിയും എന്റെ കടിയേറ്റ് മരിക്കും\" : കോംടെ ഡി മിറാബ്യൂ",
+        "C": "\"ഭീകരത നീതി മാത്രമാണ്, കൂടുതൽ ഒഴിച്ചുകൂടാനാവാത്തതും അതിനാൽ പുണ്യത്തിന്റെ യഥാർത്ഥ കുട്ടിയും\" : മാക്സിമിലിയൻ റോബ്സ്പിയർ",
+        "D": "“ഫ്രാൻസിന് മാത്രമല്ല, റൂസോയുടെ തത്വങ്ങൾക്കനുസൃതമായി നമുക്ക് മുഴുവൻ ലോകത്തിന്റെയും ഒരു സ്വർഗം ഉണ്ടാക്കാം”: ജീൻ പോൾ മറാട്ട്"
+      }
+    },
+    "60": {
+      "q": "ഗുരുത്വാകർഷണ ബലത്തിന്റെ കാര്യത്തിൽ താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരിയല്ല?",
+      "opts": {
+        "A": "ഇത് പ്രകൃതിയിലെ ഏറ്റവും ശക്തമായ ശക്തിയാണ്",
+        "B": "ഇത് വസ്തുക്കളുടെ പിണ്ഡത്തിന്റെ ഗുണനത്തിന് ആനുപാതികമാണ്",
+        "C": "ഇത് എല്ലായ്പ്പോഴും ആകർഷകമാണ്",
+        "D": "ഇത് സൂപ്പർപോസിഷൻ തത്വം അനുസരിക്കുന്നു"
+      }
+    },
+    "79": {
+      "q": "A, B, C, D, E, F എന്നിങ്ങനെ 6 അംഗങ്ങൾ അടങ്ങുന്നതാണ് ഒരു കുടുംബം, അതായത് B, C യുടെ മകനാണ്, എന്നാൽ C, B യുടെ അമ്മയല്ല, A, C എന്നിവർ ഭാര്യാഭർത്താക്കന്മാരാണ്. E, C യുടെ സഹോദരനാണ്. D, A യുടെ മകളാണ്. F, A യുടെ സഹോദരനാണ്. ആരാണ് C യുടെ അളിയൻ?",
+      "opts": {
+        "A": "B",
+        "B": "D",
+        "C": "E",
+        "D": "F"
+      }
+    }
+  },
+  "123-2022": {
+    "2": {
+      "q": "ചേരുംപടി ചേർക്കുക.\ni. ബിപിൻ ചന്ദ്രപാൽ – സഞ്ജീവിനി\nii. അരവിന്ദഘോഷ് – ന്യൂ ഇന്ത്യ\niii. ബ്രഹ്മോബന്ദാബ് ഉപാധ്യായ – ബന്ദേ മാതരം\niv. കൃഷ്ണകുമാർ മിത്ര – സന്ധ്യ",
+      "opts": {
+        "A": "i – ന്യൂ ഇന്ത്യ, ii – ബന്ദേ മാതരം, iii – സഞ്ജീവിനി, iv – സന്ധ്യ",
+        "B": "i – ന്യൂ ഇന്ത്യ, ii – ബന്ദേ മാതരം, iii – സന്ധ്യ, iv – സഞ്ജീവിനി",
+        "C": "i – ബന്ദേ മാതരം, ii – ന്യൂ ഇന്ത്യ, iii – സഞ്ജീവിനി, iv – സന്ധ്യ",
+        "D": "i – ന്യൂ ഇന്ത്യ, ii – സന്ധ്യ, iii – സഞ്ജീവിനി, iv – ബന്ദേ മാതരം"
+      }
+    },
+    "3": {
+      "q": "ഫ്രഞ്ച് വിപ്ലവത്തെ കുറിച്ച് താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ഏത്/ഏതൊക്കെ പ്രസ്താവന/കൾ ആണ് ശരി ?\ni. കേന്ദ്രീകൃതമായ ഭരണ പ്രക്രിയ നടപ്പിലാക്കാൻ ഉള്ള രാജാവിന്റെ കഴിവ് കേട്.\nii. നോബിൾസ് ഓഫ് ദി റോബും നോബിൾസ് ഓഫ് ദി സ്വോർഡ് തമ്മിലുള്ള പ്രശ്നങ്ങൾ.\niii. ചെറുകിട കർഷകർ, ബാനലിറ്റസ് എന്ന ഫീസ് നൽകേണ്ടതാണ്.\niv. ഫിസിയോക്രാട്സ്, മോണാർക്കിയൽ അബ്സൊല്യൂടിസത്തിനു എതിരായിരുന്നു.",
+      "opts": {
+        "A": "i ഉം iv ഉം മാത്രം",
+        "B": "i ഉം iii ഉം മാത്രം",
+        "C": "ii ഉം iii ഉം മാത്രം",
+        "D": "എല്ലാം (i, ii, iii, iv)"
+      }
+    },
+    "6": {
+      "q": "ഹഗറിയുടെ ആദ്യ വനിതാ രാഷ്ട്രപതി ആരാണ് ?",
+      "opts": {
+        "A": "കറ്റാലിന് നോവക്",
+        "B": "ആൻഡ്രിയ മാഗർ",
+        "C": "ആൻ റാട്കോ",
+        "D": "വലറിയ ബെൻകെ"
+      }
+    },
+    "8": {
+      "q": "താഴെപ്പറയുന്നവയിൽ ഏതാണ് ശരിയായി പൊരുത്തപ്പെടാത്തത് ?\na. പ്രാഥമിക തരംഗം : കംപ്രഷൻ അല്ലെങ്കിൽ അപൂർവ തരംഗങ്ങൾ\nb. ദ്വിതീയ തരംഗം : വികല തരംഗം\nc. ഉപരിതല തരംഗം : രേഖാംശ തരംഗങ്ങൾ\nd. റെയ്ലീ തരംഗങ്ങൾ : 1887",
+      "opts": {
+        "A": "a യും b യും മാത്രം",
+        "B": "d മാത്രം",
+        "C": "c മാത്രം",
+        "D": "c യും d യും മാത്രം"
+      }
+    },
+    "15": {
+      "q": "ലിസ്റ്റ് – I (സ്ഥാപനം), ലിസ്റ്റ് – II (സെക്ടർ) എന്നിവ താരതമ്യപ്പെടുത്തി ചുവടെ നൽകിയിരിക്കുന്ന കോഡുകളിൽ നിന്ന് ഈ ചോദ്യങ്ങൾക്കുള്ള ശരിയായ ഉത്തരങ്ങൾ തിരഞ്ഞെടുക്കുക.\nലിസ്റ്റ് – I | ലിസ്റ്റ് – II\na. FITCH | 1. ടൂറിസം വ്യവസായം\nb. IFCI | 2. ക്രെഡിറ്റ് റേറ്റിംഗ്\nc. TFCI | 3. വെഞ്ച്വർ ക്യാപിറ്റൽ\nd. CCIL | 4. സർക്കാർ സെക്യൂരിറ്റികൾ",
+      "opts": {
+        "A": "a-1, b-4, c-3, d-2",
+        "B": "a-2, b-3, c-1, d-4",
+        "C": "a-4, b-3, c-1, d-2",
+        "D": "a-4, b-2, c-1, d-3"
+      }
+    },
+    "18": {
+      "q": "ഫെയിം ഇന്ത്യ സ്കീമുമായി ബന്ധപ്പെട്ട് താഴെപ്പറയുന്നവ പരിഗണിക്കുക.\nതാഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് ശരി ?\ni. പദ്ധതിയുടെ ആദ്യ ഘട്ടം 2015-ൽ ആരംഭിച്ചു.\nii. FAME എന്നത് ഫാസ്റ്റർ അപ്രോപ്രിയേഷൻ ആന്റ് മാനുഫാക്ചറിങ് ഓഫ് ഹൈബ്രിഡ് ആന്റ് ഇലക്ട്രിക് വെഹിക്കിൾ എന്ന് സൂചിപ്പിക്കുന്നു.\niii. ഘന വ്യവസായ മന്ത്രാലയമാണ് പദ്ധതി നടപ്പിലാക്കിയത്.\niv. പദ്ധതിയുടെ രണ്ടാം ഘട്ടം 2019 ഏപ്രിൽ 1 മുതൽ മൂന്ന് വർഷത്തേക്ക് നടപ്പിലാക്കുന്നു.",
+      "opts": {
+        "A": "i, iv എന്നിവ മാത്രം",
+        "B": "ii, iii എന്നിവ മാത്രം",
+        "C": "i, iii, iv എന്നിവ മാത്രം",
+        "D": "iii, iv എന്നിവ മാത്രം"
+      }
+    },
+    "29": {
+      "q": "പൊതുജനങ്ങൾക്ക് ഡിജിറ്റൽ സേവനങ്ങൾ എത്തിക്കുന്നതിനും ഡിജിറ്റൽ ഉൾപ്പെടുത്തൽ വർധിപ്പിക്കുന്നതിനുമായി വിഭാവനം ചെയ്ത കോമൺ സർവീസ് സെന്ററുകളുടെ (CSC) ശൃംഖലയായി 2002-ൽ അക്ഷയ പദ്ധതി കേരളത്തിൽ ആരംഭിച്ചു. താഴെപ്പറയുന്നവയിൽ ഏതാണ് അക്ഷയ പദ്ധതിയുടെ ലക്ഷ്യങ്ങളോട് കൂടുതൽ അടുത്ത് നിൽക്കുന്നത് ?\ni. സർക്കാരും ഭരണകൂടവും തമ്മിലുള്ള ബന്ധം പരിവർത്തനം ചെയ്യുന്നതിനുള്ള മികച്ച സേവനങ്ങൾ നിർമ്മിക്കുന്നതിനും വിവരവും ആശയവിനിമയ സാങ്കേതികവിദ്യയും (ICT) പ്രയോജനപ്പെടുത്തുക.\nii. പൊതുസേവനത്തിന്റെ പ്രധാന മേഖലകളിലുടനീളം ഗവൺമെന്റ് അതിന്റെ ഡെലിവറി മുൻഗണനകൾ കൈവരിക്കുന്നുവെന്ന് ഉറപ്പാക്കാൻ.\niii. സമ്പദ്വ്യവസ്ഥയിലെ ഡിജിറ്റൽ കഴിവുകൾക്കായുള്ള നിലവിലെയും ഭാവിയിലെയും ആവശ്യം മനസ്സിലാക്കാൻ.\niv. കേരളത്തിലെ യുവാക്കൾക്ക് ICT കഴിവുകൾ നൽകാനും വ്യവസായത്തിനുള്ള അവരുടെ തൊഴിലവസരങ്ങൾ മെച്ചപ്പെടുത്താനും.",
+      "opts": {
+        "A": "i ഉം ii ഉം iii ഉം മാത്രം",
+        "B": "ii ഉം iii ഉം iv ഉം മാത്രം",
+        "C": "i ഉം iii ഉം iv ഉം മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം (i, ii, iii, iv)"
+      }
+    },
+    "30": {
+      "q": "ചട്ടങ്ങൾ, നിയമങ്ങൾ, ഉപനിയമങ്ങൾ മുതലായവ ഉണ്ടാക്കുന്നതിനുള്ള അധികാരങ്ങൾ ഭരണഘടന നൽകുന്നതോ നിയമനിർമ്മാണ സഭയോ നിയുക്തമോ ഏൽപ്പിച്ചതോ എന്ന് പരിശോധിച്ച് നിയമസഭയിൽ റിപ്പോർട്ട് ചെയ്യാൻ കേരള നിയമസഭയിലെ താഴെപ്പറയുന്നവയിൽ ഏതെല്ലാം നിയമസഭാ സമിതികൾക്ക് അധികാരമുണ്ട് അല്ലെങ്കിൽ സംസ്ഥാന സർക്കാരിനെക്കുറിച്ചുള്ള പാർലമെന്റ് അത്തരം പ്രതിനിധി സംഘത്തിനുള്ളിൽ ശരിയായി പ്രയോഗിക്കുന്നു ?",
+      "opts": {
+        "A": "ബിസിനസ് അഡ്വൈസറി കമ്മിറ്റി",
+        "B": "പബ്ലിക് അണ്ടർടേക്കിംഗ് കമ്മിറ്റി",
+        "C": "പബ്ലിക് അക്കൗണ്ട്സ് കമ്മിറ്റി",
+        "D": "സബോർഡിനേറ്റ് ലെജിസ്ലേഷനുള്ള കമ്മിറ്റി"
+      }
+    },
+    "32": {
+      "q": "2005-ൽ നിലവിൽ വന്ന വിവരാവകാശ നിയമം സർക്കാർ സ്ഥാപനങ്ങളിൽ സുതാര്യത പ്രോത്സാഹിപ്പിക്കുന്നതിനും പൊതുവിവരങ്ങൾക്ക് പൗരന്മാരുടെ അവകാശങ്ങൾ ഉറപ്പാക്കുന്നതിനും ലക്ഷ്യമിടുന്നു. സംസ്ഥാന വിവരാവകാശ കമ്മീഷനെ ഒരു അർദ്ധ ജുഡീഷ്യൽ ബോഡിയായി പരാമർശിക്കുന്നതിന് താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏത്/ഏതൊക്കെയാണ് ഉചിതം ?\ni. ചെയർപേഴ്സണായി മുഖ്യമന്ത്രി അടങ്ങുന്ന ഒരു അപ്പോയിന്റ്മെന്റ് കമ്മിറ്റിയുടെ ശുപാർശ പ്രകാരം ഗവർണറാണ് ചീഫിനെയും മറ്റ് കമ്മീഷണർമാരെയും നിയമിക്കുന്നത്.\nii. വിവരാവകാശ കമ്മീഷൻ ഏതെങ്കിലും വ്യക്തിയിൽ നിന്ന് പരാതി സ്വീകരിക്കുകയും അന്വേഷിക്കുകയും വേണം.\niii. ന്യായമായ കാരണങ്ങളുണ്ടെങ്കിൽ ഏത് വിഷയത്തിലും അന്വേഷണത്തിന് ഉത്തരവിടാൻ അധികാരമുള്ളതി നാൽ കമ്മീഷന് സ്വമേധയാ അധികാരമുണ്ട്.\niv. അന്വേഷിക്കുമ്പോൾ, സിവിൽ വിഷയങ്ങളിൽ കമ്മീഷന് ഒരു സിവിൽ കോടതിയുടെ അധികാരങ്ങളുണ്ട്.",
+      "opts": {
+        "A": "i ഉം ii ഉം iii ഉം മാത്രം",
+        "B": "ii ഉം iii ഉം iv ഉം മാത്രം",
+        "C": "i ഉം iii ഉം iv ഉം മാത്രം",
+        "D": "മുകളിൽ പറഞ്ഞവയെല്ലാം (i, ii, iii, iv)"
+      }
+    },
+    "35": {
+      "q": "മാനവ വികസന സൂചികയിൽ (HDI) ______ ഉൾപ്പെടുന്നു.\n1. ജനനസമയത്ത് ആയുർദൈർഘ്യം\n2. ശിശു മരണ നിരക്ക് (IMR)\n3. ആളോഹരി ദേശീയ വരുമാനം\n4. സ്കൂൾ വിദ്യാഭ്യാസത്തിന്റെ ശരാശരി വർഷം",
+      "opts": {
+        "A": "1 ഉം 2 ഉം 3 ഉം",
+        "B": "1 ഉം 2 ഉം 4 ഉം",
+        "C": "2 ഉം 3 ഉം 4 ഉം",
+        "D": "1 ഉം 3 ഉം 4 ഉം"
+      }
+    },
+    "36": {
+      "q": "താഴെപ്പറയുന്നതിൽ രണ്ട് പ്രസ്താവനകൾ അടങ്ങിയിരിക്കുന്നു. ഒരെണ്ണം Assertion (A) എന്നും മറ്റൊന്ന് Reason (R) എന്നും ലേബൽ ചെയ്തിരിക്കുന്നു.\nAssertion (A) : കേന്ദ്ര നാഡീവ്യൂഹത്തിന്റെ പങ്കാളിത്തം കൊണ്ട് ഊഷ്മള രക്തമുള്ള സസ്തനികളുടെ ഒരു നിശിത പകർച്ചവ്യാധിയാണ് റാബിസ് പക്ഷാഘാതവും ഒടുവിൽ മരണവും.\nReason (R) : റാബിസ് മൃഗങ്ങളുടെ ഉമിനീരിലെ ന്യൂറോട്രോപിക് ബാക്ടീരിയ മൂലമാണ് പേവിഷബാധ ഉണ്ടാകുന്നത്.\nചുവടെ നൽകിയിരിക്കുന്ന കോഡുകളിൽ നിന്ന് ഈ ചോദ്യങ്ങൾക്കുള്ള ശരിയായ ഉത്തരങ്ങൾ തിരഞ്ഞെടുക്കുക.\n1. (A), (R) എന്നിവ ശരിയാണ്, (R) എന്നത് (A) യുടെ ശരിയായ വിശദീകരണമാണ്.\n2. (A), (R) എന്നിവ ശരിയാണ്, (R) എന്നത് (A) യുടെ ശരിയായ വിശദീകരണമല്ല.\n3. (A) ശരിയാണ്, എന്നാൽ (R) തെറ്റാണ്\n4. (A), (R) എന്നിവ തെറ്റാണ്",
+      "opts": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      }
+    },
+    "38": {
+      "q": "പൾസ് പോളിയോ പ്രതിരോധ കുത്തിവയ്പ്പ് OPVയുടെ അഡ്മിനിസ്ട്രേഷൻ ആണ്",
+      "opts": {
+        "A": "0 – 5 വയസ്സിനിടയിൽ പ്രായമുള്ള എല്ലാ കുട്ടികളും, എവിടെയൊക്കെ പ്രകോപനം ഉണ്ടോ അവിടെ",
+        "B": "0 – 5 വയസ്സിനിടയിലുള്ള എല്ലാ കുട്ടികൾക്കും ഒരേ ദിവസത്തിൽ അവരുടെ മുൻ പ്രതിരോധ കുത്തിവയ്പ്പ് നില പരിഗണിക്കാതെ",
+        "C": "മുമ്പ് പ്രതിരോധ കുത്തിവയ്പ്പ് എടുത്തിട്ടില്ലാത്ത 0 – 5 വയസ്സിനിടയിലുള്ള എല്ലാ കുട്ടികളും",
+        "D": "മുകളിൽ പറഞ്ഞവ ഒന്നുമല്ല"
+      }
+    },
+    "42": {
+      "q": "ഒരു കോൺവെക്സ് ലെൻസിന്റെ ഒപ്റ്റിക്കൽ സെന്ററിൽ നിന്ന് ഒബ്ജക്റ്റ് u₁, u₂ അകലത്തിലായിരിക്കുമ്പോൾ, അതേ മാഗ്നിഫിക്കേഷന്റെ യഥാർത്ഥവും വെർച്വൽ ഇമേജും ലഭിക്കും. ലെൻസിന്റെ ഫോക്കൽ ലെങ്ത് ________ ആണ്.",
+      "opts": {
+        "A": "(u₁ – u₂)/2",
+        "B": "(u₁ + u₂)/2",
+        "C": "2u₂",
+        "D": "2u₁"
+      }
+    },
+    "43": {
+      "q": "രണ്ട് ആറ്റോമിക പരിക്രമണപഥങ്ങളെ _______ ക്വാണ്ടം നമ്പറുകൾ പ്രതിനിധീകരിക്കുന്നു.\n1. n = 3, l = 2, m = +2 ഉം\n2. n = 3, l = 2, m = –1 മുതലായവ.\nശരിയായ പ്രസ്താവന തിരഞ്ഞെടുക്കുക.",
+      "opts": {
+        "A": "അവർക്ക് ഒരേ ഊർജ്ജമുണ്ട്",
+        "B": "ആദ്യത്തെ പരിക്രമണ പഥത്തിന് (m = +2) കൂടുതൽ ഊർജ്ജമുണ്ട്",
+        "C": "രണ്ടാമത്തെ പരിക്രമണ പഥത്തിന് (m = –1) കൂടുതൽ ഊർജ്ജമുണ്ട്",
+        "D": "മുകളിൽ പറഞ്ഞിരിക്കുന്ന പ്രസ്താവനകളൊന്നും ശരിയല്ല"
+      }
+    },
+    "44": {
+      "q": "താഴെപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക.\nഡൈബോറനിൽ\nI. ബോറോൺ ഏകദേശം sp³ ഹൈബ്രിഡൈസ്ഡ് ആണ്.\nII. B-H-B കോൺ 180° ആണ്.\nIII. രണ്ട് ടെർമിനൽ B-H ബോണ്ടുകൾ ഉണ്ട്.\nIV. 12 ബോണ്ടിംഗ് ഇലക്ട്രോണുകൾ മാത്രമേ ലഭ്യമാകൂ.\nഈ പ്രസ്താവനകളിൽ",
+      "opts": {
+        "A": "I, II, IV എന്നിവ ശരിയാണ്",
+        "B": "I, II, III എന്നിവ ശരിയാണ്",
+        "C": "II, III, IV എന്നിവ ശരിയാണ്",
+        "D": "I, III, IV എന്നിവ ശരിയാണ്"
+      }
+    },
+    "45": {
+      "q": "താഴെപ്പറയുന്ന സംയുക്തങ്ങളിൽ ഏതാണ് ലൂയിസ് ആസിഡ് സ്വഭാവമുള്ളത് ?\nI. BF₃\nII. NH₃\nIII. H₂O\nശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക.",
+      "opts": {
+        "A": "I മാത്രം",
+        "B": "I, II, III",
+        "C": "II, III",
+        "D": "I, III"
+      }
+    },
+    "50": {
+      "q": "താഴെപ്പറയുന്ന പ്രസ്താവനകളിൽ ഏതാണ് തെറ്റ് ?\n1. അത്തച്ചമയം ആഘോഷം കൊച്ചിക്കടുത്തുള്ള തൃപ്പൂണിത്തുറ പട്ടണവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു.\n2. കാസിയ ഫിസ്റ്റുല എന്നാണ് താമരയുടെ ശാസ്ത്രീയ നാമം.\n3. ഇന്ത്യയിലെ ആദ്യത്തെ മസ്ജിദ് ഡൽഹിയിലാണ്.\n4. സെന്റ് തോമസ്, അപ്പോസ്തലൻ മുസിറിസിൽ ഇറങ്ങി.",
+      "opts": {
+        "A": "1, 2, 4",
+        "B": "1, 2",
+        "C": "2, 3",
+        "D": "4 മാത്രം"
+      }
+    },
+    "51": {
+      "q": "താഴെപ്പറയുന്ന ചോദ്യത്തിലെ ചോദ്യചിഹ്നത്തിന് (?) പകരം എന്താണ് വരേണ്ടത് ?\n3 1/6 + 4 1/2 – 2 2/3 – 1 11/12 = ?",
+      "opts": {
+        "A": "1 7/12",
+        "B": "1 5/12",
+        "C": "3 7/12",
+        "D": "3 1/12"
+      }
+    },
+    "55": {
+      "q": "ഒരു ദീർഘചതുരത്തിന്റെയും, ചതുരത്തിന്റെയും ചുറ്റളവ് 80 സെന്റിമീറ്റർ വീതമാണ്. അവയുടെ വിസ്തീർണ്ണങ്ങൾ തമ്മിലുള്ള വ്യത്യാസം 100 സെന്റിമീറ്ററാണെങ്കിൽ ദീർഘചതുരത്തിന്റെ വശങ്ങൾ കണ്ടെത്തുക.",
+      "opts": {
+        "A": "30 cm, 10 cm",
+        "B": "40 cm, 15 cm",
+        "C": "25 cm, 10 cm",
+        "D": "20 cm, 30 cm"
+      }
+    },
+    "57": {
+      "q": "സംഖ്യകൾ/പദങ്ങൾ പരമ്പരയിലുടനീളം ഒരു നിശ്ചിത പാറ്റേൺ പിന്തുടരുന്നു. വിട്ടു പോയ പദം കണ്ടെത്തുക.\n40, 30, 22, 16, _____",
+      "opts": {
+        "A": "10",
+        "B": "12",
+        "C": "15",
+        "D": "17"
+      }
+    },
+    "59": {
+      "q": "B എന്നത് A യുടെ സഹോദരനാണ്, S എന്നത് B യുടെ സഹോദരിയാണ് , E എന്നത് D യുടെ സഹോദരൻ ആണ്, D എന്നത് A യുടെ മകൾ ആണ്, F എന്നത് S ന്റെ അച്ഛനാണ്. അപ്പോൾ E യുടെ അമ്മാവൻ ആരായിരിക്കും ?",
+      "opts": {
+        "A": "B",
+        "B": "A",
+        "C": "D",
+        "D": "F"
+      }
+    },
+    "62": {
+      "q": "The medicines __alleviate__ his pain to a certain extent.\nChoose an antonym for the underlined word from the options given below :",
+      "opts": {
+        "A": "agitate",
+        "B": "reduce",
+        "C": "decrease",
+        "D": "aggravate"
+      }
+    },
+    "67": {
+      "q": "The students were loath to leave the school after the final examination.\nThe word ‘loath’ is an example for the part of speech, _____________",
+      "opts": {
+        "A": "noun",
+        "B": "verb",
+        "C": "adjective",
+        "D": "adverb"
+      }
+    },
+    "68": {
+      "q": "They forbid the workers from going on a strike.\nThe given sentence may be rewritten as",
+      "opts": {
+        "A": "The strike was forbidden from going on by the workers.",
+        "B": "The workers are forbidden from going on a strike.",
+        "C": "The strike is forbidden from going on by the workers.",
+        "D": "The workers were forbidden from going on a strike."
+      }
+    },
+    "69": {
+      "q": "They took a _____________ way to reach the destination.\nChoose the best suitable word to fill in the blanks.",
+      "opts": {
+        "A": "torturous",
+        "B": "tortuous",
+        "C": "torture",
+        "D": "torturing"
+      }
+    },
+    "73": {
+      "q": "Which of the statement is incorrect ?\nISDN is",
+      "opts": {
+        "A": "A reliable connection",
+        "B": "To facilitate the user with multiple digital channels",
+        "C": "Costlier than the other telephone system",
+        "D": "More flexible"
+      }
+    },
+    "80": {
+      "q": "The advantage of an On-Premise PBX system could be",
+      "opts": {
+        "A": "Suitable for the internet powered telephone networks",
+        "B": "Initial cost is lower",
+        "C": "Offers customers more control over their phone system",
+        "D": "None of the above"
+      }
+    },
+    "85": {
+      "q": "The feature of some call centre applications that allows a supervisor to listen live to agent calls and if necessary, essentially turning them into three-way conference call is called",
+      "opts": {
+        "A": "Call parking",
+        "B": "Follow me",
+        "C": "Call forwarding",
+        "D": "None of the above"
+      }
+    },
+    "91": {
+      "q": "താഴെ പറയുന്നവയിൽ ശരിയേത് ?\n1) പത്തു മാങ്ങകൾ\n2) എട്ടുദിക്ക്\n3) അഞ്ചുരൂപകൾ\n4) ആയിരം സ്ത്രീകൾ",
+      "opts": {
+        "A": "1 മാത്രം",
+        "B": "2 മാത്രം",
+        "C": "2 ഉം 4 ഉം",
+        "D": "1 ഉം 4 ഉം"
+      }
+    },
+    "96": {
+      "q": "സമാന പദങ്ങൾ ഏതൊക്കെ ?\n1) അഭിലാഷം\n2) കാംക്ഷ\n3) കല്പന\n4) ആഗ്രഹം",
+      "opts": {
+        "A": "1 ഉം 3 ഉം",
+        "B": "1 ഉം 2 ഉം 4 ഉം",
+        "C": "2 മാത്രം",
+        "D": "1 ഉം 2 ഉം"
+      }
+    },
+    "97": {
+      "q": "ശരിയായ വാക്യം കണ്ടെത്തുക.",
+      "opts": {
+        "A": "ആശുപത്രിയുടെ ഉദ്ഘാടനത്തിന് വിശിഷ്ട വ്യക്തിയെ നേരിട്ട് ചെന്നു കാണുകയും ക്ഷണനക്കത്ത് നൽകുകയും ചെയ്തു",
+        "B": "ആശുപത്രിയുടെ ഉദ്ഘാടനത്തിനു വേണ്ടി വിശിഷ്ട വ്യക്തിയെ നേരിട്ടുചെന്നു കാണുകയും ക്ഷണക്കത്ത് നൽകുകയും ചെയ്തു",
+        "C": "ആശുപത്രി ഉദ്ഘാടനത്തിനുവേണ്ടി വിശിഷ്ട വ്യക്തിയെ നേരിട്ടുചെന്നു കണ്ട് ക്ഷണനക്കത്ത് നൽകി",
+        "D": "ആശുപത്രിയുടെ ഉദ്ഘാടനത്തിനുവേണ്ടി വിശിഷ്ട വ്യക്തിയെ നേരിട്ടുചെന്നുകണ്ട് ക്ഷണനം ചെയ്തു"
       }
     }
   }
