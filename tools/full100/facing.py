@@ -3,7 +3,7 @@ Malayalam page of every pair and the pages printed once (English / Malayalam lan
 Malayalam paper as printed; batch.pairs() uses it for the codes in FACING, so every other tool works unchanged."""
 import os, re
 import pymupdf as fitz
-FACING = {"043-2026", "069-2026", "091-2026", "093-2026"}
+FACING = {"043-2026", "069-2026", "091-2026", "093-2026", "072-2025", "056-2025", "119-2025", "123-2025", "047-2023", "071-2024", "127-2024", "152-2024", "158-2023", "160-2023"}
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "drafts", "facing")
 def keep_pages(path):
     from extract import paper_lines
