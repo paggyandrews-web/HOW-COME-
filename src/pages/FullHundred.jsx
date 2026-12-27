@@ -172,8 +172,31 @@ function TableBlock({ lines }) {
   )
 }
 
+/* "Match the following" rows are often stored as printed: "1. Narora    a. Rajasthan". The browser squeezes the
+   gap and the two columns run together, so rows with two differently labelled items become table rows. */
+const LABEL = String.raw`\(?(?:\d{1,2}|[ivxIVX]{1,4}|[A-Za-z])[.)]`
+const PAIR_ROW = new RegExp(`^\\s*(${LABEL})\\s*(\\S.*?)\\s{3,}(${LABEL})\\s*(\\S.*)$`)
+function labelKind(label) {
+  const t = label.replace(/[().]/g, '')
+  return /^\d+$/.test(t) ? 'number' : /^[ivx]+$/i.test(t) ? 'roman' : t === t.toUpperCase() ? 'capital' : 'small'
+}
+function pairRowsToTable(lines) {
+  const pairs = lines.map(line => {
+    const m = line.includes('|') ? null : PAIR_ROW.exec(line)
+    return m && labelKind(m[1]) !== labelKind(m[3]) ? `${m[1]} ${m[2]} | ${m[3]} ${m[4]}` : null
+  })
+  if (pairs.filter(Boolean).length < 2) return lines
+  const first = pairs.findIndex(Boolean)
+  return lines.map((line, i) => {
+    if (pairs[i]) return pairs[i]
+    // column headings on the line above the first row
+    const head = i === first - 1 && /^([^.:?]{1,40}?)\s{3,}([^.:?]{1,40})$/.exec(line.trim())
+    return head ? `${head[1]} | ${head[2]}` : line
+  })
+}
+
 function QuestionText({ num, text }) {
-  const rawLines = String(text || '').split('\n')
+  const rawLines = pairRowsToTable(String(text || '').split('\n'))
 
   // Group consecutive lines into "table" runs (any line containing '|') vs
   // plain text runs, so a table embedded mid-question renders as a table
