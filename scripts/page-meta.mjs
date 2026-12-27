@@ -37,8 +37,8 @@ const prices = `Topic-wise PYQ Pack (${products['pyq-pack-399'].books.length} bo
 const open = Object.values(products).some(p => p.on_sale !== false)   // store closed 2026-12-23
 
 page('/store', open ? {
-  title: 'Kerala PSC Topic-wise PYQ Books 2020–2026 | HOW COME?',
-  desc: `Real Kerala PSC questions from 2020 to 2026, topic-wise for all subjects, with the final answer keys marked. ${prices}. Personal PDF copies, delivered in minutes.`,
+  title: 'Kerala PSC Topic-wise PYQ Books 2017–2026 | HOW COME?',
+  desc: `Real Kerala PSC questions from 2017 to 2026, topic-wise for all subjects, with the final answer keys marked. ${prices}. Personal PDF copies, delivered in minutes.`,
   image: '/og-store.png',
 } : {
   title: 'Kerala PSC Topic-wise PYQ Books | HOW COME?',

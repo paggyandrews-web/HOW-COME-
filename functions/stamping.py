@@ -180,7 +180,7 @@ def letter(b, prod, out_path):
     html = f"""
 <div class="hello">Dear {esc(b['name'].title())},</div>
 <p>Thank you for choosing <b>HOW COME?</b> for your Kerala PSC preparation. Your copy of the
-<b>{esc(prod['name'])}</b> was made specially for you – real PSC questions from 2020 to 2026,
+<b>{esc(prod['name'])}</b> was made specially for you – real PSC questions from {prod.get('years', '2020-2026').replace('-', ' to ')},
 arranged {'paper-wise and topic-wise' if full else 'topic-wise'}, with the answers from PSC's Final Answer Key marked.</p>
 <p class="ml">നിങ്ങളുടെ വിശ്വാസത്തിന് ഹൃദയം നിറഞ്ഞ നന്ദി. ഓരോ ദിവസവും കുറച്ച് ചോദ്യങ്ങൾ – പതിവായി – അതാണ് വിജയത്തിന്റെ രഹസ്യം!</p>
 <h2><span class="n">01</span>&#160; Your order</h2>
@@ -197,7 +197,7 @@ Please keep your Member ID <b>{esc(b['order_id'])}</b> safe.</p>
     # stats row, as on the book covers: big Fraunces numbers in red, small labels
     y = H - 118
     p.draw_line((48, y), (W - 48, y), color=rgb(INK), width=0.7)
-    stats = [(f"{len(books)}", "PDF books"), (f"{pages_total:,}", "pages"), ("2020–26", "PSC questions"),
+    stats = [(f"{len(books)}", "PDF books"), (f"{pages_total:,}", "pages"), (prod.get("years", "2020-2026").replace("-20", "–"), "PSC questions"),
              ("FREE" if gift else f"&#8377;{int(float(b['amount'])):,}", "member gift" if gift else "one-time payment")]
     cells = "".join(f"<td style='width:25%'><div style='font-family:disp;font-weight:900;font-size:20pt;color:{RED};line-height:1.1'>"
                     f"{v.replace('&#8377;', '<span style=font-family:body;font-weight:bold>&#8377;</span>')}</div>"

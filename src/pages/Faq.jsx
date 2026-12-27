@@ -50,16 +50,16 @@ const SECTIONS = [
     items: [
       {
         q: 'What are the HOW COME? PYQ books?',
-        a: <>PDF books of real Kerala PSC previous-year questions from <b>2020 to 2026</b>, arranged <b>topic-wise</b> (questions on the same topic together), with the correct answer from the Final Answer Key marked in the right margin.</>,
+        a: <>PDF books of real Kerala PSC previous-year questions from <b>2017 to 2026</b> (Current Affairs: 2024 to 2026), arranged <b>topic-wise</b> (questions on the same topic together), with the correct answer from the Final Answer Key marked in the right margin.</>,
         qm: 'HOW COME? PYQ books എന്താണ്?',
-        am: <><b>2020 മുതൽ 2026 വരെ</b>യുള്ള യഥാർത്ഥ Kerala PSC ചോദ്യങ്ങൾ <b>topic-wise</b> (ഒരേ topic-ലെ ചോദ്യങ്ങൾ ഒരുമിച്ച്) ആയി ക്രമീകരിച്ച PDF books. Final Answer Key പ്രകാരമുള്ള ശരിയുത്തരം വലതുവശത്തെ margin-ൽ mark ചെയ്തിട്ടുണ്ട്.</>,
+        am: <><b>2017 മുതൽ 2026 വരെ</b>യുള്ള (Current Affairs: 2024–2026) യഥാർത്ഥ Kerala PSC ചോദ്യങ്ങൾ <b>topic-wise</b> (ഒരേ topic-ലെ ചോദ്യങ്ങൾ ഒരുമിച്ച്) ആയി ക്രമീകരിച്ച PDF books. Final Answer Key പ്രകാരമുള്ള ശരിയുത്തരം വലതുവശത്തെ margin-ൽ mark ചെയ്തിട്ടുണ്ട്.</>,
       },
       {
         openOnly: true,   // shown only while the store is open
         q: 'What is in the Topic-wise PYQ Pack (₹399)?',
-        a: <><b>40 PDF books, about 5,500 pages:</b> <b>21 topic-wise books in Malayalam medium</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs and more) and <b>19 English-medium companion books</b>. The full question papers are not included.</>,
+        a: <><b>41 PDF books, about 8,400 pages:</b> <b>21 topic-wise books in Malayalam medium</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs and more), <b>19 English-medium companion books</b>, and an <b>SI of Police – Special Topics</b> book. The full question papers are not included.</>,
         qm: 'Topic-wise PYQ Pack (₹399)-ൽ എന്തൊക്കെയുണ്ട്?',
-        am: <><b>40 PDF books, ഏകദേശം 5,500 പേജുകൾ:</b> <b>Malayalam medium-ൽ 21 topic-wise books</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs തുടങ്ങിയവ), <b>19 English-medium books</b>. Full question papers ഇതിൽ ഇല്ല.</>,
+        am: <><b>41 PDF books, ഏകദേശം 8,400 പേജുകൾ:</b> <b>Malayalam medium-ൽ 21 topic-wise books</b> (History, Geography, Constitution, Science, Maths, English, Malayalam, Current Affairs തുടങ്ങിയവ), <b>19 English-medium books</b>, <b>SI of Police – Special Topics</b> book. Full question papers ഇതിൽ ഇല്ല.</>,
       },
       {
         q: 'Are the answers marked correctly?',

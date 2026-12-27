@@ -9,7 +9,7 @@ import products from '../../functions/products.json'
 const P = products[PRODUCT_ID]
 const ML = P.books.filter(b => b.group === 'ml').map(b => b.title)
 const EN = P.books.filter(b => b.group === 'en').map(b => b.title)
-const SUB = P.books.filter(b => b.group === 'sub')   // English-only / Malayalam-only paper-wise books (2026-12-03)
+const SUB = P.books.filter(b => b.group === 'sub')   // extra books outside the subject lists: SI of Police (2026-12-27)
 const PAGES = P.books.reduce((n, b) => n + b.pages, 0)
 // "upgrade_to" is one product id or a list (₹199 sets upgrade to the ₹299 set or the ₹699 pack)
 export const upgradeTargets = p => [].concat(p?.upgrade_to || []).filter(id => products[id])
@@ -212,7 +212,7 @@ function Inside({ prod, pick, setPick }) {
       <>
         {SUB.length > 0 && (
           <div className="rounded-lg p-3 mb-3 text-sm" style={box}>
-            <b>Subject-wise question papers</b> – {SUB.map(x => x.title.replace(/ Question Papers.*$/, '')).join(' and ')} sections pulled out of every paper, by test date.
+            <b>Extra book</b> – {SUB.map(x => x.title).join(', ')} (Malayalam and English questions in one book).
           </div>
         )}
         <div className="grid grid-cols-2 gap-3 text-xs" style={{ color: 'var(--text2)' }}>
@@ -407,7 +407,7 @@ export default function Store() {
                     <h2 className="font-bold text-xl leading-snug">{prod.name}</h2>
                     <p className="text-sm mt-2" style={{ color: 'var(--text2)' }}>
                       {pid === PRODUCT_ID
-                        ? 'Real Kerala PSC questions from 2020 to 2026, topic-wise for every subject, with the final answer keys marked.'
+                        ? 'Real Kerala PSC questions from 2017 to 2026 (Current Affairs 2024 to 2026), topic-wise for every subject, with the final answer keys marked.'
                         : BLURB[pid] || BLURB[SET_ID]}
                       {` ${bookCount(prod)} PDF ${books(bookCount(prod)).split(' ')[1]} · ${pages.toLocaleString('en-IN')}${prod.pick && !picked ? '+' : ''} pages.`}
                     </p>
