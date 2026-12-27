@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from build import build
 from parse_key import parse_key
+from facing import FACING, split
 
 FOLDER = r"C:/CORNER STONE/COMBINED PDF/QUESTIONS AND FINAL ANSWER KEY MALAYALAM"
 APP = os.path.join(HERE, "..", "..", "src", "data")
@@ -24,6 +25,7 @@ def pairs():
         m = PAT.match(f)
         if m:
             d.setdefault(m[2], {})[m[3]] = os.path.join(FOLDER, f)
+            if m[3] == "PAPER" and m[2] in FACING: d[m[2]]["PAPER"] = split(os.path.join(FOLDER, f))
     return {k: v for k, v in sorted(d.items(), key=lambda kv: kv[0][-4:] + kv[0][:3]) if len(v) == 2}
 
 

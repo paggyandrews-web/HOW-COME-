@@ -16,6 +16,8 @@
   a numeric option), `underlines.py` (underlined words the converter misses; mark as `__word__`
   after checking the image), then `add_drafts.py`. Record hand fixes with `ov.py` (`ov.set` / `ov.sub`).
   Kartika-font papers are decoded by `kartika.py` (needs `C:/Windows/Fonts/kartika.ttf`). After any converter change run `regress.py` (re-converts live papers; `--apply`).
+- Side-by-side booklets (English page, then the Malayalam page of the same questions) are allowed since 27 Dec 2026:
+  add the code to `FACING` in `facing.py`; the converter then reads the Malayalam pages and the pages printed once.
 - Verify every batch before adding: 100 questions with 4 options each, no stray characters,
   answers re-checked with `verify_key.py`, deleted questions match `Full Papers List.xlsx`,
   one random question per paper compared with its page image.

@@ -2702,5 +2702,57 @@
     "totalQuestions": 100,
     "answerKeySource": "Final Answer Key (PSC) — 2026-10-31 094-2026 KEY.pdf",
     "status": "published"
+  },
+  {
+    "id": "43-2026-M",
+    "paperCode": "43/2026/M",
+    "post": "Special Branch Asst, Excise Inspector, SI of Police, Assistant, Junior",
+    "categoryCode": "017/2025,187/2025,188/2025,221/2025,269/2025,382/2025,383/2025,446/2025,",
+    "date": "02-May-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2026-05-02 043-2026 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "69-2026-M",
+    "paperCode": "69/2026/M",
+    "post": "SERGEANT, ASSISTANT MANAGER, ASSISTANT, LOWER DIVISION CLERK ETC",
+    "categoryCode": "083/2025,207/2025,208/2025,495/2025,617/2025,651/2025,652/2025,732/2025,",
+    "date": "25-Jul-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2026-07-25 069-2026 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "91-2026-M",
+    "paperCode": "91/2026/M",
+    "post": "ASSISTANT (Universities in Kerala)",
+    "categoryCode": "454/2025",
+    "date": "14-Oct-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2026-10-14 091-2026 KEY.pdf",
+    "status": "published"
+  },
+  {
+    "id": "93-2026-M",
+    "paperCode": "93/2026/M",
+    "post": "SPECIAL BRANCH ASSISTANT - S B C I D (Kerala Police Service)",
+    "categoryCode": "017/2025",
+    "date": "28-Oct-2026",
+    "medium": "M",
+    "year": "2026",
+    "alphacode": "A",
+    "totalQuestions": 100,
+    "answerKeySource": "Final Answer Key (PSC) — 2026-10-28 093-2026 KEY.pdf",
+    "status": "published"
   }
 ]

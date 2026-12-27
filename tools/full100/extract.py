@@ -8,6 +8,20 @@ def sup(t):
     return s.translate(SUP) if all(c in "0123456789+-=()n" for c in s) else "^("+s+")"
 SYMBOL={0xf02b:"+",0xf02d:"–",0xf03d:"=",0xf0b4:"×",0xf0b8:"÷",0xf0b1:"±",0xf028:"(",0xf029:")",0xf02f:"/",
         0xf0a3:"≤",0xf0b3:"≥",0xf0b9:"≠",0xf0d6:"√",0xf070:"π",0xf071:"θ",0xf0b0:"°",0xf0ae:"→",0xf0bb:"≈",0xf0a5:"∞",0xf044:"Δ",0xf061:"α",0xf062:"β",0xf067:"γ",0xf06d:"μ",0xf0d7:"·",0xf025:"%",0xf02e:".",0xf02c:","}
+# Helvetica advance widths of the capitals (regular, bold) that differ from their small letter
+CAPW={"a":(.667,.722),"b":(.667,.722),"c":(.722,.722),"d":(.722,.722),"e":(.667,.667),"f":(.611,.611),"g":(.778,.778),"h":(.722,.722),
+      "j":(.5,.556),"k":(.667,.722),"l":(.556,.611),"m":(None,.833),"n":(.722,.722),"o":(.778,.778),"p":(.667,.667),"q":(.778,.778),
+      "r":(.722,.722),"s":(.667,.667),"t":(.611,.611),"u":(.722,.722),"v":(.667,.667),"w":(.944,.944),"x":(.667,.667),"y":(.667,.667),"z":(.611,.611)}
+def fix_caps(pg,RL):
+    """Some Helvetica subsets (2025-26 papers) map capitals to small letters. The width of the glyph tells them apart;
+    a regular M is as wide as m, so it is told as glyph 1 of the subset whose glyph 2 is D."""
+    hel=lambda f: "HELVETICA" in f.upper()
+    cap=lambda sp,c: c["c"] in CAPW and (CAPW[c["c"]]["BOLD" in sp["font"].upper()] or 9) and abs((c["bbox"][2]-c["bbox"][0])/sp["size"]-(CAPW[c["c"]]["BOLD" in sp["font"].upper()] or 9))<0.012
+    H=[(sp,c) for l in RL for sp in l["spans"] if hel(sp["font"]) for c in sp["chars"]]
+    if not any(c["c"]=="d" and cap(sp,c) for sp,c in H): return
+    ms={(round(ch[2][0],1),round(ch[2][1],1)) for t in pg.get_texttrace() if hel(t["font"]) for ch in t["chars"] if ch[0]==109 and ch[1]==1}
+    for sp,c in H:
+        if cap(sp,c) or (c["c"]=="m" and "BOLD" not in sp["font"].upper() and (round(c["origin"][0],1),round(c["origin"][1],1)) in ms): c["c"]=c["c"].upper()
 def norm(s):
     s=s.translate(SYMBOL)
     return s.replace("\u0d46\u0d0e","ഐ").replace("\u0d46\u0d10","\u0d10").replace("്യ്ര","്ര്യ").replace("ഒാ","ഓ").replace("ഇൗ","ഈ").replace("ഒൗ","ഔ").replace("ഉൗ","ഊ").replace("\u0d46\u0d3e","\u0d4a").replace("\u0d47\u0d3e","\u0d4b").replace("\u00ad","-").replace("\ufb01","fi").replace("\ufb02","fl").replace("\ufb00","ff").replace("\ufb03","ffi").replace("\ufb04","ffl")
@@ -64,6 +78,7 @@ def paper_lines(path):
         for k in kg:
             for yy in (round(k[1])-1,round(k[1]),round(k[1])+1): kgi.setdefault(yy,[]).append(k)
         RL=[l for b in pg.get_text("rawdict",sort=True)["blocks"] for l in b.get("lines",[])]
+        fix_caps(pg,RL)
         if imgk: RL=rows(RL)   # only pages with pictured letters (their rows come out of order)
         if True:
             for li,l in enumerate(RL):

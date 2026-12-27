@@ -189,11 +189,12 @@ function QuestionText({ num, text }) {
   return (
     <div className="flex gap-2" style={{ fontFamily: "'Times New Roman', Times, serif", fontSize: 15 }}>
       {num != null && <span className="font-bold shrink-0 self-start">{num}.</span>}
-      <div className="font-medium leading-relaxed">
+      <div className="font-medium leading-relaxed min-w-0">
         {blocks.map((block, bi) => {
           if (block.type === 'table') {
             const tableLines = block.lines.filter(l => l.trim() !== '')
-            return tableLines.length ? <TableBlock key={bi} lines={tableLines} /> : null
+            // a wide table scrolls sideways inside the card instead of running off the screen
+            return tableLines.length ? <div key={bi} style={{ overflowX: 'auto' }}><TableBlock lines={tableLines} /></div> : null
           }
           return block.lines.map((line, li) => (
             <span key={bi + '-' + li}>
