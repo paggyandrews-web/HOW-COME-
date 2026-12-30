@@ -14446,5 +14446,173 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: A – All | X – Cut | C – Copy | V – Paste | Z – Undo | Y – Redo\n• ⭐ PSC ആവർത്തനം: Undo 4/2023 M, 28/2019 E, 83/2018 E, 54/2017 E എന്നിവയിൽ; Redo 148/2023 M, 22/2022 M എന്നിവയിൽ.\n• തെറ്റായ ജോഡികൾ ശരിയാക്കാം:\n1. Paste – Ctrl + V\n2. Redo – Ctrl + Y\n3. Cut – Ctrl + X\n4. എല്ലാം select – Ctrl + A\n5. Copy – Ctrl + C",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ctrl + A To paste — Ctrl + A എല്ലാം select ചെയ്യാൻ; paste ചെയ്യാൻ Ctrl + V.\n• 🪤 PSC Trap: ഒരുമിച്ച് ഉപയോഗിക്കാറുള്ള രണ്ടു ജോലികൾ കൂട്ടിക്കുഴയ്ക്കാൻ.\n\n• (B) Ctrl + X Redo the last action — Ctrl + X cut ചെയ്യാൻ; redo-യ്ക്ക് Ctrl + Y.\n• 🪤 PSC Trap: X-ഉം Y-യും alphabet-ൽ അടുത്തടുത്തായതുകൊണ്ട്.\n\n• (D) Ctrl + C To Cut — Ctrl + C copy ചെയ്യാൻ; cut-ന് Ctrl + X.\n• 🪤 PSC Trap: Cut-ഉം C-ൽ തുടങ്ങുന്നതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Z ഒരു പാമ്പും കോണിയും – ഇറങ്ങി പഴയ കളത്തിലേക്ക്!' Undo തന്നെ.\n• PSC strategy: matched ചോദ്യങ്ങളിൽ ഓരോ ജോഡിയും സ്വന്തമായി പരിശോധിക്കൂ. ഉറപ്പുള്ള ഒരെണ്ണം കിട്ടിയാൽ ബാക്കി പെട്ടെന്ന് ഒത്തുനോക്കാം."
+  },
+  "16-2023-M-Q28": {
+    "topic": "Computer – Drop Cap",
+    "correct": "✅ ശരിയുത്തരം: (D) 10 lines and 22 inches\n• Drop Cap പരമാവധി 10 വരി വരെ താഴ്ത്താം.\n• എഴുത്തിൽ നിന്നുള്ള അകലം (Distance from text) പരമാവധി 22 inches.\n• ഇവ മാറ്റുന്നത് Insert → Drop Cap → Drop Cap Options-ൽ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Drop Cap maximum: 10 lines, 22 inches\n• ⭐ PSC ആവർത്തനം: തനിയെ കിട്ടുന്ന (default) 3 വരി 141/2021 M, 4/2020 E എന്നിവയിൽ; Dropped, In Margin എന്നീ options 115/2024 E-ൽ.\n• Drop Cap – ഓർക്കേണ്ട സംഖ്യകൾ:\n1. Default – 3 വരി\n2. പരമാവധി – 10 വരി\n3. പരമാവധി അകലം – 22 inches",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 10 lines and 14 inches — വരിയുടെ എണ്ണം ശരി; അകലം 14 അല്ല.\n• 🪤 PSC Trap: ആദ്യ പകുതി ശരിയായതുകൊണ്ടു പെട്ടെന്നു വിശ്വസിക്കാൻ.\n\n• (B) 3 lines and 22 inches — 3 എന്നതു default മാത്രം; ചോദിച്ചതു പരമാവധി.\n• 🪤 PSC Trap: 3 വരി എന്ന പഴയ PSC ഉത്തരം ഓർമയുള്ളവരെ വീഴ്ത്താൻ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) 10 lines and 12 inches — വരിയുടെ എണ്ണം ശരി; അകലം 12 അല്ല.\n• 🪤 PSC Trap: 22-നോടു സാമ്യമുള്ള സംഖ്യയായതുകൊണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Cricket-ൽ രണ്ടു ടീമും ചേർന്നാൽ 22 പേർ, ഒരു ടീമിൽ വീഴാവുന്ന wickets 10.' Drop Cap = 10, 22!\n• PSC strategy: maximum ആണോ default ആണോ എന്ന് ആദ്യം വട്ടമിടൂ. ഇവിടെ maximum എന്നു കണ്ടാൽ 3 ഉള്ള ഓപ്ഷൻ ഉടനെ പോകും."
+  },
+  "16-2023-M-Q29": {
+    "topic": "Computer – Page Break and Section Break",
+    "correct": "✅ ശരിയുത്തരം: (A) (i) and (ii) only\n• Column, Text wrapping എന്നിവ Page Breaks വിഭാഗത്തിൽ; section breaks അല്ല.\n• Even page, Continuous എന്നിവ section breaks തന്നെ.\n• അതുകൊണ്ട് section break അല്ലാത്തവ (i), (ii) മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Page Breaks = Page, Column, Text Wrapping\n• ⭐ PSC ആവർത്തനം: 135/2023 M-ൽ ഇല്ലാത്തത് Previous Page; 22/2022 M-ൽ Last Page; section break-ന്റെ ഉപയോഗം 173/2025 M-ൽ.\n• ഓരോ break-ന്റെയും ജോലി:\n1. Column – തുടർന്നുള്ള എഴുത്ത് അടുത്ത column-ൽ\n2. Text Wrapping – ചിത്രത്തിന്റെ caption പോലുള്ള എഴുത്തു വേർതിരിക്കാൻ\n3. Even Page – പുതിയ section അടുത്ത ഇരട്ട page-ൽ\n4. Continuous – പുതിയ section അതേ page-ൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) (i), (iii) and (iv) only — (iii), (iv) എന്നിവ section breaks ആണ്; അവ ഉൾപ്പെടുത്താൻ പാടില്ല.\n• 🪤 PSC Trap: ഒന്നു ശരിയായതുകൊണ്ടു മുഴുവൻ ശരിയെന്നു തോന്നാം.\n\n• (C) (iii) and (iv) only — ഇവ രണ്ടുമാണ് യഥാർത്ഥ section breaks.\n• 🪤 PSC Trap: are എന്നു മാത്രം വായിച്ച് not ശ്രദ്ധിക്കാത്തവർ വീഴും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) All the above (i), (ii), (iii) and (iv) — നാലും ഒരേ വിഭാഗത്തിൽ അല്ല.\n• 🪤 PSC Trap: എല്ലാം ഒരേ Breaks menu-വിൽ കാണുന്നതുകൊണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Column-ഉം Wrapping-ഉം വീടിനുള്ളിലെ കർട്ടൻ, Section break പുതിയ മുറിയുടെ ഭിത്തി.'\n• PSC strategy: is/are not എന്നു കണ്ടാൽ ആദ്യം ശരിയായവ (Even, Continuous) അടയാളപ്പെടുത്തി അവ വെട്ടിക്കളയൂ; ബാക്കിയുള്ളതാണ് ഉത്തരം."
+  },
+  "16-2023-M-Q30": {
+    "topic": "Computer – Watermark and Page Background",
+    "correct": "✅ ശരിയുത്തരം: (C) Page layout tag\n• Word 2007-ൽ Page Borders ഉള്ളത് Page Layout tab-ൽ.\n• Page Background group-ൽ Watermark, Page Color എന്നിവയ്ക്കൊപ്പമാണിത്.\n• ചോദ്യത്തിലെ tag എന്ന വാക്ക് tab എന്നു മനസ്സിലാക്കുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Page Background = Watermark + Page Color + Page Borders\n• ⭐ PSC ആവർത്തനം: ഇതേ group-ലെ Watermark ചേർക്കുന്ന വഴി 102/2024 M-ൽ; page-ന്റെ പിന്നിൽ ചിത്രം വയ്ക്കുന്നത് 116/2024 M-ൽ.\n• Page Layout tab-ലെ groups:\n1. Themes\n2. Page Setup\n3. Page Background\n4. Paragraph\n5. Arrange",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Insert tag — Table, ചിത്രം, header എന്നിവ ചേർക്കാനുള്ള tab.\n• 🪤 PSC Trap: Border ചേർക്കുകയാണല്ലോ (add) എന്ന ചോദ്യത്തിലെ വാക്കു കാരണം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Reference tag — Footnote, TOC, citation എന്നിവയ്ക്കുള്ള tab.\n• 🪤 PSC Trap: പതിവു tab വച്ച് എണ്ണം തികയ്ക്കാൻ.\n\n• (D) None of these (A), (B) and (C) — ശരിയായ tab ഓപ്ഷനിലുണ്ട്.\n• 🪤 PSC Trap: tag എന്ന അച്ചടിത്തെറ്റു കണ്ട് എല്ലാം തെറ്റെന്നു കരുതാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വീടിന്റെ മതിൽ plan (layout) വരയ്ക്കുമ്പോൾ തീരുമാനിക്കും – Page Border Page Layout-ൽ.'\n• PSC strategy: page മുഴുവനെയും ബാധിക്കുന്ന കാര്യം Page Layout-ൽ തിരയൂ. പേരിൽ തന്നെ Page ഉണ്ട്!"
+  },
+  "16-2023-M-Q31": {
+    "topic": "Computer – Footnotes and Endnotes",
+    "correct": "✅ ശരിയുത്തരം: (B) Order 3, 2, 4, 1 is correct\n• ശരിയായ ക്രമം 3 → 2 → 4 → 1.\n• ആദ്യം വാക്കിന്റെ അവസാനം cursor വയ്ക്കുക, പിന്നെ References tab → Insert Footnote.\n• അപ്പോൾ താഴെ നമ്പർ വരും; അവിടെ കുറിപ്പ് type ചെയ്യുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: സ്ഥലം → Click → നമ്പർ → എഴുത്ത്\n• ⭐ PSC ആവർത്തനം: Footnote എന്താണ് എന്നത് 130/2023 OL-ൽ; References tab 50/2023 OL-ൽ; shortcut 81/2023 M-ൽ.\n• നാലു ഘട്ടങ്ങൾ:\n1. Cursor വാക്കിന്റെ അവസാനം (3)\n2. References → Insert Footnote (2)\n3. Page-ന്റെ താഴെ നമ്പർ വരും (4)\n4. കുറിപ്പ് type ചെയ്യാം (1)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Order 3, 4, 2, 1 is correct — Click ചെയ്യും മുമ്പ് നമ്പർ (4) വരില്ല.\n• 🪤 PSC Trap: തുടക്കം 3-ഉം ഒടുക്കം 1-ഉം ശരിയായതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Order 2, 3, 4, 1 is correct — Cursor വയ്ക്കും മുമ്പ് click ചെയ്താൽ നമ്പർ തെറ്റായ സ്ഥലത്തു വരും.\n• 🪤 PSC Trap: Tab തുറക്കുന്നതാണ് ആദ്യ ജോലി എന്നു തോന്നുന്നതുകൊണ്ട്.\n\n• (D) Order 2, 3, 1, 4 is correct — തുടക്കവും ഒടുക്കവും തെറ്റ്; നമ്പർ വന്ന ശേഷമേ കുറിപ്പ് എഴുതാനാകൂ.\n• 🪤 PSC Trap: ക്രമം മുഴുവനായി മറിച്ചുവച്ച് ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഇടം കണ്ടു, മണിയടിച്ചു, വാതിൽ തുറന്നു, അകത്തു കയറി.' Cursor, Click, നമ്പർ, എഴുത്ത്!\n• PSC strategy: ക്രമം ചോദിച്ചാൽ ആദ്യത്തേതും അവസാനത്തേതും ഉറപ്പിക്കൂ. തുടക്കം 3, ഒടുക്കം 1 എന്നു കിട്ടിയാൽ രണ്ട് ഓപ്ഷൻ മാത്രം ബാക്കി."
+  },
+  "16-2023-M-Q32": {
+    "topic": "Computer – Mail Merge",
+    "correct": "✅ ശരിയുത്തരം: (B) Both (i) and (ii) are true\n• രണ്ടു പ്രസ്താവനയും ശരി.\n• Mail merge കൊണ്ടു പലർക്കും പേരു ചേർത്ത e-mail അയയ്ക്കാം.\n• വിലാസം അച്ചടിച്ച envelopes കൂട്ടത്തോടെ തയ്യാറാക്കാനും ഇതു തന്നെ മതി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Mail merge = Letters + E-mails + Envelopes + Labels\n• ⭐ PSC ആവർത്തനം: Labels, letters, envelopes മൂന്നും 29/2019 E-ൽ; labels, envelopes എന്നിവ 18/2017 OL-ൽ.\n• Start Mail Merge menu:\n1. Letters\n2. E-mail Messages\n3. Envelopes\n4. Labels\n5. Directory",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Both (i) and (ii) are false — രണ്ടും ശരിയായ കാര്യങ്ങളാണ്; തെറ്റെന്നു പറയാനാകില്ല.\n• 🪤 PSC Trap: ശരിയുത്തരത്തിന്റെ നേർവിപരീതം വച്ചു പരിഭ്രമിപ്പിക്കാൻ.\n\n• (C) (i) is true and (ii) is false — Envelopes അച്ചടിക്കാനും കഴിയും; അതുകൊണ്ട് (ii) തെറ്റല്ല.\n• 🪤 PSC Trap: Mail എന്നാൽ e-mail മാത്രം എന്നു കരുതാൻ.\n\n• (D) (i) is false and (ii) is true — E-mail അയയ്ക്കാനും കഴിയും; അതുകൊണ്ട് (i) തെറ്റല്ല.\n• 🪤 PSC Trap: Word എഴുതാനും അച്ചടിക്കാനും മാത്രമെന്ന ധാരണയുള്ളവർ വീഴും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'LEEL – Letters, E-mails, Envelopes, Labels.' തിരിച്ചു വായിച്ചാലും LEEL!\n• PSC strategy: പ്രസ്താവനയിൽ only, never പോലുള്ള കടുത്ത വാക്കുകൾ ഇല്ലെങ്കിൽ ശരിയാകാൻ സാധ്യത കൂടുതൽ. എന്നാലും ഓരോന്നും സ്വന്തമായി പരിശോധിക്കൂ."
+  },
+  "16-2023-M-Q33": {
+    "topic": "Computer – Document Views",
+    "correct": "✅ ശരിയുത്തരം: (C) view the document as an outline and shows the outlining tools.\n• Outline view document-നെ തലക്കെട്ടുകളുടെ ഘടനയായി (outline) കാണിക്കും.\n• ഇതിൽ കയറിയാൽ Outlining tools പ്രത്യക്ഷപ്പെടും.\n• വലിയ document-ലെ ഭാഗങ്ങൾ എളുപ്പത്തിൽ സ്ഥാനം മാറ്റാൻ ഇതു സഹായിക്കും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Outline = ഘടന | Draft = വേഗം | Print Layout = അച്ചടി\n• ⭐ PSC ആവർത്തനം: Draft view-ന്റെ ഉപയോഗം 173/2025 M-ൽ; view അല്ലാത്തത് Portrait എന്ന് 50/2023 OL-ൽ.\n• Word 2007-ലെ അഞ്ചു views:\n1. Print Layout\n2. Full Screen Reading\n3. Web Layout\n4. Outline\n5. Draft",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) view the document as draft to quickly edit the text. — ഇതു Draft view-ന്റെ ജോലി.\n• 🪤 PSC Trap: വേഗം തിരുത്താം എന്ന ഗുണം ഏതു view-നും ചേരുമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) view the document as it appear on the printed page. — ഇതു Print Layout view-ന്റെ ജോലി.\n• 🪤 PSC Trap: പതിവായി ഉപയോഗിക്കുന്ന view-ന്റെ വിവരണമായതുകൊണ്ട്.\n\n• (D) none of these (A), (B) and (C). — ശരിയായ വിവരണം ഓപ്ഷനിലുണ്ട്.\n• 🪤 PSC Trap: Views തമ്മിൽ വേർതിരിക്കാൻ അറിയാത്തവർക്കായി.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Outline എന്നാൽ അസ്ഥികൂടം – മാംസം മാറ്റി തലക്കെട്ടുകൾ മാത്രം.'\n• PSC strategy: ചോദ്യത്തിലെ outline എന്ന വാക്ക് ഓപ്ഷനിലും രണ്ടു തവണയുണ്ട്. ഇവിടെ അത് കെണിയല്ല; മറ്റു രണ്ടും Draft, Print Layout എന്നു പേരിട്ടു വെട്ടി ഉറപ്പിക്കൂ."
+  },
+  "16-2023-M-Q34": {
+    "topic": "Computer – Clipboard and Copy-Paste",
+    "correct": "✅ ശരിയുത്തരം: (C) Copy and Paste the text\n• Ctrl + C എഴുത്തിന്റെ പകർപ്പ് എടുക്കും; Ctrl + V അതു പതിപ്പിക്കും.\n• അതായത് Copy and Paste.\n• ആദ്യത്തെ എഴുത്ത് അതേ സ്ഥലത്തു തന്നെ തുടരും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: C → Copy, V → Paste\n• ⭐ PSC ആവർത്തനം: Copy-ക്ക് Ctrl + C 29/2023 OL-ൽ; Cut and Paste-നു Ctrl + X, Ctrl + V 22/2022 M-ൽ.\n• Copy കഴിഞ്ഞാൽ:\n1. പകർപ്പ് Clipboard-ൽ എത്തും\n2. Ctrl + V എത്ര തവണ അമർത്തിയാലും പതിയും\n3. ആദ്യ എഴുത്തിനു മാറ്റമില്ല",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Cut and Paste the text — Cut ചെയ്യാൻ Ctrl + X വേണം.\n• 🪤 PSC Trap: Paste ശരിയായതുകൊണ്ടും Cut C-ൽ തുടങ്ങുന്നതുകൊണ്ടും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Cut and Delete the text — Cut-നു Ctrl + X, മായ്ക്കാൻ Delete കീ.\n• 🪤 PSC Trap: രണ്ടും പരിചിത വാക്കുകളായതുകൊണ്ട്.\n\n• (D) Copy and Delete the text — Copy ശരി; പക്ഷേ Ctrl + V മായ്ക്കില്ല.\n• 🪤 PSC Trap: പകുതി ശരിയായ ജോഡി വച്ചു പറ്റിക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Xerox കടയിൽ C, പശക്കുപ്പിയിൽ V.' പകർപ്പെടുത്തു, ഒട്ടിച്ചു!\n• PSC strategy: respectively എന്നു കണ്ടാൽ ക്രമം പ്രധാനം. ആദ്യത്തെ shortcut-ന്റെ ജോലി ആദ്യം, രണ്ടാമത്തേതിന്റെ രണ്ടാമത്."
+  },
+  "4-2023-M-Q15": {
+    "topic": "Computer – MS Word Shortcut Keys",
+    "correct": "✅ ശരിയുത്തരം: (A) Ctrl + Z\n• അവസാനം ചെയ്തതു പിൻവലിക്കാൻ (Undo) Ctrl + Z.\n• അബദ്ധത്തിൽ എഴുത്തു മായ്ച്ചുപോയാൽ ആദ്യം അമർത്തേണ്ടത് ഇതാണ്.\n• പലതവണ അമർത്തിയാൽ ഓരോ പടിയായി പിന്നോട്ടു പോകാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Undo → Ctrl + Z\n• ⭐ PSC ആവർത്തനം: 28/2019 E, 83/2018 E, 54/2017 E, 16/2023 M എന്നിവയിലും Undo; Redo-യ്ക്ക് Ctrl + Y 148/2023 M, 22/2022 M എന്നിവയിൽ.\n• തെറ്റു പറ്റിയാൽ:\n1. Ctrl + Z – പിൻവലിക്കാം\n2. Ctrl + Y – പിൻവലിച്ചതു തിരികെ\n3. Backspace – cursor-നു മുമ്പുള്ള അക്ഷരം മായ്ക്കാം\n4. Delete – cursor-നു ശേഷമുള്ള അക്ഷരം മായ്ക്കാം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Alt + Z — Z ശരി; പക്ഷേ വേണ്ടത് Ctrl ആണ്.\n• 🪤 PSC Trap: അക്ഷരം മാത്രം ഓർക്കുന്നവർക്കായി.\n\n• (C) Ctrl + Y — ഇതു Redo; പിൻവലിച്ചതു തിരികെ കൊണ്ടുവരാൻ.\n• 🪤 PSC Trap: Undo-യുടെ ഇരട്ടയായതുകൊണ്ട് എപ്പോഴും മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Alt + Y — അക്ഷരവും കീയും Undo-യുടേതല്ല.\n• 🪤 PSC Trap: Alt-ഉം Y-യും ചേർത്ത് എണ്ണം തികയ്ക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ജീവിതത്തിൽ ഇല്ലാത്തത്, Word-ൽ ഉള്ളത് – Ctrl + Z!'\n• PSC strategy: ഓപ്ഷനുകൾ രണ്ടു ചോദ്യമായി മുറിക്കൂ: Ctrl ആണോ Alt ആണോ, Z ആണോ Y ആണോ. രണ്ട് ഉത്തരം ചേർന്നാൽ ശരിയുത്തരം."
+  },
+  "4-2023-M-Q18": {
+    "topic": "Computer – Clipboard and Copy-Paste",
+    "correct": "✅ ശരിയുത്തരം: (C) Paste\n• Ctrl + V അമർത്തിയാൽ Clipboard-ലുള്ളത് cursor ഇരിക്കുന്നിടത്തു പതിയും.\n• ഇതിനാണ് Paste എന്നു പറയുന്നത്.\n• Copy ചെയ്തതായാലും Cut ചെയ്തതായാലും പതിപ്പിക്കാൻ ഇതു തന്നെ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Clipboard → Ctrl + V → Document\n• ⭐ PSC ആവർത്തനം: 108/2024 M, 132/2025 M എന്നിവയിൽ ഇതേ shortcut; Clipboard എന്താണ് എന്നത് 82/2026 M, 130/2023 OL എന്നിവയിൽ.\n• ഒരു എഴുത്തിന്റെ യാത്ര:\n1. Select ചെയ്യുക\n2. Ctrl + C അല്ലെങ്കിൽ Ctrl + X\n3. Clipboard-ൽ എത്തും\n4. Cursor പുതിയ സ്ഥലത്ത്\n5. Ctrl + V",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Cut — Cut-നു Ctrl + X.\n• 🪤 PSC Trap: Paste-നു തൊട്ടുമുമ്പുള്ള ജോലിയായതുകൊണ്ട്.\n\n• (B) Copy — Copy-ക്ക് Ctrl + C.\n• 🪤 PSC Trap: Copy-paste എന്ന് ഒറ്റവാക്കായി പറഞ്ഞു ശീലിച്ചതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Delete — മായ്ക്കാൻ Delete കീ മതി.\n• 🪤 PSC Trap: Editing ജോലികളുടെ പട്ടിക തികയ്ക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'V എന്നതു പേനയുടെ മുന പോലെ – എവിടെ കുത്തുന്നോ അവിടെ പതിയും.'\n• PSC strategy: ഒരേ shortcut PSC രണ്ടു രീതിയിൽ ചോദിക്കും: കീ നൽകി ജോലി, ജോലി നൽകി കീ. ഒരു തവണ പഠിച്ചാൽ രണ്ടിനും മതി."
+  },
+  "4-2023-M-Q34": {
+    "topic": "Computer – Bookmark, Hyperlink and Cross-reference",
+    "correct": "✅ ശരിയുത്തരം: (A) Insert hyperlink\n• Word-ൽ hyperlink ചേർക്കുന്നത് Insert tab-ലെ Hyperlink command വഴി.\n• Links group-ൽ Bookmark, Cross-reference എന്നിവയും ഒപ്പമുണ്ട്.\n• Shortcut Ctrl + K.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Insert → Hyperlink = Ctrl + K\n• ⭐ PSC ആവർത്തനം: Hyperlink ആയ വാക്കിന്റെ നീല നിറം 4/2020 E-ൽ; ഇതേ group-ലെ Bookmark-ഉം Insert-ൽ എന്നത് 4/2020 E-ൽ; Cross reference 114/2024 M-ൽ.\n• Links group:\n1. Hyperlink – web page, file, e-mail എന്നിവയിലേക്ക്\n2. Bookmark – document-ലെ ഒരു സ്ഥലം അടയാളപ്പെടുത്താൻ\n3. Cross-reference – അതേ document-ലെ മറ്റൊരു ഭാഗം ചൂണ്ടിക്കാണിക്കാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Design hyperlink — Hyperlink ഈ വഴിയിലല്ല.\n• 🪤 PSC Trap: രൂപകല്പനയുടെ ഭാഗമാണെന്നു തോന്നിപ്പിക്കാൻ.\n\n• (C) Edit hyperlink — നിലവിലുള്ള link മാറ്റാൻ Edit Hyperlink ഉണ്ട്; പുതിയതു ചേർക്കാൻ അതല്ല.\n• 🪤 PSC Trap: ഈ പേരു right click menu-വിൽ കണ്ടിട്ടുള്ളവർ വീഴും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) View hyperlink — View tab കാഴ്ച മാറ്റാനാണ്.\n• 🪤 PSC Trap: Link തുറന്നു കാണുകയാണല്ലോ എന്നു തോന്നിപ്പിക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Link എന്നാൽ കണ്ണി, linK-ന്റെ അവസാനം K – Ctrl + K!'\n• PSC strategy: ചോദ്യത്തിൽ insert എന്ന വാക്കും ഓപ്ഷനിൽ Insert-ഉം ഒരുമിച്ചു കാണാം. ഇത്തവണ PSC ഉത്തരം ചോദ്യത്തിൽ തന്നെ തന്നിരിക്കുന്നു."
+  },
+  "133-2022-M-Q21": {
+    "topic": "Computer – Word Processing Software",
+    "correct": "✅ ശരിയുത്തരം: (D) Word processing\n• MS Word ഒരു word processing software ആണ്.\n• എഴുത്തു type ചെയ്യുക, തിരുത്തുക, ഭംഗിയാക്കുക, അച്ചടിക്കുക എന്നിവയാണു word processing.\n• ഇത് application software വിഭാഗത്തിൽ വരും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: MS Word = Word processing\n• ⭐ PSC ആവർത്തനം: LibreOffice Writer-ഉം ഇതേ ജോലിക്ക് എന്നത് 50/2023 OL-ൽ; Windows-ലെ WordPad 115/2024 E-ൽ; Word application software എന്നത് 81/2023 M-ൽ.\n• ജോലി → software:\n1. Word processing – MS Word, LibreOffice Writer\n2. Spreadsheet – MS Excel, LibreOffice Calc\n3. Presentation – MS PowerPoint, LibreOffice Impress\n4. Database – MS Access, LibreOffice Base",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Web designing software — Web page ഉണ്ടാക്കാനുള്ളത്; Dreamweaver ഉദാഹരണം.\n• 🪤 PSC Trap: Design ചെയ്യാനും Word ഉപയോഗിക്കാറുണ്ടല്ലോ എന്നു തോന്നാം.\n\n• (B) Antivirus software — Virus കണ്ടെത്തി നീക്കാനുള്ളത്.\n• 🪤 PSC Trap: മറ്റൊരു software വിഭാഗം വച്ച് എണ്ണം തികയ്ക്കാൻ.\n\n• (C) Web processing — ഇങ്ങനെയൊരു പതിവു software വിഭാഗമില്ല.\n• 🪤 PSC Trap: Word processing-നോട് ഒരക്ഷരക്കൂട്ടത്തിന്റെ വ്യത്യാസം മാത്രം – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അരി process ചെയ്യാൻ mill, വാക്ക് process ചെയ്യാൻ Word!'\n• PSC strategy: Web processing, Word processing എന്നിങ്ങനെ സാമ്യമുള്ള രണ്ട് ഓപ്ഷൻ കണ്ടാൽ ഉത്തരം മിക്കവാറും അതിലൊന്ന്. അക്ഷരം തോറും വായിക്കൂ."
+  },
+  "133-2022-M-Q22": {
+    "topic": "Computer – Mail Merge",
+    "correct": "✅ ശരിയുത്തരം: (A) Send bulk mails\n• Mail merge-ന്റെ ഉപയോഗം bulk mails അയയ്ക്കാൻ.\n• ഒരേ ഉള്ളടക്കം, പക്ഷേ ഓരോന്നിലും സ്വന്തം പേരും വിലാസവും.\n• Mailings tab-ൽ നിന്നാണു തുടങ്ങുന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Mail merge → Bulk mail\n• ⭐ PSC ആവർത്തനം: പേരു ചേർത്ത പല കത്തുകൾ 114/2024 M, 173/2025 M എന്നിവയിൽ; Select Recipients-ലെ options 132/2025 M-ൽ; address database വേണം എന്നത് 130/2023 OL-ൽ.\n• Mail merge നടത്തുന്ന ക്രമം:\n1. Main document തയ്യാറാക്കുക\n2. Data source തിരഞ്ഞെടുക്കുക\n3. Merge fields ചേർക്കുക\n4. Preview നോക്കുക\n5. Finish & Merge",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Adding pictures to mail — ചിത്രം ചേർക്കാൻ Insert tab-ലെ Picture.\n• 🪤 PSC Trap: mail എന്ന വാക്ക് ഓപ്ഷനിലും ഉള്ളതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Creating multiple columns — Column ആക്കാൻ Page Layout tab-ലെ Columns.\n• 🪤 PSC Trap: മറ്റൊരു Word feature വച്ച് എണ്ണം തികയ്ക്കാൻ.\n\n• (D) None of these — ശരിയായ ഉപയോഗം ഓപ്ഷനിലുണ്ട്.\n• 🪤 PSC Trap: bulk എന്ന വാക്കു പരിചയമില്ലാത്തവർക്കായി.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പഞ്ചായത്തിൽ നിന്ന് എല്ലാ വീട്ടിലേക്കും ഒരേ നോട്ടീസ്, മുകളിൽ വീട്ടുകാരന്റെ പേര് – അതാണ് bulk mail.'\n• PSC strategy: bulk, multiple, personalized, group mailing – ഇവയിൽ ഏതു കണ്ടാലും Mail merge എന്നു മനസ്സിൽ മണിയടിക്കണം."
+  },
+  "133-2022-M-Q23": {
+    "topic": "Computer – Text and Paragraph Formatting",
+    "correct": "✅ ശരിയുത്തരം: (D) All the above (i, ii, iii and iv)\n• PSC-യുടെ Final Key പ്രകാരം നാലും ഉൾപ്പെടും.\n• Numbering, Bulleting എന്നിവ വ്യക്തമായും formatting; രണ്ടും ഒരുമിച്ചുള്ള ഏക ഓപ്ഷൻ ഇതാണ്.\n• Cut, Copy എന്നിവ സാധാരണ editing ജോലികളായി പഠിപ്പിക്കാറുണ്ട്; എങ്കിലും ഈ ചോദ്യത്തിൽ PSC അവയും ചേർത്തു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Numbering + Bulleting ഒരുമിച്ചുള്ള ഓപ്ഷൻ നോക്കുക\n• ⭐ PSC ആവർത്തനം: Document-ന്റെ രൂപം മാറ്റുന്നത് Formatting എന്ന് 54/2017 E-ൽ; paragraph formatting അല്ലാത്തത് Orientation എന്ന് 132/2025 M-ൽ.\n• നാലും Home tab-ൽ തന്നെ:\n1. Cut – Clipboard group\n2. Copy – Clipboard group\n3. Numbering – Paragraph group\n4. Bullets – Paragraph group",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) i and ii — Numbering, Bulleting എന്നിവ വിട്ടുകളഞ്ഞു.\n• 🪤 PSC Trap: പരിചിതമായ രണ്ടു വാക്കുകൾ കണ്ടു തിടുക്കപ്പെടാൻ.\n\n• (B) i, ii and iii — Bulleting മാത്രം വിട്ടുകളഞ്ഞു.\n• 🪤 PSC Trap: മൂന്നെണ്ണം ഉള്ളതുകൊണ്ട് ഏതാണ്ടു പൂർണമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ii and iii — Cut, Bulleting എന്നിവ വിട്ടുകളഞ്ഞു.\n• 🪤 PSC Trap: ഇടയിൽ നിന്നു രണ്ടെണ്ണം എടുത്ത് ആശയക്കുഴപ്പം ഉണ്ടാക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Numbering-ഉം Bulleting-ഉം ഇണപിരിയാത്ത കൂട്ടുകാർ – ഒരാളെ മാത്രം വിളിച്ചാൽ വരില്ല.'\n• PSC strategy: ഉറപ്പുള്ള പ്രസ്താവനകൾ (iii, iv) ആദ്യം അടയാളപ്പെടുത്തൂ. രണ്ടും ഉൾപ്പെടുന്ന ഓപ്ഷൻ ഒന്നേയുള്ളൂ എങ്കിൽ സംശയിക്കാതെ അതെഴുതാം."
+  },
+  "133-2022-M-Q24": {
+    "topic": "Computer – MS Word Shortcut Keys",
+    "correct": "✅ ശരിയുത്തരം: (C) Press Ctrl and the Equal sign (=)\n• Subscript-ന്റെ shortcut Ctrl-ഉം = എന്ന കീയും.\n• H₂O-യിലെ 2 പോലെ അക്ഷരം അല്പം താഴ്ത്താൻ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Ctrl + = → താഴെ | Ctrl + Shift + + → മുകളിൽ\n• ⭐ PSC ആവർത്തനം: 114/2024 M, 4/2020 E, 27/2019 E എന്നിവയിൽ ഇതേ shortcut; ഒരേ കാര്യം പല രീതിയിൽ.\n• ഓപ്ഷനുകളിലെ shortcuts:\n1. Ctrl + = – Subscript\n2. Ctrl + Shift + + – Superscript\n3. Ctrl + F2 – Print Preview\n4. Ctrl + F10 – window വലുതാക്കാനും പഴയപടിയാക്കാനും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Press Ctrl, Shift and the Plus sign (+) — ഇതു Superscript-ന്; അക്ഷരം മുകളിലേക്ക്.\n• 🪤 PSC Trap: ഒരേ കീയുടെ Shift രൂപമായതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Press Ctrl + F2 — Print Preview കാണാൻ.\n• 🪤 PSC Trap: Function key ചേർന്ന shortcut വച്ചു സംശയിപ്പിക്കാൻ.\n\n• (D) Press Ctrl + F10 — Document window വലുതാക്കാനും പഴയപടിയാക്കാനും.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്ത shortcut ആയതുകൊണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '= എന്നതു തറയിൽ വിരിച്ച പായ പോലെ – അക്ഷരം താഴെ കിടക്കും, Subscript!'\n• PSC strategy: = , + എന്നിവ ഒരേ കീയിലാണ്. Shift ഇല്ലെങ്കിൽ താഴെ, Shift ഉണ്ടെങ്കിൽ മുകളിൽ എന്ന് ഉറപ്പിക്കൂ."
+  },
+  "133-2022-M-Q25": {
+    "topic": "Computer – Text and Paragraph Formatting",
+    "correct": "✅ ശരിയുത്തരം: (D) Indent\n• ഖണ്ഡികയുടെ ഇടതും വലതും അതിരുകൾ നിശ്ചയിക്കുന്നത് Indent.\n• Margin page-നു മുഴുവൻ; Indent ആ ഖണ്ഡികയ്ക്കു മാത്രം.\n• Ruler-ലെ ചെറിയ അടയാളങ്ങൾ വലിച്ചും ഇതു മാറ്റാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Page → Margin | Paragraph → Indent\n• ⭐ PSC ആവർത്തനം: Margin-നും ഖണ്ഡികയുടെ തുടക്കത്തിനും ഇടയിലെ ഇടം Indentation എന്ന് 130/2023 OL-ൽ; Ruler-ൽ ഇല്ലാത്തത് Center indent എന്ന് 13/2017 OL-ൽ.\n• Indent തരങ്ങൾ:\n1. Left indent – ഇടത് അതിര്\n2. Right indent – വലത് അതിര്\n3. First line indent – ആദ്യ വരി മാത്രം ഉള്ളിലേക്ക്\n4. Hanging indent – ആദ്യ വരി ഒഴികെ ബാക്കി ഉള്ളിലേക്ക്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Align text left — വരികൾ ഇടത്തേക്കു നിരയൊപ്പിക്കും; അതിര് മാറില്ല.\n• 🪤 PSC Trap: left എന്ന വാക്ക് ചോദ്യത്തിലും ഉള്ളതുകൊണ്ട്.\n\n• (B) Align text right — വരികൾ വലത്തേക്കു നിരയൊപ്പിക്കും; അതിര് മാറില്ല.\n• 🪤 PSC Trap: right എന്ന വാക്ക് ചോദ്യത്തിലും ഉള്ളതുകൊണ്ട്.\n\n• (C) Justify — രണ്ടു വശവും നിരയൊപ്പിക്കും; അതിര് നിശ്ചയിക്കില്ല.\n• 🪤 PSC Trap: left and right എന്നു കണ്ടാൽ രണ്ടു വശവും എന്ന ഓർമ വരും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Margin പറമ്പിന്റെ വേലി, Indent വീടിന്റെ മുറ്റം.' ഓരോ ഖണ്ഡികയ്ക്കും സ്വന്തം മുറ്റം!\n• PSC strategy: മൂന്ന് ഓപ്ഷനും alignment കുടുംബം. ഒറ്റപ്പെട്ടു നിൽക്കുന്ന Indent ശ്രദ്ധിക്കൂ; ചോദ്യം നിരയെക്കുറിച്ചല്ല, അതിരിനെക്കുറിച്ചാണ്."
+  },
+  "133-2022-M-Q26": {
+    "topic": "Computer – MS Word Shortcut Keys",
+    "correct": "✅ ശരിയുത്തരം: (D) Ctrl + E\n• എഴുത്തു നടുവിലാക്കാൻ Ctrl + E.\n• Ctrl + C എന്നതു Copy ആയതുകൊണ്ട് Centre-നു C കിട്ടിയില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: CEntre → E\n• ⭐ PSC ആവർത്തനം: 16/2023 M, 130/2023 OL, 50/2023 OL, 29/2019 E, 27/2019 E എന്നിവയിലും ഇതേ shortcut.\n• Paragraph shortcuts:\n1. Ctrl + L – ഇടത്\n2. Ctrl + E – നടുവ്\n3. Ctrl + R – വലത്\n4. Ctrl + J – ഇരുവശം\n5. Ctrl + M – ഇടത് indent കൂട്ടാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ctrl + L — ഇടത്തേക്കു ചേർക്കാൻ.\n• 🪤 PSC Trap: Alignment shortcuts-ൽ ആദ്യം പഠിക്കുന്നതായതുകൊണ്ട്.\n\n• (B) Ctrl + R — വലത്തേക്കു ചേർക്കാൻ.\n• 🪤 PSC Trap: L-ന്റെ ജോഡി വച്ച് എണ്ണം തികയ്ക്കാൻ.\n\n• (C) Ctrl + C — Copy ചെയ്യാൻ.\n• 🪤 PSC Trap: Center-ന്റെ ആദ്യാക്ഷരം C ആയതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'C കൊണ്ടുപോയത് Copy, അടുത്തു നിന്ന E Centre-നു കിട്ടി.' C-E-ntre!\n• PSC strategy: ഓപ്ഷനിൽ Ctrl + C ഉണ്ടെങ്കിൽ അതു Copy എന്നു വായിച്ച് ഉടനെ വെട്ടൂ. ബാക്കി മൂന്നിൽ L ഇടത്, R വലത്; നടുവിനു E മാത്രം."
+  },
+  "133-2022-M-Q27": {
+    "topic": "Computer – MS Word Window",
+    "correct": "✅ ശരിയുത്തരം: (B) Ribbon system\n• Buttons-ഉം commands-ഉം tabs-നു താഴെ കൂട്ടങ്ങളായി നിരത്തിയ രീതിയാണ് Ribbon system.\n• Word 2007-ലാണ് ഇതു വന്നത്; പഴയ drop down menus മാറി.\n• ഒരു tab അമർത്തിയാൽ അതിന്റെ commands മുഴുവൻ മുന്നിൽ നിരക്കും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Drop down menu പോയി → Ribbon വന്നു\n• ⭐ PSC ആവർത്തനം: 38/2023 M, 50/2023 OL എന്നിവയിലും Ribbon ഉത്തരം; അതിന്റെ മൂന്നു ഭാഗങ്ങൾ 115/2024 E-ൽ.\n• Word window-യിലെ പട്ടകൾ:\n1. Title bar – document-ന്റെ പേര്\n2. Ribbon – tabs, groups, commands\n3. Status bar – page, വാക്കുകളുടെ എണ്ണം\n4. Scroll bar – മുകളിലേക്കും താഴേക്കും നീങ്ങാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Title bar — Document-ന്റെ പേരു കാണിക്കുന്ന ഏറ്റവും മുകളിലെ പട്ട.\n• 🪤 PSC Trap: ഇതും window-യുടെ മുകളിൽ ആയതുകൊണ്ട്.\n\n• (C) Menu bar — പഴയ version-ലെ drop down menus ഉള്ള പട്ട.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ menus എന്ന വാക്ക് കണ്ട് instead of വിട്ടുപോകുന്നവർ വീഴും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Task bar — Windows-ന്റെ താഴെയുള്ള പട്ട; Word-ന്റേതല്ല.\n• 🪤 PSC Trap: bar എന്ന വാല് ഒന്നായതുകൊണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '2007-ൽ Word പഴയ മെനു കാർഡ് കളഞ്ഞു, എല്ലാ വിഭവവും മേശപ്പുറത്തു നിരത്തി – buffet, അഥവാ Ribbon!'\n• PSC strategy: Instead of എന്നു തുടങ്ങുന്ന ചോദ്യത്തിൽ അതിനു ശേഷം പറയുന്നത് ഉത്തരമല്ല. Menus എന്നു കണ്ടാൽ Menu bar വെട്ടൂ."
+  },
+  "133-2022-M-Q28": {
+    "topic": "Computer – Templates and Table of Contents",
+    "correct": "✅ ശരിയുത്തരം: (A) Template\n• മുൻകൂട്ടി രൂപകല്പന ചെയ്ത മാതൃകാ document ആണ് Template.\n• അതിൽ നിന്നു തുടങ്ങുന്ന ഓരോ പുതിയ document-നും ഒരേ formatting കിട്ടും.\n• Word 2007 template-ന്റെ extension .dotx.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Pre-designed document = Template\n• ⭐ PSC ആവർത്തനം: Template എന്ന മാതൃക 82/2026 M-ൽ; template ഉണ്ടാക്കാവുന്ന വഴികൾ 132/2025 M-ൽ; readymade formats 29/2019 E-ൽ.\n• Template ഉപയോഗിക്കുന്ന സന്ദർഭങ്ങൾ:\n1. Resume\n2. Letter\n3. Fax\n4. Report",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Themes — നിറങ്ങളും fonts-ഉം ചേർന്ന ഒരു കൂട്ടം; document അല്ല.\n• 🪤 PSC Trap: ഇതും മുൻകൂട്ടി രൂപകല്പന ചെയ്തതായതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Live preview — Mouse വയ്ക്കുമ്പോൾ മാറ്റം എങ്ങനെയിരിക്കുമെന്നു മുൻകൂട്ടി കാണിക്കുന്ന സൗകര്യം.\n• 🪤 PSC Trap: pre എന്ന തുടക്കം preview-നെ ഓർമിപ്പിക്കാൻ.\n\n• (D) Smart art — വിവരം ചിത്രരൂപത്തിൽ കാണിക്കുന്ന graphics.\n• 🪤 PSC Trap: Design എന്ന ആശയം ചേരുന്നതുകൊണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Template ഒരു അച്ചപ്പത്തിന്റെ അച്ച് – മാവു മാറിയാലും രൂപം ഒന്ന്.'\n• PSC strategy: pre-designed document എന്നാൽ Template; design elements, colour എന്നാൽ Theme. Document എന്ന വാക്കാണു തീരുമാനം പറയുന്നത്."
+  },
+  "133-2022-M-Q29": {
+    "topic": "Computer – Insert Tab",
+    "correct": "✅ ശരിയുത്തരം: (B) Clip Art\n• Clip Art എന്നതു റെഡിമെയ്ഡ് ചിത്രങ്ങളാണ്; AutoShape അല്ല.\n• AutoShapes നമ്മൾ mouse കൊണ്ടു വലിച്ചു വരയ്ക്കുന്ന രൂപങ്ങളാണ്.\n• Lines, circle, curves എല്ലാം അതിൽപ്പെടും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: വരയ്ക്കുന്നത് = Shape | എടുത്തു വയ്ക്കുന്നത് = Clip Art\n• ⭐ PSC ആവർത്തനം: AutoShapes വിഭാഗങ്ങൾ 54/2017 E-ൽ; Word 2007-ൽ shape വരയ്ക്കുന്ന വഴി 4/2020 E-ൽ; Clip Art ചേർക്കുന്ന വഴി 28/2019 E-ൽ.\n• AutoShapes വിഭാഗങ്ങൾ:\n1. Lines\n2. Basic Shapes\n3. Block Arrows\n4. Flowchart\n5. Stars and Banners\n6. Callouts",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Lines — വരകളും AutoShapes-ന്റെ ഒരു വിഭാഗം.\n• 🪤 PSC Trap: വര ഒരു രൂപമല്ലല്ലോ എന്നു തോന്നുന്നതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Circle — വട്ടം വരയ്ക്കാവുന്ന ഒരു shape.\n• 🪤 PSC Trap: not വിട്ടുപോയാൽ ആദ്യം കണ്ണിൽപ്പെടുന്ന shape ഇതാണ്.\n\n• (D) Curves — വളഞ്ഞ വരകളും shapes തന്നെ.\n• 🪤 PSC Trap: Lines-ഉമായി ചേർത്തു സംശയം കൂട്ടാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Shape നമ്മൾ വരയ്ക്കും, Clip Art ആരോ വരച്ചത്.'\n• PSC strategy: Lines, Circle, Curves മൂന്നും geometry box-ൽ നിന്ന്; Clip Art മാത്രം കൂട്ടത്തിൽ പെടാത്തത്. Odd one out ആയി കാണൂ."
+  },
+  "133-2022-M-Q30": {
+    "topic": "Computer – Mail Merge",
+    "correct": "✅ ശരിയുത്തരം: (B) Field name\n• Data source-ലെ ഓരോ column-ന്റെയും തലക്കെട്ടാണ് Field name.\n• ഉദാഹരണം: Name, Address, Pincode.\n• Mail merge-ൽ ഈ പേരുകളാണു കത്തിൽ merge field ആയി ചേർക്കുന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Column heading = Field name | Row = Record\n• ⭐ PSC ആവർത്തനം: Data source ആണു mailing list എന്നത് 141/2021 M, 98/2024 E എന്നിവയിൽ; mail merge-ന്റെ ഭാഗങ്ങൾ 98/2024 E-ൽ തന്നെ.\n• ഒരു പട്ടിക സങ്കല്പിക്കൂ:\n1. മുകളിലെ വരി – Field names (Name, Place)\n2. ഓരോ column – ഒരു Field\n3. ഓരോ വരി – ഒരു Record\n4. പട്ടിക മുഴുവൻ – Data source",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Data field — Column-ലെ വിവരത്തെ ഓർമിപ്പിക്കുന്ന പേര്; തലക്കെട്ടിന്റെ പേരല്ല.\n• 🪤 PSC Trap: Data source എന്ന വാക്കിനോടു സാമ്യമുള്ളതുകൊണ്ട്.\n\n• (C) Field — Column മുഴുവനായി പറയുന്ന പേര്; തലക്കെട്ടിനു Field name.\n• 🪤 PSC Trap: ഒറ്റ വാക്കിന്റെ വ്യത്യാസം മാത്രം ഉള്ളതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Record — ഒരാളുടെ മുഴുവൻ വിവരമുള്ള വരി.\n• 🪤 PSC Trap: Row-ഉം column-ഉം മാറിപ്പോകുന്നവർക്കായി.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Field ഒരു വയൽ, Field name വയലിന്റെ വരമ്പിലെ ബോർഡ്.'\n• PSC strategy: ചോദ്യത്തിൽ name of the column heading എന്നുണ്ട്. തലക്കെട്ടിനു പേരാണു വേണ്ടത്, അതുകൊണ്ട് name ഉള്ള ഓപ്ഷൻ."
+  },
+  "133-2022-M-Q34": {
+    "topic": "Computer – MS Word Shortcut Keys",
+    "correct": "✅ ശരിയുത്തരം: (D) Ctrl + I\n• തിരഞ്ഞെടുത്ത എഴുത്തു ചരിക്കാൻ (italic) Ctrl + I.\n• ഒരിക്കൽക്കൂടി അമർത്തിയാൽ സാധാരണ രൂപമാകും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: I – Italic | B – Bold | U – Underline\n• ⭐ PSC ആവർത്തനം: 132/2025 M-ൽ Ctrl + I നൽകി ജോലി ചോദിച്ചു; Ctrl + U 28/2019 E-ൽ; Ctrl + B 116/2024 M-ൽ.\n• Italic എവിടെയൊക്കെ ഉപയോഗിക്കും?:\n1. പുസ്തകങ്ങളുടെ പേര്\n2. സിനിമകളുടെ പേര്\n3. ശാസ്ത്രീയ നാമങ്ങൾ (Homo sapiens)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ctrl + Z — Undo ചെയ്യാൻ.\n• 🪤 PSC Trap: പതിവു shortcut വച്ച് എണ്ണം തികയ്ക്കാൻ.\n\n• (B) Ctrl + Alt + I — Italic-നു Alt ആവശ്യമില്ല.\n• 🪤 PSC Trap: I എന്ന ശരിയായ അക്ഷരം ഉള്ളതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Ctrl + U — അടിവരയിടാൻ.\n• 🪤 PSC Trap: Italic-നൊപ്പം നിൽക്കുന്ന ബട്ടണായതുകൊണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Pisa ഗോപുരം Italy-യിൽ, അതു ചരിഞ്ഞു നിൽക്കും – Italic!'\n• PSC strategy: ശരിയായ അക്ഷരമുള്ള രണ്ട് ഓപ്ഷൻ വന്നാൽ കുറച്ചു കീകൾ ഉള്ളതു പരിഗണിക്കൂ. Bold, Italic, Underline മൂന്നിനും രണ്ടു കീ മാത്രം."
+  },
+  "106-2022-M-Q90": {
+    "topic": "Computer – Mail Merge",
+    "correct": "✅ ശരിയുത്തരം: (C) Mail merge\n• ഒരേ കത്തു പലർക്ക് അയയ്ക്കാനുള്ള option Mail merge.\n• ഓരോ കത്തിലും മാറുന്നതു പേരും വിലാസവും മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Same letter + multiple persons = Mail merge\n• ⭐ PSC ആവർത്തനം: 135/2023 M, 148/2023 M, 108/2024 M, 29/2023 OL എന്നിവയിലും ഇതേ ആശയം; ഉത്തരം എപ്പോഴും ഒന്ന്.\n• കത്തിൽ മാറുന്നതും മാറാത്തതും:\n1. മാറാത്തത് – main document-ലെ എഴുത്ത്\n2. മാറുന്നത് – merge fields (പേര്, വിലാസം)\n3. മാറുന്ന വിവരം വരുന്നത് – data source",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Macros — ആവർത്തിക്കുന്ന commands ഒറ്റയടിക്കു ചെയ്യിക്കാൻ.\n• 🪤 PSC Trap: പല തവണ എന്ന ആശയം ഇതിലും ഉള്ളതുകൊണ്ട്.\n\n• (B) Template — ഒരേ രൂപത്തിൽ പുതിയ documents തുടങ്ങാനുള്ള മാതൃക.\n• 🪤 PSC Trap: same എന്ന വാക്ക് ഒരേ മാതൃകയെ ഓർമിപ്പിക്കുന്നതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) None of the above — ശരിയായ option മുകളിലുണ്ട്.\n• 🪤 PSC Trap: ഉറപ്പില്ലാത്തവരുടെ അവസാന ആശ്രയം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഓണാശംസ ഒന്ന്, കൂട്ടുകാർ നൂറ് – പേരെഴുതുന്ന പണി Mail merge-നു വിട്ടേക്കൂ.'\n• PSC strategy: ഈ ചോദ്യം PSC-യുടെ സ്ഥിരം ഇനമാണ്. ഓപ്ഷനുകളുടെ സ്ഥാനം മാറും; അതുകൊണ്ട് അക്ഷരമല്ല, ഉത്തരം തന്നെ ഓർക്കൂ."
+  },
+  "61-2022-M-Q86": {
+    "topic": "Computer – Selecting Text",
+    "correct": "✅ ശരിയുത്തരം: (D) CTRL + A\n• Word document-ലെ ഉള്ളടക്കം മുഴുവൻ select ചെയ്യാൻ Ctrl + A.\n• Document എത്ര page ഉണ്ടായാലും ഒറ്റ നിമിഷത്തിൽ തീരും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: whole = All = A\n• ⭐ PSC ആവർത്തനം: 42/2023 M, 108/2024 M, 29/2023 OL, 18/2017 OL എന്നിവയിലും Ctrl + A.\n• Select ചെയ്യാനുള്ള അളവുകൾ:\n1. ഒരു വാക്ക് – double click\n2. ഒരു വാക്യം – Ctrl + click\n3. ഒരു ഖണ്ഡിക – triple click\n4. Document മുഴുവൻ – Ctrl + A",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) CTRL + S — Document save ചെയ്യാൻ.\n• 🪤 PSC Trap: Select-ന്റെ ആദ്യാക്ഷരം S ആയതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) CTRL + E — എഴുത്തു നടുവിലാക്കാൻ.\n• 🪤 PSC Trap: Entire എന്ന വാക്കിന്റെ E ഓർമിപ്പിക്കാൻ.\n\n• (C) CTRL + W — തുറന്നിരിക്കുന്ന document അടയ്ക്കാൻ.\n• 🪤 PSC Trap: whole എന്ന വാക്കിന്റെ W കാണിച്ചു പറ്റിക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ക്ലാസ്സിൽ All present എന്നു പറഞ്ഞാൽ എല്ലാവരും എഴുന്നേൽക്കും – Ctrl + A!'\n• PSC strategy: whole, entire, all – മൂന്നിനും ഉത്തരം ഒന്ന്. Whole-ന്റെ W, Select-ന്റെ S എന്നിവ കെണികൾ എന്നു തിരിച്ചറിയൂ."
+  },
+  "61-2022-M-Q87": {
+    "topic": "Computer – File Types and Saving",
+    "correct": "✅ ശരിയുത്തരം: (A) Prepare\n• Word 2007-ൽ document properties കാണാനും മാറ്റാനും Prepare menu.\n• വഴി: Office Button → Prepare → Properties.\n• Author, title, subject, keywords എന്നിവ ഇവിടെ നൽകാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Office Button → Prepare → Properties\n• ⭐ PSC ആവർത്തനം: Office Button-ന്റെ സ്ഥാനം 115/2024 E-ൽ; അതിലെ Send → E-mail 4/2020 E-ൽ; Save As 54/2017 E-ൽ.\n• Prepare menu-വിലെ ചിലത്:\n1. Properties\n2. Inspect Document\n3. Encrypt Document\n4. Add a Digital Signature\n5. Mark as Final",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Publish — Document മറ്റുള്ളവർക്കു ലഭ്യമാക്കാനുള്ള menu (blog പോലുള്ളവ).\n• 🪤 PSC Trap: Prepare-നു തൊട്ടടുത്തുള്ള, P-ൽ തുടങ്ങുന്ന menu ആയതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Save — Document സൂക്ഷിക്കാൻ.\n• 🪤 PSC Trap: Properties മാറ്റിയാൽ save ചെയ്യണമല്ലോ എന്നു തോന്നിപ്പിക്കാൻ.\n\n• (D) Open — സൂക്ഷിച്ച document തുറക്കാൻ.\n• 🪤 PSC Trap: കാണാൻ (view) ആദ്യം തുറക്കണമല്ലോ എന്ന ചിന്ത മുതലെടുക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Prepare-ൽ Properties – P-ക്കുള്ളിൽ P!' യാത്രയ്ക്കു മുമ്പ് ID card ഒരുക്കുന്നതു പോലെ.\n• PSC strategy: Prepare, Publish രണ്ടും P. അയയ്ക്കും മുമ്പ് ഒരുക്കുന്നതു Prepare, പുറത്തു വിടുന്നതു Publish എന്ന് അർത്ഥം വച്ചു വേർതിരിക്കൂ."
   }
 }
