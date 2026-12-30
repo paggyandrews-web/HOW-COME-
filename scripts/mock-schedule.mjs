@@ -18,7 +18,7 @@ const out = papers
     const topics = Object.keys(count).sort((a, b) => count[b] - count[a])
     return {
       id: p.id, mockNumber: p.mockNumber, title: p.title, publishedAt: p.publishedAt,
-      questions: qs.length, minutes: p.durationMinutes || 15, topics,
+      questions: qs.length, minutes: p.durationMinutes || 10, topics,
     }
   })
 
