@@ -16070,5 +16070,180 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Access – Short Text | SQL – Varchar\n• ⭐ PSC ആവർത്തനം: Access ഏതു തരം software എന്ന് 122/2025 M-ൽ; DBMS-ന്റെ കൂട്ടത്തിൽ Access 97/2025 M-ൽ.\n• Access-ലെ data types:\n1. Short Text – 255 characters വരെ\n2. Long Text – നീണ്ട എഴുത്ത് (പഴയ പേര് Memo)\n3. Number, Currency\n4. Date/Time\n5. AutoNumber – തനിയെ വരുന്ന നമ്പർ\n6. Yes/No",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Date/Time — Access-ൽ ഉണ്ട്; തീയതിയും സമയവും സൂക്ഷിക്കാൻ.\n• 🪤 PSC Trap: നടുവിലെ / കണ്ടു സംശയിക്കും.\n\n• (C) Currency — Access-ൽ ഉണ്ട്; പണത്തിന്റെ കണക്കിന്.\n• 🪤 PSC Trap: Number ഉണ്ടല്ലോ, പിന്നെ ഇതെന്തിന് എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Number — Access-ൽ ഉണ്ട്; കണക്കുകൂട്ടാനുള്ള സംഖ്യകൾക്ക്.\n• 🪤 PSC Trap: not എന്ന വാക്കു വിട്ടുപോയാൽ.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Access സാധാരണ ഭാഷ പറയും' – Text, Number, Currency; Varchar programmer-ന്റെ ഭാഷ!\n• PSC strategy: സാധാരണ English വാക്കുകൾക്കിടയിൽ ഒരു സാങ്കേതിക ചുരുക്കെഴുത്തു കണ്ടാൽ അതിനെ സംശയിക്കൂ."
+  },
+  "42-2023-M-Q39": {
+    "topic": "Computer – DBMS Basics",
+    "correct": "✅ ശരിയുത്തരം: (A) Attributes\n• ഒരു entity-യെ വിവരിക്കുന്നത് അതിന്റെ attributes.\n• Entity എന്നാൽ വിവരം സൂക്ഷിക്കേണ്ട ആൾ, വസ്തു അല്ലെങ്കിൽ സംഭവം.\n• ഉദാ: Student എന്ന entity-യുടെ attributes – പേര്, roll number, ജനനത്തീയതി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Entity = ആര് / എന്ത് | Attribute = അതിന്റെ വിശേഷങ്ങൾ\n• ⭐ PSC ആവർത്തനം: attributes ചേർന്ന് entity-യെ തിരിച്ചറിയുന്ന Super key 61/2022 M-ൽ.\n• ER model-ലെ വാക്കുകൾ:\n1. Entity – ആൾ, വസ്തു, സംഭവം\n2. Attribute – entity-യുടെ ഗുണം\n3. Relationship – entities തമ്മിലുള്ള ബന്ധം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Object — Object എന്നത് entity-ക്കു സമാനമായ ആശയമാണ്; അതിനെ വിവരിക്കുന്ന ഗുണമല്ല.\n• 🪤 PSC Trap: entity ഒരു വസ്തുവാണല്ലോ എന്ന ചിന്ത – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Both A and B — B ശരിയല്ലാത്തതിനാൽ ഇതും ശരിയല്ല.\n• 🪤 PSC Trap: രണ്ടും ചേരുമെന്നു തോന്നുമ്പോൾ സുരക്ഷിതമെന്നു കരുതും.\n\n• (D) None of the these — Attributes എന്ന ശരിയുത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: entity എന്ന വാക്ക് അപരിചിതമായവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ആളെ പറയാൻ അടയാളങ്ങൾ വേണം' – ആൾ entity, അടയാളങ്ങൾ attributes.\n• PSC strategy: table ആക്കി ചിന്തിക്കൂ: ഒരു row ഒരു entity, ഓരോ column ഓരോ attribute."
+  },
+  "42-2023-M-Q40": {
+    "topic": "Computer – DBMS Basics",
+    "correct": "✅ ശരിയുത്തരം: (A) DML compiler\n• PSC-യുടെ ഉത്തരം DML compiler.\n• User എഴുതിയ query-യെ അതേ ഫലം തരുന്ന, വേഗം കൂടിയ രൂപത്തിലേക്കു മാറ്റുന്നു.\n• ഈ ജോലിയുടെ പേരു query optimization.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DML compiler = query മാറ്റും + മെച്ചപ്പെടുത്തും\n• ⭐ PSC ആവർത്തനം: DML commands ഏതെന്ന് 40/2023 M, 135/2023 M എന്നിവയിൽ.\n• Query-യുടെ യാത്ര:\n1. User query എഴുതുന്നു\n2. DML compiler അതു പരിശോധിച്ചു മെച്ചപ്പെടുത്തുന്നു\n3. Query evaluation engine പ്രവർത്തിപ്പിക്കുന്നു\n4. ഫലം user-നു കിട്ടുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) DDL — Table-ന്റെ ഘടന ഉണ്ടാക്കാനും മാറ്റാനുമുള്ള ഭാഷ.\n• 🪤 PSC Trap: DML-നോടുള്ള പേരിലെ സാമ്യം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) MSIL — Microsoft .NET-ൽ code മാറ്റിയെടുക്കുന്ന ഇടനില ഭാഷ; database query-യുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: അപരിചിതമായ ചുരുക്കെഴുത്തു കണ്ടാൽ അതാകുമെന്നു തോന്നും.\n\n• (D) None of these — DML compiler എന്ന ശരിയുത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: optimizer എന്ന വാക്കു തിരഞ്ഞു കിട്ടാത്തവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Google Maps പോലെ' – എത്തേണ്ട സ്ഥലം ഒന്നു തന്നെ, വഴി ഏറ്റവും വേഗമുള്ളത്!\n• PSC strategy: ചോദ്യത്തിലെ transform എന്ന ക്രിയ ചെയ്യുന്നതു compiler ആണ്; DDL ഒരു ഭാഷ മാത്രം."
+  },
+  "42-2023-M-Q41": {
+    "topic": "Computer – Database Keys and Integrity",
+    "correct": "✅ ശരിയുത്തരം: (B) Primary Key\n• ആവർത്തനവും ഒഴിവും ഒരുമിച്ചു തടയുന്നത് Primary Key.\n• അതായത് Unique + Not Null.\n• ഉദാ: ഒരു ക്ലാസിലെ roll number.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Primary Key = Unique + Not Null\n• ⭐ PSC ആവർത്തനം: primary key-യിൽ ഒന്നിലധികം columns ആകാമെന്ന് 116/2024 M-ൽ; ബന്ധം കാണിക്കുന്ന Foreign Key 120/2022 E-ൽ.\n• SQL constraints:\n1. NOT NULL – ഒഴിഞ്ഞു കിടക്കരുത്\n2. UNIQUE – ആവർത്തിക്കരുത്\n3. PRIMARY KEY – രണ്ടും\n4. FOREIGN KEY – മറ്റൊരു table-ലെ value\n5. CHECK – നിബന്ധന പാലിക്കണം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Not Null — ഒഴിവു തടയും; ആവർത്തനം തടയില്ല.\n• 🪤 PSC Trap: left blank എന്ന പകുതി മാത്രം വായിച്ചാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Foreign Key — മറ്റൊരു table-ലെ key-യുമായി ബന്ധിപ്പിക്കാൻ; values ആവർത്തിക്കാം.\n• 🪤 PSC Trap: key എന്ന വാക്കിന്റെ സാമ്യം.\n\n• (D) Check — Value ഒരു നിബന്ധന പാലിക്കുന്നുണ്ടോ എന്നു നോക്കും; ഉദാ: വയസ്സ് 18-നു മുകളിൽ.\n• 🪤 PSC Trap: പരിശോധന എന്ന പൊതു അർത്ഥം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'PSC register number പോലെ' – രണ്ടാൾക്ക് ഒന്നില്ല, ആർക്കും ഇല്ലാതെയുമില്ല.\n• PSC strategy: ചോദ്യത്തിൽ രണ്ടു നിബന്ധന: repeated, blank. രണ്ടും തടയുന്നത് ഏതെന്നു നോക്കൂ."
+  },
+  "42-2023-M-Q42": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (A) DROP command\n• Database-ൽ നിന്ന് ഒരു object കളയുന്നത് DROP command.\n• Table, view, index എന്നിവ database objects ആണ്.\n• DROP ചെയ്താൽ data-യും ഘടനയും പോകും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Object കളയാൻ = DROP\n• ⭐ PSC ആവർത്തനം: DROP ഉത്തരമായി 60/2025 M, 116/2024 M, 106/2022 M, 61/2022 M എന്നിവയിൽ.\n• DROP ഉദാഹരണങ്ങൾ:\n1. DROP TABLE – table കളയാൻ\n2. DROP VIEW – view കളയാൻ\n3. DROP INDEX – index കളയാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) TRUNCATE statement — എല്ലാ rows-ഉം കളയും; table നിലനിൽക്കും.\n• 🪤 PSC Trap: മുഴുവൻ ശൂന്യമാക്കുന്നതിനാൽ object പോയെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Update command — ഉള്ള data മാറ്റാൻ മാത്രം.\n• 🪤 PSC Trap: commands-ന്റെ കൂട്ടത്തിൽ പരിചിതം.\n\n• (D) None of these — DROP എന്ന ശരിയുത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: DELETE തിരഞ്ഞു കിട്ടാത്തവർ ഇതിലേക്കു പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Drop ചെയ്താൽ പിന്നെ ഒന്നും ബാക്കിയില്ല.'\n• PSC strategy: object, table, relation – ഏതു വാക്കു വന്നാലും പൂർണ്ണമായി കളയാൻ DROP."
+  },
+  "42-2023-M-Q43": {
+    "topic": "Computer – DBMS Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Record\n• ഒരു entity-യുടെ എല്ലാ fields-ഉം ചേർന്നാൽ ഒരു Record.\n• Table-ൽ ഇത് ഒരു row ആയി കാണാം.\n• ഉദാ: ഒരു വിദ്യാർത്ഥിയുടെ പേര്, നമ്പർ, മാർക്ക് എന്നിവ ചേർന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Fields → Record → File → Database\n• ⭐ PSC ആവർത്തനം: Record എന്നാൽ row എന്ന് 116/2024 M-ൽ; files ചേർന്നാൽ Database എന്ന് 27/2019 E-ൽ.\n• ചെറുതിൽ നിന്നു വലുതിലേക്ക്:\n1. Field – ഒരു വിവരം\n2. Record – ഒരാളുടെ എല്ലാ വിവരവും\n3. File – ഒരേ തരം records\n4. Database – ബന്ധപ്പെട്ട files",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) File — Records ചേർന്നതാണു file.\n• 🪤 PSC Trap: grouped together എന്ന പ്രയോഗം file-നും ചേരും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Field — ഒരൊറ്റ വിവരം; ചോദ്യത്തിൽ തന്നെ ഉള്ള ഭാഗം.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ വാക്ക് ഓപ്ഷനിൽ ആവർത്തിച്ചത്.\n\n• (D) Database — ബന്ധപ്പെട്ട മുഴുവൻ data-യുടെയും ശേഖരം.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ പദം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അപേക്ഷാ ഫോം' – ഓരോ കള്ളിയും field, പൂരിപ്പിച്ച ഫോം record, ഫോമുകളുടെ കെട്ട് file.\n• PSC strategy: specific entity എന്ന വാക്കു നോക്കൂ. ഒരാൾ മാത്രമെങ്കിൽ Record."
+  },
+  "42-2023-M-Q44": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (D) SELECT\n• GROUP BY എഴുതുന്നത് SELECT statement-ൽ.\n• Aggregate function ഓരോ കൂട്ടത്തിനും ഒരു ഫലം തരും.\n• ഉദാ: SELECT DEPT, COUNT(*) FROM STAFF GROUP BY DEPT;",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: SELECT + aggregate + GROUP BY\n• ⭐ PSC ആവർത്തനം: GROUP BY-യുടെ കൂടെ വരുന്ന HAVING 119/2025 M-ൽ; COUNT(DISTINCT) 116/2024 M-ൽ; Min() 6/2023 OL-ൽ.\n• അഞ്ച് aggregate functions:\n1. COUNT – എണ്ണം\n2. SUM – തുക\n3. AVG – ശരാശരി\n4. MIN – ഏറ്റവും ചെറുത്\n5. MAX – ഏറ്റവും വലുത്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) INSERT — പുതിയ row ചേർക്കാൻ.\n• 🪤 PSC Trap: DML കൂട്ടത്തിലെ പരിചിതമായ വാക്ക്.\n\n• (B) CREATE — പുതിയ table ഉണ്ടാക്കാൻ.\n• 🪤 PSC Trap: group ഉണ്ടാക്കുക എന്ന തോന്നൽ.\n\n• (C) UPDATE — ഉള്ള data മാറ്റാൻ.\n• 🪤 PSC Trap: കണക്കുകൂട്ടി മാറ്റുക എന്ന തെറ്റിദ്ധാരണ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കൂട്ടം തിരിച്ചു കാണിക്കാൻ ആദ്യം select ചെയ്യണം.'\n• PSC strategy: data കാണാനും കണക്കെടുക്കാനും ഉള്ള clause ഏതും SELECT-ന്റെ കൂടെ."
+  },
+  "40-2023-M-Q95": {
+    "topic": "Computer – DBMS Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Queries\n• Database-ൽ നിന്നു വേണ്ട വിവരം മാത്രം എടുക്കാൻ Query.\n• Query എന്നാൽ database-നോടുള്ള ചോദ്യം.\n• ഉദാ: ഒരു ലക്ഷത്തിനു മുകളിലുള്ള ബില്ലുകൾ മാത്രം കാണിക്കുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Query = Database-നോടുള്ള ചോദ്യം\n• ⭐ PSC ആവർത്തനം: query ഉദാഹരണം 61/2022 M-ൽ: voters-ന്റെ വിവരം എടുക്കുന്ന SELECT.\n• MS Access-ലെ പ്രധാന objects:\n1. Table – data സൂക്ഷിക്കാൻ\n2. Query – വേണ്ടത് എടുക്കാൻ\n3. Form – data നൽകാൻ\n4. Report – അച്ചടിക്കാൻ പാകത്തിൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Tabs — Software-ലെ commands അടുക്കിവച്ച ഭാഗം.\n• 🪤 PSC Trap: set tabs എന്നു Word-ൽ കേട്ടിട്ടുണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Symbols — ചിഹ്നങ്ങൾ; വിവരം തിരയാനല്ല.\n• 🪤 PSC Trap: financial എന്നു കേട്ടു ₹, $ എന്നിവ ഓർക്കും.\n\n• (D) Panels — Screen-ലെ ഒരു ഭാഗം മാത്രം.\n• 🪤 PSC Trap: control panel പോലെ തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Query = Question' – രണ്ടും Q-യിൽ തുടങ്ങും; ചോദിച്ചാലേ ഉത്തരം കിട്ടൂ!\n• PSC strategy: retrieve + database എന്നു കണ്ടാൽ query. financial, complex എന്നീ വാക്കുകൾ ശ്രദ്ധ തെറ്റിക്കാൻ മാത്രം."
+  },
+  "40-2023-M-Q96": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (D) Insert, Update, Delete\n• മൂന്ന് അടിസ്ഥാന DML commands: INSERT, UPDATE, DELETE.\n• മൂന്നും table-ലെ data-യിൽ പ്രവർത്തിക്കുന്നു.\n• Table-ന്റെ ഘടന ഇവ മാറ്റില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DML = I U D\n• ⭐ PSC ആവർത്തനം: DML ചോദ്യങ്ങൾ 82/2026 M, 135/2023 M, 120/2022 E എന്നിവയിൽ.\n• ഓരോന്നിന്റെയും ജോലി:\n1. INSERT INTO – പുതിയ row\n2. UPDATE ... SET – ഉള്ള value മാറ്റാൻ\n3. DELETE FROM – row കളയാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Drop, Update, Delete — DROP ഒരു DDL command.\n• 🪤 PSC Trap: Drop, Delete എന്നിവ ഒരേ ജോലിയെന്നു കരുതും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Insert, Alter, Delete — ALTER ഒരു DDL command.\n• 🪤 PSC Trap: Alter എന്നാൽ മാറ്റുക, അതിനാൽ Update-നു പകരമെന്നു തോന്നും.\n\n• (C) Insert, Update, Create — CREATE ഒരു DDL command.\n• 🪤 PSC Trap: Insert, Create എന്നിവ രണ്ടും പുതിയത് ഉണ്ടാക്കുന്നതായി തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ചേർക്കുക, മാറ്റുക, കളയുക' – പലചരക്കു കടയിലെ സ്റ്റോക്കു പോലെ.\n• PSC strategy: ഓരോ ഓപ്ഷനിലും DROP, ALTER, CREATE ഉണ്ടോ എന്നു നോക്കൂ; ഉണ്ടെങ്കിൽ വെട്ടൂ."
+  },
+  "40-2023-M-Q97": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (B) DDL\n• TRUNCATE, ALTER, CREATE – മൂന്നും DDL.\n• DDL = Data Definition Language.\n• Table ഉണ്ടാക്കാനും മാറ്റാനും ശൂന്യമാക്കാനും ഇവ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DDL: Create, Alter, Drop, Truncate\n• ⭐ PSC ആവർത്തനം: DDL command 114/2024 M-ൽ; DDL അല്ലാത്തത് 182/2026 OL-ൽ; TRUNCATE-ഉം DELETE-ഉം 60/2025 M-ൽ.\n• TRUNCATE-ഉം DELETE-ഉം:\n1. TRUNCATE – DDL; എല്ലാ rows-ഉം; WHERE ഇല്ല\n2. DELETE – DML; WHERE വച്ചു തിരഞ്ഞെടുത്തു കളയാം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) DML — INSERT, UPDATE, DELETE എന്നിവയാണു DML.\n• 🪤 PSC Trap: TRUNCATE rows കളയുന്നതിനാൽ DML എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) TCL — COMMIT, ROLLBACK എന്നിവയാണു TCL.\n• 🪤 PSC Trap: TRUNCATE-ലെ T കണ്ട് TCL എന്നു കരുതും.\n\n• (D) None of the above — DDL എന്ന ശരിയുത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: TRUNCATE ഏതു കൂട്ടത്തിലെന്നു സംശയിക്കുന്നവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'CAD-T' – Create, Alter, Drop, Truncate. പേരു മനസ്സിൽ വന്നാൽ DDL!\n• PSC strategy: സംശയമുള്ള TRUNCATE വിടൂ; CREATE-ഉം ALTER-ഉം DDL എന്ന് ഉറപ്പാണ്, ഉത്തരം കിട്ടി."
+  },
+  "106-2022-M-Q98": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (B) Drop\n• Table മുഴുവനായി കളയാൻ DROP.\n• എഴുതുന്ന രീതി: DROP TABLE STUDENT;\n• Delete ഉപയോഗിക്കുന്നത് table-ലെ rows കളയാൻ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Table – DROP | Row – DELETE\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 60/2025 M, 61/2022 M, 42/2023 M എന്നിവയിൽ; ഘടനയ്ക്കു സംഭവിക്കുന്നത് 116/2024 M-ൽ.\n• എന്തു കളയാൻ ഏത്?:\n1. ചില rows – DELETE ... WHERE\n2. എല്ലാ rows – TRUNCATE\n3. Table തന്നെ – DROP",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Delete — Rows മാത്രം കളയും; ശൂന്യമായ table ബാക്കിയാകും.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ delete എന്ന വാക്കു തന്നെ ഉണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Erase — SQL-ൽ ഇങ്ങനെയൊരു command ഇല്ല.\n• 🪤 PSC Trap: മായ്ക്കുക എന്ന സാധാരണ അർത്ഥം.\n\n• (D) All the above — DROP മാത്രമാണ് ശരി.\n• 🪤 PSC Trap: മൂന്നു വാക്കിനും ഒരേ അർത്ഥമെന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Delete ചെയ്താൽ അലമാര ബാക്കി, Drop ചെയ്താൽ അലമാരയും പോയി.'\n• PSC strategy: ചോദ്യത്തിലെ ക്രിയ അതേപടി ഓപ്ഷനിൽ കണ്ടാൽ സൂക്ഷിക്കൂ; അതൊരു ചൂണ്ടയാണ്."
+  },
+  "106-2022-M-Q99": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (B) ALTER TABLE\n• Table-ൽ column ചേർക്കാൻ ALTER TABLE.\n• എഴുതുന്ന രീതി: ALTER TABLE STUDENT ADD PHONE VARCHAR(10);\n• നിലവിലുള്ള ഘടന മാറ്റുന്നതിനാൽ ഇതൊരു DDL command.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ഘടന മാറ്റാൻ = ALTER TABLE\n• ⭐ PSC ആവർത്തനം: column ചേർക്കുന്ന query 119/2025 M-ൽ; ALTER ഏതു വിഭാഗമെന്ന് 114/2024 M, 40/2023 M എന്നിവയിൽ.\n• ALTER-ഉം UPDATE-ഉം:\n1. ALTER – ഘടന മാറ്റും (column)\n2. UPDATE – data മാറ്റും (value)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ADD COLUMN — ALTER TABLE-നുള്ളിൽ വരുന്ന ഭാഗം; തനിച്ചൊരു command അല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ add a column അതേപടി – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) INSERT COLUMN — SQL-ൽ ഇങ്ങനെയൊരു command ഇല്ല; INSERT rows-നു വേണ്ടി.\n• 🪤 PSC Trap: insert എന്നാൽ ചേർക്കുക എന്ന അർത്ഥം.\n\n• (D) All the above — ALTER TABLE മാത്രമാണു ശരിയായ command.\n• 🪤 PSC Trap: ADD COLUMN-ഉം ശരിയെന്നു തോന്നിയാൽ ഇതിലേക്കു പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'തയ്യൽക്കടയിലെ alteration' – ഉള്ള ഉടുപ്പിൽ ഒരു pocket കൂടി!\n• PSC strategy: SQL command തുടങ്ങുന്ന വാക്ക് ഏതെന്നു ചോദിക്കൂ: CREATE, ALTER, DROP, INSERT... ADD അക്കൂട്ടത്തിലില്ല."
+  },
+  "61-2022-M-Q95": {
+    "topic": "Computer – Database Keys and Integrity",
+    "correct": "✅ ശരിയുത്തരം: (A) Super key\n• ഓരോ entity-യെയും തിരിച്ചറിയാൻ കഴിയുന്ന ഏത് attribute കൂട്ടവും Super key.\n• അതിൽ ആവശ്യമില്ലാത്ത attributes കൂടി ഉണ്ടാകാം.\n• അധികമായവ കളഞ്ഞ ഏറ്റവും ചെറിയ super key ആണു candidate key.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Super key → (ചെറുതാക്കിയാൽ) Candidate key → (തിരഞ്ഞെടുത്താൽ) Primary key\n• ⭐ PSC ആവർത്തനം: keys-ന്റെ പട്ടിക 6/2023 OL-ൽ; primary key 116/2024 M, 42/2023 M എന്നിവയിൽ.\n• Student table-ൽ:\n1. {RollNo} – super key, candidate key\n2. {RollNo, Name} – super key മാത്രം\n3. {Name} – ഒരേ പേരുകാർ ഉണ്ടാകാം; key അല്ല",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Primary key — തിരഞ്ഞെടുത്ത ഒരു candidate key; ചോദ്യം പറയുന്നതു പൊതു നിർവ്വചനം.\n• 🪤 PSC Trap: uniquely identifies എന്നു കണ്ടാൽ ആദ്യം ഓർമ വരുന്നത് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Candidate key — ഏറ്റവും ചെറുതായിരിക്കണം (minimal) എന്ന നിബന്ധന കൂടി വേണം; ചോദ്യത്തിൽ അതില്ല.\n• 🪤 PSC Trap: നിർവ്വചനം ഏതാണ്ട് ഒരുപോലെ.\n\n• (D) Foreign key — മറ്റൊരു table-ലെ key-യെ ചൂണ്ടുന്നത്.\n• 🪤 PSC Trap: key-കളുടെ കൂട്ടത്തിൽ പരിചിതം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Super = വലിയ കുടുംബം' – candidate-ഉം primary-യും അതിലെ അംഗങ്ങൾ.\n• PSC strategy: set of one or more attributes – Super key; minimal എന്ന വാക്കു കണ്ടാൽ Candidate key."
+  },
+  "61-2022-M-Q96": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (B) Select * from VOTERS where VNAME like '%se';\n• VNAME like '%se' എന്നാൽ se-യിൽ അവസാനിക്കുന്ന പേരുകൾ.\n• % എന്നാൽ മുന്നിൽ എത്ര അക്ഷരവും ആകാം.\n• ഉദാ: Jose, Bose എന്നിവ കിട്ടും; Sethu കിട്ടില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: അവസാനം – '%se' | തുടക്കം – 'se%' | എവിടെയും – '%se%'\n• ⭐ PSC ആവർത്തനം: % എന്ന ചിഹ്നത്തിന്റെ അർത്ഥം 116/2024 M-ൽ.\n• Query-യുടെ ഭാഗങ്ങൾ:\n1. Select * – എല്ലാ columns-ഉം\n2. from VOTERS – ഏതു table\n3. where VNAME like – ഏതു നിബന്ധന",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Select * from VOTERS where VNAME like 'se'; — % ഇല്ല; se എന്നു മാത്രം പേരുള്ളവരെ തിരയും.\n• 🪤 PSC Trap: query-യുടെ ബാക്കി മുഴുവൻ ശരിയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Select * from VOTERS where VNAME like '$se'; — $ ഇവിടെ wildcard അല്ല; സാധാരണ character ആയി കണക്കാക്കും.\n• 🪤 PSC Trap: Excel-ൽ $ കണ്ട പരിചയം.\n\n• (D) Select * from VOTERS where VNAME like '&se'; — & ഇവിടെ wildcard അല്ല; സാധാരണ character ആയി കണക്കാക്കും.\n• 🪤 PSC Trap: Excel-ൽ എഴുത്തു ചേർക്കുന്ന ചിഹ്നമായി അറിയാം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '% എവിടെയോ അവിടെ എന്തും ആകാം' – മുന്നിലെങ്കിൽ തുടക്കം എന്തും, ഒടുക്കം ഉറപ്പ്.\n• PSC strategy: നാല് ഓപ്ഷനും ഒരുപോലെ; ഉദ്ധരണിക്കുള്ളിലെ ആദ്യ ചിഹ്നം മാത്രം നോക്കൂ."
+  },
+  "61-2022-M-Q97": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (B) Drop\n• Relation എന്നാൽ table; അതു കളയാൻ DROP.\n• എഴുതുന്ന രീതി: DROP TABLE പേര്;\n• Relational database-ൽ table-നെ relation എന്നും row-യെ tuple എന്നും വിളിക്കും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Relation = Table → DROP TABLE\n• ⭐ PSC ആവർത്തനം: table എന്ന വാക്കിൽ ഇതേ ചോദ്യം 60/2025 M, 106/2022 M എന്നിവയിൽ; object എന്ന വാക്കിൽ 42/2023 M-ൽ.\n• ഒരേ കാര്യം, രണ്ടു പേര്:\n1. Relation – Table\n2. Tuple – Row / Record\n3. Attribute – Column / Field",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Remove — SQL-ൽ table കളയാനുള്ള command അല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ remove അതേപടി.\n\n• (C) Delete — Rows മാത്രം കളയും; relation നിലനിൽക്കും.\n• 🪤 PSC Trap: കളയുക എന്ന അർത്ഥം ഏറ്റവും പരിചിതം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Zap — SQL command അല്ല; FoxPro-യിൽ records കളയാനുള്ളത്.\n• 🪤 PSC Trap: വിചിത്രമായ പേരു പ്രത്യേകമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ബന്ധം (relation) വേണ്ടെങ്കിൽ drop ചെയ്യൂ!'\n• PSC strategy: relation എന്നാൽ table എന്ന് അറിഞ്ഞാൽ ചോദ്യം പകുതിയായി. പേരുമാറ്റ ജോടികൾ പഠിക്കൂ."
+  },
+  "82-2026-M-Q97": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) i-c, ii-d, iii-a, iv-b\n• Help – F1; Save – Ctrl+S; New slide – Ctrl+M; തുടക്കം മുതൽ Slide Show – F5.\n• അതുകൊണ്ട് i-c, ii-d, iii-a, iv-b.\n• Ctrl+N പുതിയ presentation തുറക്കും; പുതിയ slide-ന് Ctrl+M.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: F1 Help | F5 Show | Ctrl+M Slide | Ctrl+S Save\n• ⭐ PSC ആവർത്തനം: F5 116/2024 M, 132/2025 M എന്നിവയിൽ; Ctrl+M 148/2023 M, 4/2023 M എന്നിവയിൽ; F1 108/2024 M-ൽ.\n• കൂടെ പഠിക്കാൻ:\n1. Shift + F5 – ഇപ്പോഴത്തെ slide മുതൽ\n2. Esc – show നിർത്താൻ\n3. Ctrl + K – hyperlink\n4. F7 – spelling",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) i-c, ii-d, iii-b, iv-a — iii, iv എന്നിവ തമ്മിൽ മാറി; F5 show-നും Ctrl+M slide-നും.\n• 🪤 PSC Trap: i, ii ശരിയായതുകൊണ്ട് ബാക്കി നോക്കാതെ വിടും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) i-d, ii-c, iii-b, iv-a — നാലും തെറ്റി.\n• 🪤 PSC Trap: ധൃതിയിൽ വരികൾ മാറിപ്പോയാൽ.\n\n• (D) i-d, ii-c, iii-a, iv-b — i, ii എന്നിവ തമ്മിൽ മാറി; Help F1, Save Ctrl+S.\n• 🪤 PSC Trap: iii, iv ശരിയായതുകൊണ്ട് വിശ്വസിക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'S – Save, M – More slide, F1 – ഒന്നാമത്തെ സഹായം, F5 – അഞ്ചു വിരൽ വീശി show തുടങ്ങാം.'\n• PSC strategy: ഉറപ്പുള്ള ii-d കൊണ്ട് C, D വെട്ടാം; പിന്നെ F5 ഏതെന്നു മാത്രം നോക്കിയാൽ മതി."
+  },
+  "82-2026-M-Q98": {
+    "topic": "Computer – PowerPoint Animation and Transition",
+    "correct": "✅ ശരിയുത്തരം: (A) Special effects that play when we display a slide during slide show\n• ഒരു slide മാറി അടുത്തതു വരുമ്പോഴുള്ള പ്രത്യേക effect ആണ് Slide Transition.\n• ഇതു കാണുന്നത് slide show സമയത്ത്.\n• ഒരു slide-നുള്ളിലെ text, ചിത്രം എന്നിവ ചലിക്കുന്നത് animation.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Transition – slides-നിടയിൽ | Animation – slide-നുള്ളിൽ\n• ⭐ PSC ആവർത്തനം: Transition 116/2024 M, 148/2023 M, 4/2023 M, 98/2024 E എന്നിവയിൽ; Animation 182/2026 OL-ൽ.\n• Transition ഉദാഹരണങ്ങൾ:\n1. Fade\n2. Push\n3. Wipe\n4. Split",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Position of the slide in the screen — Slide-ന്റെ സ്ഥാനമല്ല; മാറുമ്പോഴുള്ള effect ആണ്.\n• 🪤 PSC Trap: transition-നെ position എന്നു തെറ്റി വായിച്ചാൽ.\n\n• (C) Colour filling in the background of the slide — ഇതു background formatting; Design tab-ൽ.\n• 🪤 PSC Trap: slide-ന്റെ ഭംഗി കൂട്ടുന്നതായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Inserting a picture or video in the slide — ഇത് Insert tab-ലെ ജോലി.\n• 🪤 PSC Trap: multimedia-യും effect എന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Trans = കടന്നുപോകൽ' – ഒരു slide-ൽ നിന്നു മറ്റേതിലേക്കുള്ള യാത്ര.\n• PSC strategy: slide to slide എന്ന ആശയമുണ്ടെങ്കിൽ transition; text or objects എന്നുണ്ടെങ്കിൽ animation."
+  },
+  "003-2026-M-Q61": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) ടെക്സ്റ്റ്, ഇമേജുകൾ, ആനിമേഷനുകൾ എന്നിവ അടങ്ങിയ സ്ലൈഡുകൾ തയ്യാറാക്കൽ\n• Text, ചിത്രം, animation ഉള്ള slides തയ്യാറാക്കലാണു presentation software-ന്റെ ജോലി.\n• ഉദാ: MS PowerPoint, LibreOffice Impress.\n• ക്ലാസ്, മീറ്റിങ്, സെമിനാർ എന്നിവയിൽ ആശയം അവതരിപ്പിക്കാൻ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Presentation = Slides\n• ⭐ PSC ആവർത്തനം: PowerPoint ഏതു തരം program എന്ന് 108/2024 M-ൽ; presentation-നുള്ള application 29/2023 OL-ൽ; Impress 130/2023 OL-ൽ.\n• ജോലിയും software-ഉം:\n1. കണക്ക് – Excel\n2. അവതരണം – PowerPoint\n3. രേഖകൾ സൂക്ഷിക്കാൻ – Access\n4. കത്ത് – Word",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) പ്രതിമാസ വിശകലനത്തിനായി സംഖ്യാ ഡാറ്റ സംഘടിപ്പിക്കൽ — ഇതു spreadsheet-ന്റെ ജോലി.\n• 🪤 PSC Trap: slide-ലും പട്ടികയും chart-ഉം വയ്ക്കാമല്ലോ എന്ന ചിന്ത – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഓഡിയോ എഡിറ്റിംഗ് വർക്ക്ഫ്ലോകൾ രൂപകൽപ്പന ചെയ്യൽ — ഇത് audio editing software-ന്റെ ജോലി.\n• 🪤 PSC Trap: slide-ൽ ശബ്ദം ചേർക്കാവുന്നതിനാൽ.\n\n• (D) വലിയ അളവിലുള്ള ഉപഭോക്തൃ രേഖകൾ സംഭരിക്കൽ — ഇതു database software-ന്റെ ജോലി.\n• 🪤 PSC Trap: വലിയ അളവിൽ എന്ന വാക്കിൽ വീഴും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Power + Point' – പറയുന്ന point-നു power കൊടുക്കുന്നതു slides!\n• PSC strategy: ഏറ്റവും അനുയോജ്യം എന്നാൽ പ്രധാന ജോലി. ചെയ്യാൻ കഴിയുന്നതെല്ലാം ഉത്തരമല്ല."
+  },
+  "173-2025-M-Q41": {
+    "topic": "Computer – PowerPoint Views",
+    "correct": "✅ ശരിയുത്തരം: (C) Slide Sorter view\n• Slides ക്രമം മാറ്റാനും കൂട്ടത്തോടെ കളയാനും Slide Sorter view.\n• എല്ലാ slides-ഉം ചെറിയ ചിത്രങ്ങളായി ഒരുമിച്ചു കാണാം.\n• Mouse കൊണ്ടു വലിച്ചു സ്ഥാനം മാറ്റാം; Ctrl അമർത്തി പലതു തിരഞ്ഞെടുത്തു Delete അമർത്താം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Sorter = ക്രമം മാറ്റാൻ\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 148/2023 M, 135/2023 M, 115/2024 E എന്നിവയിൽ; ചെറിയ രൂപത്തിൽ കാണുന്ന view 50/2023 OL-ൽ.\n• PowerPoint views:\n1. Normal – slide എഴുതാനും മാറ്റാനും\n2. Slide Sorter – അടുക്കാൻ\n3. Notes Page – കുറിപ്പുകൾ കാണാൻ\n4. Reading View – window-യിൽ show കാണാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Normal view — ഒരു slide എടുത്തു തിരുത്താനാണ് ഏറ്റവും നല്ലത്.\n• 🪤 PSC Trap: ഇടതുവശത്തെ ചെറുചിത്രങ്ങൾ വലിച്ചും ക്രമം മാറ്റാം; പക്ഷേ പല slides-നു വേഗം Sorter – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Outline view — Slide-ലെ എഴുത്തു മാത്രം പട്ടികയായി കാണിക്കും.\n• 🪤 PSC Trap: മുഴുവൻ ഒന്നിച്ചു കാണാമെന്ന തോന്നൽ.\n\n• (D) Reading view — Presentation കാണാൻ മാത്രം; തിരുത്താനല്ല.\n• 🪤 PSC Trap: വേഗം ഓടിച്ചു നോക്കാമെന്ന ചിന്ത.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Sort = അടുക്കുക' – പേരിൽ തന്നെ ഉത്തരം; ചീട്ട് അടുക്കുന്നതു പോലെ.\n• PSC strategy: reorder, rearrange, reorganize – മൂന്നിനും ഉത്തരം Slide Sorter."
+  },
+  "173-2025-M-Q42": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) It allows choosing the exact layout before insertion\n• New Slide dropdown തുറന്നാൽ layout തിരഞ്ഞെടുത്ത ശേഷം slide ചേർക്കാം.\n• Ctrl+M അമർത്തിയാൽ layout ചോദിക്കാതെ slide ഉടൻ വരും.\n• Layout എന്നാൽ title, text, ചിത്രം എന്നിവയുടെ സ്ഥാനക്രമം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Dropdown – തിരഞ്ഞെടുക്കാം | Ctrl+M – ഉടൻ വരും\n• ⭐ PSC ആവർത്തനം: പുതിയ slide-നുള്ള Ctrl+M 16/2023 M, 81/2023 M, 98/2024 E എന്നിവയിൽ.\n• പതിവു layouts:\n1. Title Slide\n2. Title and Content\n3. Two Content\n4. Title Only\n5. Blank",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) It inserts a duplicate of the currently selected slide — അതിനു Duplicate Slide എന്ന വേറെ command ഉണ്ട്.\n• 🪤 PSC Trap: അതേ dropdown-ൽ Duplicate കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) It always inserts a Title and Content layout slide — എപ്പോഴും ഒരേ layout അല്ല; നമ്മൾ തിരഞ്ഞെടുക്കുന്നത്.\n• 🪤 PSC Trap: Title and Content പതിവായി കാണുന്ന layout.\n\n• (D) It automatically applies the Slide Master’s default design — Slide Master-ന്റെ design രണ്ടു രീതിയിലും വരും; അതൊരു അധിക ഗുണമല്ല.\n• 🪤 PSC Trap: സാങ്കേതികമായി ശരിയെന്നു തോന്നുന്ന വാചകം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഹോട്ടലിലെ menu card' – dropdown നോക്കി order ചെയ്യാം; Ctrl+M എന്നാൽ ഉള്ളതു വിളമ്പും.\n• PSC strategy: always, automatically എന്നീ വാക്കുകൾ സംശയിക്കൂ. advantage എന്നാൽ മറ്റേ വഴിയിൽ ഇല്ലാത്തത്."
+  },
+  "173-2025-M-Q43": {
+    "topic": "Computer – PowerPoint SmartArt and Media",
+    "correct": "✅ ശരിയുത്തരം: (A) Text is always preserved and automatically rearranged\n• SmartArt layout മാറ്റിയാൽ നമ്മൾ എഴുതിയ text പുതിയ layout-ലേക്കു തനിയെ മാറും.\n• വീണ്ടും type ചെയ്യേണ്ട.\n• മാറ്റുന്ന സ്ഥാനം SmartArt-ന്റെ Design tab-ലെ Layouts group.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Layout മാറും, text നിൽക്കും\n• ⭐ PSC ആവർത്തനം: SmartArt-നെ കുറിച്ചുള്ള മറ്റൊരു ചോദ്യവും ഇതേ 173/2025 M-ൽ.\n• SmartArt തരങ്ങൾ:\n1. List – പട്ടിക\n2. Process – ഘട്ടങ്ങൾ\n3. Cycle – ചാക്രികം\n4. Hierarchy – അധികാരശ്രേണി\n5. Relationship – ബന്ധം\n6. Matrix, Pyramid",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Text is deleted if it doesn’t match the new layout — Text മായ്ച്ചു കളയില്ല.\n• 🪤 PSC Trap: layout ചേരാത്തപ്പോൾ പോകുമെന്ന സ്വാഭാവിക പേടി – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Only the first level of text is preserved — ആദ്യ level മാത്രമല്ല; ഉൾവരികളും മാറ്റിയെടുക്കും.\n• 🪤 PSC Trap: Cycle-ഉം Hierarchy-യും വളരെ വ്യത്യസ്തമായതിനാൽ.\n\n• (D) PowerPoint prompts you to manually remap text — നമ്മളോടു ചോദിക്കാതെ തനിയെ ക്രമീകരിക്കും.\n• 🪤 PSC Trap: പല software-ലും ഇങ്ങനെ ചോദിച്ചു കണ്ടിട്ടുണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Smart ആയ Art' – ഉടുപ്പു മാറും, ആൾ മാറില്ല!\n• PSC strategy: ചില layouts-ൽ സ്ഥലം കുറവെങ്കിൽ എല്ലാ വരിയും ചിത്രത്തിൽ കാണില്ല; എന്നാലും ഓപ്ഷനുകളിൽ ഏറ്റവും ശരി A തന്നെ."
+  },
+  "173-2025-M-Q44": {
+    "topic": "Computer – PowerPoint SmartArt and Media",
+    "correct": "✅ ശരിയുത്തരം: (A) (i) and (iii) only\n• (i) ശരി: bullet list-നെ SmartArt ആക്കാം.\n• (iii) ശരി: Cycle-ൽ നിന്നു Hierarchy പോലെ layout മാറ്റാം.\n• (ii) തെറ്റ്: Convert to Text വഴി തിരികെ text ആക്കാം. (iv) തെറ്റ്: Excel data-യുമായി തനിയെ പുതുങ്ങില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Text ⇄ SmartArt; Excel link ഇല്ല\n• ⭐ PSC ആവർത്തനം: layout മാറ്റുമ്പോൾ text-നു സംഭവിക്കുന്നത് ഇതേ 173/2025 M-ലെ മറ്റൊരു ചോദ്യത്തിൽ.\n• SmartArt-ഉം Chart-ഉം:\n1. SmartArt – ആശയവും ബന്ധവും കാണിക്കാൻ\n2. Chart – സംഖ്യകൾ കാണിക്കാൻ; Excel data-യുമായി ബന്ധിപ്പിക്കാം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) (i), (ii) and (iii) only — (ii) ഉൾപ്പെട്ടു; തിരികെ text ആക്കാൻ കഴിയും.\n• 🪤 PSC Trap: ഒരിക്കൽ മാറ്റിയാൽ മടക്കമില്ലെന്നു കരുതും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) (ii) and (iv) only — ശരിയല്ലാത്ത രണ്ടു പ്രസ്താവനകൾ മാത്രം ചേർത്തത്.\n• 🪤 PSC Trap: ശരി, തെറ്റ് എന്നിവ തമ്മിൽ മാറിപ്പോയാൽ.\n\n• (D) All (i), (ii), (iii) and (iv) — (ii), (iv) എന്നിവ ശരിയല്ല.\n• 🪤 PSC Trap: Chart-ന്റെ ഗുണം SmartArt-നും ഉണ്ടെന്നു കരുതിയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അങ്ങോട്ടും ഇങ്ങോട്ടും പോകുന്ന ബസ്' – text SmartArt ആകും, SmartArt text ആകും.\n• PSC strategy: cannot എന്നു പറയുന്ന പ്രസ്താവന ആദ്യം പരിശോധിക്കൂ; (ii) തെറ്റെങ്കിൽ B, C, D മൂന്നും പോകും."
+  },
+  "173-2025-M-Q45": {
+    "topic": "Computer – PowerPoint SmartArt and Media",
+    "correct": "✅ ശരിയുത്തരം: (D) Change video playback speed\n• PSC-യുടെ ഉത്തരത്തിൽ PowerPoint-ൽ നേരിട്ടു ചെയ്യാനാകാത്തതു video-യുടെ playback speed മാറ്റൽ.\n• വേഗം മാറ്റാൻ video editor ഉപയോഗിച്ച ശേഷം slide-ൽ ചേർക്കണം.\n• Trim, bookmark, effects എന്നിവ PowerPoint-ൽ തന്നെ ചെയ്യാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Trim ✓ Bookmark ✓ Effects ✓ Speed ✗\n• ⭐ PSC ആവർത്തനം: video bookmarks-നെ കുറിച്ച് ഇതേ 173/2025 M-ൽ മറ്റൊരു ചോദ്യം; slide show-യിൽ ചേർക്കാവുന്ന files 98/2024 E-ൽ.\n• Playback tab-ൽ ഉള്ളവ:\n1. Trim Video – തുടക്കവും ഒടുക്കവും മുറിക്കാൻ\n2. Add Bookmark – ഒരു നിമിഷം അടയാളപ്പെടുത്താൻ\n3. Fade In, Fade Out\n4. Loop until Stopped",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Trim the beginning and end of a video — Playback tab-ലെ Trim Video കൊണ്ടു ചെയ്യാം.\n• 🪤 PSC Trap: മുറിക്കൽ editor-ന്റെ ജോലിയെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Add multiple bookmarks within a video for navigation — Add Bookmark കൊണ്ട് ഒന്നിലധികം ചേർക്കാം.\n• 🪤 PSC Trap: bookmark browser-ൽ മാത്രമെന്നു കരുതും.\n\n• (C) Apply artistic filters (like blur or glow) to video — Video-യുടെ Format tab-ൽ effects കൊടുക്കാം.\n• 🪤 PSC Trap: filters ചിത്രത്തിനു മാത്രമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'മുറിക്കാം, അടയാളമിടാം, മിനുക്കാം – ഓടിക്കാൻ മാത്രം പറ്റില്ല!'\n• PSC strategy: cannot എന്ന വാക്കിന് അടിവരയിടൂ. മൂന്നെണ്ണം കഴിയുന്നതാണ്, ഒന്നു മാത്രം കഴിയാത്തത്."
+  },
+  "173-2025-M-Q46": {
+    "topic": "Computer – PowerPoint SmartArt and Media",
+    "correct": "✅ ശരിയുത്തരം: (A) (i) and (ii) only\n• (i) ശരി: ഒരു video-യിൽ പല bookmarks ചേർക്കാം.\n• (ii) ശരി: video അവിടെ എത്തുമ്പോൾ ഒരു animation തുടങ്ങിക്കാം (trigger).\n• (iii) തെറ്റ്: ഇടയിൽ എവിടെയും വയ്ക്കാം. (iv) തെറ്റ്: കാഴ്ചക്കാർക്കുള്ള അടയാളമല്ല; അവതാരകന്റെ ഉപയോഗത്തിന്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Bookmark = video-യിലെ ഒരു നിമിഷം + Trigger\n• ⭐ PSC ആവർത്തനം: video-യിൽ ചെയ്യാവുന്നതും കഴിയാത്തതും ഇതേ 173/2025 M-ലെ മറ്റൊരു ചോദ്യത്തിൽ.\n• Bookmark ചേർക്കുന്ന വഴി:\n1. Video തിരഞ്ഞെടുക്കുക\n2. വേണ്ട നിമിഷത്തിൽ എത്തിക്കുക\n3. Playback tab → Add Bookmark",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) (i), (ii) and (iii) only — (iii) ഉൾപ്പെട്ടു; തുടക്കത്തിലും ഒടുക്കത്തിലും മാത്രമല്ല.\n• 🪤 PSC Trap: trim ചെയ്യുന്നതു രണ്ടറ്റത്തായതിനാൽ കുഴയും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) (ii) and (iv) only — (iv) ഉൾപ്പെട്ടു; (i) വിട്ടുപോയി.\n• 🪤 PSC Trap: (ii) ശരിയായതുകൊണ്ടു തിരഞ്ഞെടുക്കും.\n\n• (D) All (i), (ii), (iii) and (iv) — (iii), (iv) എന്നിവ ശരിയല്ല.\n• 🪤 PSC Trap: എല്ലാം ശരിയെന്ന തോന്നൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പുസ്തകത്തിലെ bookmark' – ഏതു പേജിലും വയ്ക്കാം, എത്ര വേണമെങ്കിലും വയ്ക്കാം.\n• PSC strategy: only എന്ന വാക്കുള്ള (iii) ആദ്യം പരിശോധിക്കൂ; അതു തെറ്റെങ്കിൽ B, D രണ്ടും പോകും."
+  },
+  "173-2025-M-Q47": {
+    "topic": "Computer – PowerPoint Hyperlinks",
+    "correct": "✅ ശരിയുത്തരം: (D) All (i), (ii), (iii) and (iv)\n• നാലു പ്രസ്താവനകളും ശരി.\n• Hyperlink ഒരു slide-ലേക്കോ custom show-യിലേക്കോ പുറത്തെ file-ലേക്കോ ആകാം.\n• Sound file-ലേക്കു link കൊടുത്താൽ click ചെയ്യുമ്പോൾ അതു തുറന്നു കേൾക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Link → Slide, Custom Show, File, Web, Email\n• ⭐ PSC ആവർത്തനം: hyperlink ചേർക്കാനുള്ള Ctrl+K 132/2025 M, 4/2023 M എന്നിവയിൽ; ചേർക്കാനുള്ള രണ്ടു വഴികൾ 115/2024 E-ൽ.\n• Hyperlink എത്തിക്കാവുന്ന സ്ഥലങ്ങൾ:\n1. ഇതേ presentation-ലെ മറ്റൊരു slide\n2. Custom show\n3. മറ്റൊരു file\n4. Web page\n5. Email address",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i) and (ii) only — (iii), (iv) എന്നിവ വിട്ടുപോയി.\n• 🪤 PSC Trap: link presentation-നുള്ളിൽ മാത്രമെന്നു കരുതുന്നവർക്ക്.\n\n• (B) (i), (ii) and (iii) only — (iv) വിട്ടുപോയി.\n• 🪤 PSC Trap: ശബ്ദം Insert Audio വഴി മാത്രമെന്നു കരുതും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) (ii), (iii) and (iv) only — (i) വിട്ടുപോയി.\n• 🪤 PSC Trap: link എന്നാൽ പുറത്തേക്കു മാത്രമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Hyperlink ഒരു വാതിൽ' – അകത്തെ മുറിയിലേക്കും പുറത്തേക്കും തുറക്കാം.\n• PSC strategy: sound file-ഉം ഒരു external file തന്നെ. (iii) ശരിയെങ്കിൽ (iv)-ഉം ശരി."
+  },
+  "173-2025-M-Q48": {
+    "topic": "Computer – PowerPoint Hyperlinks",
+    "correct": "✅ ശരിയുത്തരം: (B) A hyperlink can be applied to text or objects, while an action button is a pre-designed shape for navigation\n• Hyperlink ഏതു text-ലോ object-ലോ കൊടുക്കാം.\n• Action button നേരത്തേ തയ്യാറാക്കിയ ഒരു shape ആണ്; Next, Back, Home എന്നിവ പോലെ.\n• Action button കിട്ടുന്നത് Insert tab → Shapes പട്ടികയുടെ ഏറ്റവും താഴെ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Hyperlink – എന്തിലും | Action button – തയ്യാർ shape\n• ⭐ PSC ആവർത്തനം: hyperlink എന്താണെന്ന് 130/2023 OL-ൽ; അതിന്റെ shortcut 132/2025 M-ൽ.\n• പതിവ് action buttons:\n1. Back or Previous\n2. Forward or Next\n3. Beginning, End\n4. Home\n5. Sound",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) A hyperlink can only connect to web pages, while an action button can connect to slides — Hyperlink web-ലേക്കു മാത്രമല്ല; slide-ലേക്കും file-ലേക്കും ആകാം.\n• 🪤 PSC Trap: link എന്നാൽ website എന്ന ശീലം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Action buttons work only in Normal view, while hyperlinks work to slide show view — രണ്ടും പ്രവർത്തിക്കുന്നതു slide show സമയത്ത്.\n• 🪤 PSC Trap: രണ്ടിനെയും വേർതിരിക്കാൻ ഒരു കാരണം തേടുന്നവർക്ക്.\n\n• (D) There is no difference; both function identically — രണ്ടും click ചെയ്താൽ കൊണ്ടുപോകും; പക്ഷേ രൂപത്തിൽ വ്യത്യാസമുണ്ട്.\n• 🪤 PSC Trap: ഫലം ഒരുപോലെ ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Hyperlink സ്റ്റിക്കർ, എവിടെയും ഒട്ടിക്കാം; Action button റെഡിമെയ്ഡ് സ്വിച്ച്.'\n• PSC strategy: only, no difference എന്നീ വാക്കുകളുള്ള A, C, D വെട്ടിയാൽ B മാത്രം ബാക്കി."
   }
 }
