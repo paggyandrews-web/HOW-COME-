@@ -15720,5 +15720,180 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: കട്ടി border = Active cell\n• ⭐ PSC ആവർത്തനം: select ചെയ്യുമ്പോൾ കാണുന്ന border-ന്റെ പേര് 4/2023 M-ൽ; active cell-ന്റെ address 108/2024 M-ൽ.\n• Active cell തിരിച്ചറിയാൻ:\n1. ചുറ്റും കട്ടിയുള്ള border\n2. Name Box-ൽ address\n3. Formula bar-ൽ ഉള്ളടക്കം\n4. താഴെ വലത്തേ മൂലയിൽ Fill handle",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Dashed line — Copy ചെയ്ത cell-നു ചുറ്റും ഓടുന്ന മുറിവര കാണാം; active cell-ന്റെ അടയാളമല്ല.\n• 🪤 PSC Trap: Ctrl + C അമർത്തുമ്പോൾ കണ്ടിട്ടുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Dotted line — Active cell-നു കുത്തുകളുള്ള വരയല്ല.\n• 🪤 PSC Trap: cell border-ന്റെ തരങ്ങളിൽ dotted ഉള്ളതുകൊണ്ട്.\n\n• (D) None of these — Dark Black border എന്ന ശരിയുത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: പുതിയ Excel-ൽ പച്ച border കണ്ടവർ ഇതിലേക്കു പോകാം.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കണ്ണെഴുതിയ cell' – ചുറ്റും കറുപ്പിച്ചാൽ ആൾ active!\n• PSC strategy: active എങ്കിൽ കട്ടിവര, copy ചെയ്തത് എങ്കിൽ ഓടുന്ന മുറിവര."
+  },
+  "38-2023-M-Q41": {
+    "topic": "Computer – Page Setup and Printing",
+    "correct": "✅ ശരിയുത്തരം: (B) Print Titles\n• ഓരോ പേജിലും തലക്കെട്ട് ആവർത്തിക്കാൻ Print Titles.\n• സ്ഥാനം Page Layout tab-ലെ Page Setup group.\n• നീണ്ട പട്ടിക പല പേജിൽ വരുമ്പോൾ ഏതു column എന്തിനെന്ന് എല്ലാ പേജിലും അറിയാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Print Titles = എല്ലാ പേജിലും തലക്കെട്ട്\n• ⭐ PSC ആവർത്തനം: column headings എല്ലാ പേജിലും വരുത്തുന്ന ഇതേ ചോദ്യം 126/2026 OL-ൽ.\n• Print Titles-ലെ രണ്ടു കള്ളികൾ:\n1. Rows to repeat at top – മുകളിലെ തലക്കെട്ടിന്\n2. Columns to repeat at left – ഇടതുവശത്തെ തലക്കെട്ടിന്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Print Header — ഈ പേരിൽ Excel command ഇല്ല; Header എന്നതു പേജിന്റെ മുകളറ്റത്തെ എഴുത്താണ്.\n• 🪤 PSC Trap: heading, header എന്നീ വാക്കുകൾ ഒരുപോലെ തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Chart Titles — Chart-ന്റെ തലക്കെട്ട്; പേജുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: Titles എന്ന വാക്കു പൊതുവായതിനാൽ.\n\n• (D) None of these — Print Titles എന്ന ശരിയുത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: അപരിചിതമായ command ആയതിനാൽ None-ലേക്കു ചാടും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'സിനിമയുടെ title എല്ലാ poster-ലും' – പട്ടികയുടെ title എല്ലാ പേജിലും.\n• PSC strategy: screen-ൽ തലക്കെട്ട് ഉറപ്പിക്കാൻ Freeze Panes, കടലാസിൽ ആവർത്തിക്കാൻ Print Titles."
+  },
+  "38-2023-M-Q42": {
+    "topic": "Computer – Excel Functions",
+    "correct": "✅ ശരിയുത്തരം: (B) = SUM(B1:B10)\n• B1 മുതൽ B10 വരെ കൂട്ടാൻ =SUM(B1:B10).\n• ഈ range-ൽ പത്തു cells ഉണ്ട്.\n• വേഗത്തിൽ വേണമെങ്കിൽ B11-ൽ നിന്ന് Alt + = അമർത്തിയാൽ മതി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: =SUM(ആദ്യ cell : അവസാന cell)\n• ⭐ PSC ആവർത്തനം: SUM ഉത്തരമായി 82/2026 M, 173/2025 M എന്നിവയിൽ; SUM(H3:H35)-ന്റെ അർത്ഥം 16/2023 M-ൽ.\n• SUM പല രീതിയിൽ:\n1. =SUM(B1:B10) – തുടർച്ചയായ പത്തു cells\n2. =SUM(B1,B10) – രണ്ടു cells മാത്രം\n3. =SUM(B1:B5,D1:D5) – രണ്ടു ranges",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) = ADD (B1:B10) — ADD എന്നൊരു function Excel-ൽ ഇല്ല.\n• 🪤 PSC Trap: To add എന്നു ചോദ്യം തുടങ്ങുന്നതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) = SUMTOT(B1:B10) — SUMTOT എന്നൊരു function ഇല്ല.\n• 🪤 PSC Trap: SUM എന്ന തുടക്കം കണ്ടു ശരിയെന്നു കരുതും.\n\n• (D) = TOT(B1:B10) — TOT എന്നൊരു function ഇല്ല.\n• 🪤 PSC Trap: total-ന്റെ ചുരുക്കെഴുത്തു പോലെ തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'SUM ചെറുതാണ്, പക്ഷേ പത്തു പേരെയും ചുമക്കും!'\n• PSC strategy: range നാലിലും ഒന്നു തന്നെ. അതുകൊണ്ടു function-ന്റെ പേരു മാത്രം നോക്കിയാൽ മതി."
+  },
+  "38-2023-M-Q50": {
+    "topic": "Computer – Workbook, Worksheet and Cell",
+    "correct": "✅ ശരിയുത്തരം: (A) .xlsx\n• Excel 2007-ൽ save ചെയ്യുന്ന file-ന്റെ extension .xlsx.\n• File-ന്റെ പേരിനു ശേഷം കുത്തിട്ടു വരുന്ന ഭാഗമാണ് extension.\n• ഉദാ: marks.xlsx.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Excel 2007 = .xlsx\n• ⭐ PSC ആവർത്തനം: ഇതേ ഉത്തരം 42/2023 M, 115/2024 E, 4/2020 E എന്നിവയിൽ.\n• Office 2007 extensions:\n1. Word – .docx\n2. Excel – .xlsx\n3. PowerPoint – .pptx\n4. Access – .accdb",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) .exls — Excel ഇങ്ങനെയൊരു extension ഉപയോഗിക്കുന്നില്ല.\n• 🪤 PSC Trap: Excel-ന്റെ ആദ്യ അക്ഷരം E ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) .ecls — Excel-ന്റെ extension അല്ല.\n• 🪤 PSC Trap: ഉച്ചാരണം കേട്ട് എഴുതിയതു പോലെ തോന്നും.\n\n• (D) .xclx — l, s എന്നീ അക്ഷരങ്ങളുടെ സ്ഥാനത്ത് c, l എന്നിവ വന്നു; തെറ്റാണ്.\n• 🪤 PSC Trap: x-ൽ തുടങ്ങി x-ൽ തീരുന്നതുകൊണ്ടു ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'രണ്ടറ്റത്തും x, നടുവിൽ ls' – x-ls-x!\n• PSC strategy: അക്ഷരം ഓരോന്നായി വായിക്കൂ. xlsx, xslx, xclx എന്നിവ ഒറ്റനോട്ടത്തിൽ ഒന്നു പോലെയിരിക്കും."
+  },
+  "16-2023-M-Q35": {
+    "topic": "Computer – Excel Window",
+    "correct": "✅ ശരിയുത്തരം: (C) Order 3, 1, 4, 2 is correct\n• ശരിയായ ക്രമം 3, 1, 4, 2.\n• ആദ്യം താഴെ വലത്തേ മൂലയിലെ zoom bar കണ്ടെത്തുക, പിന്നെ slider-ൽ click ചെയ്യുക.\n• വലത്തേക്കു നീക്കിയാൽ വലുതാകും (zoom in), ഇടത്തേക്കു നീക്കിയാൽ ചെറുതാകും (zoom out).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: കണ്ടെത്തുക → click → വലത്ത് (in) → ഇടത്ത് (out)\n• ⭐ PSC ആവർത്തനം: Zoom ഉള്ള menu View എന്ന് 82/2026 M-ൽ; Zoom dialogue-ലെ പരമാവധി option 83/2018 E-ൽ.\n• Zoom ഓർക്കാൻ:\n1. വലത്തേക്ക് (+) – zoom in\n2. ഇടത്തേക്ക് (–) – zoom out\n3. Sheet zoom ചെയ്യാവുന്ന പരിധി – 10% മുതൽ 400% വരെ\n4. Ctrl + mouse wheel – വേഗത്തിൽ zoom",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Order 1, 3, 2, 4 is correct — Zoom bar കണ്ടെത്തും മുമ്പ് click ചെയ്യാൻ പറ്റില്ല.\n• 🪤 PSC Trap: click എന്നതാണ് ആദ്യപടി എന്ന ശീലം.\n\n• (B) Order 2, 4, 3, 1 is correct — Drag ചെയ്തു തുടങ്ങുന്നു; കണ്ടെത്തുന്നതു മൂന്നാമതും.\n• 🪤 PSC Trap: ധൃതിയിൽ ക്രമം പരിശോധിക്കാതെ വിടും.\n\n• (D) Order 3, 2, 4, 1 is correct — തുടക്കം 3 ശരി; പക്ഷേ click ഒടുവിലായി, zoom out ആദ്യവും വന്നു.\n• 🪤 PSC Trap: 3-ൽ തുടങ്ങുന്നതുകൊണ്ടു ശരിയെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വലത്തോട്ടു വലുതാകും' – വലത്ത്, വലുത്: രണ്ടും വ-യിൽ!\n• PSC strategy: ആദ്യ പടി മാത്രം ഉറപ്പിക്കൂ: Locate (3). A, B പോയി. പിന്നെ രണ്ടാമത്തേതു click (1) ആണോ എന്നു നോക്കൂ."
+  },
+  "16-2023-M-Q36": {
+    "topic": "Computer – Excel Functions",
+    "correct": "✅ ശരിയുത്തരം: (D) The sum of the ranges of cells from H3 to H35\n• SUM(H3:H35) തരുന്നത് H3 മുതൽ H35 വരെയുള്ള cells-ന്റെ തുക.\n• രണ്ടറ്റത്തെ cells-ഉം, H3-യും H35-ഉം, കൂട്ടത്തിൽ പെടും.\n• ആകെ 33 cells: 35 – 3 + 1.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Range-ൽ രണ്ടറ്റവും ഉൾപ്പെടും\n• ⭐ PSC ആവർത്തനം: colon-ന്റെ അർത്ഥം 141/2021 M-ൽ; SUM formula എഴുതാൻ 38/2023 M, 82/2026 M എന്നിവയിൽ.\n• Range-ലെ cells എണ്ണാം:\n1. H3:H35 – 33 cells\n2. A1:A10 – 10 cells\n3. A7:A9 – 3 cells\n4. എളുപ്പവഴി – അവസാനം – ആദ്യം + 1",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) The sum of the ranges of cells from H3 to H36 — ഒരു cell കൂടുതൽ; H36 range-ൽ ഇല്ല.\n• 🪤 PSC Trap: അവസാനം ഒന്നു കൂട്ടണമെന്ന തോന്നൽ.\n\n• (B) The sum of the ranges of cells from H3 to H34 — H35 വിട്ടുപോയി; അതും ഉൾപ്പെടണം.\n• 🪤 PSC Trap: അവസാന സംഖ്യ ഉൾപ്പെടില്ല എന്നു കരുതുന്നവർക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) The sum of the ranges of cells from H2 to H35 — H2 range-ൽ ഇല്ല; തുടക്കം H3.\n• 🪤 PSC Trap: 35 ശരിയായതുകൊണ്ടു തുടക്കം ശ്രദ്ധിക്കില്ല.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'രണ്ടറ്റത്തെ ആളും ഫോട്ടോയിൽ ഉണ്ട്' – H3-യും H35-ഉം.\n• PSC strategy: ഓപ്ഷനുകളിൽ ഒരു അക്കം മാത്രമാണു മാറുന്നത്. ചോദ്യത്തിലെ സംഖ്യകൾ അതേപടിയുള്ളതു തിരഞ്ഞെടുക്കൂ."
+  },
+  "16-2023-M-Q37": {
+    "topic": "Computer – Excel Charts",
+    "correct": "✅ ശരിയുത്തരം: (B) The chart tool do not contain Design, Layout and Format tabs.\n• B തെറ്റായ പ്രസ്താവനയാണ്; അതുകൊണ്ട് അതാണ് ഉത്തരം.\n• Excel 2007-ലെ Chart Tools-ൽ Design, Layout, Format എന്നീ മൂന്നു tabs ഉണ്ട്.\n• Chart select ചെയ്യുമ്പോൾ മാത്രമേ ഈ tabs കാണൂ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Chart Tools 2007 = Design + Layout + Format\n• ⭐ PSC ആവർത്തനം: chart ചേർക്കുന്ന tab 132/2025 M, 114/2024 M എന്നിവയിൽ; chart-ന്റെ നിർവ്വചനം 130/2023 OL-ൽ.\n• മൂന്നു tab-ന്റെയും ജോലി:\n1. Design – chart-ന്റെ തരവും style-ഉം\n2. Layout – title, legend, axes\n3. Format – നിറം, വര, വലിപ്പം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) If you insert a chart in a work sheet, a set of chart tools will appear above the ribbon. — ശരിയായ പ്രസ്താവന; chart ചേർത്താൽ Chart Tools ribbon-നു മുകളിൽ തെളിയും.\n• 🪤 PSC Trap: above the ribbon എന്ന പ്രയോഗം സംശയമുണ്ടാക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Legend key in the chart identifies what each colour on the chart represents. — ശരിയായ പ്രസ്താവന; ഏതു നിറം എന്തിനെന്ന് legend പറയും.\n• 🪤 PSC Trap: legend എന്ന പദം അപരിചിതമെങ്കിൽ.\n\n• (D) Chart tools provide visual representation of data in a work sheet. — ശരിയായ പ്രസ്താവന; data-യെ ചിത്രരൂപത്തിൽ കാണിക്കുന്നു.\n• 🪤 PSC Trap: false എന്ന വാക്കു മറന്ന് ശരിയായതു തിരഞ്ഞാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'DLF' – Design, Layout, Format: chart-ന്റെ മൂന്നു പണിക്കാർ.\n• PSC strategy: false എന്നു കണ്ടാൽ do not, never എന്നീ നിഷേധവാക്കുള്ള ഓപ്ഷൻ ആദ്യം പരിശോധിക്കൂ."
+  },
+  "16-2023-M-Q38": {
+    "topic": "Computer – Cell Formatting",
+    "correct": "✅ ശരിയുത്തരം: (A) Styles\n• Conditional Formatting ഉള്ളത് Styles group-ൽ.\n• വഴി: Home → Styles → Conditional Formatting.\n• Format as Table, Cell Styles എന്നിവയും ഇതേ group-ൽ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Home → Styles → Conditional Formatting\n• ⭐ PSC ആവർത്തനം: അതിന്റെ ഉപയോഗം 135/2023 M-ൽ; Home-ലെ മറ്റൊരു group ആയ Cells 81/2023 M-ൽ.\n• Styles group-ലുള്ളവ:\n1. Conditional Formatting\n2. Format as Table\n3. Cell Styles",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Axes — Chart-ന്റെ അക്ഷങ്ങൾ; group അല്ല, chart-ന്റെ ഭാഗം.\n• 🪤 PSC Trap: Chart Tools → Layout-ൽ Axes എന്ന പേരു കണ്ടിട്ടുള്ളവർക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Titles — Chart-ന്റെ തലക്കെട്ടുകൾ.\n• 🪤 PSC Trap: Excel-ൽ പതിവായി കേൾക്കുന്ന വാക്ക്.\n\n• (D) Legend — Chart-ലെ നിറങ്ങളുടെ സൂചിക.\n• 🪤 PSC Trap: നിറവുമായി ബന്ധമുള്ളതിനാൽ ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'നിറം മാറുന്നത് ഒരു style ആണ്!' – Styles group.\n• PSC strategy: Axes, Titles, Legend – മൂന്നും chart-ന്റെ ഭാഗങ്ങൾ. കൂട്ടത്തിൽ പെടാത്തതാണ് ഉത്തരം."
+  },
+  "16-2023-M-Q39": {
+    "topic": "Computer – Excel Functions",
+    "correct": "✅ ശരിയുത്തരം: (A) finding minimum value\n• MIN ഏറ്റവും ചെറിയ value കണ്ടെത്തും.\n• ഉദാ: 12, 5, 30 എന്നിവയിൽ =MIN(...) തരുന്നത് 5.\n• ഇത് value കണ്ടെത്തുന്നതേയുള്ളൂ; ഒന്നും മാറ്റുന്നില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: MIN = Minimum = ഏറ്റവും ചെറുത്\n• ⭐ PSC ആവർത്തനം: ജോടിയായ MAX 132/2025 M-ൽ; MIN, MAX ഓപ്ഷനായി 4/2023 M-ൽ.\n• 12, 5, 30, 18 എന്നിവയിൽ:\n1. MIN – 5\n2. MAX – 30\n3. SMALL(range,2) – 12 (രണ്ടാമത്തെ ചെറുത്)\n4. LARGE(range,2) – 18 (രണ്ടാമത്തെ വലുത്)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) minimizing the numerical value — Value ചെറുതാക്കില്ല; ഉള്ളതിൽ ചെറുതു പറയുകയേയുള്ളൂ.\n• 🪤 PSC Trap: minimum, minimizing എന്നീ വാക്കുകൾ തമ്മിൽ കുഴയും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) minimizing the text — എഴുത്തിന്റെ വലിപ്പവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: window minimize ചെയ്യുന്ന ഓർമയിൽ.\n\n• (D) finding the average value in row/column — ശരാശരി കാണുന്നത് AVERAGE.\n• 🪤 PSC Trap: statistical functions തമ്മിൽ മാറിപ്പോകുമ്പോൾ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Mini bus, mini lorry – mini എന്നാൽ ചെറുത്' – MIN!\n• PSC strategy: finding ആണോ minimizing ആണോ എന്നു നോക്കൂ. Function കണ്ടെത്തും, മാറ്റില്ല."
+  },
+  "16-2023-M-Q40": {
+    "topic": "Computer – Excel Functions",
+    "correct": "✅ ശരിയുത്തരം: (D) NOW\n• ഇപ്പോഴത്തെ തീയതിയും സമയവും തരുന്നത് NOW.\n• എഴുതേണ്ടത് =NOW().\n• Cell-ൽ തീയതിയും സമയവും ഒരുമിച്ചു കാണാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Date and time = NOW\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 148/2023 M-ൽ; തീയതി മാത്രം തരുന്ന TODAY 114/2024 M-ൽ.\n• മാറുന്നതും മാറാത്തതും:\n1. =NOW() – തനിയെ പുതുക്കും\n2. =TODAY() – തനിയെ പുതുക്കും\n3. Ctrl + ; – മാറാത്ത തീയതി\n4. Ctrl + Shift + ; – മാറാത്ത സമയം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) CURRENT TIME — ഇങ്ങനെയൊരു function Excel-ൽ ഇല്ല.\n• 🪤 PSC Trap: current, time എന്നീ വാക്കുകൾ ചോദ്യത്തിൽ തന്നെ ഉണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) TIME — മണിക്കൂർ, മിനിറ്റ്, സെക്കൻഡ് നമ്മൾ കൊടുത്താൽ സമയമാക്കും.\n• 🪤 PSC Trap: യഥാർത്ഥ function ആയതുകൊണ്ടു വിശ്വസിക്കും.\n\n• (C) CURRENT — ഇങ്ങനെയൊരു function Excel-ൽ ഇല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ current അതേപടി കാണുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'NOW എന്നു മൂന്നക്ഷരം, തരുന്നതു രണ്ടു കാര്യം' – date, time.\n• PSC strategy: ചോദ്യത്തിലെ വാക്കുകൾ അതേപടി ചേർത്ത function പേരുകൾ മിക്കവാറും വ്യാജമാണ്."
+  },
+  "16-2023-M-Q41": {
+    "topic": "Computer – Excel Formulas",
+    "correct": "✅ ശരിയുത്തരം: (D) =\n• Excel 2007-ലും formula തുടങ്ങുന്നത് = ചിഹ്നത്തിൽ.\n• ഉദാ: =A1*5 എന്നാൽ A1-ലെ സംഖ്യയുടെ അഞ്ചിരട്ടി.\n• Version മാറിയാലും ഈ നിയമം മാറിയിട്ടില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ഏതു version ആയാലും തുടക്കം =\n• ⭐ PSC ആവർത്തനം: = ഉത്തരമായി 116/2024 M, 173/2025 M, 40/2023 M, 133/2022 M എന്നിവയിൽ.\n• ഓപ്ഷനിലെ ചിഹ്നങ്ങളുടെ ജോലി:\n1. * – ഗുണിക്കാൻ: =4*3 – 12\n2. / – ഹരിക്കാൻ: =12/4 – 3\n3. % – ശതമാനം: =200*10% – 20\n4. = – formula തുടങ്ങാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) * — ഗുണനചിഹ്നം; formula-യുടെ ഉള്ളിലാണു സ്ഥാനം.\n• 🪤 PSC Trap: formula-യിൽ പതിവായി കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) / — ഹരണചിഹ്നം; തുടക്കത്തിൽ വരില്ല.\n• 🪤 PSC Trap: ഗണിതചിഹ്നം എന്ന പരിചയത്തിൽ.\n\n• (C) % — ശതമാനചിഹ്നം; സംഖ്യയ്ക്കു ശേഷം വരും.\n• 🪤 PSC Trap: കണക്കുമായി ബന്ധമുള്ള ചിഹ്നം ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'സമം ആദ്യം, ബാക്കി പിന്നെ' – =, പിന്നെ * / %.\n• PSC strategy: ചോദ്യം നീണ്ടാലും പേടിക്കേണ്ട; starts with എന്ന അവസാനഭാഗം മാത്രം മതി ഉത്തരം കിട്ടാൻ."
+  },
+  "16-2023-M-Q42": {
+    "topic": "Computer – Excel Functions",
+    "correct": "✅ ശരിയുത്തരം: (A) CUBESET\n• CUBESET Engineering function അല്ല; Cube functions-ൽ പെടുന്നു.\n• COMPLEX, IMREAL, IMAGINARY എന്നിവ മൂന്നും Engineering functions.\n• ഇവ മൂന്നും സമ്മിശ്രസംഖ്യകളെ (complex numbers) കുറിച്ചുള്ളവയാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: CUBE എന്നു തുടങ്ങിയാൽ Cube function\n• ⭐ PSC ആവർത്തനം: വിഭാഗം തിരിച്ചുള്ള മറ്റൊരു ചോദ്യം 130/2023 OL-ൽ; Excel-ൽ ഇല്ലാത്ത function 29/2023 OL-ൽ.\n• 3+4i എന്ന സംഖ്യയിൽ:\n1. =COMPLEX(3,4) – 3+4i\n2. =IMREAL(\"3+4i\") – 3\n3. =IMAGINARY(\"3+4i\") – 4",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) COMPLEX — Engineering function; രണ്ടു സംഖ്യ ചേർത്തു സമ്മിശ്രസംഖ്യ ഉണ്ടാക്കും.\n• 🪤 PSC Trap: സാധാരണ വാക്കായതിനാൽ function അല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) IMREAL — Engineering function; സമ്മിശ്രസംഖ്യയുടെ real ഭാഗം തരും.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്ത പേര്.\n\n• (D) IMAGINARY — Engineering function; സമ്മിശ്രസംഖ്യയുടെ imaginary ഭാഗം തരും.\n• 🪤 PSC Trap: പേരു കേട്ടാൽ ഗണിതവിഭാഗം എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Complex, Real, Imaginary – ഒരു കുടുംബം; Cube അയൽക്കാരൻ.'\n• PSC strategy: functions അറിയില്ലെങ്കിലും കൂട്ടം തിരിക്കൂ. മൂന്നെണ്ണം ഒരേ വിഷയം, ഒന്നു വേറെ. അതാണു not."
+  },
+  "4-2023-M-Q13": {
+    "topic": "Computer – Cell References",
+    "correct": "✅ ശരിയുത്തരം: (A) $\n• Cell reference മാറാതെ (constant) നിർത്താൻ $.\n• ഉദാ: =B2*$E$1 താഴേക്കു copy ചെയ്താൽ =B3*$E$1 ആകും.\n• B2 മാറി, E1 മാറിയില്ല; ഇതാണ് absolute reference.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Constant reference = $\n• ⭐ PSC ആവർത്തനം: $ ഉത്തരമായി 116/2024 M, 135/2023 M എന്നിവയിൽ; പൂട്ടിയ reference-ന്റെ പേര് 22/2022 M-ൽ; തരങ്ങൾ 133/2022 M-ൽ.\n• എപ്പോൾ $ വേണം:\n1. എല്ലാ row-യിലും ഒരേ നികുതിനിരക്ക് ഉപയോഗിക്കാൻ\n2. എല്ലാവരുടെയും മാർക്ക് ഒരേ ആകെത്തുക കൊണ്ടു ഹരിക്കാൻ\n3. F4 അമർത്തിയാൽ $ വേഗത്തിൽ വരും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) # — Reference ഉറപ്പിക്കാനുള്ളതല്ല.\n• 🪤 PSC Trap: keyboard-ൽ $-ന്റെ തൊട്ടടുത്ത ചിഹ്നം.\n\n• (C) = — Formula തുടങ്ങാനുള്ള ചിഹ്നം.\n• 🪤 PSC Trap: Excel ചിഹ്നം എന്നു കേട്ടാൽ ആദ്യം = ഓർമ വരും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) / — ഹരിക്കാനുള്ള ചിഹ്നം.\n• 🪤 PSC Trap: formula-യിൽ കാണുന്ന ചിഹ്നം എന്ന പരിചയം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Dollar-ന്റെ നിരക്കു മാറും, $ ഇട്ട cell മാറില്ല!'\n• PSC strategy: = ഉം $ ഉം ഒരേ ഓപ്ഷനിൽ വരും. begin – =, constant – $."
+  },
+  "4-2023-M-Q17": {
+    "topic": "Computer – Excel Functions",
+    "correct": "✅ ശരിയുത്തരം: (C) COUNT A\n• PSC-യുടെ ഉത്തരം COUNTA (ഓപ്ഷനിൽ COUNT A).\n• Values എന്നു പറഞ്ഞാൽ സംഖ്യയും എഴുത്തും എല്ലാം പെടും; അവ എണ്ണുന്നത് COUNTA.\n• COUNT എണ്ണുന്നതു സംഖ്യകൾ മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Numbers – COUNT | Values – COUNTA\n• ⭐ PSC ആവർത്തനം: COUNTA-യുടെ ജോലി 61/2022 M, 22/2022 M എന്നിവയിൽ; error-ഉം എണ്ണുന്ന function 115/2024 E-ൽ.\n• 10, Anu, 20, ഒഴിഞ്ഞ cell എന്നിവയിൽ:\n1. COUNT – 2\n2. COUNTA – 3\n3. COUNTBLANK – 1",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) COUNT — സംഖ്യകളുടെ എണ്ണം മാത്രം; എഴുത്തു വിട്ടുകളയും.\n• 🪤 PSC Trap: number of values എന്നതിലെ number കണ്ട് ഉറപ്പിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) COUNT IF — നിബന്ധന പാലിക്കുന്നവ മാത്രം എണ്ണും.\n• 🪤 PSC Trap: COUNT കുടുംബത്തിലെ പ്രശസ്തമായ അംഗം.\n\n• (D) COUNT BLANK — ഒഴിഞ്ഞ cells മാത്രം എണ്ണും.\n• 🪤 PSC Trap: values-ന്റെ നേരെതിർ; ധൃതിയിൽ മാറിപ്പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'COUNTA-യിലെ A = All' – ഒഴിയാത്തതെല്ലാം എണ്ണും.\n• PSC strategy: numbers എന്നു ചോദിച്ചാൽ COUNT; values, not empty, any information എന്നു ചോദിച്ചാൽ COUNTA."
+  },
+  "4-2023-M-Q21": {
+    "topic": "Computer – Excel Window",
+    "correct": "✅ ശരിയുത്തരം: (C) Marquee\n• PSC-യുടെ ഉത്തരം Marquee.\n• Cells-ന്റെ കൂട്ടത്തിനു ചുറ്റും കാണുന്ന border-നെയാണ് ഇങ്ങനെ പറയുന്നത്.\n• Copy ചെയ്യുമ്പോൾ ചുറ്റും ഓടുന്ന മുറിവരയ്ക്കും marquee എന്നാണു പേര്; Esc അമർത്തിയാൽ അതു പോകും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Range-നു ചുറ്റുമുള്ള border = Marquee\n• ⭐ PSC ആവർത്തനം: active cell-ന്റെ border 38/2023 M-ൽ; B3:H25 പോലുള്ള range 130/2023 OL-ൽ.\n• Select ചെയ്ത ഭാഗത്തു കാണുന്നവ:\n1. Marquee – ചുറ്റുമുള്ള border\n2. Active cell – നിറം മാറാതെ വെളുത്തു കാണുന്ന cell\n3. Fill handle – താഴെ വലത്തേ മൂലയിലെ ചതുരം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Cell address — Cell-ന്റെ സ്ഥാനം പറയുന്ന പേര്; ഉദാ: B3.\n• 🪤 PSC Trap: select ചെയ്യുമ്പോൾ Name Box-ൽ address കാണുന്നതിനാൽ.\n\n• (B) Range — Cells-ന്റെ കൂട്ടം തന്നെയാണു range; border അല്ല.\n• 🪤 PSC Trap: range എന്ന വാക്കു ചോദ്യത്തിൽ തന്നെ ഉണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Function — കണക്കുകൂട്ടാനുള്ള റെഡിമെയ്ഡ് formula.\n• 🪤 PSC Trap: Excel-ലെ പരിചിത പദം എന്ന നിലയിൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കല്യാണപ്പന്തലിനു ചുറ്റും ഓടുന്ന ദീപമാല' – അതാണു marquee.\n• PSC strategy: border എന്ന വാക്കിൽ ശ്രദ്ധിക്കൂ. ബാക്കി മൂന്ന് ഓപ്ഷനും border-ന്റെ പേരല്ല."
+  },
+  "4-2023-M-Q26": {
+    "topic": "Computer – Spreadsheet Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) Keynote\n• Keynote spreadsheet അല്ല; Apple-ന്റെ presentation software ആണ്.\n• Numbers ആണ് Apple-ന്റെ spreadsheet.\n• LibreOffice-ൽ Calc എന്ന spreadsheet ഉണ്ട്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Apple: Pages – Word, Numbers – Excel, Keynote – PowerPoint\n• ⭐ PSC ആവർത്തനം: spreadsheet അല്ലാത്തതു കണ്ടെത്താൻ 56/2025 M, 63/2019 E എന്നിവയിൽ; Open Office Calc 77/2021 E-ൽ.\n• Spreadsheet software:\n1. Microsoft – Excel\n2. Google – Sheets\n3. Apple – Numbers\n4. LibreOffice – Calc\n5. Gnumeric",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Libre Office — Office package ആണ്; ഇതിലെ Calc spreadsheet ആയതിനാൽ PSC ഇതിനെ ഉൾപ്പെടുത്തി.\n• 🪤 PSC Trap: package മുഴുവൻ spreadsheet അല്ലല്ലോ എന്ന സംശയം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Google Sheet — Google-ന്റെ online spreadsheet.\n• 🪤 PSC Trap: browser-ൽ പ്രവർത്തിക്കുന്നതുകൊണ്ടു software അല്ലെന്നു തോന്നും.\n\n• (D) Numbers — Apple-ന്റെ spreadsheet.\n• 🪤 PSC Trap: സാധാരണ വാക്കായതിനാൽ software ആണെന്നു പലർക്കും അറിയില്ല.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Keynote speech വേദിയിൽ' – വേദിയിലെ അവതരണം, presentation!\n• PSC strategy: സംഖ്യയുടെ വാക്ക് (Numbers, Calc, Sheet) കണ്ടാൽ spreadsheet; പ്രസംഗത്തിന്റെ വാക്ക് (Keynote, Impress) കണ്ടാൽ presentation."
+  },
+  "4-2023-M-Q30": {
+    "topic": "Computer – Excel Functions",
+    "correct": "✅ ശരിയുത്തരം: (B) AVG\n• AVG എന്ന പേരിൽ Excel function ഇല്ല.\n• ശരാശരിക്കു മുഴുവൻ പേര് എഴുതണം: AVERAGE.\n• SUM, MAX, MIN എന്നിവ യഥാർത്ഥ functions.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: AVG അല്ല, AVERAGE\n• ⭐ PSC ആവർത്തനം: ഇല്ലാത്ത function കണ്ടെത്താൻ 29/2023 OL, 132/2025 M എന്നിവയിൽ; AVG() ഓപ്ഷനായി 114/2024 M-ൽ.\n• PSC നിരത്തുന്ന വ്യാജ functions:\n1. AVG – ശരി AVERAGE\n2. ADD, TOTAL – ശരി SUM\n3. DIV – ഹരിക്കാൻ / ചിഹ്നം\n4. CENTRE – alignment button മാത്രം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) SUM — തുക കാണാനുള്ള function.\n• 🪤 PSC Trap: ഏറെ പരിചിതം; not എന്ന വാക്കു വിട്ടുപോയാൽ ഇതു കറുപ്പിക്കും.\n\n• (C) MAX — ഏറ്റവും വലിയ value തരും.\n• 🪤 PSC Trap: MAX ചുരുക്കെഴുത്താണെങ്കിൽ AVG-യും ശരിയാകണം എന്ന തോന്നൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) MIN — ഏറ്റവും ചെറിയ value തരും.\n• 🪤 PSC Trap: ചുരുക്കെഴുത്തായതിനാൽ function അല്ലെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ശരാശരിക്കാരനു ചുരുക്കപ്പേരില്ല' – AVERAGE മുഴുവൻ എഴുതണം!\n• PSC strategy: AVG database ഭാഷയായ SQL-ൽ ഉണ്ട്, Excel-ൽ ഇല്ല. ചോദ്യം ഏതു software-നെക്കുറിച്ചെന്നു നോക്കൂ."
+  },
+  "4-2023-M-Q32": {
+    "topic": "Computer – Excel Charts",
+    "correct": "✅ ശരിയുത്തരം: (A) Bar chart\n• ഓരോ ഇനവും തമ്മിൽ താരതമ്യം ചെയ്യാൻ Bar chart.\n• Excel-ൽ bar തിരശ്ചീനമായി കിടക്കും; ഇനങ്ങളുടെ പേര് ഇടതുവശത്ത്.\n• പേരുകൾ നീണ്ടതാണെങ്കിൽ വായിക്കാൻ ഏറ്റവും എളുപ്പം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Compare items = Bar | കിടക്കും Bar, നിൽക്കും Column\n• ⭐ PSC ആവർത്തനം: താരതമ്യത്തിനു Column ഉത്തരമായത് 115/2024 E-ൽ; trend-നു Line 132/2025 M-ൽ; പങ്കിനു Pie 6/2023 OL-ൽ.\n• താക്കോൽവാക്കും chart-ഉം:\n1. individual items, comparison – Bar\n2. trend, time – Line\n3. whole, share – Pie\n4. different categories – Column",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Pie chart — ഒരു മൊത്തത്തിലെ ഓരോന്നിന്റെ പങ്കു കാണിക്കും.\n• 🪤 PSC Trap: കഷണങ്ങളുടെ വലിപ്പം താരതമ്യം ചെയ്യാമല്ലോ എന്ന ചിന്ത – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Doughnut chart — Pie പോലെ തന്നെ; നടുവിൽ ദ്വാരമുണ്ട്.\n• 🪤 PSC Trap: പുതുമയുള്ള പേരിൽ കൗതുകം തോന്നിയാൽ.\n\n• (D) Line chart — കാലത്തിനൊത്ത മാറ്റം കാണിക്കും.\n• 🪤 PSC Trap: രണ്ടു വരകൾ താരതമ്യം ചെയ്തു കണ്ടിട്ടുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഓട്ടമത്സരത്തിലെ track-കൾ പോലെ bars' – ആരു മുന്നിലെന്നു നോക്കി താരതമ്യം.\n• PSC strategy: ഓപ്ഷനിൽ Bar, Column എന്നിവയിൽ ഒന്നേ വരൂ. comparison കണ്ടാൽ ഉള്ളതു തിരഞ്ഞെടുക്കൂ."
+  },
+  "4-2023-M-Q39": {
+    "topic": "Computer – Excel Shortcut Keys",
+    "correct": "✅ ശരിയുത്തരം: (D) Ctrl + Spacebar\n• Column മുഴുവൻ highlight ചെയ്യാൻ Ctrl + Spacebar.\n• ആ column-ലെ ഏതു cell-ൽ നിന്നും അമർത്താം.\n• Row ആണെങ്കിൽ Shift + Spacebar.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Column – Ctrl + Space\n• ⭐ PSC ആവർത്തനം: ഇതേ ഉത്തരം 148/2023 M, 29/2023 OL, 98/2024 E എന്നിവയിൽ.\n• ഓപ്ഷനിലെ shortcuts:\n1. Ctrl + C – copy\n2. Ctrl + Enter – select ചെയ്ത എല്ലാ cell-ലും ഒരേ entry\n3. Ctrl + Page Up – മുമ്പത്തെ sheet\n4. Ctrl + Page Down – അടുത്ത sheet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ctrl + C — Copy ചെയ്യാൻ.\n• 🪤 PSC Trap: Column-ന്റെ C എന്നു തെറ്റിദ്ധരിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Ctrl + Enter — Select ചെയ്ത cells-ൽ ഒരേ വിവരം ഒരുമിച്ചു ചേർക്കും.\n• 🪤 PSC Trap: Enter എന്നാൽ ഉറപ്പിക്കൽ എന്ന തോന്നൽ.\n\n• (C) Ctrl + Page Up — മുമ്പത്തെ sheet-ലേക്കു പോകും.\n• 🪤 PSC Trap: മുകളിലേക്കു മുഴുവൻ എന്ന അർത്ഥം തോന്നിയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Space bar നീളമുള്ള key, column നീളമുള്ള നിര' – കൂടെ Ctrl.\n• PSC strategy: select, highlight – രണ്ടു വാക്കും ഒരേ കാര്യം. ഉത്തരം മാറില്ല."
+  },
+  "4-2023-M-Q46": {
+    "topic": "Computer – Excel Shortcut Keys",
+    "correct": "✅ ശരിയുത്തരം: (B) F1\n• Excel-ൽ Help തുറക്കാൻ F1.\n• Word, PowerPoint എന്നിവയിലും F1 തന്നെ.\n• സംശയം വന്നാൽ ആദ്യം അമർത്തേണ്ട key എന്ന് ഓർത്താൽ മതി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Help = F1\n• ⭐ PSC ആവർത്തനം: PowerPoint-ലെ Help 108/2024 M-ൽ; Word-ലെ Help 29/2023 OL-ൽ.\n• Excel function keys:\n1. F1 – Help\n2. F2 – cell തിരുത്താൻ\n3. F4 – അവസാന പ്രവൃത്തി ആവർത്തിക്കാൻ\n4. F5 – Go To\n5. F7 – Spelling",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) F2 — Active cell തിരുത്താൻ.\n• 🪤 PSC Trap: Excel-ൽ ഏറ്റവും കൂടുതൽ ഉപയോഗിക്കുന്ന function key – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) F3 — പേരിട്ട ranges formula-യിൽ ചേർക്കാനുള്ള Paste Name box തുറക്കും.\n• 🪤 PSC Trap: ചില programs-ൽ F3 തിരയാനുള്ളതാണ്.\n\n• (D) F5 — Go To dialog box തുറക്കും.\n• 🪤 PSC Trap: PowerPoint-ലെ slide show key ആയി പരിചയമുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഒന്നാമതു വേണ്ടതു സഹായം' – F1 = Help.\n• PSC strategy: Word, Excel, PowerPoint – ഏതു ചോദിച്ചാലും Help F1. ഉറപ്പുള്ള മാർക്ക്!"
+  },
+  "133-2022-M-Q31": {
+    "topic": "Computer – Excel Window",
+    "correct": "✅ ശരിയുത്തരം: (D) All the above\n• Name box-ൽ മൂന്നും കാണാം; അതുകൊണ്ട് All the above.\n• സാധാരണ active cell-ന്റെ address; പേരിട്ട cell ആണെങ്കിൽ ആ പേര്.\n• Mouse വലിച്ച് range select ചെയ്യുമ്പോൾ അതിന്റെ വലിപ്പം (ഉദാ: 5R x 2C) കാണാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Name Box = Address + Name + Range വിവരം\n• ⭐ PSC ആവർത്തനം: active cell address Name Box-ൽ എന്ന് 108/2024 M, 81/2023 M, 148/2023 M എന്നിവയിൽ.\n• Name Box കൊണ്ടു ചെയ്യാവുന്നത്:\n1. Cell address കാണാൻ\n2. Address type ചെയ്ത് അവിടേക്കു ചാടാൻ\n3. Range-നു പേരിടാൻ\n4. പേരിട്ട range വീണ്ടും select ചെയ്യാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Address of an active — ശരിയാണ്; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: പതിവു ചോദ്യത്തിന്റെ ഉത്തരം ആദ്യ ഓപ്ഷനിൽ തന്നെ കാണുമ്പോൾ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Name of the selected cell — ശരിയാണ്; പേരിട്ട cell ആണെങ്കിൽ പേരു കാണിക്കും. ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: Name box എന്ന പേരിനോടു നേരെ ചേരുന്നതിനാൽ.\n\n• (C) Selected cell range — Range select ചെയ്യുമ്പോഴുള്ള വിവരവും ഇവിടെ; ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: പലരും ശ്രദ്ധിക്കാത്ത കാര്യമായതുകൊണ്ടു തെറ്റെന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Name Box-നു മൂന്നു മുഖം' – വിലാസം, പേര്, വലിപ്പം.\n• PSC strategy: ആദ്യ ഓപ്ഷൻ ശരിയെന്നു കണ്ടാലും നിർത്തരുത്; All the above ഉണ്ടോ എന്നു താഴെ വരെ വായിക്കൂ."
+  },
+  "133-2022-M-Q32": {
+    "topic": "Computer – Excel Functions",
+    "correct": "✅ ശരിയുത്തരം: (A) Find total number of rows for certain criteria\n• PSC-യുടെ ഉത്തരം A: എണ്ണം കണ്ടെത്തുന്ന ഒരേയൊരു ഓപ്ഷൻ അതാണ്.\n• COUNT ഒരു range-ൽ സംഖ്യയുള്ള cells എത്രയെന്നു പറയും.\n• നിബന്ധന (criteria) വച്ച് എണ്ണാൻ കൃത്യമായ function COUNTIF ആണെന്നു കൂടി ഓർക്കുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: COUNT = എണ്ണം; തുകയല്ല, ശരാശരിയല്ല\n• ⭐ PSC ആവർത്തനം: COUNT ഉത്തരമായി 114/2024 M-ൽ; നിബന്ധനയോടെ എണ്ണുന്ന COUNTIF 116/2024 M, 83/2025 M എന്നിവയിൽ.\n• ഓപ്ഷനിലെ ജോലികൾ ചെയ്യുന്നവർ:\n1. എണ്ണം – COUNT\n2. ഏറ്റവും വലുത് – MAX\n3. ശരാശരി – AVERAGE\n4. തുക – SUM",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Used to find maximum value — ഇതു MAX-ന്റെ ജോലി.\n• 🪤 PSC Trap: statistical function എന്ന പൊതുവിഭാഗം മാത്രം ഓർത്താൽ.\n\n• (C) Used to find average value — ഇത് AVERAGE-ന്റെ ജോലി.\n• 🪤 PSC Trap: ശരാശരി കാണാൻ എണ്ണം വേണമല്ലോ എന്ന ചിന്ത.\n\n• (D) Used to calculate sum of cell values — ഇതു SUM-ന്റെ ജോലി.\n• 🪤 PSC Trap: total, count എന്നിവ തമ്മിൽ മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Count down – 10, 9, 8' – എണ്ണാനുള്ളതാണു count.\n• PSC strategy: ഓപ്ഷന്റെ വാചകം കൃത്യമല്ലെങ്കിലും ബാക്കി മൂന്നും ഉറപ്പായി തെറ്റെങ്കിൽ അതു തന്നെ തിരഞ്ഞെടുക്കൂ."
+  },
+  "133-2022-M-Q33": {
+    "topic": "Computer – Excel Charts",
+    "correct": "✅ ശരിയുത്തരം: (C) Pie chart\n• Doughnut chart Pie chart-നോടു സാമ്യമുള്ളത്.\n• രണ്ടും ഒരു മൊത്തത്തിലെ ഓരോ ഭാഗത്തിന്റെയും പങ്കു കാണിക്കും.\n• വ്യത്യാസം: Doughnut-ന്റെ നടുവിൽ ദ്വാരം; ഒന്നിലധികം data series കാണിക്കാനും കഴിയും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Pie – ദ്വാരം = Doughnut\n• ⭐ PSC ആവർത്തനം: Excel-ൽ Doughnut ഉണ്ടാക്കാമെന്ന് 108/2024 M-ൽ; മൊത്തത്തിലെ പങ്കിനു Pie 6/2023 OL-ൽ.\n• Pie-യും Doughnut-ഉം:\n1. Pie – ഒരു data series മാത്രം\n2. Doughnut – ഒന്നോ അതിലധികമോ series, വളയങ്ങളായി\n3. രണ്ടിനും X, Y അക്ഷങ്ങൾ ഇല്ല",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Area chart — Line chart-ന്റെ താഴ്ഭാഗം നിറം കൊടുത്തതു പോലെ.\n• 🪤 PSC Trap: നിറം നിറഞ്ഞ ഭാഗങ്ങൾ എന്ന സാമ്യം.\n\n• (B) Column chart — ലംബമായ തൂണുകളായി താരതമ്യം കാണിക്കും.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ chart ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Line chart — ബിന്ദുക്കൾ വരകൊണ്ടു ചേർത്തത്.\n• 🪤 PSC Trap: പതിവു ഓപ്ഷനായി എപ്പോഴും കാണുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Pie-യും doughnut-ഉം bakery-യിലെ വട്ടപ്പലഹാരങ്ങൾ!'\n• PSC strategy: ആകൃതി മനസ്സിൽ വരയ്ക്കൂ. വട്ടത്തിലുള്ള chart ഓപ്ഷനിൽ ഒന്നേയുള്ളൂ."
+  },
+  "133-2022-M-Q35": {
+    "topic": "Computer – Workbook, Worksheet and Cell",
+    "correct": "✅ ശരിയുത്തരം: (B) 3\n• Excel 2007-ൽ പുതിയ workbook-ൽ 3 worksheets.\n• Sheet1, Sheet2, Sheet3 എന്നാണു പേരുകൾ.\n• Excel 2013 മുതൽ default ഒന്നു മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Excel 2007 – 3 sheets | Excel 2013 മുതൽ – 1\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 13/2017 OL, 115/2024 E എന്നിവയിൽ; default ആയി വയ്ക്കാവുന്ന പരമാവധി 255 എന്ന് 81/2023 M-ൽ.\n• Sheet-ന്റെ കാര്യങ്ങൾ:\n1. പുതിയ sheet – Shift + F11\n2. പേരു മാറ്റാൻ – sheet tab-ൽ double click\n3. അടുത്ത sheet – Ctrl + Page Down",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 4 — Excel 2007-ന്റെ default എണ്ണമല്ല.\n• 🪤 PSC Trap: 3-നോട് അടുത്ത സംഖ്യ.\n\n• (C) 2 — Excel 2007-ന്റെ default എണ്ണമല്ല.\n• 🪤 PSC Trap: ഓർമ ഉറപ്പില്ലാത്തവരെ കുഴക്കാൻ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) 5 — Excel 2007-ന്റെ default എണ്ണമല്ല.\n• 🪤 PSC Trap: വലിയ സംഖ്യ കൂടുതൽ സൗകര്യം എന്നു തോന്നിയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Sheet 1, 2, 3 – start!' – 2007-ൽ മൂന്നു വരെ എണ്ണി തുടങ്ങും.\n• PSC strategy: default എന്നു ചോദിച്ചാൽ version നോക്കൂ; at the most എന്നു ചോദിച്ചാൽ 255."
+  },
+  "133-2022-M-Q36": {
+    "topic": "Computer – Workbook, Worksheet and Cell",
+    "correct": "✅ ശരിയുത്തരം: (C) combination of rows and columns\n• Rows-ഉം columns-ഉം ചേർന്നതാണു worksheet.\n• പല worksheets ചേർന്നാൽ ഒരു workbook.\n• Excel 2007 worksheet-ൽ 1,048,576 rows, 16,384 columns.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Rows + Columns = Worksheet; Worksheets = Workbook\n• ⭐ PSC ആവർത്തനം: ഒരു Excel file-ന്റെ പേര് Workbook എന്ന് 173/2025 M-ൽ; row-യും column-ഉം ചേരുന്ന Cell 106/2022 M-ൽ.\n• ഏതിൽ എന്ത്:\n1. Workbook-ൽ – worksheets\n2. Worksheet-ൽ – rows, columns\n3. Row × column – cell",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) collection of workbooks — നേരെ മറിച്ചാണ്; worksheets-ന്റെ കൂട്ടമാണു workbook.\n• 🪤 PSC Trap: രണ്ടു വാക്കും ഒരുമിച്ചു പഠിക്കുന്നതിനാൽ തിരിഞ്ഞുപോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) collection of file — Files സൂക്ഷിക്കുന്നതു folder.\n• 🪤 PSC Trap: collection എന്ന വാക്കു പരിചിതമായതിനാൽ.\n\n• (D) none of the above — C ശരിയായതുകൊണ്ട് ഇതു തെറ്റ്.\n• 🪤 PSC Trap: ഉറപ്പില്ലെങ്കിൽ none എന്ന അഭയം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കണക്കുനോട്ടിലെ കള്ളിവരയിട്ട ഒരു താൾ' – അതാണു worksheet.\n• PSC strategy: collection of എന്ന ഓപ്ഷൻ കണ്ടാൽ ഏതു വലുത്, ഏതു ചെറുത് എന്നു നോക്കൂ. Book വലുത്, sheet ചെറുത്."
+  },
+  "133-2022-M-Q37": {
+    "topic": "Computer – PivotTable and Data Tools",
+    "correct": "✅ ശരിയുത്തരം: (D) all of these\n• AutoFill എല്ലാ ദിശയിലും ചെയ്യാം; അതുകൊണ്ട് all of these.\n• Fill handle വലത്തേക്കോ ഇടത്തേക്കോ താഴേക്കോ മുകളിലേക്കോ വലിക്കാം.\n• താഴേക്കോ വലത്തേക്കോ വലിച്ചാൽ series കൂടും; മുകളിലേക്കോ ഇടത്തേക്കോ എങ്കിൽ കുറയും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: AutoFill = നാലു ദിശയിലും\n• ⭐ PSC ആവർത്തനം: AutoFill എന്തിനെന്ന് 148/2023 M, 115/2024 E എന്നിവയിൽ.\n• 5, 6 എന്നിവ select ചെയ്തു വലിച്ചാൽ:\n1. താഴേക്ക് – 7, 8, 9\n2. മുകളിലേക്ക് – 4, 3, 2\n3. Ctrl + D – മുകളിലേതു താഴേക്കു പകർത്താൻ\n4. Ctrl + R – ഇടത്തേതു വലത്തേക്കു പകർത്താൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) left to right — സാധിക്കും; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: എഴുതുന്ന ദിശ ഇതായതിനാൽ സ്വാഭാവികമെന്നു തോന്നും.\n\n• (B) right to left — സാധിക്കും; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ഇടത്തേക്കു പറ്റില്ലെന്നു കരുതി all ഒഴിവാക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) up to down — സാധിക്കും; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: മിക്കവരും പതിവായി വലിക്കുന്നതു താഴേക്കാണ്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ചപ്പാത്തി പരത്തും പോലെ' – ഏതു വശത്തേക്കും വലിച്ചു നീട്ടാം.\n• PSC strategy: can apply, can be used എന്നു ചോദിച്ച് എല്ലാ ഓപ്ഷനും സാധ്യമെന്നു കണ്ടാൽ all of these."
   }
 }
