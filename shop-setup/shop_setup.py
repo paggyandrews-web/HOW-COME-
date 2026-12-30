@@ -93,7 +93,7 @@ def setup():
     print("\nSetup finished. Next: run '2 DEPLOY SHOP.bat'.")
 
 
-def deploy():
+def deploy(only="functions"):
     ensure_venv()
     if not os.path.exists(os.path.join(FN, ".env")):
         sys.exit("Run '1 SETUP SHOP (once).bat' first.")
@@ -105,7 +105,7 @@ def deploy():
     if run(f'"{VENV_PY}" -c "{gen}" "{FN}"', cwd=FN) or not os.path.exists(yml):
         sys.exit("Could not read the shop functions - send Claude a screenshot of the red text above.")
     try:
-        code = run(f"{FB} deploy --only functions --force")
+        code = run(f"{FB} deploy --only {only} --force")
     finally:
         if os.path.exists(yml):
             os.remove(yml)

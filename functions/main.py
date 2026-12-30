@@ -10,9 +10,12 @@ Flow (no manual work per sale):
 
 Also: question_report_alert / question_report_fallback_alert send each "Report this question" from the app
 to the owner's Telegram (set up with shop-setup/14 TELEGRAM REPORT ALERTS.bat).
+And: daily_mock_polls posts the day's mock test to the Telegram channel as quiz polls
+(set up with shop-setup/15 DAILY MOCK POLLS.bat).
 
 Secrets (set once with `firebase functions:secrets:set NAME`):
-  RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET, WHATSAPP_TOKEN, WHATSAPP_APP_SECRET, TELEGRAM_BOT_TOKEN
+  RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET, WHATSAPP_TOKEN, WHATSAPP_APP_SECRET, TELEGRAM_BOT_TOKEN,
+  TELEGRAM_QUIZ_BOT_TOKEN
 Plain settings live in functions/.env (see .env.example).
 """
 import base64, datetime, hashlib, hmac, json, os, re, secrets, tempfile, time, traceback, uuid
@@ -20,6 +23,7 @@ from urllib.parse import quote
 
 import requests
 from firebase_admin import firestore, initialize_app, messaging, storage
+from google.api_core.exceptions import AlreadyExists
 from firebase_functions import firestore_fn, https_fn, options, params, scheduler_fn
 
 import stamping
@@ -43,6 +47,8 @@ TESTERS = params.StringParam("SHOP_TEST_EMAILS", default="paggyandrews@gmail.com
 GRAPH = "https://graph.facebook.com/v25.0"
 TG_TOKEN = params.SecretParam("TELEGRAM_BOT_TOKEN")
 TG_CHAT = params.StringParam("TELEGRAM_ADMIN_CHAT_ID", default="")
+TG_QUIZ_TOKEN = params.SecretParam("TELEGRAM_QUIZ_BOT_TOKEN")   # the quiz bot, an admin of the channel
+TG_CHANNEL = "@howcomepsc"
 
 PRODUCTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "products.json"), encoding="utf-8"))
 CORS = options.CorsOptions(cors_origins=["https://howcome.in", "https://www.howcome.in", "https://how-come.pages.dev",
@@ -683,6 +689,63 @@ def daily_mock_reminder(event: scheduler_fn.ScheduledEvent) -> None:
     log.set({"title": title, "body": body, "devices": len(tokens), "sent": sent, "failed": failed,
              "removedDeadDevices": removed, "finishedAt": now()}, merge=True)
     print(f"{m['id']}: {sent} sent, {failed} failed, {removed} dead devices removed (of {len(tokens)})")
+
+
+# ------------------------------------------------------------------ daily mock -> Telegram channel polls (2026-12-30)
+def tg_post(method, body):
+    """One Telegram call. Waits and tries again when Telegram says we are posting too fast."""
+    for _ in range(3):
+        res = requests.post(f"https://api.telegram.org/bot{TG_QUIZ_TOKEN.value}/{method}", timeout=30,
+                            json={"chat_id": TG_CHANNEL, **body})
+        if res.status_code != 429:
+            break
+        time.sleep(min(int((res.json().get("parameters") or {}).get("retry_after", 30)), 60) + 1)
+    if not res.ok:
+        raise RuntimeError(f"Telegram {method} failed: {res.status_code} {res.text[:300]}")
+
+
+def mock_messages(m):
+    """The day's messages in order, from <site>/telegram-polls/<id>.json (scripts/telegram-polls.mjs)."""
+    msgs = [("sendMessage", {"text": m["opening"]})]
+    for p in m["polls"]:
+        body = {"question": p["question"], "options": [{"text": o} for o in p["options"]], "type": "quiz",
+                "correct_option_ids": [p["correct"]], "explanation": p["explanation"], "is_anonymous": True,
+                "disable_notification": True}   # only the opening and closing messages ring the phone
+        if p.get("description"):
+            body["description"] = p["description"]
+        msgs.append(("sendPoll", body))
+    msgs.append(("sendMessage", {"text": m["closing"], "link_preview_options": {"is_disabled": True}}))
+    return msgs
+
+
+# 5 minutes after the mock goes live. If a run fails, it is tried again and carries on from the last message sent.
+@scheduler_fn.on_schedule(schedule="every day 19:05", timezone=scheduler_fn.Timezone("Asia/Kolkata"),
+                          timeout_sec=300, secrets=[TG_QUIZ_TOKEN], retry_count=3, min_backoff_seconds=360)
+def daily_mock_polls(event: scheduler_fn.ScheduledEvent) -> None:
+    mock_id = f"HC-DAILY-{datetime.datetime.now(IST).date().isoformat()}"
+    r = requests.get(f"{SITE.value}/telegram-polls/{mock_id}.json", timeout=20)
+    if r.status_code == 404 or "json" not in r.headers.get("content-type", ""):
+        print("No Telegram polls for", mock_id, "- nothing posted.")
+        return
+    r.raise_for_status()
+    msgs = mock_messages(r.json())
+
+    ref = db().collection("telegramLog").document(mock_id)
+    try:
+        ref.create({"sent": 0, "updatedAt": now()})
+        start = 0
+    except AlreadyExists:
+        log = ref.get().to_dict() or {}
+        start = log.get("sent", 0)
+        if start >= len(msgs) or now() - log["updatedAt"] < datetime.timedelta(minutes=5):
+            print("Already posted or being posted:", mock_id)
+            return
+    for i in range(start, len(msgs)):
+        tg_post(*msgs[i])
+        ref.set({"sent": i + 1, "updatedAt": now()}, merge=True)
+        if i < len(msgs) - 1:
+            time.sleep(4)
+    print(f"{mock_id}: {len(msgs) - start} messages posted to {TG_CHANNEL}")
 
 
 # ------------------------------------------------------------------ question report -> Telegram (2026-12-15)
