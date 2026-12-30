@@ -2,14 +2,14 @@
 // daily mock (opening message, 10 quiz polls, closing message). The daily_mock_polls Cloud Function posts
 // that day's file to the channel. To change the wording, edit opening()/closing() here and push. (2026-12-30)
 // Also dist/telegram-polls/REVISION-<date>.json: an older mock again as morning revision, posted by
-// daily_mock_revision. The 13 Nov 2026 mock goes out on 31 Dec 2026, the 14 Nov one on 1 Jan 2027, and so on.
+// daily_mock_revision. The 13 Nov 2026 mock goes out on 30 Dec 2026, the 14 Nov one on 31 Dec 2026, and so on.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 
 const read = f => JSON.parse(readFileSync(new URL(`../src/data/${f}`, import.meta.url), 'utf8'))
 const papers = read('modelPapers.json')
 const questions = read('modelQuestions.json')
 const SITE = 'https://howcome.in'
-const REVISION_FROM = '2026-11-13', REVISION_AFTER_DAYS = 48
+const REVISION_FROM = '2026-11-13', REVISION_AFTER_DAYS = 47
 const Q_MAX = 300, OPT_MAX = 100, EXP_MAX = 200, DESC_MAX = 1024   // Telegram's limits
 
 // One opening line per weekday (Sunday first), so the channel doesn't read the same every day.

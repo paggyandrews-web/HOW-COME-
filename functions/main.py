@@ -753,7 +753,8 @@ def daily_mock_polls(event: scheduler_fn.ScheduledEvent) -> None:
     post_todays_polls("HC-DAILY")
 
 
-@scheduler_fn.on_schedule(schedule="every day 10:30", timezone=scheduler_fn.Timezone("Asia/Kolkata"),
+# 10:30 AM. The 10:45 run posts only if the 10:30 one did not (a set never goes out twice).
+@scheduler_fn.on_schedule(schedule="30,45 10 * * *", timezone=scheduler_fn.Timezone("Asia/Kolkata"),
                           timeout_sec=300, secrets=[TG_QUIZ_TOKEN], retry_count=3, min_backoff_seconds=360)
 def daily_mock_revision(event: scheduler_fn.ScheduledEvent) -> None:
     post_todays_polls("REVISION")
