@@ -3,7 +3,7 @@
 Run through '15 DAILY MOCK POLLS.bat'. It uses the quiz bot token already saved in telegram_polls/config.txt:
   1. checks the bot can post in the channel, and that comments are on,
   2. checks howcome.in has the ready-made poll files,
-  3. saves the token as a Firebase secret and deploys only the daily_mock_polls function.
+  3. saves the token as a Firebase secret and deploys only daily_mock_polls and daily_mock_revision.
 `python telegram_daily_polls.py --check` does 1 and 2 only and changes nothing.
 """
 import datetime, os, re, sys, tempfile
@@ -63,8 +63,8 @@ def main():
     finally:
         os.remove(path)
     print("\nDeploying (a few minutes)...")
-    s.deploy("functions:daily_mock_polls")
-    print("\nDone. The mock test will post to the channel every day at 7:05 PM.")
+    s.deploy("functions:daily_mock_polls,functions:daily_mock_revision")
+    print("\nDone. The mock test will post to the channel every day at 7:05 PM, and the revision at 10:30 AM.")
 
 
 if __name__ == "__main__":

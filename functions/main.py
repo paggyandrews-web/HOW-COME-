@@ -10,8 +10,8 @@ Flow (no manual work per sale):
 
 Also: question_report_alert / question_report_fallback_alert send each "Report this question" from the app
 to the owner's Telegram (set up with shop-setup/14 TELEGRAM REPORT ALERTS.bat).
-And: daily_mock_polls posts the day's mock test to the Telegram channel as quiz polls
-(set up with shop-setup/15 DAILY MOCK POLLS.bat).
+And: daily_mock_polls posts the day's mock test to the Telegram channel as quiz polls,
+and daily_mock_revision posts an older mock again every morning (set up with shop-setup/15 DAILY MOCK POLLS.bat).
 
 Secrets (set once with `firebase functions:secrets:set NAME`):
   RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET, WHATSAPP_TOKEN, WHATSAPP_APP_SECRET, TELEGRAM_BOT_TOKEN,
@@ -718,11 +718,9 @@ def mock_messages(m):
     return msgs
 
 
-# 5 minutes after the mock goes live. If a run fails, it is tried again and carries on from the last message sent.
-@scheduler_fn.on_schedule(schedule="every day 19:05", timezone=scheduler_fn.Timezone("Asia/Kolkata"),
-                          timeout_sec=300, secrets=[TG_QUIZ_TOKEN], retry_count=3, min_backoff_seconds=360)
-def daily_mock_polls(event: scheduler_fn.ScheduledEvent) -> None:
-    mock_id = f"HC-DAILY-{datetime.datetime.now(IST).date().isoformat()}"
+def post_todays_polls(prefix):
+    """Post <prefix>-<today> to the channel, once. A repeat run carries on from the last message sent."""
+    mock_id = f"{prefix}-{datetime.datetime.now(IST).date().isoformat()}"
     r = requests.get(f"{SITE.value}/telegram-polls/{mock_id}.json", timeout=20)
     if r.status_code == 404 or "json" not in r.headers.get("content-type", ""):
         print("No Telegram polls for", mock_id, "- nothing posted.")
@@ -746,6 +744,19 @@ def daily_mock_polls(event: scheduler_fn.ScheduledEvent) -> None:
         if i < len(msgs) - 1:
             time.sleep(4)
     print(f"{mock_id}: {len(msgs) - start} messages posted to {TG_CHANNEL}")
+
+
+# 5 minutes after the mock goes live. If a run fails, it is tried again.
+@scheduler_fn.on_schedule(schedule="every day 19:05", timezone=scheduler_fn.Timezone("Asia/Kolkata"),
+                          timeout_sec=300, secrets=[TG_QUIZ_TOKEN], retry_count=3, min_backoff_seconds=360)
+def daily_mock_polls(event: scheduler_fn.ScheduledEvent) -> None:
+    post_todays_polls("HC-DAILY")
+
+
+@scheduler_fn.on_schedule(schedule="every day 10:30", timezone=scheduler_fn.Timezone("Asia/Kolkata"),
+                          timeout_sec=300, secrets=[TG_QUIZ_TOKEN], retry_count=3, min_backoff_seconds=360)
+def daily_mock_revision(event: scheduler_fn.ScheduledEvent) -> None:
+    post_todays_polls("REVISION")
 
 
 # ------------------------------------------------------------------ question report -> Telegram (2026-12-15)
