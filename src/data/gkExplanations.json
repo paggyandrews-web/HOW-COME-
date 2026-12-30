@@ -15895,5 +15895,180 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: AutoFill = നാലു ദിശയിലും\n• ⭐ PSC ആവർത്തനം: AutoFill എന്തിനെന്ന് 148/2023 M, 115/2024 E എന്നിവയിൽ.\n• 5, 6 എന്നിവ select ചെയ്തു വലിച്ചാൽ:\n1. താഴേക്ക് – 7, 8, 9\n2. മുകളിലേക്ക് – 4, 3, 2\n3. Ctrl + D – മുകളിലേതു താഴേക്കു പകർത്താൻ\n4. Ctrl + R – ഇടത്തേതു വലത്തേക്കു പകർത്താൻ",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) left to right — സാധിക്കും; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: എഴുതുന്ന ദിശ ഇതായതിനാൽ സ്വാഭാവികമെന്നു തോന്നും.\n\n• (B) right to left — സാധിക്കും; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ഇടത്തേക്കു പറ്റില്ലെന്നു കരുതി all ഒഴിവാക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) up to down — സാധിക്കും; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: മിക്കവരും പതിവായി വലിക്കുന്നതു താഴേക്കാണ്.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ചപ്പാത്തി പരത്തും പോലെ' – ഏതു വശത്തേക്കും വലിച്ചു നീട്ടാം.\n• PSC strategy: can apply, can be used എന്നു ചോദിച്ച് എല്ലാ ഓപ്ഷനും സാധ്യമെന്നു കണ്ടാൽ all of these."
+  },
+  "133-2022-M-Q38": {
+    "topic": "Computer – Cell Formatting",
+    "correct": "✅ ശരിയുത്തരം: (B) Wrap\n• Cell-ൽ ഒതുങ്ങാത്ത എഴുത്ത് അടുത്ത വരിയിലേക്കു മടക്കുന്നത് Wrap (Wrap Text).\n• സ്ഥാനം Home tab-ലെ Alignment group.\n• Column-ന്റെ വീതി മാറില്ല; row-യുടെ ഉയരം കൂടും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Wrap Text = ഒരേ cell-ൽ പല വരി\n• ⭐ PSC ആവർത്തനം: നീണ്ട എഴുത്തു പല വരിയാക്കുന്ന Wrap text 141/2021 M-ൽ.\n• നീണ്ട എഴുത്ത് ഒതുക്കാനുള്ള വഴികൾ:\n1. Wrap Text – വരി തനിയെ മുറിയും\n2. Alt + Enter – നമ്മൾ പറയുന്നിടത്തു വരി മുറിയും\n3. Shrink to fit – അക്ഷരം ചെറുതാകും\n4. Merge & Center – cells ചേർത്തു വലുതാക്കും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Line break — Alt + Enter അമർത്തി നമ്മൾ തന്നെ ചേർക്കുന്നത്; തനിയെ വരുന്ന feature-ന്റെ പേരല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ line break എന്നു തന്നെ എഴുതിയിട്ടുണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Cell break — Excel-ൽ ഇങ്ങനെയൊരു feature ഇല്ല.\n• 🪤 PSC Trap: cell, break എന്നീ രണ്ടു വാക്കും ചോദ്യത്തിലുണ്ട്.\n\n• (D) Multiline cell — Excel-ലെ ഔദ്യോഗിക പദമല്ല.\n• 🪤 PSC Trap: ഫലം വിവരിക്കുന്നതുപോലെ തോന്നുന്ന പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'സമ്മാനം പൊതിയാൻ (wrap) കടലാസു മടക്കും' – എഴുത്തും മടക്കി cell-ൽ ഒതുക്കും.\n• PSC strategy: ചോദ്യത്തിലെ വാക്കുകൾ ചേർത്തുണ്ടാക്കിയ ഓപ്ഷനുകളെ സംശയിക്കൂ. Excel button-ന്റെ പേരു തിരയൂ."
+  },
+  "133-2022-M-Q39": {
+    "topic": "Computer – Cell References",
+    "correct": "✅ ശരിയുത്തരം: (D) All the above\n• Absolute, Mixed, Relative – മൂന്നും Excel-ലെ cell reference തരങ്ങൾ.\n• അതുകൊണ്ട് ഉത്തരം All the above.\n• $ ചിഹ്നം എവിടെ വയ്ക്കുന്നു എന്നതാണു വ്യത്യാസം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: A1 Relative | $A$1 Absolute | $A1, A$1 Mixed\n• ⭐ PSC ആവർത്തനം: Relative 132/2025 M-ൽ; Absolute 22/2022 M-ൽ; $ ചിഹ്നം 116/2024 M-ൽ.\n• ഒരു row താഴേക്കു copy ചെയ്താൽ:\n1. A1 – A2 ആകും\n2. $A$1 – മാറില്ല\n3. $A1 – $A2 ആകും\n4. A$1 – മാറില്ല",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Absolute — ശരിയായ തരം; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: PSC കൂടുതൽ ചോദിക്കുന്ന തരം ആയതിനാൽ ആദ്യം കണ്ണിൽപ്പെടും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Mixed — ശരിയായ തരം; row അല്ലെങ്കിൽ column മാത്രം പൂട്ടും.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്തതുകൊണ്ട് ഇല്ലെന്നു കരുതി All വിടും.\n\n• (C) Relative — ശരിയായ തരം; $ ഇല്ലാത്ത സാധാരണ reference.\n• 🪤 PSC Trap: സാധാരണ രീതി ആയതിനാൽ പ്രത്യേക പേരുണ്ടെന്ന് ഓർക്കില്ല.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'RAM' – Relative, Absolute, Mixed!\n• PSC strategy: is/are എന്നു ചോദ്യത്തിൽ കണ്ടാൽ ഒന്നിലധികം ഉത്തരത്തിനു സാധ്യത നോക്കൂ."
+  },
+  "133-2022-M-Q40": {
+    "topic": "Computer – Excel Formulas",
+    "correct": "✅ ശരിയുത്തരം: (A) =\n• Formula തുടങ്ങാനുള്ള ചിഹ്നം =.\n• ഉദാ: =A1-B1 എന്നത് A1-ൽ നിന്നു B1 കുറയ്ക്കും.\n• + വച്ചു type ചെയ്താലും Excel മുന്നിൽ = ചേർക്കും; അതുകൊണ്ടു PSC-യുടെ ഉത്തരം എപ്പോഴും =.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Start = “=”\n• ⭐ PSC ആവർത്തനം: = ഉത്തരമായി 141/2021 M, 81/2023 M, 40/2023 M, 116/2024 M എന്നിവയിൽ.\n• ഓപ്ഷനിലെ ചിഹ്നങ്ങൾ:\n1. + കൂട്ടാൻ\n2. ^ കൃതി (power): =3^2 – 9\n3. & എഴുത്തു ചേർക്കാൻ\n4. = formula തുടങ്ങാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) + — കൂട്ടാനുള്ള ചിഹ്നം.\n• 🪤 PSC Trap: + വച്ചും formula തുടങ്ങിക്കണ്ടിട്ടുള്ളവർ ഇതു കറുപ്പിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ^ — സംഖ്യയുടെ കൃതി കാണാനുള്ള ചിഹ്നം.\n• 🪤 PSC Trap: അപൂർവമായ ചിഹ്നം പ്രത്യേകമെന്നു തോന്നും.\n\n• (D) & — എഴുത്തുകൾ കൂട്ടിച്ചേർക്കാൻ.\n• 🪤 PSC Trap: Excel-ലെ മറ്റൊരു പതിവു ചോദ്യത്തിന്റെ ഉത്തരം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'രണ്ടു വരയുള്ള റെയിൽപ്പാളം (=)' – അതിൽ കയറിയാലേ formula ഓടൂ.\n• PSC strategy: ഓപ്ഷൻ മാറിമാറി വരും (+, @, #, &); ഉത്തരം മാറില്ല."
+  },
+  "133-2022-M-Q41": {
+    "topic": "Computer – Cell References",
+    "correct": "✅ ശരിയുത്തരം: (D) All the above\n• Colon, Comma, Space – മൂന്നും Excel-ലെ reference operators.\n• Colon തുടർച്ചയായ range; Comma പല ranges ഒരുമിച്ച്; Space പൊതുവായ cells.\n• അതുകൊണ്ട് ഉത്തരം All the above.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Range (:) | Union (,) | Intersection (space)\n• ⭐ PSC ആവർത്തനം: colon ഉപയോഗിച്ച range 148/2023 M, 130/2023 OL, 141/2021 M എന്നിവയിൽ.\n• ഉദാഹരണങ്ങൾ:\n1. A1:A5 – അഞ്ചു cells\n2. A1,A5 – രണ്ടു cells\n3. B7:D7 C6:C8 – രണ്ടിലും പൊതുവായ C7",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Colon (:) — ശരിയാണ്; range operator. പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായതിനാൽ ഇവിടെത്തന്നെ നിർത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Comma — ശരിയാണ്; union operator. പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: വെറും വിരാമചിഹ്നമെന്നു തോന്നും.\n\n• (C) Space — ശരിയാണ്; intersection operator. പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ഒഴിഞ്ഞ സ്ഥലം എങ്ങനെ operator ആകും എന്ന സംശയം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: ': വരെ, , കൂടെ, space രണ്ടിലും ഉള്ളത്.'\n• PSC strategy: operators എന്നു ബഹുവചനത്തിൽ ചോദിച്ചാൽ ഒന്നിലധികം ഉത്തരം പ്രതീക്ഷിക്കൂ."
+  },
+  "133-2022-M-Q42": {
+    "topic": "Computer – PivotTable and Data Tools",
+    "correct": "✅ ശരിയുത്തരം: (B) Sorting\n• Data ഒരു ക്രമത്തിൽ അടുക്കുന്നത് Sorting.\n• A മുതൽ Z വരെ ആണെങ്കിൽ ascending, Z മുതൽ A വരെ ആണെങ്കിൽ descending.\n• സ്ഥാനം Data tab-ലെ Sort & Filter group.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Arrange = Sort | Select = Filter\n• ⭐ PSC ആവർത്തനം: Sorting ഉള്ള menu 82/2026 M-ൽ; data ക്രമത്തിലാക്കുന്നതിന്റെ പേര് 54/2017 E-ൽ; Filter-ന്റെ ഉപയോഗം 83/2025 M-ൽ.\n• 30, 10, 20 അടുക്കിയാൽ:\n1. Ascending – 10, 20, 30\n2. Descending – 30, 20, 10",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Filter — നിബന്ധന പാലിക്കുന്ന rows മാത്രം കാണിക്കും; ക്രമം മാറ്റില്ല.\n• 🪤 PSC Trap: given criteria എന്ന പ്രയോഗം Filter-നോടു ചേരും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Formatting — നിറം, font, border എന്നിവ മാറ്റൽ.\n• 🪤 PSC Trap: അടുക്കി ഭംഗിയാക്കൽ എന്ന തോന്നൽ.\n\n• (D) None of these — Sorting എന്ന ശരിയുത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: criteria കണ്ടു സംശയിച്ചാൽ ഇതിലേക്കു പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Assembly-യിൽ പൊക്കം നോക്കി വരി നിർത്തൽ' – ആരും പുറത്തല്ല, ക്രമം മാത്രം മാറി.\n• PSC strategy: arrange എന്ന ക്രിയ നോക്കൂ. arrange – Sorting; extract, display only – Filter."
+  },
+  "106-2022-M-Q91": {
+    "topic": "Computer – Workbook, Worksheet and Cell",
+    "correct": "✅ ശരിയുത്തരം: (B) Cell\n• Column-ഉം row-യും മുട്ടുന്ന സ്ഥാനം Cell.\n• Excel 2007 worksheet-ൽ 1,048,576 × 16,384 cells ഉണ്ട്.\n• വിവരം type ചെയ്യുന്നതും formula എഴുതുന്നതും cell-ൽ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Column + Row = Cell\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 116/2024 M, 108/2024 M, 173/2025 M, 13/2017 OL എന്നിവയിൽ.\n• Cell-നോടു ചേർന്ന വാക്കുകൾ:\n1. Cell – കള്ളി\n2. Address – കള്ളിയുടെ പേര്, ഉദാ: B4\n3. Value – കള്ളിയിലെ വിവരം, ഉദാ: 75",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Address — Cell-ന്റെ സ്ഥാനം പറയുന്ന പേരാണ്; കള്ളിയല്ല.\n• 🪤 PSC Trap: row, column എന്നിവ ചേർന്നാണ് address ഉണ്ടാകുന്നത് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Column — ലംബമായ നിര; ചോദ്യത്തിൽ തന്നെ ഉള്ള ഭാഗം.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ വാക്ക് ഓപ്ഷനിൽ ആവർത്തിച്ചത്.\n\n• (D) Value — Cell-നുള്ളിൽ എഴുതിയ വിവരം.\n• 🪤 PSC Trap: cell-നോടു ചേർത്തു പതിവായി കേൾക്കുന്ന പദം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Cell വീട്, Address വീട്ടുനമ്പർ, Value വീട്ടിലെ ആൾ.'\n• PSC strategy: സ്ഥാനം ചോദിച്ചാൽ Cell, പേരു ചോദിച്ചാൽ Address, ഉള്ളടക്കം ചോദിച്ചാൽ Value."
+  },
+  "106-2022-M-Q92": {
+    "topic": "Computer – Spreadsheet Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) Spread Sheet\n• MS Excel ഒരു Spreadsheet application.\n• Microsoft-ന്റെ Office package-ൽ ഉൾപ്പെടുന്നു.\n• പട്ടിക, കണക്ക്, chart എന്നിവയാണു പ്രധാന ജോലികൾ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Excel = Spreadsheet\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 29/2023 OL, 98/2024 E എന്നിവയിൽ; spreadsheet-ന്റെ ഉപയോഗം 94/2026 M, 173/2024 M എന്നിവയിൽ.\n• MS Office അംഗങ്ങൾ:\n1. Word – word processing\n2. Excel – spreadsheet\n3. PowerPoint – presentation\n4. Access – database",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Word processing — ഇതു MS Word-ന്റെ വിഭാഗം.\n• 🪤 PSC Trap: MS എന്ന തുടക്കം ഒരുപോലെ.\n\n• (B) Database — ഇതു MS Access-ന്റെ വിഭാഗം.\n• 🪤 PSC Trap: Excel-ലും പട്ടികയായി data സൂക്ഷിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) All the above — Excel പ്രധാനമായും ഒരു വിഭാഗത്തിൽ മാത്രം.\n• 🪤 PSC Trap: Excel-ൽ പലതും ചെയ്യാമല്ലോ എന്ന ചിന്ത.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കണക്കിൽ excel (മികവ്) കാട്ടുന്നവൻ' – Excel!\n• PSC strategy: software-ഉം വിഭാഗവും ജോടിയായി പഠിക്കൂ; ചേരുംപടി ചേർക്കാനും ഉപകരിക്കും."
+  },
+  "61-2022-M-Q88": {
+    "topic": "Computer – Excel Functions",
+    "correct": "✅ ശരിയുത്തരം: (D) Counts cells that are not empty\n• COUNTA ഒഴിഞ്ഞു കിടക്കാത്ത cells എല്ലാം എണ്ണും.\n• സംഖ്യ, എഴുത്ത്, തീയതി, error – എന്തായാലും എണ്ണത്തിൽ പെടും.\n• ഉദാ: 5, Anu, ഒഴിഞ്ഞ cell എന്നിവയിൽ ഫലം 2.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: COUNTA = not empty\n• ⭐ PSC ആവർത്തനം: COUNTA ഉത്തരമായി 4/2023 M, 22/2022 M, 115/2024 E എന്നിവയിൽ.\n• എണ്ണുന്ന functions:\n1. COUNT – സംഖ്യ മാത്രം\n2. COUNTA – ഒഴിയാത്തതെല്ലാം\n3. COUNTBLANK – ഒഴിഞ്ഞവ\n4. COUNTIF – നിബന്ധന പാലിക്കുന്നവ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Counts cells having numbers — ഇത് COUNT-ന്റെ ജോലി.\n• 🪤 PSC Trap: COUNT, COUNTA എന്നിവ ഒന്നെന്നു കരുതും.\n\n• (B) Counts cells having alphabets — അക്ഷരം മാത്രം എണ്ണാൻ COUNTA അല്ല; സംഖ്യയും ഇതിൽ പെടും.\n• 🪤 PSC Trap: A എന്നാൽ Alphabet എന്നു തെറ്റിദ്ധരിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Counts cells that are empty — ഇത് COUNTBLANK-ന്റെ ജോലി.\n• 🪤 PSC Trap: empty എന്ന വാക്കു രണ്ട് ഓപ്ഷനിലും ഉണ്ട്; not കാണാതെ പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'A for All' – Alphabet അല്ല, All!\n• PSC strategy: C, D എന്നിവ നേരെതിർ. ഇങ്ങനെ വന്നാൽ ഉത്തരം മിക്കപ്പോഴും ആ രണ്ടിൽ ഒന്നാണ്."
+  },
+  "61-2022-M-Q89": {
+    "topic": "Computer – Excel Shortcut Keys",
+    "correct": "✅ ശരിയുത്തരം: (B) F9\n• Formulas വീണ്ടും കണക്കാക്കാൻ F9.\n• Manual calculation ആണെങ്കിൽ value മാറ്റിയാലും ഫലം തനിയെ മാറില്ല; F9 അമർത്തണം.\n• ഈ മാറ്റം വരുത്തുന്നത് Formulas tab → Calculation Options.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: F9 = Calculate now\n• ⭐ PSC ആവർത്തനം: function key ചോദ്യങ്ങൾ വേറെയും: F12 173/2025 M-ൽ, F7 114/2024 M-ൽ, F1 4/2023 M-ൽ.\n• കണക്കുകൂട്ടൽ keys:\n1. F9 – തുറന്ന എല്ലാ workbooks-ഉം\n2. Shift + F9 – ഇപ്പോഴത്തെ sheet മാത്രം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) F8 — Arrow keys കൊണ്ടു selection നീട്ടാനുള്ള mode.\n• 🪤 PSC Trap: F9-ന്റെ തൊട്ടടുത്ത key – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) F10 — Ribbon-ലെ key tips കാണിക്കാൻ; Alt പോലെ.\n• 🪤 PSC Trap: F9-ന്റെ മറുവശത്തെ key.\n\n• (D) F11 — Data-യിൽ നിന്നു പുതിയ chart sheet ഉണ്ടാക്കും.\n• 🪤 PSC Trap: Excel-ൽ പരിചയമുള്ള function key ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '9 മറിച്ചിട്ടാൽ 6 – ഫലം മാറും' – formula ഫലം പുതുക്കാൻ F9.\n• PSC strategy: update, recalculate, refresh formulas – മൂന്നു വാക്കിനും ഉത്തരം F9."
+  },
+  "82-2026-M-Q99": {
+    "topic": "Computer – DBMS Basics",
+    "correct": "✅ ശരിയുത്തരം: (D) ii, iii, iv\n• DBMS-ന്റെ ഗുണങ്ങൾ: data consistency, efficient access, integrity.\n• Data redundancy എന്നാൽ ഒരേ വിവരം പലയിടത്ത് ആവർത്തിക്കൽ; അതൊരു ദോഷമാണ്.\n• DBMS redundancy കുറയ്ക്കുകയാണു ചെയ്യുന്നത്; അതുകൊണ്ട് i ഒഴിവാകും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Redundancy കുറയും; Consistency, Integrity കൂടും\n• ⭐ PSC ആവർത്തനം: DBMS-ന്റെ ഗുണങ്ങൾ 60/2025 M-ൽ; അവിടെ Reduced data redundancy എന്നു ശരിയായി കൊടുത്തിരിക്കുന്നു.\n• വാക്കുകളുടെ അർത്ഥം:\n1. Redundancy – അനാവശ്യ ആവർത്തനം\n2. Consistency – എല്ലായിടത്തും ഒരേ വിവരം\n3. Integrity – വിവരത്തിന്റെ കൃത്യതയും വിശ്വാസ്യതയും\n4. Efficient access – വേഗത്തിൽ കണ്ടെത്തൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) i, ii, iii, iv — i ഉൾപ്പെട്ടു; redundancy ഗുണമല്ല.\n• 🪤 PSC Trap: നാലും നല്ല വാക്കുകളെന്നു തോന്നി എല്ലാം തിരഞ്ഞെടുക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) i, ii, iii — i ഉൾപ്പെട്ടു; iv വിട്ടുപോയി.\n• 🪤 PSC Trap: ii, iii ശരിയായതുകൊണ്ട് ആശ്വസിക്കും.\n\n• (C) i, iii, iv — i ഉൾപ്പെട്ടു; ii വിട്ടുപോയി.\n• 🪤 PSC Trap: redundancy-യുടെ അർത്ഥം അറിയാത്തവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Redundancy = റിപ്പീറ്റ്' – ഒരേ കാര്യം വീണ്ടും വീണ്ടും; ആർക്കും ഇഷ്ടമല്ല!\n• PSC strategy: i തെറ്റെന്ന് അറിഞ്ഞാൽ മതി; i ഇല്ലാത്ത ഓപ്ഷൻ ഒന്നേയുള്ളൂ."
+  },
+  "82-2026-M-Q100": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (A) i, ii, iii\n• PSC-യുടെ ഉത്തരത്തിൽ UPDATE, SELECT, INSERT INTO എന്നിവ DML.\n• ഇവ table-നുള്ളിലെ data-യിലാണു പ്രവർത്തിക്കുന്നത്.\n• CREATE TABLE പുതിയ table ഉണ്ടാക്കുന്നു; അതു DDL.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DML – data | DDL – ഘടന\n• ⭐ PSC ആവർത്തനം: DML statement 135/2023 M-ൽ; അടിസ്ഥാന DML commands 40/2023 M-ൽ; DDL അല്ലാത്തത് 182/2026 OL-ൽ.\n• SQL commands-ന്റെ കൂട്ടങ്ങൾ:\n1. DDL – CREATE, ALTER, DROP, TRUNCATE\n2. DML – INSERT, UPDATE, DELETE, SELECT\n3. DCL – GRANT, REVOKE\n4. TCL – COMMIT, ROLLBACK",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ii, iii, iv — iv ഉൾപ്പെട്ടു; CREATE TABLE DDL ആണ്.\n• 🪤 PSC Trap: INSERT INTO-യും CREATE TABLE-ഉം പുതിയതു ചേർക്കുന്നു എന്ന സാമ്യം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) i, iii, iv — iv ഉൾപ്പെട്ടു; ii വിട്ടുപോയി.\n• 🪤 PSC Trap: SELECT ഒന്നും മാറ്റുന്നില്ലല്ലോ എന്ന സംശയം.\n\n• (D) i, ii, iv — iv ഉൾപ്പെട്ടു; iii വിട്ടുപോയി.\n• 🪤 PSC Trap: ധൃതിയിൽ iv ശ്രദ്ധിക്കാതെ പോയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'DDL വീടു പണിയും, DML വീട്ടിൽ സാധനം വയ്ക്കും.'\n• PSC strategy: SELECT-നെ DQL എന്നു വേറെ പറയുന്ന പുസ്തകങ്ങളുണ്ട്; പക്ഷേ ഇവിടെ iv ഇല്ലാത്ത ഓപ്ഷൻ ഒന്നേയുള്ളൂ."
+  },
+  "119-2025-M-Q85": {
+    "topic": "Computer – Database Keys and Integrity",
+    "correct": "✅ ശരിയുത്തരം: (D) Using referential integrity feature of foreign key\n• ഒരു table-ലെ code മറ്റേ table-ൽ ഉണ്ടെങ്കിൽ മാത്രം അനുവദിക്കുന്നത് referential integrity.\n• ഇതു നടപ്പാക്കുന്നത് foreign key വഴി.\n• ഇവിടെ product table-ലെ code, stock table-ലെ code-നെ ആശ്രയിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Foreign key + പരിശോധന = Referential integrity\n• ⭐ PSC ആവർത്തനം: tables തമ്മിലുള്ള ബന്ധം കാണിക്കുന്ന Foreign Key 120/2022 E-ൽ; ആവർത്തനവും ഒഴിവും തടയുന്ന Primary Key 42/2023 M-ൽ.\n• Integrity-യുടെ തരങ്ങൾ:\n1. Entity integrity – primary key ഒഴിഞ്ഞു കിടക്കരുത്\n2. Referential integrity – foreign key-യിലെ value മറ്റേ table-ൽ ഉണ്ടാകണം\n3. Domain integrity – ശരിയായ തരം data മാത്രം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Setting up foreign key — ബന്ധം സ്ഥാപിക്കുന്ന key; പക്ഷേ നിയന്ത്രണത്തിന്റെ കൃത്യമായ പേരു referential integrity.\n• 🪤 PSC Trap: പകുതി ശരിയായതുകൊണ്ട് മിക്കവരും ഇവിടെ നിർത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Setting up primary key — ഒരേ table-ൽ ഓരോ row-യെയും വേർതിരിച്ചറിയാൻ.\n• 🪤 PSC Trap: key എന്നു കേട്ടാൽ ആദ്യം ഓർമ വരുന്നത്.\n\n• (C) Setting up constraints — പൊതുവായ വാക്ക്; ഏതു constraint എന്നു പറയുന്നില്ല.\n• 🪤 PSC Trap: നിയന്ത്രണം എന്ന അർത്ഥം ചോദ്യത്തിനു ചേരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Reference ഉള്ളവർക്കു മാത്രം പ്രവേശനം' – Referential integrity!\n• PSC strategy: ഒന്നിലധികം ഓപ്ഷൻ ഭാഗികമായി ശരിയെങ്കിൽ ഏറ്റവും കൃത്യവും പൂർണ്ണവുമായതു തിരഞ്ഞെടുക്കൂ."
+  },
+  "119-2025-M-Q86": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (C) Alter table STUDENT add column DOB date\n• PSC-യുടെ ഉത്തരം: Alter table STUDENT add column DOB date.\n• നിലവിലുള്ള table-ന്റെ ഘടന മാറ്റാൻ ALTER TABLE.\n• ക്രമം: table-ന്റെ പേര്, add column, column-ന്റെ പേര്, data type.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ALTER TABLE പേര് ADD COLUMN column type\n• ⭐ PSC ആവർത്തനം: column ചേർക്കാനുള്ള ALTER TABLE 106/2022 M-ൽ; ALTER ഏതു വിഭാഗമെന്ന് 40/2023 M, 114/2024 M എന്നിവയിൽ.\n• ALTER TABLE കൊണ്ടു ചെയ്യാവുന്നത്:\n1. ADD COLUMN – പുതിയ column\n2. DROP COLUMN – column കളയാൻ\n3. ADD CONSTRAINT – പുതിയ നിയന്ത്രണം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Alter table STUDENT add constraint DOB date — constraint എന്നതു നിയന്ത്രണം ചേർക്കാൻ; column ചേർക്കാനല്ല.\n• 🪤 PSC Trap: add എന്ന വാക്കു കണ്ടു ബാക്കി വായിക്കാതെ വിടും.\n\n• (B) Alter table STUDENT add DOB date — column എന്ന വാക്കില്ല; പല database-ഉം ഇതു സ്വീകരിക്കും, പക്ഷേ PSC-യുടെ key പൂർണ്ണരൂപമാണ്.\n• 🪤 PSC Trap: ഒറ്റനോട്ടത്തിൽ ശരിയുത്തരവുമായി ഒരു വാക്കിന്റെ വ്യത്യാസം മാത്രം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Alter STUDENT add column DOB date — Alter-നു ശേഷം table എന്ന വാക്കില്ല.\n• 🪤 PSC Trap: add column ശരിയായതുകൊണ്ടു തുടക്കത്തിലെ പിശകു കാണില്ല.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'TABLE പറയണം, COLUMN പറയണം' – രണ്ടും ഉള്ള ഓപ്ഷൻ ഒന്നു മാത്രം.\n• PSC strategy: query ചോദ്യത്തിൽ ഓപ്ഷനുകൾ വാക്കു വാക്കായി താരതമ്യം ചെയ്യൂ; ഏറ്റവും പൂർണ്ണമായ രൂപം തിരഞ്ഞെടുക്കൂ."
+  },
+  "119-2025-M-Q87": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (D) all of the above\n• HAVING ഉപയോഗിക്കുന്നത് SELECT query-യിൽ, GROUP BY-യുടെ കൂടെ, നിബന്ധന പറയാൻ.\n• മൂന്നും ശരിയായതുകൊണ്ട് all of the above.\n• GROUP BY ഉണ്ടാക്കുന്ന കൂട്ടങ്ങളിൽ ഏതു വേണമെന്നു HAVING തീരുമാനിക്കും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: WHERE – rows-ന് | HAVING – groups-ന്\n• ⭐ PSC ആവർത്തനം: GROUP BY-യും aggregate functions-ഉം SELECT-ന്റെ കൂടെയെന്ന് 42/2023 M-ൽ.\n• SELECT query എഴുതുന്ന ക്രമം:\n1. SELECT\n2. FROM\n3. WHERE\n4. GROUP BY\n5. HAVING\n6. ORDER BY",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) select queries — ശരിയാണ്; പക്ഷേ മറ്റു രണ്ടും ശരി.\n• 🪤 PSC Trap: ആദ്യ ഓപ്ഷൻ തന്നെ ശരിയെന്നു കണ്ടു നിർത്തും.\n\n• (B) group by clause — ശരിയാണ്; പക്ഷേ മറ്റു രണ്ടും ശരി.\n• 🪤 PSC Trap: GROUP BY – HAVING ജോടി മനഃപാഠമാക്കിയവർ ഇവിടെ വീഴും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) for giving conditions — ശരിയാണ്; പക്ഷേ മറ്റു രണ്ടും ശരി.\n• 🪤 PSC Trap: നിബന്ധനയ്ക്കു WHERE മാത്രം എന്നു കരുതുന്നവർ ഇതു തെറ്റെന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കൂട്ടം (group) ഉള്ളിടത്തേ having ഉള്ളൂ' – കൂട്ടത്തിന്റെ കാവൽക്കാരൻ.\n• PSC strategy: ഏറ്റവും ഉറപ്പുള്ള ഓപ്ഷൻ കണ്ടാലും ബാക്കി രണ്ടും പരിശോധിക്കൂ; all of the above കാത്തിരിപ്പുണ്ട്."
+  },
+  "97-2025-M-Q60": {
+    "topic": "Computer – DBMS Basics",
+    "correct": "✅ ശരിയുത്തരം: (D) LibreOffice Impress\n• LibreOffice Impress DBMS അല്ല; presentation software ആണ്.\n• MySQL, Oracle, Microsoft Access എന്നിവ മൂന്നും DBMS.\n• LibreOffice-ന്റെ database അംഗം Base ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Impress – PowerPoint പോലെ | Base – Access പോലെ\n• ⭐ PSC ആവർത്തനം: DBMS അല്ലാത്തതു കണ്ടെത്താൻ 33/2018 OL-ൽ; Impress എന്താണെന്ന് 130/2023 OL-ൽ.\n• LibreOffice അംഗങ്ങൾ:\n1. Writer – എഴുതാൻ\n2. Calc – കണക്കുകൂട്ടാൻ\n3. Impress – അവതരിപ്പിക്കാൻ\n4. Base – database",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) MySQL — സൗജന്യമായി ലഭിക്കുന്ന പ്രശസ്തമായ DBMS.\n• 🪤 PSC Trap: അല്ലാത്തത് എന്ന വാക്കു വിട്ടുപോയാൽ.\n\n• (B) Oracle — Oracle കമ്പനിയുടെ DBMS.\n• 🪤 PSC Trap: കമ്പനിയുടെ പേരായതിനാൽ software അല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Microsoft Access — MS Office-ലെ DBMS.\n• 🪤 PSC Trap: Office അംഗമായതിനാൽ DBMS അല്ലെന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വേദിയിൽ കയറി എല്ലാവരെയും impress ചെയ്യുക' – Impress = presentation.\n• PSC strategy: അല്ലാത്തത് എന്നു കണ്ടാൽ അടിവരയിടൂ. മൂന്നു database, ഒന്ന് Office അവതരണം."
+  },
+  "116-2024-M-Q39": {
+    "topic": "Computer – Database Keys and Integrity",
+    "correct": "✅ ശരിയുത്തരം: (C) A primary key can contain multiple columns\n• Primary key-യിൽ ഒന്നിലധികം columns ആകാം; ഇതാണ് composite key.\n• Primary key ആവർത്തിക്കരുത്, ഒഴിഞ്ഞു (NULL) കിടക്കുകയും അരുത്.\n• ഒരു table-ന് ഒരു primary key മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Primary key = Unique + Not NULL\n• ⭐ PSC ആവർത്തനം: ആവർത്തനവും ഒഴിവും പാടില്ലെന്ന് 42/2023 M-ൽ; ഓരോ entity-യെയും തിരിച്ചറിയുന്ന super key 61/2022 M-ൽ; key അല്ലാത്തത് 6/2023 OL-ൽ.\n• Keys-ന്റെ കുടുംബം:\n1. Super key – row-യെ തിരിച്ചറിയുന്ന ഏതു കൂട്ടവും\n2. Candidate key – ഏറ്റവും ചെറിയ super key\n3. Primary key – തിരഞ്ഞെടുത്ത candidate key\n4. Foreign key – മറ്റൊരു table-ലെ key-യെ ചൂണ്ടുന്നത്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) A primary key must always be numeric — എഴുത്തും ആകാം; ഉദാ: വാഹന നമ്പർ.\n• 🪤 PSC Trap: Roll number, ID എന്നിവ സംഖ്യയായി കണ്ട ശീലം.\n\n• (B) A primary key can contain NULL values — NULL അനുവദനീയമല്ല.\n• 🪤 PSC Trap: unique ആയാൽ മതി എന്നു മാത്രം ഓർക്കുന്നവർക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) A primary key is used only for joining multiple tables — പ്രധാന ജോലി ഓരോ row-യെയും വേർതിരിക്കലാണ്; join-നു മാത്രമല്ല.\n• 🪤 PSC Trap: join-ലും ഉപയോഗിക്കുന്നതിനാൽ പകുതി ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Aadhaar പോലെ' – എല്ലാവർക്കും വേറെ, ആർക്കും ഒഴിവില്ല.\n• PSC strategy: must always, only എന്നീ കടുത്ത വാക്കുകളുള്ള ഓപ്ഷനുകൾ സംശയിക്കൂ; can എന്നുള്ളവ പരിശോധിക്കൂ."
+  },
+  "116-2024-M-Q40": {
+    "topic": "Computer – DBMS Basics",
+    "correct": "✅ ശരിയുത്തരം: (A) A row in a table\n• Record എന്നാൽ table-ലെ ഒരു row.\n• ഒരാളെ അല്ലെങ്കിൽ ഒരു വസ്തുവിനെ കുറിച്ചുള്ള മുഴുവൻ വിവരം ഒരു record-ൽ.\n• Column-നു field എന്നു പേര്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Row = Record | Column = Field\n• ⭐ PSC ആവർത്തനം: fields ചേർന്നാൽ Record എന്ന് 42/2023 M-ൽ; files ചേർന്നാൽ Database എന്ന് 27/2019 E-ൽ.\n• ചെറുതിൽ നിന്നു വലുതിലേക്ക്:\n1. Field – ഒരു വിവരം, ഉദാ: പേര്\n2. Record – ഒരാളുടെ എല്ലാ fields-ഉം\n3. Table – എല്ലാ records-ഉം\n4. Database – ബന്ധപ്പെട്ട tables",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) A column in a table — Column-ന്റെ പേര് field അഥവാ attribute.\n• 🪤 PSC Trap: row, column എന്നിവ തമ്മിൽ മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) A primary key constraint — Row-കളെ വേർതിരിക്കുന്ന നിയമം; record അല്ല.\n• 🪤 PSC Trap: SQL-ൽ പതിവായി കേൾക്കുന്ന പദം.\n\n• (D) A collection of all data in a table — മുഴുവൻ data ചേർന്നതു table തന്നെ.\n• 🪤 PSC Trap: records സൂക്ഷിക്കുക എന്ന പൊതു അർത്ഥത്തിൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'R-ഉം R-ഉം' – Row = Record!\n• PSC strategy: tuple എന്നു വന്നാലും row തന്നെ; attribute എന്നു വന്നാൽ column."
+  },
+  "116-2024-M-Q41": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (B) Table structure is deleted\n• DROP TABLE table-ന്റെ ഘടന തന്നെ മായ്ക്കും.\n• ഘടനയ്ക്കൊപ്പം അതിലെ data-യും പോകും.\n• DROP ഒരു DDL command ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DROP – എല്ലാം പോകും | TRUNCATE – rows മാത്രം പോകും\n• ⭐ PSC ആവർത്തനം: table കളയാനുള്ള command 60/2025 M, 106/2022 M എന്നിവയിൽ; relation കളയാൻ 61/2022 M-ൽ; object കളയാൻ 42/2023 M-ൽ.\n• മൂന്നും വേർതിരിക്കാം:\n1. DELETE – തിരഞ്ഞെടുത്ത rows; table നിൽക്കും\n2. TRUNCATE – എല്ലാ rows-ഉം; table നിൽക്കും\n3. DROP – table തന്നെ ഇല്ലാതാകും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Table structure is truncated — Truncate വേറൊരു command; rows എല്ലാം കളയും, ഘടന നിലനിർത്തും.\n• 🪤 PSC Trap: DROP, TRUNCATE എന്നിവ ഒന്നെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Table structure is modified — ഘടന മാറ്റുന്നത് ALTER TABLE.\n• 🪤 PSC Trap: DDL commands തമ്മിൽ കുഴഞ്ഞാൽ.\n\n• (D) Table structure remains intact — ഘടന അതേപടി നിൽക്കുന്നത് DELETE, TRUNCATE എന്നിവയിൽ.\n• 🪤 PSC Trap: data മാത്രം പോകും എന്നു കരുതുന്നവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പാത്രം താഴെ drop ചെയ്താൽ പാത്രവും പോയി, കറിയും പോയി!'\n• PSC strategy: structure എന്ന വാക്കു നോക്കൂ. structure പോകുന്നതു DROP-ൽ മാത്രം."
+  },
+  "116-2024-M-Q42": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (D) %\n• LIKE-ൽ % എന്നാൽ പൂജ്യമോ അതിലധികമോ characters.\n• ഉദാ: LIKE 'A%' എന്നാൽ A-യിൽ തുടങ്ങുന്ന എല്ലാം.\n• LIKE '%an%' എന്നാൽ എവിടെയെങ്കിലും an ഉള്ളവ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: % – എത്രയും | _ – കൃത്യം ഒന്ന്\n• ⭐ PSC ആവർത്തനം: % ഉപയോഗിച്ച query 61/2022 M-ൽ: se-യിൽ അവസാനിക്കുന്ന പേരുകൾ.\n• LIKE ഉദാഹരണങ്ങൾ:\n1. 'R%' – Ravi, Rani, R\n2. '%a' – a-യിൽ അവസാനിക്കുന്നവ\n3. '_a%' – രണ്ടാമത്തെ അക്ഷരം a ആയവ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) – — വര % ചെയ്യുന്ന ജോലി ചെയ്യില്ല; അടിവര (_) ആണെങ്കിൽ കൃത്യം ഒരു character മാത്രം.\n• 🪤 PSC Trap: LIKE-ൽ ഉപയോഗിക്കുന്ന മറ്റേ wildcard-നെ ഓർമ്മിപ്പിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ^ — എത്ര characters-നും പകരം നിൽക്കുന്ന wildcard അല്ല.\n• 🪤 PSC Trap: ചില pattern രീതികളിൽ കണ്ടിട്ടുള്ളതിനാൽ.\n\n• (C) ! — LIKE-ൽ ഈ ജോലി ചെയ്യുന്ന ചിഹ്നമല്ല.\n• 🪤 PSC Trap: programming-ൽ not എന്ന അർത്ഥത്തിൽ പരിചിതം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '% = പൂജ്യം മുതൽ നൂറു ശതമാനം വരെ' – എത്ര അക്ഷരവും ആകാം!\n• PSC strategy: zero or more – %, exactly one – _. ഈ രണ്ടു പ്രയോഗങ്ങൾ മനഃപാഠമാക്കൂ."
+  },
+  "116-2024-M-Q43": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (A) COUNT( DISTINCT column)\n• വ്യത്യസ്തമായ (unique) values-ന്റെ എണ്ണം തരുന്നത് COUNT(DISTINCT column).\n• DISTINCT ആവർത്തനം ഒഴിവാക്കും, COUNT എണ്ണും.\n• NULL values എണ്ണത്തിൽ പെടില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DISTINCT ആവർത്തനം കളയും + COUNT എണ്ണും\n• ⭐ PSC ആവർത്തനം: aggregate functions 42/2023 M-ൽ; ഏറ്റവും ചെറിയ value തരുന്ന Min() 6/2023 OL-ൽ.\n• Kochi, Kollam, Kochi എന്ന column-ൽ:\n1. COUNT(column) – 3\n2. COUNT(DISTINCT column) – 2\n3. DISTINCT column – Kochi, Kollam",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) TOTAL (DISTINCT column) — എണ്ണം കാണാനുള്ള SQL function TOTAL അല്ല, COUNT ആണ്.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ total number എന്ന പ്രയോഗം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) UNIQUE (column) — UNIQUE ഒരു constraint ആണ്; aggregate function അല്ല.\n• 🪤 PSC Trap: unique values എന്നു ചോദ്യത്തിൽ തന്നെ ഉണ്ട്.\n\n• (D) DISTINCT (column) — ആവർത്തനം ഒഴിവാക്കും; പക്ഷേ എണ്ണം പറയില്ല.\n• 🪤 PSC Trap: പകുതി ജോലി ചെയ്യുന്നതുകൊണ്ടു ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഇരട്ടകളെ ഒരാളായി കണ്ട് എണ്ണൽ' – DISTINCT കഴിഞ്ഞ് COUNT.\n• PSC strategy: ചോദ്യത്തിൽ രണ്ടു ജോലി: number, unique. രണ്ടും ചെയ്യുന്ന ഓപ്ഷൻ തിരയൂ."
+  },
+  "116-2024-M-Q44": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (B) INNER JOIN\n• രണ്ടു table-ലും ചേരുന്ന rows മാത്രം തരുന്നത് INNER JOIN.\n• ചേർച്ച നോക്കുന്നത് ON-നു ശേഷം പറയുന്ന join condition വച്ച്.\n• ചേരാത്ത rows ഫലത്തിൽ വരില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: INNER = പൊതുവായത് മാത്രം\n• ⭐ PSC ആവർത്തനം: tables ബന്ധിപ്പിക്കുന്ന Foreign Key 120/2022 E-ൽ.\n• Join തരങ്ങൾ:\n1. INNER – രണ്ടിലും ഉള്ളവ\n2. LEFT OUTER – ഇടത്തെ എല്ലാം + ചേരുന്നവ\n3. RIGHT OUTER – വലത്തെ എല്ലാം + ചേരുന്നവ\n4. FULL OUTER – രണ്ടിലെയും എല്ലാം\n5. CROSS – ഓരോന്നും ഓരോന്നിനോടും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) NATURAL JOIN — ഒരേ പേരുള്ള columns നോക്കി തനിയെ ചേർക്കും; condition നമ്മൾ എഴുതുന്നില്ല.\n• 🪤 PSC Trap: ഇതും ചേരുന്ന rows തരുന്നതിനാൽ സംശയം വരും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) OUTER JOIN — ചേരാത്ത rows-ഉം ഉൾപ്പെടുത്തും.\n• 🪤 PSC Trap: INNER-ന്റെ നേരെതിർ; പേരു മാറിപ്പോകും.\n\n• (D) CROSS JOIN — നിബന്ധനയില്ലാതെ എല്ലാ ജോടികളും; 3 rows × 4 rows = 12.\n• 🪤 PSC Trap: cross checking എന്ന തോന്നൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'രണ്ടു വട്ടങ്ങൾ മുട്ടുന്ന ഉൾഭാഗം (inner)' – അതാണ് INNER JOIN.\n• PSC strategy: only match in both – INNER; join condition എന്നു കൂടി പറഞ്ഞാൽ NATURAL ഒഴിവാക്കാം."
+  },
+  "114-2024-M-Q99": {
+    "topic": "Computer – DBMS Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) internal schema\n• Data disk-ൽ യഥാർത്ഥത്തിൽ സൂക്ഷിക്കുന്ന രീതി വിവരിക്കുന്നത് internal schema.\n• ഇതിനു physical schema എന്നും പറയും.\n• Database-ന്റെ മൂന്നു തലങ്ങളിൽ ഏറ്റവും താഴത്തേതാണ് ഇത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: External – കാഴ്ച | Conceptual – ഘടന | Internal – സൂക്ഷിപ്പ്\n• ⭐ PSC ആവർത്തനം: database-ന്റെ അടിസ്ഥാന ആശയങ്ങൾ 42/2023 M, 6/2023 OL എന്നിവയിൽ.\n• മൂന്നു തലങ്ങൾ (Three-schema architecture):\n1. External – ഓരോ user-ഉം കാണുന്ന ഭാഗം (view)\n2. Conceptual – tables, ബന്ധങ്ങൾ എന്നിവയുടെ മുഴുവൻ ഘടന\n3. Internal – disk-ലെ സൂക്ഷിപ്പുരീതി",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) external schema — User-നു കാണാവുന്ന ഭാഗം വിവരിക്കും.\n• 🪤 PSC Trap: പുറത്തുള്ള storage disk എന്നു തെറ്റിദ്ധരിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) conceptual schema — മുഴുവൻ database-ന്റെ ആശയപരമായ ഘടന; സൂക്ഷിപ്പല്ല.\n• 🪤 PSC Trap: structure എന്ന വാക്കു ചോദ്യത്തിൽ ഉള്ളതിനാൽ.\n\n• (D) none of these — internal schema എന്ന ശരിയുത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: physical schema എന്ന പേരു തിരഞ്ഞു കിട്ടാത്തവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കടയുടെ മുൻവശം external, plan conceptual, godown internal.'\n• PSC strategy: physical, storage എന്നീ വാക്കുകൾ internal; user view എന്നു കണ്ടാൽ external."
+  },
+  "114-2024-M-Q100": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (A) Alter\n• ALTER ഒരു DDL command.\n• DDL – Data Definition Language; table-ന്റെ ഘടന നിർവ്വചിക്കാനും മാറ്റാനും.\n• ബാക്കി മൂന്നും data മാറ്റുന്ന DML commands.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DDL: CREATE, ALTER, DROP, TRUNCATE\n• ⭐ PSC ആവർത്തനം: DDL commands 40/2023 M-ൽ; DDL അല്ലാത്തത് 182/2026 OL-ൽ; insert, delete, update ഏതു വിഭാഗമെന്ന് 120/2022 E-ൽ.\n• പേരുകളുടെ പൂർണ്ണരൂപം:\n1. DDL – Data Definition Language\n2. DML – Data Manipulation Language\n3. DCL – Data Control Language\n4. TCL – Transaction Control Language",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Delete — DML; rows മായ്ക്കും, table നിലനിൽക്കും.\n• 🪤 PSC Trap: DROP പോലെ മായ്ക്കുന്നതായതിനാൽ DDL എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Update — DML; ഉള്ള data മാറ്റും.\n• 🪤 PSC Trap: ALTER-ഉം UPDATE-ഉം മാറ്റുക എന്ന ഒരേ അർത്ഥത്തിൽ.\n\n• (D) Insert — DML; പുതിയ row ചേർക്കും.\n• 🪤 PSC Trap: CREATE പോലെ പുതിയത് ഉണ്ടാക്കുന്നു എന്ന ചിന്ത.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'DDL = CAD-T' – Create, Alter, Drop, Truncate.\n• PSC strategy: table മാറിയാൽ DDL, table-ലെ വിവരം മാറിയാൽ DML. ഈ ഒറ്റ ചോദ്യം സ്വയം ചോദിക്കൂ."
+  },
+  "135-2023-M-Q98": {
+    "topic": "Computer – SQL Commands",
+    "correct": "✅ ശരിയുത്തരം: (D) UPDATE\n• UPDATE ഒരു DML statement.\n• Table-ലെ നിലവിലുള്ള data മാറ്റാനാണിത്.\n• ഉദാ: UPDATE STUDENT SET MARK=80 WHERE ROLLNO=5;",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DML: INSERT, UPDATE, DELETE\n• ⭐ PSC ആവർത്തനം: DML commands 82/2026 M, 40/2023 M, 120/2022 E എന്നിവയിൽ; UPDATE DDL അല്ലെന്ന് 182/2026 OL-ൽ.\n• DML-ഉം സമാനമായ DDL-ഉം:\n1. ചേർക്കാൻ – INSERT (row), CREATE (table)\n2. മാറ്റാൻ – UPDATE (data), ALTER (ഘടന)\n3. കളയാൻ – DELETE (row), DROP (table)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) CREATE — DDL; പുതിയ table ഉണ്ടാക്കും.\n• 🪤 PSC Trap: പതിവായി കേൾക്കുന്ന command ആയതിനാൽ.\n\n• (B) ALTER — DDL; table-ന്റെ ഘടന മാറ്റും.\n• 🪤 PSC Trap: UPDATE പോലെ മാറ്റുക എന്ന അർത്ഥം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) DROP — DDL; table തന്നെ കളയും.\n• 🪤 PSC Trap: DELETE-നോടു സാമ്യം തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'I U D – Insert, Update, Delete' – DML-ന്റെ മൂവർസംഘം.\n• PSC strategy: ഓപ്ഷനിൽ മൂന്ന് ഒരു കൂട്ടം (CREATE, ALTER, DROP), ഒന്നു വേറെ. വേറിട്ടതാണ് ഉത്തരം."
+  },
+  "135-2023-M-Q99": {
+    "topic": "Computer – MS Access",
+    "correct": "✅ ശരിയുത്തരം: (B) Varchar\n• MS Access table-ൽ Varchar എന്ന data type തിരഞ്ഞെടുക്കാനില്ല.\n• എഴുത്തിന് Access ഉപയോഗിക്കുന്നത് Short Text (പഴയ version-ൽ Text).\n• Varchar മറ്റു SQL database-കളിൽ കാണുന്ന type ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Access – Short Text | SQL – Varchar\n• ⭐ PSC ആവർത്തനം: Access ഏതു തരം software എന്ന് 122/2025 M-ൽ; DBMS-ന്റെ കൂട്ടത്തിൽ Access 97/2025 M-ൽ.\n• Access-ലെ data types:\n1. Short Text – 255 characters വരെ\n2. Long Text – നീണ്ട എഴുത്ത് (പഴയ പേര് Memo)\n3. Number, Currency\n4. Date/Time\n5. AutoNumber – തനിയെ വരുന്ന നമ്പർ\n6. Yes/No",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Date/Time — Access-ൽ ഉണ്ട്; തീയതിയും സമയവും സൂക്ഷിക്കാൻ.\n• 🪤 PSC Trap: നടുവിലെ / കണ്ടു സംശയിക്കും.\n\n• (C) Currency — Access-ൽ ഉണ്ട്; പണത്തിന്റെ കണക്കിന്.\n• 🪤 PSC Trap: Number ഉണ്ടല്ലോ, പിന്നെ ഇതെന്തിന് എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Number — Access-ൽ ഉണ്ട്; കണക്കുകൂട്ടാനുള്ള സംഖ്യകൾക്ക്.\n• 🪤 PSC Trap: not എന്ന വാക്കു വിട്ടുപോയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Access സാധാരണ ഭാഷ പറയും' – Text, Number, Currency; Varchar programmer-ന്റെ ഭാഷ!\n• PSC strategy: സാധാരണ English വാക്കുകൾക്കിടയിൽ ഒരു സാങ്കേതിക ചുരുക്കെഴുത്തു കണ്ടാൽ അതിനെ സംശയിക്കൂ."
   }
 }
