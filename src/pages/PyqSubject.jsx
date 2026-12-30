@@ -17,8 +17,8 @@ import { loadBookQuestions } from '../utils/extraQuestions'
  *   /subjects/:slug                 topics of one subject
  *   /subjects/:slug/:topic          one topic + its subtopics
  *   /subjects/:slug/:topic/:sub     one subtopic
- * Full 100 questions have no explanations; the few written for topic practice are in
- * src/data/gkExplanations.json (by question id) and show only here. */
+ * GK explanations are in src/data/gkExplanations.json (by question id); they show here and in
+ * the Full 100 review after a paper is finished. */
 
 export const PYQ_SUBJECTS = pyqTopics.subjects
 const SUBJECT_BY_SLUG = Object.fromEntries(PYQ_SUBJECTS.map(s => [s.slug, s]))

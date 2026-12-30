@@ -395,8 +395,8 @@ function PaperList({ onStart, onResume, initialQuery = '' }) {
       <h1 className="font-bold text-2xl mb-1">Full 100</h1>
       <p className="text-sm mb-5" style={{ color: 'var(--text2)' }}>
         Real, complete PSC question papers — all 100 questions, every subject, exactly as printed
-        in the original medium. No translation, no explanations — just the paper and the official
-        Final Answer Key. Sign up to start.
+        in the original medium, with the official Final Answer Key. Many GK questions also have a
+        Malayalam explanation, shown in the review after you finish. Sign up to start.
         {!loading && (
           <>
             {' '}{summary.completed} completed
@@ -878,9 +878,38 @@ function ExamScreen({ paper, questions, onSubmit, initial }) {
 }
 
 /* ── Result screen ──────────────────────────────────────────────────── */
+function GkExplanation({ explanation }) {
+  return (
+    <details className="mt-3">
+      <summary className="text-sm font-semibold cursor-pointer py-1" style={{ color: 'var(--accent)' }}>
+        💡 Malayalam explanation
+      </summary>
+      <div className="mt-2 flex flex-col gap-2">
+        {['correct', 'rule', 'wrong', 'tip'].map(key => explanation[key] && (
+          <div key={key} className="rounded-lg p-3 text-sm leading-relaxed whitespace-pre-wrap"
+            style={{ background: 'var(--bg2)', border: '1px solid var(--border)', overflowWrap: 'anywhere' }}>
+            {fixOrdinals(explanation[key])}
+          </div>
+        ))}
+      </div>
+    </details>
+  )
+}
+
 function ResultScreen({ paper, questions, answers, timeTaken, onRetake, onExit }) {
   const [filter, setFilter] = useState('all')
   const [showConfetti, setShowConfetti] = useState(false)
+  // GK explanations are shared with the topic-wise pages (by question id). The
+  // file is big, so it loads only here, after the paper is finished.
+  const [gkExplanations, setGkExplanations] = useState({})
+
+  useEffect(() => {
+    let alive = true
+    import('../data/gkExplanations.json')
+      .then(m => { if (alive) setGkExplanations(m.default) })
+      .catch(() => {}) // offline: the review still works without explanations
+    return () => { alive = false }
+  }, [])
 
   const stats = useMemo(() => {
     let correct = 0, wrong = 0, skipped = 0, deleted = 0
@@ -994,6 +1023,7 @@ function ResultScreen({ paper, questions, answers, timeTaken, onRetake, onExit }
             {!isDeleted && chosen == null && (
               <div className="text-xs mt-2" style={{ color: 'var(--text2)' }}>Not answered — no penalty</div>
             )}
+            {!isDeleted && gkExplanations[q.id] && <GkExplanation explanation={gkExplanations[q.id]} />}
           </div>
         )
       })}
