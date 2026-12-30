@@ -14096,5 +14096,180 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: തനിയെ തിരുത്തും = AutoCorrect | തെറ്റു കാണിച്ചുതരും = Spelling check (F7)\n• ⭐ PSC ആവർത്തനം: 4/2020 E, 29/2019 E എന്നിവയിൽ ഇതേ ഉത്തരം; ആവർത്തിച്ച വാക്കിനടിയിലെ ചുവന്ന വര 22/2022 M-ൽ.\n• അക്ഷരത്തെറ്റിനെതിരെ Word-ന്റെ ആയുധങ്ങൾ:\n1. AutoCorrect – തനിയെ തിരുത്തും\n2. ചുവന്ന വളഞ്ഞ വര – spelling തെറ്റ്, ആവർത്തിച്ച വാക്ക്\n3. F7 – Spelling and Grammar\n4. Shift + F7 – Thesaurus",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Auto spell — MS Word-ൽ ഈ പേരിൽ ഒരു feature ഇല്ല.\n• 🪤 PSC Trap: spelling എന്ന വാക്ക് ചോദ്യത്തിലുള്ളതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) AutoFix — MS Word-ലെ spelling തിരുത്തുന്ന feature-ന്റെ പേര് ഇതല്ല.\n• 🪤 PSC Trap: fix എന്നാൽ ശരിയാക്കുക എന്നായതുകൊണ്ട്.\n\n• (D) AutoFill — Excel-ൽ cells-ലേക്കു തുടർച്ചയായ data നിറയ്ക്കാൻ.\n• 🪤 PSC Trap: Auto എന്നു തുടങ്ങുന്ന ശരിക്കുമുള്ള feature ആയതുകൊണ്ട്.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Correct ചെയ്യുന്ന അധ്യാപകൻ Auto-യിൽ വന്നു – AutoCorrect!'\n• PSC strategy: ചോദ്യത്തിലെ automatically corrects എന്ന രണ്ടു വാക്കും ചേർത്താൽ ഉത്തരം തന്നെ കിട്ടും. ചോദ്യം ഒന്നുകൂടി വായിക്കുന്ന ശീലം മാർക്കു തരും."
+  },
+  "148-2023-M-Q13": {
+    "topic": "Computer – Headers and Footers",
+    "correct": "✅ ശരിയുത്തരം: (D) Insert Panel\n• Word 2007-ൽ Header, Footer എന്നിവ ചേർക്കുന്നത് Insert tab-ൽ നിന്ന്.\n• PSC ഇവിടെ tab എന്നതിനു panel എന്നാണു പറഞ്ഞിരിക്കുന്നത്; കാര്യം ഒന്നു തന്നെ.\n• Header & Footer group-ൽ Header, Footer, Page Number എന്നീ മൂന്നു ബട്ടണുകൾ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Document-ലേക്കു പുതുതായി ചേർക്കുന്നതെല്ലാം = Insert\n• ⭐ PSC ആവർത്തനം: 114/2024 M, 141/2021 M എന്നിവയിലും Insert; page number മുകളിൽ ചേർക്കുന്ന വഴി 6/2023 OL-ൽ.\n• Word 2007-ലെ പ്രധാന tabs:\n1. Home – font, paragraph, styles\n2. Insert – table, ചിത്രം, header, footer\n3. Page Layout – margins, orientation, columns\n4. References – footnote, TOC\n5. Mailings – mail merge\n6. Review – spelling, comments\n7. View – document views, ruler, zoom",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Format Panel — Word 2007-ന്റെ പ്രധാന tabs-ൽ Format ഇല്ല; പഴയ Word 2003-ൽ Format menu ഉണ്ടായിരുന്നു.\n• 🪤 PSC Trap: Header page-ന്റെ രൂപമാണെന്നു കരുതുന്നവർക്കായി – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Review Panel — Spelling, comments, track changes എന്നിവയ്ക്കുള്ള tab.\n• 🪤 PSC Trap: പേരു പരിചിതമായ ഒരു tab വച്ച് എണ്ണം തികയ്ക്കാൻ.\n\n• (C) Home Panel — Font, paragraph, styles എന്നിവയ്ക്കുള്ള tab.\n• 🪤 PSC Trap: ഏറ്റവും കൂടുതൽ ഉപയോഗിക്കുന്ന tab ആയതുകൊണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Page-ൽ ഇല്ലാത്തതു കൊണ്ടുവരണോ? Insert-നോടു പറയൂ.' Header-ഉം footer-ഉം പുറത്തു നിന്നു വരുന്ന അതിഥികൾ!\n• PSC strategy: Panel, tab, ribbon, menu – PSC പല പേരുകൾ ഉപയോഗിക്കും. വാക്കിൽ കുടുങ്ങാതെ command എവിടെ എന്നു മാത്രം ചിന്തിക്കൂ."
+  },
+  "148-2023-M-Q15": {
+    "topic": "Computer – MS Word Shortcut Keys",
+    "correct": "✅ ശരിയുത്തരം: (C) Ctrl + Y\n• Undo ചെയ്ത കാര്യം തിരികെ കൊണ്ടുവരുന്നതാണ് Redo; shortcut Ctrl + Y.\n• Ctrl + Z പിന്നോട്ടു പോകും, Ctrl + Y വീണ്ടും മുന്നോട്ടു വരും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Z – Undo (പിന്നോട്ട്) | Y – Redo (മുന്നോട്ട്)\n• ⭐ PSC ആവർത്തനം: 22/2022 M-ൽ Redo തന്നെ; Undo 4/2023 M, 16/2023 M, 28/2019 E, 83/2018 E, 54/2017 E എന്നിവയിൽ.\n• ഓപ്ഷനുകളിലെ shortcuts തിരിച്ചറിയാം:\n1. Ctrl + Y – Redo\n2. Ctrl + Z – Undo\n3. Ctrl + R – Align Right\n4. Ctrl + D – Font dialog box\n5. Ctrl + V – Paste",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ctrl + R — എഴുത്തു വലതുവശത്തേക്കു ചേർക്കാൻ.\n• 🪤 PSC Trap: Redo-യുടെ ആദ്യാക്ഷരം R ആയതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Ctrl + D — Font dialog box തുറക്കാൻ.\n• 🪤 PSC Trap: Redo എന്ന വാക്കിൽ D-യും ഉള്ളതുകൊണ്ട്.\n\n• (D) Ctrl + V — Paste ചെയ്യാൻ.\n• 🪤 PSC Trap: വീണ്ടും വീണ്ടും ചെയ്യുന്ന ജോലിയായതുകൊണ്ട് redo എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Z കഴിഞ്ഞാൽ alphabet-ൽ പിന്നോട്ട് Y.' Undo (Z) ചെയ്തതിന്റെ മറുപടിയാണ് Redo (Y).\n• PSC strategy: Undo-യും Redo-യും ജോഡിയായി പഠിക്കൂ. Undo-യുടെ U-ഉം Redo-യുടെ R-ഉം shortcut-ൽ വരില്ല എന്ന് ഓർത്താൽ മതി."
+  },
+  "148-2023-M-Q16": {
+    "topic": "Computer – Text and Paragraph Formatting",
+    "correct": "✅ ശരിയുത്തരം: (B) Hyphenation\n• വാക്കിനെ അതിന്റെ ഉച്ചാരണ ഖണ്ഡങ്ങൾക്കിടയിൽ (syllables) മുറിച്ച് hyphen ഇടുന്നതാണ് Hyphenation.\n• വരിയുടെ അവസാനം വലിയ വിടവു വരാതെ എഴുത്തു നിരയൊത്തു നിൽക്കും.\n• Word 2007-ൽ Page Layout tab-ലെ Page Setup group-ൽ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Syllable + hyphen (-) = Hyphenation\n• ⭐ PSC ആവർത്തനം: Word പിന്തുണയ്ക്കാത്ത hyphen ഏത് എന്ന് 22/2022 M-ൽ.\n• Hyphenation menu:\n1. None – ഇതാണ് default\n2. Automatic – Word തനിയെ ചെയ്യും\n3. Manual – ഓരോ വാക്കും നമ്മളോടു ചോദിക്കും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Hyperlink — Click ചെയ്താൽ മറ്റൊരിടത്തേക്കു പോകുന്ന link.\n• 🪤 PSC Trap: Hyper, Hyphen എന്നീ വാക്കുകളുടെ ശബ്ദസാമ്യം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Wrap text — ചിത്രത്തിനു ചുറ്റും എഴുത്തു വരുന്ന രീതി നിശ്ചയിക്കാൻ.\n• 🪤 PSC Trap: വരികളുടെ ക്രമീകരണവുമായി ബന്ധമുള്ളതുകൊണ്ട്.\n\n• (D) Break lines — MS Word-ൽ ഈ പേരിൽ ഒരു option ഇല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ break lines എന്ന വാക്കുകൾ അതേപടി പകർത്തിവച്ചതുകൊണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'നീളമുള്ള വാക്കിനു വരിയിൽ ഇടമില്ലെങ്കിൽ hyphen ഒരു പാലം പണിയും' – പകുതി ഇവിടെ, പകുതി അടുത്ത വരിയിൽ.\n• PSC strategy: syllables എന്ന വാക്ക് Hyphenation-ന്റെ കയ്യൊപ്പാണ്. ചോദ്യത്തിലെ വാക്കുകൾ അതേപടി ഓപ്ഷനിൽ കണ്ടാൽ സംശയിക്കൂ."
+  },
+  "148-2023-M-Q21": {
+    "topic": "Computer – Text and Paragraph Formatting",
+    "correct": "✅ ശരിയുത്തരം: (B) Points\n• അക്ഷരങ്ങളുടെ വലുപ്പം അളക്കുന്നത് points-ൽ.\n• Font size 12 എന്നാൽ 12 points.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Font size → Points\n• ⭐ PSC ആവർത്തനം: 141/2021 M-ൽ ഇതേ ചോദ്യം; പരമാവധി size 115/2024 E, 4/2020 E എന്നിവയിൽ.\n• Font size സംഖ്യകൾ (Word 2007):\n1. Font size list-ലെ ഏറ്റവും ചെറുത് – 8\n2. List-ലെ ഏറ്റവും വലുത് – 72\n3. Type ചെയ്തു നൽകാവുന്ന ഏറ്റവും ചെറുത് – 1\n4. Type ചെയ്തു നൽകാവുന്ന ഏറ്റവും വലുത് – 1638",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Inches — Margin, tab stop തുടങ്ങിയവ അളക്കാൻ Word ഉപയോഗിക്കുന്ന അളവ്.\n• 🪤 PSC Trap: Word-ന്റെ ruler-ൽ inches കാണുന്നതുകൊണ്ട്.\n\n• (C) Millimeters — കടലാസിന്റെ വലുപ്പം പറയാൻ ഉപയോഗിക്കുന്ന അളവ്; A4 = 210 × 297 mm.\n• 🪤 PSC Trap: ചെറിയ അളവായതുകൊണ്ട് അക്ഷരത്തിനു ചേരുമെന്നു തോന്നും.\n\n• (D) Pixels — Screen-ലെയും ചിത്രത്തിലെയും ചെറിയ കുത്തുകൾ.\n• 🪤 PSC Trap: Computer screen-ൽ കാണുന്നതെല്ലാം pixels എന്നു കരുതുന്നവർ വീഴും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പരീക്ഷയിലും font-ലും points കൂടിയാൽ വലുതാകും!'\n• PSC strategy: അളവു ചോദ്യങ്ങളിൽ എന്തിന്റെ അളവാണെന്നു നോക്കൂ: അക്ഷരം – points, കടലാസ് – mm, screen – pixels."
+  },
+  "148-2023-M-Q22": {
+    "topic": "Computer – MS Word Shortcut Keys",
+    "correct": "✅ ശരിയുത്തരം: (A) Ctrl+H\n• Find and Replace-ന്റെ shortcut Ctrl + H.\n• ഇത് അമർത്തിയാൽ dialog box Replace tab-ൽ തുറക്കും.\n• Replace All അമർത്തിയാൽ document മുഴുവൻ ഒറ്റയടിക്കു മാറും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Find = Ctrl + F | Replace = Ctrl + H\n• ⭐ PSC ആവർത്തനം: 182/2026 OL, 108/2024 M, 38/2023 M എന്നിവയിൽ ഇതേ shortcut; Replace tab തുറക്കും എന്നത് 115/2024 E-ൽ.\n• Find and Replace dialog box-ലെ tabs:\n1. Find\n2. Replace\n3. Go To",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Alt + R — Word 2007-ൽ Alt + R അമർത്തിയാൽ Review tab തുറക്കും.\n• 🪤 PSC Trap: Replace-ന്റെ R ഉള്ളതുകൊണ്ട്.\n\n• (C) Ctrl + R — എഴുത്തു വലതുവശത്തേക്കു ചേർക്കാൻ.\n• 🪤 PSC Trap: Ctrl-ഉം R-ഉം ചേർന്നാൽ Replace എന്ന് ഉറപ്പിക്കുന്നവർ വീഴും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Shift + R — വലിയ R എന്ന അക്ഷരം type ആകും.\n• 🪤 PSC Trap: മൂന്ന് ഓപ്ഷനിലും R ആവർത്തിച്ചു സംശയം ഉറപ്പിക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പഴയ വാക്കിന്റെ Head മാറ്റി പുതിയതു വയ്ക്കൂ – H.'\n• PSC strategy: മൂന്ന് ഓപ്ഷനിൽ R, ഒന്നിൽ മാത്രം H. PSC ആദ്യാക്ഷരം ഇങ്ങനെ ആവർത്തിക്കുമ്പോൾ അതു കെണിയാണെന്നു സംശയിക്കൂ."
+  },
+  "148-2023-M-Q23": {
+    "topic": "Computer – Mail Merge",
+    "correct": "✅ ശരിയുത്തരം: (C) Mail Merge\n• പല വിലാസങ്ങളിലേക്ക് ഒരേ കത്ത് അയയ്ക്കാനുള്ള tool ആണ് Mail Merge.\n• വിലാസങ്ങൾ data source-ൽ നിന്നു വരും; കത്ത് മാറ്റമില്ലാതെ തുടരും.\n• ഈ tool ഇരിക്കുന്ന tab-ന്റെ പേരാണ് Mailings; രണ്ടും തെറ്റിക്കരുത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Tab = Mailings | Tool = Mail Merge\n• ⭐ PSC ആവർത്തനം: 173/2025 M, 114/2024 M, 108/2024 M എന്നിവയിലും Mail merge; പേരും വിലാസവും ചേർക്കുന്ന കഴിവ് എന്ന രീതിയിൽ 29/2019 E, 79/2017 OL എന്നിവയിൽ.\n• Data source-ലെ വാക്കുകൾ:\n1. Data source – പേരുകളുടെ പട്ടിക (mailing list)\n2. Field name – ഓരോ column-ന്റെയും തലക്കെട്ട്\n3. Record – ഒരാളുടെ മുഴുവൻ വിവരം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Reference — Footnote, TOC, citation എന്നിവയുള്ള tab-ന്റെ പേരിനോടു സാമ്യമുള്ളത്.\n• 🪤 PSC Trap: വിലാസം ഒരു reference ആണെന്നു തോന്നിപ്പിക്കാൻ.\n\n• (B) Mailing — Mail merge commands ഇരിക്കുന്ന tab-നെയാണ് ഇത് ഓർമിപ്പിക്കുന്നത്; tool-ന്റെ പേരല്ല.\n• 🪤 PSC Trap: പേരിൽ Mail ഉള്ളതുകൊണ്ട് പകുതി ശരി എന്ന തോന്നൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Markup — Track changes-ൽ തിരുത്തലുകൾ കാണിക്കുന്ന അടയാളങ്ങൾ.\n• 🪤 PSC Trap: Mail, Mark എന്നീ സാമ്യമുള്ള തുടക്കം വച്ച്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Mailings തപാലോഫീസ്, Mail Merge അവിടത്തെ ജീവനക്കാരൻ.' ജോലി ചെയ്യുന്നതു ജീവനക്കാരൻ!\n• PSC strategy: tool എന്നു ചോദിച്ചാൽ tool-ന്റെ പേര്, tab എന്നു ചോദിച്ചാൽ tab-ന്റെ പേര്. ഒറ്റ വാക്കിന്റെ വ്യത്യാസത്തിൽ മാർക്ക് പോകരുത്."
+  },
+  "148-2023-M-Q24": {
+    "topic": "Computer – Moving the Cursor",
+    "correct": "✅ ശരിയുത്തരം: (A) Ctrl+Home\n• Document-ന്റെ ഏറ്റവും തുടക്കത്തിലേക്കു പോകാൻ Ctrl + Home.\n• Home മാത്രം അമർത്തിയാൽ വരിയുടെ തുടക്കത്തിലേക്കേ പോകൂ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Home = വരി | Ctrl + Home = document\n• ⭐ PSC ആവർത്തനം: 18/2017 OL-ൽ ഇതേ ചോദ്യം; അവസാനത്തേക്കു പോകുന്ന Ctrl + End 4/2020 E-ൽ.\n• Cursor യാത്ര:\n1. Home – വരിയുടെ തുടക്കം\n2. End – വരിയുടെ അവസാനം\n3. Ctrl + Home – document-ന്റെ തുടക്കം\n4. Ctrl + End – document-ന്റെ അവസാനം\n5. Ctrl + ↑ – ഒരു ഖണ്ഡിക മുകളിലേക്ക്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Ctrl+Start — MS Word-ൽ ഇങ്ങനെയൊരു shortcut ഇല്ല.\n• 🪤 PSC Trap: beginning എന്നാൽ start എന്ന അർത്ഥം വച്ചു പറ്റിക്കാൻ.\n\n• (C) Ctrl+up arrow — ഒരു ഖണ്ഡിക മുകളിലേക്കേ പോകൂ.\n• 🪤 PSC Trap: മുകളിലേക്കുള്ള അമ്പ് തുടക്കത്തിലെത്തിക്കും എന്നു തോന്നുന്നതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) None of the Above — ശരിയായ shortcut ഓപ്ഷനിലുണ്ട്.\n• 🪤 PSC Trap: Home മാത്രം മതി എന്ന് ഓർക്കുന്നവർ ഉത്തരമില്ല എന്നു കരുതാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Home എന്നാൽ വീടിന്റെ വാതിൽ, Ctrl കൂടി പിടിച്ചാൽ നാടിന്റെ കവാടം.' Ctrl ദൂരം കൂട്ടും!\n• PSC strategy: line, document ഇവയിൽ ഏതാണെന്ന് ആദ്യം നോക്കൂ. Document എന്നു കണ്ടാൽ Ctrl നിർബന്ധം."
+  },
+  "148-2023-M-Q25": {
+    "topic": "Computer – Clipboard and Copy-Paste",
+    "correct": "✅ ശരിയുത്തരം: (B) Cut the selected Text\n• Ctrl + X തിരഞ്ഞെടുത്ത എഴുത്തിനെ അവിടെ നിന്നു മുറിച്ചെടുക്കും (Cut).\n• മുറിച്ചെടുത്തത് Clipboard-ൽ എത്തും; Ctrl + V അമർത്തിയാൽ പുതിയ സ്ഥലത്തു വരും.\n• എഴുത്ത് ഒരിടത്തു നിന്നു മറ്റൊരിടത്തേക്കു മാറ്റാനുള്ള വഴി ഇതാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Cut + Paste = സ്ഥലം മാറ്റം | Copy + Paste = പകർപ്പ്\n• ⭐ PSC ആവർത്തനം: Cut and Paste 22/2022 M, 141/2021 M, 98/2024 E, 28/2019 E എന്നിവയിൽ.\n• Cut-ഉം Copy-യും തമ്മിൽ:\n1. Cut – ആദ്യ സ്ഥലത്തു നിന്നു പോകും\n2. Copy – ആദ്യ സ്ഥലത്തു തന്നെ തുടരും\n3. രണ്ടും – Clipboard-ൽ എത്തും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Copy the selected text — Copy ചെയ്യാൻ Ctrl + C.\n• 🪤 PSC Trap: Cut-ഉം Copy-യും C-ൽ തുടങ്ങുന്നതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Paste the text — Paste ചെയ്യാൻ Ctrl + V.\n• 🪤 PSC Trap: Cut-നു ശേഷം ചെയ്യുന്ന ജോലിയായതുകൊണ്ട്.\n\n• (D) Print the page — Print ചെയ്യാൻ Ctrl + P.\n• 🪤 PSC Trap: മറ്റൊരു പതിവു shortcut വച്ച് എണ്ണം തികയ്ക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'X എന്ന അക്ഷരം തുറന്നുവച്ച കത്രിക പോലെ ✂ – Cut!'\n• PSC strategy: shortcut നൽകി ജോലി ചോദിക്കുമ്പോൾ അക്ഷരത്തിന്റെ രൂപം മനസ്സിൽ വരയ്ക്കൂ: X കത്രിക, V ഒട്ടിക്കാനുള്ള അമ്പ്."
+  },
+  "148-2023-M-Q26": {
+    "topic": "Computer – MS Word Window",
+    "correct": "✅ ശരിയുത്തരം: (D) None of the above\n• Word 2007-ൽ New, Open, Save, Print തുടങ്ങിയ file ജോലികൾ Office Button-ൽ.\n• Window-യുടെ മുകളിൽ ഇടതുമൂലയിലെ വട്ടത്തിലുള്ള ബട്ടൺ.\n• ഓപ്ഷനുകളിൽ Office Button ഇല്ല; അതുകൊണ്ട് None of the above.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Word 2003 – File menu | Word 2007 – Office Button\n• ⭐ PSC ആവർത്തനം: Office Button-ന്റെ സ്ഥാനം 115/2024 E-ൽ; Save As 54/2017 E-ൽ; E-mail അയയ്ക്കുന്ന വഴി 4/2020 E-ൽ.\n• Office Button-നുള്ളിൽ:\n1. New, Open\n2. Save, Save As\n3. Print\n4. Prepare – document properties\n5. Send – E-mail\n6. Publish, Close",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Start Button — Windows-ന്റെ taskbar-ലുള്ള ബട്ടൺ; MS Word-ന്റേതല്ല.\n• 🪤 PSC Trap: Office Button പോലെ മൂലയിൽ വട്ടത്തിൽ കാണുന്നതുകൊണ്ട്.\n\n• (B) Home Button — Word-ൽ Home ഒരു tab ആണ്; അവിടെ formatting commands.\n• 🪤 PSC Trap: Home എന്ന പരിചിത വാക്ക് കണ്ടാൽ file ജോലികളും അവിടെ എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Basic Button — MS Word-ൽ ഈ പേരിൽ ഒരു ബട്ടൺ ഇല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ basic എന്ന വാക്ക് അതേപടി വച്ചിരിക്കുന്നു.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഫയൽ വേണോ? Office-ൽ പോകണം!' File ജോലികൾ Office Button-ൽ.\n• PSC strategy: ഉത്തരം മനസ്സിൽ ആദ്യം പറഞ്ഞിട്ട് ഓപ്ഷൻ നോക്കൂ. അതു ലിസ്റ്റിൽ ഇല്ലെങ്കിൽ None of the above ധൈര്യമായി എടുക്കാം."
+  },
+  "148-2023-M-Q30": {
+    "topic": "Computer – MS Word Shortcut Keys",
+    "correct": "✅ ശരിയുത്തരം: (B) Ctrl+Shift+F\n• Font dialog box തുറക്കാൻ Ctrl + Shift + F.\n• ഇതേ ജോലി Ctrl + D-യും ചെയ്യും; അതു ഓപ്ഷനിൽ ഇല്ല.\n• Font, style, size, effects എല്ലാം ഒരിടത്തു മാറ്റാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Font dialog = Ctrl + Shift + F = Ctrl + D\n• ⭐ PSC ആവർത്തനം: Ctrl + D വഴി Font dialog box 4/2020 E-ൽ.\n• F ഉള്ള shortcuts:\n1. Ctrl + F – Find\n2. Ctrl + Shift + F – Font dialog box\n3. Ctrl + Alt + F – Footnote",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ctrl+F — വാക്കു കണ്ടെത്താനുള്ള Find.\n• 🪤 PSC Trap: Font-ന്റെ F കണ്ട ഉടനെ അടയാളപ്പെടുത്തുന്നവർ വീഴും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Alt+Ctrl+F — Footnote ചേർക്കാൻ.\n• 🪤 PSC Trap: മൂന്നു കീ ഉള്ള shortcut എന്ന ഓർമ മാത്രമുള്ളവർക്കായി.\n\n• (D) Alt+F — Word 2007-ൽ Office Button menu തുറക്കാൻ.\n• 🪤 PSC Trap: F എന്നതു File-ന്റേതാണെന്ന് ഓർക്കാത്തവർക്കായി.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Find-നു ചെറിയ F, Font-നു വലിയ F.' Shift അമർത്തിയാൽ F വലുതാകും, അപ്പോൾ Font!\n• PSC strategy: നാലിലും F ഉള്ളപ്പോൾ അക്ഷരമല്ല, ഒപ്പമുള്ള കീകളാണ് ഉത്തരം തീരുമാനിക്കുന്നത്."
+  },
+  "148-2023-M-Q49": {
+    "topic": "Computer – Text and Paragraph Formatting",
+    "correct": "✅ ശരിയുത്തരം: (B) Superscript\n• വരിയിൽ നിന്ന് അല്പം ഉയർന്നു നിൽക്കുന്ന എഴുത്താണ് Superscript.\n• ഉദാഹരണം: x², 1st-ലെ st.\n• താഴ്ന്നു നിൽക്കുന്നത് Subscript: CO₂-ലെ 2.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Super = മുകളിൽ | Sub = താഴെ\n• ⭐ PSC ആവർത്തനം: 130/2023 OL-ൽ ഇതേ നിർവചനം; Subscript-ന്റെ നിർവചനം 18/2017 OL-ൽ.\n• ഉദാഹരണങ്ങൾ കൊണ്ട് ഉറപ്പിക്കാം:\n1. x² – superscript\n2. 10³ – superscript\n3. H₂O – subscript\n4. CO₂ – subscript",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Subscript — വരിയിൽ നിന്നു താഴ്ന്നു നിൽക്കുന്ന എഴുത്ത്.\n• 🪤 PSC Trap: Super-ഉം Sub-ഉം തമ്മിൽ മാറിപ്പോകാൻ എളുപ്പമായതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Superiorscript — MS Word-ൽ ഇങ്ങനെയൊരു പേരില്ല.\n• 🪤 PSC Trap: Superior എന്നതിനും മുകളിൽ എന്ന അർത്ഥമുള്ളതുകൊണ്ട്.\n\n• (D) Extended script — MS Word-ൽ ഇങ്ങനെയൊരു പേരില്ല.\n• 🪤 PSC Trap: script എന്ന വാല് ചേർത്തു യഥാർത്ഥമെന്നു തോന്നിപ്പിക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Superman പറക്കും, Submarine മുങ്ങും.' Super മുകളിൽ, Sub താഴെ!\n• PSC strategy: higher, above എന്നാൽ Super; lower, below എന്നാൽ Sub. ചോദ്യത്തിലെ ദിശ കാണിക്കുന്ന വാക്കിന് അടിവരയിടൂ."
+  },
+  "135-2023-M-Q85": {
+    "topic": "Computer – Mail Merge",
+    "correct": "✅ ശരിയുത്തരം: (A) Mail merge\n• ഒരേ കത്ത് വ്യത്യസ്ത ആളുകൾക്ക് അയയ്ക്കാൻ Mail merge.\n• ഇതിനു രണ്ടു file വേണം: കത്തും ആളുകളുടെ പട്ടികയും.\n• പട്ടികയിൽ എത്ര പേരുണ്ടോ അത്രയും കത്തുകൾ കിട്ടും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: 1 കത്ത് × പട്ടികയിലെ പേരുകൾ = Mail merge\n• ⭐ PSC ആവർത്തനം: 29/2023 OL, 106/2022 M എന്നിവയിൽ ഇതേ ഓപ്ഷനുകളുടെ ചെറിയ മാറ്റങ്ങളോടെ; മൂന്നു ഭാഗങ്ങൾ 98/2024 E-ൽ.\n• മൂന്നും തമ്മിൽ തെറ്റരുത്:\n1. Mail merge – ഒരേ കത്ത്, പല ആളുകൾ\n2. Macro – ഒരേ steps, പല തവണ\n3. Template – ഒരേ മാതൃക, പല documents",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Macros — ആവർത്തിക്കുന്ന steps തനിയെ ചെയ്യിക്കാൻ.\n• 🪤 PSC Trap: ആവർത്തനം എന്ന ആശയം രണ്ടിലുമുള്ളതുകൊണ്ട്.\n\n• (C) Template — പുതിയ documents ഉണ്ടാക്കാനുള്ള മാതൃക; പേരുകൾ തനിയെ മാറില്ല.\n• 🪤 PSC Trap: ഒരേ രൂപത്തിലുള്ള കത്ത് template കൊണ്ടും ഉണ്ടാക്കാം എന്നതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) None of the above — ശരിയായ feature ഓപ്ഷനിലുണ്ട്.\n• 🪤 PSC Trap: മൂന്നും പരിചിതമല്ലെങ്കിൽ ഇതിലേക്കു ചായാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'M-കൾ മൂന്ന്: Macro machine, Model template, Mail മനുഷ്യർക്ക്.' ആളുകൾ വന്നാൽ Mail merge.\n• PSC strategy: letter, persons എന്നീ രണ്ടു വാക്കുകൾ മതി. ഈ ചോദ്യം വർഷം തോറും വാക്കു മാറ്റാതെ തന്നെ വരുന്നു."
+  },
+  "135-2023-M-Q89": {
+    "topic": "Computer – Moving the Cursor",
+    "correct": "✅ ശരിയുത്തരം: (A) End of the line\n• End കീ അമർത്തിയാൽ cursor അതേ വരിയുടെ അവസാനത്തേക്കു പോകും.\n• Document-ന്റെ അവസാനത്തേക്കു പോകാൻ Ctrl + End.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: End = വരിയുടെ അവസാനം | Ctrl + End = document-ന്റെ അവസാനം\n• ⭐ PSC ആവർത്തനം: Home കീ വരിയുടെ തുടക്കത്തിലേക്ക് എന്നത് 4/2020 E-ൽ; Ctrl + End 4/2020 E-ൽ തന്നെ; Ctrl + Home 148/2023 M-ൽ.\n• Shift ചേർത്താൽ select ആകും:\n1. Shift + End – വരിയുടെ അവസാനം വരെ select\n2. Shift + Home – വരിയുടെ തുടക്കം വരെ select",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) End of the paragraph — ഖണ്ഡികകൾക്കിടയിൽ നീങ്ങാൻ Ctrl + ↑, Ctrl + ↓ എന്നിവ.\n• 🪤 PSC Trap: വരിയും ഖണ്ഡികയും തമ്മിൽ തെറ്റിക്കാൻ.\n\n• (C) End of the page — Page-ന്റെ അവസാനമല്ല; cursor ഉള്ള വരി മാത്രം.\n• 🪤 PSC Trap: Page Down എന്ന കീയുമായി കൂട്ടിക്കുഴയ്ക്കാൻ.\n\n• (D) End of the document — അതിന് Ctrl കൂടി അമർത്തണം.\n• 🪤 PSC Trap: End എന്നാൽ എല്ലാറ്റിന്റെയും അവസാനം എന്നു തോന്നുന്നതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'തനിച്ചു നടന്നാൽ വരിയുടെ അറ്റം വരെ, Ctrl കൂട്ടിനുണ്ടെങ്കിൽ കഥയുടെ അറ്റം വരെ.'\n• PSC strategy: ഒറ്റ കീ എപ്പോഴും ചെറിയ ദൂരം. Ctrl ചോദ്യത്തിൽ ഇല്ലെങ്കിൽ line എന്ന ഓപ്ഷൻ തിരഞ്ഞെടുക്കൂ."
+  },
+  "135-2023-M-Q92": {
+    "topic": "Computer – Clipboard and Copy-Paste",
+    "correct": "✅ ശരിയുത്തരം: (D) None of the Above\n• Ctrl + V എന്നാൽ Paste.\n• മൂന്ന് ഓപ്ഷനിലും Paste ഇല്ല; അതുകൊണ്ട് ഉത്തരം None of the Above.\n• V-ൽ തുടങ്ങുന്ന വാക്കുകൾ നിരത്തി PSC പറ്റിക്കാൻ നോക്കിയ ചോദ്യമാണിത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Ctrl + V = Paste; V-ൽ തുടങ്ങുന്ന മറ്റൊന്നുമല്ല\n• ⭐ PSC ആവർത്തനം: Paste എന്നു നേരിട്ട് 4/2023 M, 108/2024 M, 132/2025 M എന്നിവയിൽ.\n• ആദ്യാക്ഷരം ചേരാത്ത shortcuts:\n1. Ctrl + V – Paste\n2. Ctrl + X – Cut\n3. Ctrl + H – Replace\n4. Ctrl + E – Centre\n5. Ctrl + Y – Redo",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Vertical Align — ഇതിനു Ctrl + V ഉപയോഗിക്കില്ല; page-ൽ എഴുത്തിന്റെ മുകൾ-താഴെ ക്രമീകരണമാണ്.\n• 🪤 PSC Trap: V-ൽ തുടങ്ങുന്ന, Word-ൽ ശരിക്കുമുള്ള ക്രമീകരണമായതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Verify Spelling — Spelling പരിശോധിക്കാൻ F7.\n• 🪤 PSC Trap: Verify എന്ന വാക്കിന്റെ V കാണിക്കാൻ.\n\n• (C) Visibility Change — MS Word-ൽ ഈ പേരിൽ ഒരു command ഇല്ല.\n• 🪤 PSC Trap: V-ൽ തുടങ്ങുന്ന ഒരു വാക്കു കൂടി ചേർക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'V എന്ന കെണിയിൽ മൂന്നു V-കൾ. Paste-നെ കാണാനില്ലെങ്കിൽ None!'\n• PSC strategy: അറിയാവുന്ന ഉത്തരം ഓപ്ഷനിൽ ഇല്ലെങ്കിൽ സ്വന്തം അറിവിനെ സംശയിക്കരുത്. None of the Above-ഉം ഒരു ശരിയുത്തരമാണ്."
+  },
+  "135-2023-M-Q97": {
+    "topic": "Computer – Page Break and Section Break",
+    "correct": "✅ ശരിയുത്തരം: (B) Previous Page\n• Previous Page എന്നൊരു section break ഇല്ല.\n• Section break എപ്പോഴും മുന്നോട്ടാണ്: പുതിയ section അതേ page-ലോ തുടർന്നുള്ള page-ലോ തുടങ്ങും.\n• ശരിക്കുമുള്ളവ: Next Page, Continuous, Even Page, Odd Page.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Section break = Next + Continuous + Even + Odd\n• ⭐ PSC ആവർത്തനം: 22/2022 M-ൽ ഇല്ലാത്തത് Last Page; 16/2023 M-ൽ Column, Text wrapping; section break-ന്റെ ഉപയോഗം 173/2025 M-ൽ.\n• Breaks menu രണ്ടു വിഭാഗം:\n1. Page Breaks – Page, Column, Text Wrapping\n2. Section Breaks – Next Page, Continuous, Even Page, Odd Page",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Next Page — പുതിയ section അടുത്ത page-ൽ തുടങ്ങുന്ന ശരിയായ option.\n• 🪤 PSC Trap: Previous-ന്റെ ജോഡിയായി തോന്നുന്നതുകൊണ്ട് രണ്ടും സംശയിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Odd Page — പുതിയ section അടുത്ത ഒറ്റ നമ്പർ page-ൽ തുടങ്ങാൻ.\n• 🪤 PSC Trap: ഒറ്റ, ഇരട്ട page എന്ന വേർതിരിവ് അപരിചിതമായതുകൊണ്ട്.\n\n• (D) Even Page — പുതിയ section അടുത്ത ഇരട്ട നമ്പർ page-ൽ തുടങ്ങാൻ.\n• 🪤 PSC Trap: Odd ശരിയെങ്കിൽ Even-ഉം ശരി എന്ന് ഓർക്കാത്തവർക്കായി.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പുഴ പിന്നോട്ടൊഴുകില്ല, section break-ഉം പിന്നോട്ടു പോകില്ല.' അതുകൊണ്ട് Previous ഇല്ല.\n• PSC strategy: Odd-ഉം Even-ഉം ജോഡിയാണ്; ഒന്നു മാത്രം തെറ്റാകാൻ വഴിയില്ല. രണ്ടും വെട്ടിയാൽ ബാക്കി രണ്ടിൽ നിന്നു തിരഞ്ഞെടുത്താൽ മതി."
+  },
+  "135-2023-M-Q100": {
+    "topic": "Computer – Page Setup and Margins",
+    "correct": "✅ ശരിയുത്തരം: (C) Page Orientation\n• Portrait, Landscape എന്നിവ Page Orientation-ന്റെ രണ്ടു തരങ്ങൾ.\n• Page നിവർന്നോ കിടന്നോ എന്നതാണ് orientation പറയുന്നത്.\n• ഈ command Page Layout tab-ലാണ്; പക്ഷേ tab-ന്റെ പേരല്ല ചോദ്യം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Page Layout (tab) → Orientation → Portrait / Landscape\n• ⭐ PSC ആവർത്തനം: 29/2023 OL, 28/2019 E, 115/2024 E, 141/2021 M എന്നിവയിലും ഇതേ ഉത്തരം.\n• Page Setup group-ലെ commands:\n1. Margins – അരികിലെ ഇടം\n2. Orientation – Portrait, Landscape\n3. Size – A4, Letter, Legal\n4. Columns – എഴുത്തിന്റെ നിരകൾ\n5. Breaks – page, section",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Page Layout — ഇത് orientation ഉൾപ്പെടുന്ന tab-ന്റെ പേര്.\n• 🪤 PSC Trap: Orientation ആ tab-ൽ തന്നെ ആയതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Paper Size — A4, Letter, Legal തുടങ്ങിയവ; കടലാസിന്റെ വലുപ്പം.\n• 🪤 PSC Trap: ഒരേ കടലാസ് തിരിച്ചുവച്ചാൽ വലുപ്പം മാറി എന്നു തോന്നും.\n\n• (D) Duplex Printing — കടലാസിന്റെ ഇരുവശത്തും അച്ചടിക്കുന്നത്.\n• 🪤 PSC Trap: ഇതും printing സമയത്തെ ക്രമീകരണമായതുകൊണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: phone നിവർത്തിപ്പിടിച്ചാൽ Portrait, video കാണാൻ കിടത്തിയാൽ Landscape. 'തിരിച്ചതേയുള്ളൂ, phone മാറിയില്ല!'\n• PSC strategy: Page Layout, Paper Size എന്നിവ എപ്പോഴും കൂടെ വരും. Portrait എന്നു കണ്ടാൽ Orientation എന്നു മാത്രം ഉറപ്പിക്കൂ."
+  },
+  "81-2023-M-Q12": {
+    "topic": "Computer – Word Processing Software",
+    "correct": "✅ ശരിയുത്തരം: (C) Application\n• ഉപയോക്താവിന്റെ ഒരു പ്രത്യേക ജോലി ചെയ്യാനുള്ള software ആണ് application software.\n• കത്തും റിപ്പോർട്ടും തയ്യാറാക്കാനുള്ള MS Word അതിൽപ്പെടും.\n• Application-നുള്ളിൽ ഇതിന്റെ വിഭാഗം word processor.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: System = computer-നെ നടത്താൻ | Application = നമ്മുടെ ജോലി നടത്താൻ\n• ⭐ PSC ആവർത്തനം: 4/2020 E-ൽ ഇതേ ആശയം; word processing software എന്നത് 133/2022 M-ൽ.\n• ഉദാഹരണങ്ങൾ:\n1. System software – Windows, Linux, DOS\n2. Application software – MS Word, Excel, PowerPoint\n3. Programming language – C, Java, Python",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) System — Computer-നെ പ്രവർത്തിപ്പിക്കുന്ന software; Windows ഉദാഹരണം.\n• 🪤 PSC Trap: Word-ഉം Windows-ഉം ഒരേ Microsoft കമ്പനിയുടേതായതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Compiling — Program-നെ machine code ആക്കി മാറ്റുന്നതാണ് compiling.\n• 🪤 PSC Trap: സാങ്കേതിക വാക്കു കേട്ടു പതറുന്നവർക്കായി.\n\n• (D) Programming — Programs എഴുതാൻ ഉപയോഗിക്കുന്നവ.\n• 🪤 PSC Trap: type ചെയ്യുന്ന ജോലി രണ്ടിലുമുള്ളതുകൊണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Windows വീട്, Word വീട്ടിലെ എഴുത്തുമേശ.' വീടു system, മേശ application.\n• PSC strategy: a/an എന്നു ചോദ്യത്തിലുണ്ട്; Application vowel-ൽ തുടങ്ങുന്ന ഏക ഓപ്ഷൻ. ഇങ്ങനെയുള്ള ചെറിയ കാര്യങ്ങളും ശ്രദ്ധിക്കൂ, പക്ഷേ ഉറപ്പിക്കുന്നത് ആശയം കൊണ്ടാകണം."
+  },
+  "81-2023-M-Q13": {
+    "topic": "Computer – Page Setup and Margins",
+    "correct": "✅ ശരിയുത്തരം: (C) Margins\n• എഴുത്തിനു ചുറ്റും page-ന്റെ നാല് അരികിലും ഒഴിച്ചിടുന്ന ഇടമാണ് Margins.\n• മുകളിലും താഴെയും ഇടത്തും വലത്തും margin ഉണ്ട്.\n• മാറ്റാൻ Page Layout tab → Margins, അല്ലെങ്കിൽ Page Setup dialog box.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Blank + അരിക് = Margin\n• ⭐ PSC ആവർത്തനം: Margin മാറ്റുന്ന dialog box 4/2020 E-ൽ; Word 2007-ലെ margin options 83/2018 E-ൽ; bind ചെയ്യാനുള്ള margin 40/2023 M-ൽ.\n• അരികിൽ കാണുന്നവ:\n1. Margin – ഒഴിഞ്ഞ ഇടം\n2. Header – മുകളിലെ margin-ൽ എഴുത്ത്\n3. Footer – താഴത്തെ margin-ൽ എഴുത്ത്\n4. Gutter – bind ചെയ്യാനുള്ള അധിക ഇടം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Header — മുകളിലെ margin-ൽ വരുന്ന എഴുത്ത്; ഒഴിഞ്ഞ ഇടമല്ല.\n• 🪤 PSC Trap: Margin-ന്റെ സ്ഥാനത്തു തന്നെ വരുന്നതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Footer — താഴത്തെ margin-ൽ വരുന്ന എഴുത്ത്.\n• 🪤 PSC Trap: Header-ന്റെ ജോഡിയായി സംശയം കൂട്ടാൻ.\n\n• (D) ClipArt — Document-ൽ ചേർക്കാവുന്ന റെഡിമെയ്ഡ് ചിത്രം.\n• 🪤 PSC Trap: അരികിലുമല്ല, ഒഴിവുമല്ല; എണ്ണം തികയ്ക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'സ്കൂൾ നോട്ടുബുക്കിൽ വരച്ചിരുന്ന ആ ചുവന്ന വര ഓർമയുണ്ടോ? അതിനപ്പുറം എഴുതരുത് – margin!'\n• PSC strategy: blank എന്ന വാക്കിൽ ഉത്തരമുണ്ട്. Header-ലും Footer-ലും എഴുത്തുണ്ടാകും; ഒഴിഞ്ഞുകിടക്കുന്നത് margin മാത്രം."
+  },
+  "81-2023-M-Q15": {
+    "topic": "Computer – Insert Tab",
+    "correct": "✅ ശരിയുത്തരം: (D) None of these\n• Date & Time ഇരിക്കുന്നത് Insert tab-ലെ Text group-ൽ.\n• ചോദ്യം group-ന്റെ പേരാണ്: Text. Home, Design, Insert എന്നിവ tabs ആണ്.\n• Text എന്നത് ഓപ്ഷനിൽ ഇല്ല; അതുകൊണ്ട് None of these.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Tab = Insert | Group = Text | Command = Date & Time\n• ⭐ PSC ആവർത്തനം: Ribbon-ന്റെ മൂന്നു ഭാഗങ്ങൾ (tabs, groups, commands) 115/2024 E-ൽ ചോദിച്ചു.\n• Insert tab-ലെ Text group:\n1. Text Box\n2. WordArt\n3. Drop Cap\n4. Date & Time\n5. Object",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Home — ഇതൊരു tab ആണ്; group അല്ല.\n• 🪤 PSC Trap: ആദ്യം കാണുന്ന tab ആയതുകൊണ്ട്.\n\n• (B) Design — ഇതും group-ന്റെ പേരല്ല.\n• 🪤 PSC Trap: Word-ന്റെ ചില പതിപ്പുകളിൽ Design എന്ന tab കണ്ടിട്ടുള്ളവർക്കായി.\n\n• (C) Insert — Date & Time ഇരിക്കുന്ന tab ഇതു തന്നെ; പക്ഷേ group-ന്റെ പേരല്ല.\n• 🪤 PSC Trap: സ്ഥലം ശരി, ചോദിച്ചത് അതല്ല – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Tab ജില്ല, Group പഞ്ചായത്ത്, Command വീട്.' പഞ്ചായത്തു ചോദിച്ചാൽ ജില്ല പറയരുത്!\n• PSC strategy: tab ആണോ group ആണോ ചോദിച്ചത് എന്നതിന് അടിവരയിടൂ. Insert എഴുതി മാർക്കു കളഞ്ഞവർ ധാരാളമുള്ള തരം ചോദ്യമാണിത്."
+  },
+  "81-2023-M-Q25": {
+    "topic": "Computer – Footnotes and Endnotes",
+    "correct": "✅ ശരിയുത്തരം: (B) Ctrl+Alt+F\n• Footnote ചേർക്കാൻ Ctrl + Alt + F.\n• Cursor ഉള്ളിടത്ത് ചെറിയ നമ്പർ വരും; കുറിപ്പ് അതേ page-ന്റെ താഴെ.\n• Mouse വഴി References tab → Insert Footnote.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Alt + Ctrl + F – Footnote | Alt + Ctrl + D – Endnote\n• ⭐ PSC ആവർത്തനം: Footnote എന്താണ് എന്നത് 130/2023 OL-ൽ; ഏതു tab 50/2023 OL-ൽ; ചേർക്കുന്ന ക്രമം 16/2023 M-ൽ.\n• ഓപ്ഷനുകളിലെ നാലു shortcuts:\n1. Ctrl + Alt + F – Footnote\n2. Ctrl + Alt + D – Endnote\n3. Ctrl + Shift + D – double underline\n4. Ctrl + Shift + F – Font dialog box",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ctrl+Alt+D — Endnote ചേർക്കാനുള്ള shortcut.\n• 🪤 PSC Trap: Footnote-ന്റെ ഇരട്ട സഹോദരൻ ആയതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Ctrl+Shift+D — എഴുത്തിന് ഇരട്ട അടിവര നൽകാൻ.\n• 🪤 PSC Trap: വര താഴെ വരുന്നതുകൊണ്ട് page-ന്റെ താഴത്തെ കുറിപ്പ് എന്നു തോന്നാം.\n\n• (D) Ctrl+Shift+F — Font dialog box തുറക്കാൻ.\n• 🪤 PSC Trap: F ശരിയായി; Alt-നു പകരം Shift വച്ചിരിക്കുന്നു.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'F for Foot, D for enD.' End എന്ന വാക്കിന്റെ അവസാനം D!\n• PSC strategy: ആദ്യം F ഉള്ള രണ്ട് ഓപ്ഷൻ മാത്രം ബാക്കി വയ്ക്കൂ. പിന്നെ Alt ആണോ Shift ആണോ എന്നു തീരുമാനിച്ചാൽ മതി."
+  },
+  "81-2023-M-Q31": {
+    "topic": "Computer – Spelling and AutoCorrect",
+    "correct": "✅ ശരിയുത്തരം: (A) F7\n• Spelling check തുടങ്ങാനുള്ള കീ F7.\n• F7 അമർത്തുന്നതും Review tab-ലെ Spelling & Grammar അമർത്തുന്നതും ഒന്നു തന്നെ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: F7 = Spelling & Grammar\n• ⭐ PSC ആവർത്തനം: 173/2025 M, 38/2023 M, 16/2023 M, 141/2021 M, 4/2020 E, 28/2019 E എന്നിവയിലും F7 തന്നെ ഉത്തരം.\n• F7-ന്റെ കൂട്ടുകെട്ടുകൾ:\n1. F7 – Spelling & Grammar\n2. Shift + F7 – Thesaurus\n3. Alt + F7 – അടുത്ത തെറ്റിലേക്ക്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) F5 — Go To dialog box തുറക്കാൻ.\n• 🪤 PSC Trap: F7-നോട് അടുത്തു നിൽക്കുന്ന ഒറ്റസംഖ്യയായതുകൊണ്ട്.\n\n• (C) F1 — Help തുറക്കാൻ.\n• 🪤 PSC Trap: തെറ്റു തിരുത്താൻ സഹായം (help) വേണം എന്ന ചിന്ത മുതലെടുക്കാൻ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) F9 — Select ചെയ്ത fields പുതുക്കാൻ.\n• 🪤 PSC Trap: അധികം ഉപയോഗിക്കാത്ത കീ വച്ചു സംശയിപ്പിക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ആഴ്ചയിൽ 7 ദിവസവും തെറ്റില്ലാതെ എഴുതാൻ F7.'\n• PSC strategy: F7 PSC-യുടെ സ്ഥിരം അതിഥിയാണ്. Function key ചോദ്യത്തിൽ spelling എന്നു കണ്ടാൽ മറ്റൊന്നും വായിക്കാതെ F7."
+  },
+  "81-2023-M-Q32": {
+    "topic": "Computer – Headers and Footers",
+    "correct": "✅ ശരിയുത്തരം: (B) If you insert a footer in one page, it will appear on all pages\n• Footer ഒരു page-ൽ ചേർത്താൽ സാധാരണയായി എല്ലാ page-ലും വരും; അതാണ് ശരിയായ പ്രസ്താവന.\n• Header page-ന്റെ മുകളിൽ, footer താഴെ.\n• Date, time, page number എല്ലാം ഇവയിൽ ചേർക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ഒരിടത്തു ചേർത്താൽ എല്ലായിടത്തും = Header / Footer\n• ⭐ PSC ആവർത്തനം: Header, footer എവിടെ എന്നത് 130/2023 OL-ൽ; page number രണ്ടിലും ചേർക്കാം എന്നത് 29/2023 OL-ൽ; Header-ന്റെ നിർവചനം 13/2017 OL-ൽ.\n• Header, Footer – ഓർക്കേണ്ടവ:\n1. Header – മുകളിലെ margin\n2. Footer – താഴത്തെ margin\n3. ആദ്യ page-ൽ മാത്രം മാറ്റാൻ – Different First Page\n4. ചേർക്കാവുന്നവ – page number, date, എഴുത്ത്, ചിത്രം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Header are text or images inserted in the bottom area of a document page — Header മുകളിലാണ്; താഴെ വരുന്നത് footer.\n• 🪤 PSC Trap: bottom എന്ന ഒറ്റ വാക്കു മാത്രം മാറ്റിയിരിക്കുന്നു – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Headers are used to insert borders in a document — Border ചേർക്കാൻ Page Borders എന്ന വേറെ command ഉണ്ട്.\n• 🪤 PSC Trap: Border-ഉം page-ന്റെ അരികിൽ വരുന്നതുകൊണ്ട്.\n\n• (D) U cannot insert date, time, page number, etc in a header or footer — ഇവയെല്ലാം header-ലും footer-ലും ചേർക്കാം.\n• 🪤 PSC Trap: cannot എന്ന വാക്ക് പെട്ടെന്നു വായിക്കുമ്പോൾ വിട്ടുപോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഒരു ബോഗിയിൽ എഴുതിയ train-ന്റെ പേര് എല്ലാ ബോഗിയിലും കാണും – footer-ഉം അങ്ങനെ.'\n• PSC strategy: true ചോദിച്ചാൽ ഓരോ പ്രസ്താവനയിലെയും bottom, borders, cannot പോലുള്ള താക്കോൽ വാക്കുകൾ മാത്രം പരിശോധിക്കൂ."
+  },
+  "81-2023-M-Q44": {
+    "topic": "Computer – MS Word Window",
+    "correct": "✅ ശരിയുത്തരം: (C) View\n• Ruler കാണിക്കാനും മറയ്ക്കാനുമുള്ള option View tab-ൽ.\n• അവിടെ Ruler എന്ന check box-ൽ tick ഇട്ടാൽ മതി.\n• Ruler ഉപയോഗിച്ച് margins, indents, tab stops എന്നിവ വേഗം മാറ്റാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: കാണിക്കുക, മറയ്ക്കുക = View tab\n• ⭐ PSC ആവർത്തനം: Page വലുതാക്കി കാണുന്ന zoom-ഉം View tab-ൽ എന്ന് 50/2023 OL-ൽ; Ruler-ൽ ഇല്ലാത്തത് ഏത് എന്ന് 13/2017 OL-ൽ; tab stop മായ്ക്കുന്ന രീതി 98/2024 E-ൽ.\n• View tab-ൽ കിട്ടുന്നവ:\n1. Document Views – Print Layout, Draft തുടങ്ങിയവ\n2. Ruler, Gridlines\n3. Zoom\n4. Macros",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Home — Font, paragraph, styles എന്നിവയുള്ള tab.\n• 🪤 PSC Trap: പതിവായി തുറന്നിരിക്കുന്ന tab ആയതുകൊണ്ട്.\n\n• (B) Insert — Table, ചിത്രം, header തുടങ്ങിയവ ചേർക്കുന്ന tab.\n• 🪤 PSC Trap: Ruler page-ലേക്കു ചേർക്കുകയാണ് എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Design — Page-ന്റെ രൂപകല്പനയുമായി ബന്ധപ്പെട്ട പേര്; Ruler അവിടെയല്ല.\n• 🪤 PSC Trap: Ruler വച്ചാണല്ലോ design ചെയ്യുന്നത് എന്നു ചിന്തിപ്പിക്കാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Scale (Ruler) കാണണോ? കാണാനുള്ള tab – View!'\n• PSC strategy: document-ൽ മാറ്റം വരുത്താതെ screen-ൽ മാത്രം മാറ്റം വരുന്ന കാര്യങ്ങൾ (ruler, zoom, views) View tab-ൽ തിരയൂ."
+  },
+  "81-2023-M-Q48": {
+    "topic": "Computer – Selecting Text",
+    "correct": "✅ ശരിയുത്തരം: (C) Double click\n• വാക്കിനു മുകളിൽ double click ചെയ്താൽ ആ ഒരു വാക്ക് select ആകും.\n• ഒരു click കൂടി ചേർത്താൽ ഖണ്ഡിക മുഴുവനും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: 1 click – cursor | 2 click – വാക്ക് | 3 click – ഖണ്ഡിക\n• ⭐ PSC ആവർത്തനം: 132/2025 M, 4/2020 E എന്നിവയിൽ paragraph; 83/2018 E-ൽ sentence.\n• Click-കളുടെ ഭാഷ:\n1. Single click – cursor അവിടെയെത്തും\n2. Double click – വാക്ക് select\n3. Triple click – ഖണ്ഡിക select\n4. Ctrl + click – വാക്യം select\n5. Right click – shortcut menu",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Click — Cursor അവിടെയെത്തും; ഒന്നും select ആകില്ല.\n• 🪤 PSC Trap: ഏറ്റവും ലളിതമായ ഉത്തരം എന്ന തോന്നൽ.\n\n• (B) Right click — Shortcut menu തുറക്കും.\n• 🪤 PSC Trap: Copy, Paste ചെയ്യുമ്പോൾ പതിവായി ഉപയോഗിക്കുന്നതുകൊണ്ട്.\n\n• (D) Triple click — ഖണ്ഡിക മുഴുവൻ select ആകും.\n• 🪤 PSC Trap: Select ആകും എന്നതു ശരി, പക്ഷേ വാക്കിലും വലുത് – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Word എന്നതിൽ D ഉണ്ട് – Double click!'\n• PSC strategy: വാക്ക് – double, ഖണ്ഡിക – triple. PSC രണ്ടും മാറിമാറി ചോദിക്കുന്നതുകൊണ്ട് ജോഡിയായി തന്നെ പഠിക്കൂ."
+  },
+  "42-2023-M-Q21": {
+    "topic": "Computer – Spelling and AutoCorrect",
+    "correct": "✅ ശരിയുത്തരം: (A) view synonyms\n• Thesaurus ഒരു വാക്കിന്റെ പര്യായപദങ്ങൾ (synonyms) കാണിച്ചുതരും.\n• ഒരേ വാക്ക് പലതവണ വരുന്നത് ഒഴിവാക്കാൻ ഇതു സഹായിക്കും.\n• Shortcut – Shift + F7; Review tab-ലും കിട്ടും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Thesaurus = Synonyms = Shift + F7\n• ⭐ PSC ആവർത്തനം: 98/2024 E-ൽ thesaurus കൊണ്ടു കണ്ടെത്തുന്നത് എന്ത് എന്നു ചോദിച്ചു; 114/2024 M-ൽ തെറ്റായ ഓപ്ഷനായി.\n• Review tab-ലെ Proofing group:\n1. Spelling & Grammar – തെറ്റു കണ്ടെത്താൻ\n2. Thesaurus – പര്യായം\n3. Translate – ഭാഷ മാറ്റാൻ\n4. Word Count – വാക്കുകൾ എണ്ണാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) check the spelling and grammar — അതു Spelling & Grammar-ന്റെ ജോലി (F7).\n• 🪤 PSC Trap: F7-ഉം Shift + F7-ഉം അടുത്ത കൂട്ടുകാരായതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) count the words — അതു Word Count-ന്റെ ജോലി.\n• 🪤 PSC Trap: വാക്കുകളുമായി ബന്ധമുള്ള മറ്റൊരു tool ആയതുകൊണ്ട്.\n\n• (D) translate into a different language — അതു Translate-ന്റെ ജോലി.\n• 🪤 PSC Trap: വാക്കിനു പകരം വാക്ക് എന്ന ആശയം ഇതിലുമുണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'The-saurus ഒരു വാക്കുതീനി dinosaur – ഒരു വാക്കു കൊടുത്താൽ പത്തു പര്യായം തിരികെ തരും!'\n• PSC strategy: നാല് ഓപ്ഷനും Review tab-ലെ Proofing group-ൽ നിന്നാണ്. ഓരോന്നിന്റെയും ഒറ്റവരി ജോലി പഠിച്ചാൽ നാലു ചോദ്യം ഒരുമിച്ചു കിട്ടും."
   }
 }
