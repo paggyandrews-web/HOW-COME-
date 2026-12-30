@@ -3,6 +3,7 @@ import { useNavigate, useLocation, Link } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import { useTheme } from '../contexts/ThemeContext'
 import Dropdown from '../components/Dropdown'
+import { cleanMobile, isTempEmail } from '../utils/signupChecks'
 
 const KERALA_DISTRICTS = [
   'Thiruvananthapuram','Kollam','Pathanamthitta','Alappuzha','Kottayam',
@@ -81,7 +82,7 @@ export default function Register() {
   function handleChange(e) {
     const { name, value } = e.target
     setForm(f => ({ ...f, [name]: value }))
-    if (name === 'mobile' && value.replace(/\D/g, '').length >= 10) setMobileVibe(true)
+    if (name === 'mobile') setMobileVibe(!!cleanMobile(value))
   }
 
   function handleNameBlur() {
@@ -93,12 +94,15 @@ export default function Register() {
 
   async function handleSubmit(e) {
     e.preventDefault()
+    if (isTempEmail(form.email)) { setError('Temporary email addresses are not allowed. Please use your regular email, like Gmail.'); return }
+    const mobile = cleanMobile(form.mobile)
+    if (!mobile) { setError('Please enter a valid 10-digit mobile number.'); return }
     if (!form.district) { setError('Please select your district.'); return }
     if (form.password.length < 6) { setError('Password must be at least 6 characters.'); return }
     setError('')
     setLoading(true)
     try {
-      await signup(form.email.trim(), form.password, form.name.trim(), form.district, form.mobile, form.gender)
+      await signup(form.email.trim(), form.password, form.name.trim(), form.district, mobile, form.gender)
       setTheme('black')
       navigate(from, { replace: true })
     } catch (err) {
@@ -134,10 +138,6 @@ export default function Register() {
           </div>
         </div>
 
-        {error && (
-          <div className="mb-4 p-3 rounded-lg text-sm" style={{ background: '#fef2f2', color: '#dc2626' }}>{error}</div>
-        )}
-
         <form onSubmit={handleSubmit} className="space-y-4">
 
           {/* Name */}
@@ -159,7 +159,7 @@ export default function Register() {
               placeholder="your@email.com"
               className="w-full rounded-lg px-3 py-2.5 text-sm"
               style={{ background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--text)', outline: 'none' }} />
-            {form.email.includes('@') && form.email.includes('.') && (
+            {form.email.includes('@') && form.email.includes('.') && !isTempEmail(form.email) && (
               <Vibe id="email" message="Got it! Your email is safe with us 🔒" />
             )}
           </div>
@@ -167,7 +167,7 @@ export default function Register() {
           {/* Mobile */}
           <div>
             <label className="block text-sm font-medium mb-1">Mobile Number</label>
-            <input type="tel" name="mobile" value={form.mobile}
+            <input type="tel" name="mobile" required value={form.mobile}
               onChange={handleChange} onFocus={scrollUp}
               placeholder="+91 XXXXXXXXXX"
               className="w-full rounded-lg px-3 py-2.5 text-sm"
@@ -234,6 +234,11 @@ export default function Register() {
               <Vibe id="female" message="👑 Future officer alert! Kerala PSC needs more women toppers — you're next!" />
             )}
           </div>
+
+          {/* Error sits next to the button so it is visible on phones */}
+          {error && (
+            <div role="alert" className="p-3 rounded-lg text-sm" style={{ background: '#fef2f2', color: '#dc2626' }}>{error}</div>
+          )}
 
           {/* Submit */}
           <button type="submit" disabled={loading}
