@@ -154,7 +154,7 @@ function IntroScreen({ paper, count, onPractice, onExam, onExit }) {
           <div className="font-bold text-sm">✏️ Practice — recommended</div>
           <div className="text-xs mt-0.5" style={{ opacity: 0.85 }}>
             No timer. The answer and its Malayalam explanation appear as soon as you tap an option.
-            Scored with the same −{paper.negativeMarking} penalty as the real exam.
+            Scored with the same −1/3 penalty as the real exam.
           </div>
         </button>
 
@@ -163,7 +163,7 @@ function IntroScreen({ paper, count, onPractice, onExam, onExit }) {
           style={{ background: 'transparent', border: '2px solid var(--accent)', color: 'var(--accent)' }}>
           <div className="font-bold text-sm">⏱️ Timed exam</div>
           <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>
-            {paper.durationMinutes} minutes · −{paper.negativeMarking} for each wrong answer ·
+            {paper.durationMinutes} minutes · −1/3 for each wrong answer ·
             explanations only after you submit.
           </div>
         </button>
@@ -275,7 +275,7 @@ function PaperList({ onStart, onPractice }) {
                 <span>·</span>
                 <span>⏱️ {p.durationMinutes} min</span>
                 <span>·</span>
-                <span>−{p.negativeMarking} per wrong</span>
+                <span>−1/3 per wrong</span>
               </div>
               {due && (
                 <div
@@ -343,7 +343,7 @@ function PaperList({ onStart, onPractice }) {
             <div className="rounded-lg p-3 mb-4 text-xs leading-relaxed"
               style={{ background: 'var(--bg2)', border: '1px solid var(--border)' }}>
               <div>• {counts[confirmPaper.id] || 0} questions in {confirmPaper.durationMinutes} minutes</div>
-              <div>• −{confirmPaper.negativeMarking} mark for every wrong answer</div>
+              <div>• −1/3 mark for every wrong answer</div>
               <div>• Timer starts immediately and cannot be paused</div>
               <div>• Explanations appear only after you submit</div>
             </div>
