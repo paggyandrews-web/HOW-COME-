@@ -17561,5 +17561,313 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: C-DAC + Linux = BOSS\n• ⭐ PSC ആവർത്തനം: BOSS ഇന്ത്യൻ Linux ആണെന്ന് 100/2025 E-ൽ; Maya OS 117/2024 M-ൽ.\n• Linux പതിപ്പുകൾ:\n1. BOSS – C-DAC, ഇന്ത്യ\n2. Ubuntu – Canonical\n3. Fedora – Red Hat പിന്തുണയ്ക്കുന്നു\n4. Edubuntu – വിദ്യാഭ്യാസ ആവശ്യത്തിനുള്ള Ubuntu",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഉബണ്ടു — Canonical കമ്പനിയുടെ Linux പതിപ്പ്.\n• 🪤 PSC Trap: ഏറ്റവും പ്രശസ്തമായ Linux – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) എഡ്യൂബണ്ടു — വിദ്യാഭ്യാസ ആവശ്യത്തിനുള്ള Ubuntu പതിപ്പ്.\n• 🪤 PSC Trap: School-കളിലെ free software പ്രചാരം ഓർമ്മ വരും.\n\n• (D) ഫെഡോറ — Red Hat പിന്തുണയ്ക്കുന്ന Linux പതിപ്പ്.\n• 🪤 PSC Trap: ഇതും GNU/Linux ആയതിനാൽ.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഇന്ത്യയുടെ BOSS' – B for Bharat.\n• PSC strategy: ഇന്ത്യ, C-DAC എന്നീ സൂചന കണ്ടാൽ BOSS. പൂർണ്ണരൂപവും പഠിക്കൂ; Guaranteed mark!"
+  },
+  "85-2026-M-Q60": {
+    "topic": "Computer – Programming Logic",
+    "correct": "✅ ശരിയുത്തരം: (C) ലാർജ്\n• N = 120; 120 > 0 ശരിയായതിനാൽ L1-ലേക്കു പോകുന്നു.\n• L1-ൽ 120 < 100 തെറ്റ്; അതിനാൽ L2-ലേക്കു പോകുന്നില്ല.\n• അടുത്ത വരി PRINT \"LARGE\" പ്രവർത്തിക്കുന്നു; പിന്നെ STOP.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: IF ശരി → GOTO | IF തെറ്റ് → അടുത്ത വരി\n• ⭐ PSC ആവർത്തനം: Code-ന്റെ ഫലം കണ്ടെത്താനുള്ള ചോദ്യങ്ങൾ 106/2022 M-ലും 120/2022 E-ലും.\n• N-ന്റെ മൂല്യവും ഫലവും:\n1. N = 0 അല്ലെങ്കിൽ അതിൽ കുറവ് – NEGATIVE\n2. N = 1 മുതൽ 99 വരെ – SMALL POSITIVE\n3. N = 100 അല്ലെങ്കിൽ കൂടുതൽ – LARGE",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) നെഗറ്റീവ് — N > 0 തെറ്റാകുമ്പോൾ മാത്രം; 120 പോസിറ്റീവ് ആണ്.\n• 🪤 PSC Trap: Program-ൽ ആദ്യം കാണുന്ന PRINT.\n\n• (B) സ്മോൾ പോസിറ്റീവ് — N 100-ൽ കുറവാകുമ്പോൾ മാത്രം; 120 കുറവല്ല.\n• 🪤 PSC Trap: Positive എന്നു കണ്ട ഉടൻ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഔട്ട്പുട്ട് ഇല്ല — ഏതു മൂല്യം നൽകിയാലും ഒരു PRINT പ്രവർത്തിക്കും.\n• 🪤 PSC Trap: STOP പല തവണ കാണുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ശരിയെങ്കിൽ ചാടുക, തെറ്റെങ്കിൽ നടക്കുക.'\n• PSC strategy: സംഖ്യ കടലാസിൽ എഴുതി ഓരോ വരിയും നടന്നു നോക്കൂ. മനസ്സിൽ ഊഹിക്കരുത്; Guaranteed mark!"
+  },
+  "043-2026-M-Q41": {
+    "topic": "Computer – Types of Instructions",
+    "correct": "✅ ശരിയുത്തരം: (A) A=B\n• A = B ഒരു store instruction ആണ്.\n• B-യിലെ മൂല്യം A-യിൽ സൂക്ഷിക്കുന്നു.\n• ഇതിനെ assignment എന്നും പറയുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: = കണ്ടാൽ Store\n• ⭐ PSC ആവർത്തനം: Variable-നു മൂല്യം നൽകൽ store instruction ആണെന്ന് 122/2025 M-ൽ.\n• Instruction തരങ്ങൾ:\n1. Input – user-ൽ നിന്നു data വാങ്ങുന്നു (READ A)\n2. Output – ഫലം കാണിക്കുന്നു (PRINT X)\n3. Store – variable-നു മൂല്യം നൽകുന്നു (A = B)\n4. Control – വ്യവസ്ഥ നോക്കി വഴി തീരുമാനിക്കുന്നു (IF A > B THEN)\n5. Transfer – program-ന്റെ മറ്റൊരു ഭാഗത്തേക്കു പോകുന്നു (GOTO)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) READ A — Input instruction; user-ൽ നിന്നു മൂല്യം വാങ്ങുന്നു.\n• 🪤 PSC Trap: വാങ്ങിയ മൂല്യം A-യിൽ എത്തുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) PRINT X — Output instruction; X-ന്റെ മൂല്യം കാണിക്കുന്നു.\n• 🪤 PSC Trap: ലളിതമായ command.\n\n• (D) IF A > B THEN — Control instruction; വ്യവസ്ഥ പരിശോധിക്കുന്നു.\n• 🪤 PSC Trap: A, B എന്നീ രണ്ടും ഇതിലുമുണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'READ വാങ്ങും, PRINT കാണിക്കും, IF ആലോചിക്കും, = സൂക്ഷിക്കും.'\n• PSC strategy: ഓരോ ഓപ്ഷനിലെയും ആദ്യ വാക്കു നോക്കൂ. READ, PRINT, IF ഇല്ലാത്തതാണു store."
+  },
+  "003-2026-M-Q62": {
+    "topic": "Computer – Types of Instructions",
+    "correct": "✅ ശരിയുത്തരം: (C) ഇൻപുട്ട്, കൺട്രോൾ, സ്റ്റോർ, ഔട്ട്പുട്ട്\n• (i) ബുക്ക് ID സ്വീകരിക്കൽ – Input.\n• (ii) ലഭ്യമാണോ എന്നു പരിശോധിക്കൽ – Control; (iii) വിശദാംശം സംഭരിക്കൽ – Store.\n• (iv) ഫലം പ്രദർശിപ്പിക്കൽ – Output.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: സ്വീകരിക്കുക–Input | പരിശോധിക്കുക–Control | സംഭരിക്കുക–Store | പ്രദർശിപ്പിക്കുക–Output\n• ⭐ PSC ആവർത്തനം: Instruction തരങ്ങൾ 43/2026 M, 174/2025 M, 122/2025 M എന്നിവയിലും.\n• Instruction തരങ്ങൾ:\n1. Input – user-ൽ നിന്നു data വാങ്ങുന്നു (READ A)\n2. Output – ഫലം കാണിക്കുന്നു (PRINT X)\n3. Store – variable-നു മൂല്യം നൽകുന്നു (A = B)\n4. Control – വ്യവസ്ഥ നോക്കി വഴി തീരുമാനിക്കുന്നു (IF A > B THEN)\n5. Transfer – program-ന്റെ മറ്റൊരു ഭാഗത്തേക്കു പോകുന്നു (GOTO)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഇൻപുട്ട്, ഔട്ട്പുട്ട്, ട്രാൻസ്ഫർ — Control, store എന്നിവ വിട്ടുപോയി.\n• 🪤 PSC Trap: Issue ചെയ്യുന്നതു transfer എന്നു തോന്നും.\n\n• (B) കൺട്രോൾ, സ്റ്റോർ, ഔട്ട്പുട്ട് — Input വിട്ടുപോയി; ID സ്വീകരിക്കുന്നത് input ആണ്.\n• 🪤 PSC Trap: മൂന്നെണ്ണം ശരിയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഇൻപുട്ടും ഔട്ട്പുട്ടും മാത്രം — പരിശോധനയും സംഭരണവും വിട്ടുപോയി.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ രണ്ടു പേരുകൾ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വാങ്ങി, നോക്കി, എഴുതി, പറഞ്ഞു' – Input, Control, Store, Output.\n• PSC strategy: നാലു പ്രവർത്തനം, നാലു instruction. ഓരോന്നിനും ഒരു പേരിട്ടാൽ C മാത്രം യോജിക്കും."
+  },
+  "174-2025-M-Q60": {
+    "topic": "Computer – Types of Instructions",
+    "correct": "✅ ശരിയുത്തരം: (C) ഡീബഗിംഗ് ഇൻസ്ട്രക്ഷൻ\n• Debugging ഒരു instruction അല്ല.\n• Program-ലെ തെറ്റുകൾ കണ്ടെത്തി തിരുത്തുന്ന പ്രക്രിയയാണു debugging.\n• Input, output, control എന്നിവ instruction തരങ്ങളാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Debugging = തെറ്റു തിരുത്തൽ (Bug = തെറ്റ്)\n• ⭐ PSC ആവർത്തനം: Debugging-ന്റെ അർത്ഥം 27/2019 E-ൽ; instruction തരങ്ങൾ 43/2026 M-ലും 3/2026 M-ലും.\n• Instruction തരങ്ങൾ:\n1. Input – user-ൽ നിന്നു data വാങ്ങുന്നു (READ A)\n2. Output – ഫലം കാണിക്കുന്നു (PRINT X)\n3. Store – variable-നു മൂല്യം നൽകുന്നു (A = B)\n4. Control – വ്യവസ്ഥ നോക്കി വഴി തീരുമാനിക്കുന്നു (IF A > B THEN)\n5. Transfer – program-ന്റെ മറ്റൊരു ഭാഗത്തേക്കു പോകുന്നു (GOTO)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഇൻപുട്ട് ഇൻസ്ട്രക്ഷൻ — Data വാങ്ങാനുള്ള instruction.\n• 🪤 PSC Trap: \"അല്ല\" എന്നതു വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഔട്ട്പുട്ട് ഇൻസ്ട്രക്ഷൻ — ഫലം കാണിക്കാനുള്ള instruction.\n• 🪤 PSC Trap: Printer-മായി ബന്ധപ്പെട്ടതെന്നു തോന്നും.\n\n• (D) നിയന്ത്രണ നിർദ്ദേശം — Program-ന്റെ വഴി തീരുമാനിക്കുന്ന instruction.\n• 🪤 PSC Trap: മലയാളത്തിൽ എഴുതിയതിനാൽ വ്യത്യസ്തമായി തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Bug = മൂട്ട; De-bug = മൂട്ട പിടിത്തം' – അതൊരു ജോലി, instruction അല്ല.\n• PSC strategy: Program-നുള്ളിൽ എഴുതുന്നത് instruction; program-നു മേൽ നമ്മൾ ചെയ്യുന്നതു debugging."
+  },
+  "122-2025-M-Q56": {
+    "topic": "Computer – Types of Instructions",
+    "correct": "✅ ശരിയുത്തരം: (B) സ്റ്റോർ നിർദ്ദേശം\n• Variable-നു മൂല്യം നൽകുന്നതു store instruction ആണ്.\n• ഉദാഹരണം: A = 5.\n• മൂല്യം memory-യിൽ സൂക്ഷിക്കുന്നതിനാലാണ് ഈ പേര്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: മൂല്യം നൽകൽ = Store = Assignment\n• ⭐ PSC ആവർത്തനം: A=B store instruction ആണെന്ന് 43/2026 M-ൽ.\n• Instruction തരങ്ങൾ:\n1. Input – user-ൽ നിന്നു data വാങ്ങുന്നു (READ A)\n2. Output – ഫലം കാണിക്കുന്നു (PRINT X)\n3. Store – variable-നു മൂല്യം നൽകുന്നു (A = B)\n4. Control – വ്യവസ്ഥ നോക്കി വഴി തീരുമാനിക്കുന്നു (IF A > B THEN)\n5. Transfer – program-ന്റെ മറ്റൊരു ഭാഗത്തേക്കു പോകുന്നു (GOTO)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) നിയന്ത്രണ നിർദ്ദേശം — വ്യവസ്ഥ നോക്കി വഴി തീരുമാനിക്കുന്നു; IF.\n• 🪤 PSC Trap: Variable-നെ നിയന്ത്രിക്കുന്നെന്നു തോന്നും.\n\n• (C) ട്രാൻസ്ഫർ നിർദ്ദേശം — Program-ന്റെ മറ്റൊരു ഭാഗത്തേക്കു പോകുന്നു; GOTO.\n• 🪤 PSC Trap: മൂല്യം കൈമാറുന്നതു transfer എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഔട്ട്പുട്ട് നിർദ്ദേശം — ഫലം കാണിക്കുന്നു; PRINT.\n• 🪤 PSC Trap: \"നൽകുക\" എന്ന വാക്ക് output എന്നു തോന്നിക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Variable ഒരു പെട്ടി, Store സാധനം വെക്കൽ.'\n• PSC strategy: \"മൂല്യം നൽകുക\", \"assign\" എന്നു കണ്ടാൽ store. Transfer മാറ്റുന്നതു മൂല്യമല്ല, program-ന്റെ ഒഴുക്കാണ്."
+  },
+  "136-2021-M-Q43": {
+    "topic": "Computer – Programming Logic",
+    "correct": "✅ ശരിയുത്തരം: (D) ഉപഭോക്തൃ നിർവ്വചിത വാക്കുകൾ നിർവ്വചിക്കുന്നതിന്\n• Declaration ഉപയോഗിക്കുന്നത് user-defined വാക്കുകൾ നിർവ്വചിക്കാനാണ്.\n• Variable-ന്റെ പേരും data type-ഉം compiler-നെ അറിയിക്കുന്നു.\n• ഉദാഹരണം: int age;",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Declaration = പേരും type-ഉം | Assignment = മൂല്യം\n• ⭐ PSC ആവർത്തനം: മൂല്യം നൽകുന്നതു store instruction ആണെന്ന് 122/2025 M-ൽ.\n• വ്യത്യാസം ഓർക്കാം:\n1. Declaration – int age;\n2. Assignment – age = 20;\n3. Output – printf അല്ലെങ്കിൽ cout ഉപയോഗിച്ചു കാണിക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഒരു വേരിയബിളിലേക്ക് വില നൽകുന്നതിന് — ഇതു assignment ആണ്; age = 20.\n• 🪤 PSC Trap: Declaration-നൊപ്പം മൂല്യവും നൽകാറുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) മെമ്മറിയിൽ ഡാറ്റ സംഭരിക്കുന്നതിന് — Data സംഭരിക്കുന്നതു മൂല്യം നൽകുമ്പോഴാണ്.\n• 🪤 PSC Trap: Variable memory-യിലായതിനാൽ.\n\n• (C) വേരിയബിളിന്റെ വില ഉപഭോക്താവിനോട് പ്രഖ്യാപിക്കുന്നതിന് — ഇത് output ആണ്.\n• 🪤 PSC Trap: \"പ്രഖ്യാപനം\" എന്ന വാക്കിന്റെ സാധാരണ അർത്ഥം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Declaration = പേരിടൽ ചടങ്ങ്' – ആദ്യം പേര്, പിന്നെ മൂല്യം.\n• PSC strategy: പ്രഖ്യാപനം user-നോടല്ല, compiler-നോടാണ്. ഇത് ഓർത്തിരുന്നാൽ C ഒഴിവാക്കാം."
+  },
+  "174-2025-M-Q64": {
+    "topic": "Computer – Programming Languages",
+    "correct": "✅ ശരിയുത്തരം: (A) പൈത്തൺ\n• TIOBE 2024-ലെ Programming Language of the Year Python ആണ്.\n• ആ വർഷം റേറ്റിംഗ് ഏറ്റവും കൂടിയ ഭാഷയ്ക്കാണ് ഈ പദവി.\n• TIOBE index programming ഭാഷകളുടെ ജനപ്രീതി അളക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: TIOBE 2024 = Python\n• ⭐ PSC ആവർത്തനം: Python 112/2024 M-ലും 177/2026/OL-ലും.\n• ഭാഷയും പ്രധാന ഉപയോഗവും:\n1. Python – AI, data science\n2. JavaScript – web page-കൾ\n3. C++ – system software, games\n4. Rust – സുരക്ഷിതമായ system programming",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ജാവാസ്ക്രിപ്റ്റ് — Web page-കൾക്കുള്ള ഭാഷ.\n• 🪤 PSC Trap: എല്ലാ browser-ലും ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) C++ — Object oriented സൗകര്യമുള്ള ഭാഷ.\n• 🪤 PSC Trap: പഠനകാലത്തു പരിചയപ്പെട്ട പേര്.\n\n• (D) റസ്റ്റ് — Memory സുരക്ഷയ്ക്കു പേരുകേട്ട പുതിയ ഭാഷ.\n• 🪤 PSC Trap: വാർത്തകളിൽ കേൾക്കുന്ന പുതിയ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'AI വളർന്നു, Python പാമ്പു പോലെ മുകളിലേക്കു കയറി.'\n• PSC strategy: വർഷം ശ്രദ്ധിക്കൂ: ഈ പദവി ഓരോ വർഷവും മാറാം. 2024-ന് Python."
+  },
+  "132-2025-M-Q14": {
+    "topic": "Computer – Language Translators",
+    "correct": "✅ ശരിയുത്തരം: (C) High-level language to Machine language\n• Translator high level program-നെ machine language ആക്കുന്നു.\n• Computer-നു നേരിട്ടു മനസ്സിലാകുന്നതു machine language മാത്രം.\n• Compiler, interpreter എന്നിവ ഉദാഹരണങ്ങൾ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: High level → Translator → Machine language (0, 1)\n• ⭐ PSC ആവർത്തനം: High level-നെ machine code ആക്കുന്നത് 118/2022 E-ൽ; വരിവരിയായി മാറ്റുന്നത് 71/2024 E-ൽ.\n• Translator തരങ്ങൾ:\n1. Compiler – program മുഴുവൻ ഒന്നിച്ചു machine code ആക്കുന്നു\n2. Interpreter – ഓരോ വരിയായി പരിഭാഷപ്പെടുത്തി പ്രവർത്തിപ്പിക്കുന്നു\n3. Assembler – assembly language machine code ആക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) High-level language to Unicode — Unicode അക്ഷരങ്ങൾക്കുള്ള code ആണ്; program ഭാഷയല്ല.\n• 🪤 PSC Trap: Code എന്ന വാക്ക്.\n\n• (B) High-level language to ASCII — ASCII-യും അക്ഷരങ്ങൾക്കുള്ള code ആണ്.\n• 🪤 PSC Trap: Computer-ൽ അക്ഷരം സൂക്ഷിക്കുന്ന രീതിയായതിനാൽ.\n\n• (D) High-level language to Assembly language — Translator-ന്റെ അന്തിമ ലക്ഷ്യം machine language ആണ്.\n• 🪤 PSC Trap: Low level ഭാഷയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Translator ദ്വിഭാഷി' – മനുഷ്യഭാഷ കേട്ട് machine-നോടു പറയും.\n• PSC strategy: Unicode, ASCII എന്നിവ character code ആണെന്ന് അറിഞ്ഞാൽ A-യും B-യും ഉടൻ പോകും."
+  },
+  "119-2025-M-Q81": {
+    "topic": "Computer – C++ Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) private, public\n• private, public എന്നീ keyword-കളാണു data abstraction-നു സഹായിക്കുന്നത്.\n• private ഉള്ളിലെ വിവരം മറയ്ക്കുന്നു.\n• public പുറത്തു കാണിക്കേണ്ടതു നൽകുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: private = മറയ്ക്കുക | public = കാണിക്കുക\n• ⭐ PSC ആവർത്തനം: വിവരം മറയ്ക്കുന്ന ആശയം 27/2019 E-ൽ; member function public ആണെന്ന് 61/2022 M-ൽ.\n• Access specifier-കൾ:\n1. Public – എവിടെ നിന്നും ഉപയോഗിക്കാം\n2. Private – അതേ class-നുള്ളിൽ മാത്രം\n3. Protected – അതേ class-ലും derived class-ലും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) class, object — class ഒരു keyword ആണ്; object C++ keyword അല്ല.\n• 🪤 PSC Trap: OOP എന്നാൽ class, object എന്ന ഓർമ്മ.\n\n• (C) abstract , void — abstract C++ keyword അല്ല; void ഒരു data type ആണ്.\n• 🪤 PSC Trap: Abstraction എന്ന വാക്കിനോടുള്ള സാമ്യം.\n\n• (D) abstract, protected — protected C++-ൽ ഉണ്ട്; abstract ഇല്ല.\n• 🪤 PSC Trap: ഒന്നു ശരി, പേരിൽ abstract-ഉം ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വീടിന്റെ gate public, അലമാര private.'\n• PSC strategy: abstract എന്ന keyword C++-ൽ ഇല്ല; Java, C# എന്നിവയിലാണ്. ഇത് അറിഞ്ഞാൽ C-യും D-യും പോകും."
+  },
+  "119-2025-M-Q82": {
+    "topic": "Computer – C++ Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) 8.0\n• 5/2 = 2 (integer division).\n• 7/2 = 3 (integer division).\n• 3 + 2 + 3 = 8; float ആയതിനാൽ 8.0.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: int / int = int (ദശാംശം കളയും)\n• ⭐ PSC ആവർത്തനം: Code-ന്റെ മൂല്യം കണ്ടെത്താൻ 106/2022 M-ലും 120/2022 E-ലും.\n• Division നിയമങ്ങൾ:\n1. 5/2 = 2\n2. 5.0/2 = 2.5\n3. 5%2 = 1 (ശിഷ്ടം)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 9.0 — 3 + 2.5 + 3.5 = 9; സാധാരണ കണക്കിൽ മാത്രം ശരി.\n• 🪤 PSC Trap: c float ആയതിനാൽ ദശാംശം വരുമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) 5.5 — 3 + 2.5 = 5.5; 7/2 കൂട്ടാൻ വിട്ടുപോയി.\n• 🪤 PSC Trap: ഇടയ്ക്കു നിർത്തിയാൽ കിട്ടുന്ന ഉത്തരം.\n\n• (D) 7.0 — 2 + 3 കൂട്ടുമ്പോൾ 5; 3 കൂടി ചേർന്നാൽ 8, 7 അല്ല.\n• 🪤 PSC Trap: വേഗത്തിൽ കൂട്ടുമ്പോൾ തെറ്റാം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'int-ഉം int-ഉം ചേർന്നാൽ പോയിന്റ് പോകും.'\n• PSC strategy: ആദ്യം division, പിന്നെ കൂട്ടൽ. രണ്ടു സംഖ്യയും integer ആണോ എന്നു നോക്കൂ; float എന്നത് അവസാനം മാത്രം ബാധിക്കും."
+  },
+  "119-2025-M-Q83": {
+    "topic": "Computer – .NET Framework",
+    "correct": "✅ ശരിയുത്തരം: (B) Common Language Runtime\n• CLR = Common Language Runtime.\n• .NET program-കൾ പ്രവർത്തിപ്പിക്കുന്ന ഭാഗമാണ്.\n• Memory management, security എന്നിവയും നോക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: C–Common | L–Language | R–Runtime\n• ⭐ PSC ആവർത്തനം: CLR 116/2024 M-ലും 42/2023 M-ലും.\n• .NET ചുരുക്കപ്പേരുകൾ:\n1. CLR – Common Language Runtime; program പ്രവർത്തിപ്പിക്കുന്നു\n2. CTS – Common Type System; data type-കളുടെ നിയമം\n3. CLS – Common Language Specification; ഭാഷകൾക്കുള്ള പൊതുനിയമം\n4. CIL / MSIL – compile ചെയ്തു കിട്ടുന്ന ഇടനില code\n5. JIT – CIL-നെ machine code ആക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Clear the screen at once — Screen മായ്ക്കാൻ Console.Clear() ആണ്.\n• 🪤 PSC Trap: CLR = Clear എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Clear Language Routines — ഇങ്ങനെയൊരു .NET ഭാഗം ഇല്ല.\n• 🪤 PSC Trap: Language എന്ന വാക്കു ശരിയായതിനാൽ.\n\n• (D) Console reset for restart — Console-മായി ഇതിനു ബന്ധമില്ല.\n• 🪤 PSC Trap: R = Reset എന്ന ഊഹം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'എല്ലാ ഭാഷയ്ക്കും ഒരു പൊതു (Common) ഓട്ടക്കളം (Runtime).'\n• PSC strategy: .NET-ലെ ചുരുക്കപ്പേരുകളിൽ C മിക്കപ്പോഴും Common: CLR, CTS, CLS, CIL."
+  },
+  "119-2025-M-Q84": {
+    "topic": "Computer – VB.NET",
+    "correct": "✅ ശരിയുത്തരം: (D) Console.WriteLine(“The answer obtained is {0}”, ans)\n• ശരിയായ പേര് Console.WriteLine; W-യും L-ഉം വലിയക്ഷരം.\n• {0} എന്ന സ്ഥാനത്ത് ans-ന്റെ മൂല്യം വരും.\n• WriteLine എഴുതിയ ശേഷം അടുത്ത വരിയിലേക്കു പോകുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: WriteLine + {0} = ശരിയായ രീതി\n• Placeholder-കൾ:\n1. {0} – ആദ്യത്തെ മൂല്യം\n2. {1} – രണ്ടാമത്തെ മൂല്യം\n3. %d – C ഭാഷയിലെ printf-ന്റേത്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Console.Writeline(“The answer obtained is”, ans) — {0} ഇല്ലാത്തതിനാൽ ans-ന്റെ മൂല്യം കാണിക്കില്ല.\n• 🪤 PSC Trap: Comma ഇട്ടാൽ മതിയെന്നു തോന്നും.\n\n• (B) Console.Writeline(“The answer obtained is %d”, ans) — %d C ഭാഷയുടെ രീതിയാണ്; VB.NET-ൽ {0} ആണ്.\n• 🪤 PSC Trap: C പഠിച്ചവർക്കു പരിചിതം.\n\n• (C) Console.Writeline(“The answer obtained is {0}”, ans) — {0} ശരി; പക്ഷേ method-ന്റെ അംഗീകൃത എഴുത്ത് WriteLine ആണ്, Writeline അല്ല.\n• 🪤 PSC Trap: D-യുമായി ഒരക്ഷരത്തിന്റെ വ്യത്യാസം മാത്രം – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Write-ഉം Line-ഉം രണ്ടു വാക്ക്, രണ്ടിനും വലിയക്ഷരം.'\n• PSC strategy: ആദ്യം {0} നോക്കൂ: A, B പോകും. പിന്നെ അക്ഷരവ്യത്യാസം നോക്കിയാൽ D."
+  },
+  "146-2024-M-Q28": {
+    "topic": "Computer – Language Translators",
+    "correct": "✅ ശരിയുത്തരം: (D) Object File\n• Assembler-ന്റെ output object file ആണ്.\n• Assembly program machine code ആക്കി ഇതിൽ സൂക്ഷിക്കുന്നു.\n• Linker ഇതിനെ executable file ആക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Assembly → Assembler → Object file → Linker → Executable\n• ⭐ PSC ആവർത്തനം: Object file-കൾ ചേർക്കുന്നതു linker എന്ന് 120/2022 E-ൽ; object code 31/2023 E-ൽ.\n• Program-ന്റെ യാത്ര:\n1. Source code – നമ്മൾ എഴുതുന്നത്\n2. Object file – assembler / compiler നൽകുന്നത്\n3. Executable file – linker നൽകുന്നത്\n4. Loader – ഇതിനെ memory-യിൽ എത്തിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Source code — Assembler-നു നൽകുന്ന input ആണ്.\n• 🪤 PSC Trap: Input-ഉം output-ഉം മാറിപ്പോകും.\n\n• (B) Executable file — Linker-ന്റെ output ആണ്.\n• 🪤 PSC Trap: അവസാനം കിട്ടുന്ന file ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Mnemonic code — ADD, MOV പോലുള്ള assembly വാക്കുകൾ; ഇവയും input-ന്റെ ഭാഗം.\n• 🪤 PSC Trap: Assembly-യുമായി നേരിട്ടു ബന്ധമുള്ള വാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Assembler Object തരും, Linker Executable തരും' – A-O, L-E.\n• PSC strategy: ഓരോ ഘട്ടത്തിന്റെയും input, output എഴുതി പഠിക്കൂ. ചോദ്യം എവിടെ നിന്നു വന്നാലും ഉത്തരം കിട്ടും."
+  },
+  "116-2024-M-Q31": {
+    "topic": "Computer – OOP Concepts",
+    "correct": "✅ ശരിയുത്തരം: (C) Class\n• Object ഒരു class-ന്റെ instance ആണ്.\n• Class ഒരു രൂപരേഖ; object അതിൽ നിന്നുണ്ടാക്കിയ യഥാർത്ഥ രൂപം.\n• ഒരു class-ൽ നിന്നു പല object-കൾ ഉണ്ടാക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Class = Plan | Object = വീട്\n• ⭐ PSC ആവർത്തനം: Class ഒരു abstract data type ആണെന്ന് 42/2023 M-ൽ.\n• OOP ആശയങ്ങൾ:\n1. Encapsulation – data-യും function-ഉം ഒരു കെട്ടാക്കുന്നു\n2. Abstraction – ആവശ്യമുള്ളതു മാത്രം കാണിക്കുന്നു\n3. Inheritance – പഴയ class-ന്റെ ഗുണങ്ങൾ പുതിയതിനു കിട്ടുന്നു\n4. Polymorphism – ഒരേ പേര്, പല രൂപം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Inheritance — ഒരു class-ന്റെ ഗുണങ്ങൾ മറ്റൊന്നിനു കിട്ടുന്ന ആശയം.\n• 🪤 PSC Trap: OOP-യിലെ പ്രശസ്ത വാക്ക്.\n\n• (B) Constructor — Object ഉണ്ടാക്കുമ്പോൾ തനിയെ പ്രവർത്തിക്കുന്ന function.\n• 🪤 PSC Trap: Object നിർമ്മാണവുമായി ബന്ധമുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Operator — +, - പോലുള്ള ചിഹ്നങ്ങൾ.\n• 🪤 PSC Trap: O-യിൽ തുടങ്ങുന്ന വാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അച്ച് = Class, അപ്പം = Object.'\n• PSC strategy: \"instance of\" എന്നു കണ്ടാൽ ഉടൻ class. Guaranteed mark!"
+  },
+  "116-2024-M-Q32": {
+    "topic": "Computer – OOP Concepts",
+    "correct": "✅ ശരിയുത്തരം: (D) Inheritance\n• Inheritance code reusability നൽകുന്നു.\n• Base class-ൽ എഴുതിയത് derived class-ൽ വീണ്ടും എഴുതേണ്ട.\n• സമയവും അധ്വാനവും ലാഭം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Inheritance = Reusability\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 106/2022 M-ൽ.\n• OOP ആശയങ്ങൾ:\n1. Encapsulation – data-യും function-ഉം ഒരു കെട്ടാക്കുന്നു\n2. Abstraction – ആവശ്യമുള്ളതു മാത്രം കാണിക്കുന്നു\n3. Inheritance – പഴയ class-ന്റെ ഗുണങ്ങൾ പുതിയതിനു കിട്ടുന്നു\n4. Polymorphism – ഒരേ പേര്, പല രൂപം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Abstraction — ആവശ്യമുള്ളതു മാത്രം കാണിച്ച് ഉള്ളിലെ സങ്കീർണ്ണത മറയ്ക്കുന്നു.\n• 🪤 PSC Trap: പൊതുവായ ആശയമെന്നു തോന്നും.\n\n• (B) Polymorphism — ഒരേ പേരിൽ പല പ്രവർത്തനം.\n• 🪤 PSC Trap: ഒരേ പേരു വീണ്ടും ഉപയോഗിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Encapsulation — Data-യും function-ഉം ഒരു class-ൽ കെട്ടിവെക്കുന്നു.\n• 🪤 PSC Trap: E-യിൽ തുടങ്ങുന്ന പരിചിത പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അച്ഛന്റെ സ്വത്ത് മക്കൾക്ക് – വീണ്ടും ഉണ്ടാക്കേണ്ട.'\n• PSC strategy: Reusability = Inheritance. PSC വീണ്ടും ചോദിച്ച ജോഡിയാണ്."
+  },
+  "116-2024-M-Q33": {
+    "topic": "Computer – C++ Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) To insert another file into your source file\n• #include മറ്റൊരു file-നെ നമ്മുടെ source file-ൽ ചേർക്കുന്നു.\n• ഉദാഹരണം: #include <iostream>.\n• Compile ചെയ്യുന്നതിനു മുൻപു preprocessor ആണ് ഇതു ചെയ്യുന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: #include = മറ്റൊരു file ഇവിടെ ചേർക്കുക\n• ⭐ PSC ആവർത്തനം: #undef എന്ന preprocessor statement 6/2023/OL-ൽ.\n• Preprocessor directive-കൾ:\n1. #include – file ചേർക്കുന്നു\n2. #define – macro നിർവ്വചിക്കുന്നു\n3. #undef – macro റദ്ദാക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) To identify namespace in your source code — Namespace-നു using namespace std; ആണ് ഉപയോഗിക്കുന്നത്.\n• 🪤 PSC Trap: രണ്ടും program-ന്റെ തുടക്കത്തിൽ കാണുന്നതിനാൽ.\n\n• (C) To include your source file into another file — ദിശ നേരെ വിപരീതം; നമ്മുടെ file മറ്റൊന്നിൽ ചേർക്കുന്നില്ല.\n• 🪤 PSC Trap: വാക്കുകൾ ഒന്നു തന്നെ, ക്രമം മാത്രം മാറി – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) To include namespace in your source file — #include ചേർക്കുന്നതു file ആണ്, namespace അല്ല.\n• 🪤 PSC Trap: include എന്ന വാക്ക് ഓപ്ഷനിലും ഉണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അതിഥി നമ്മുടെ വീട്ടിലേക്ക്' – മറ്റൊരു file നമ്മുടെ file-ലേക്ക്.\n• PSC strategy: B-യും C-യും പതുക്കെ വായിക്കൂ: ആര് ആരിലേക്ക് എന്നതാണു ചോദ്യം."
+  },
+  "116-2024-M-Q34": {
+    "topic": "Computer – C++ Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) (ii) and (iii) only\n• (i) തെറ്റ്: Member function class-നുള്ളിലും പുറത്തും നിർവ്വചിക്കാം.\n• (ii) ശരി: Class-ന്റെ അതേ പേരുള്ളതു constructor.\n• (iii) ശരി: Member function class-ലെ data-യിൽ പ്രവർത്തിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Constructor = Class-ന്റെ അതേ പേര്\n• ⭐ PSC ആവർത്തനം: Constructor public ആണെന്ന് 106/2022 M-ൽ; member function public എന്ന് 61/2022 M-ൽ.\n• Constructor-ഉം Destructor-ഉം:\n1. Constructor – class-ന്റെ പേര്; object ഉണ്ടാകുമ്പോൾ പ്രവർത്തിക്കും\n2. Destructor – ~ ചിഹ്നവും class-ന്റെ പേരും; object ഇല്ലാതാകുമ്പോൾ\n3. രണ്ടിനും return type ഇല്ല",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i) only — \"only outside\" തെറ്റാണ്; ഉള്ളിലും നിർവ്വചിക്കാം.\n• 🪤 PSC Trap: :: ഉപയോഗിച്ചു പുറത്തെഴുതുന്ന രീതി പഠിച്ചതിനാൽ.\n\n• (B) (i) and (ii) only — (ii) ശരി, പക്ഷേ (i) തെറ്റ്.\n• 🪤 PSC Trap: പകുതി ശരി.\n\n• (D) (iii) only — (iii) ശരി; പക്ഷേ (ii)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: Constructor member function ആണോ എന്നു സംശയിക്കും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'മകനും വീടിനും ഒരേ പേര്' – constructor.\n• PSC strategy: \"only\" എന്ന വാക്കാണ് (i)-നെ തെറ്റാക്കുന്നത്. അതോടെ A-യും B-യും പോകും."
+  },
+  "116-2024-M-Q35": {
+    "topic": "Computer – .NET Framework",
+    "correct": "✅ ശരിയുത്തരം: (A) (i)  and (iii) only\n• (i) ശരി: ഏതു ഭാഷയിൽ എഴുതിയ ഭാഗങ്ങൾക്കും തമ്മിൽ data കൈമാറാം.\n• (ii) തെറ്റ്: VES = Virtual Execution System; environment അല്ല.\n• (iii) ശരി: VES പ്രവർത്തിപ്പിക്കുന്ന code managed code ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: VES = Virtual EXECUTION System\n• ⭐ PSC ആവർത്തനം: CLR-ന്റെ പൂർണ്ണരൂപം 119/2025 M-ൽ; CLR .NET-ന്റെ പ്രധാന ഭാഗമെന്ന് 42/2023 M-ൽ.\n• .NET ചുരുക്കപ്പേരുകൾ:\n1. CLR – Common Language Runtime; program പ്രവർത്തിപ്പിക്കുന്നു\n2. CTS – Common Type System; data type-കളുടെ നിയമം\n3. CLS – Common Language Specification; ഭാഷകൾക്കുള്ള പൊതുനിയമം\n4. CIL / MSIL – compile ചെയ്തു കിട്ടുന്ന ഇടനില code\n5. JIT – CIL-നെ machine code ആക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) (i) and (ii) only — (i) ശരി; പക്ഷേ (ii)-ലെ പേരു തെറ്റാണ്.\n• 🪤 PSC Trap: (ii)-ന്റെ ബാക്കി വിവരണം ശരിയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) (ii) and (iii) only — (iii) ശരി; പക്ഷേ (ii) തെറ്റ്.\n• 🪤 PSC Trap: VES രണ്ടിലും വരുന്നതിനാൽ ജോഡിയെന്നു തോന്നും.\n\n• (D) (iii) only — (iii) ശരി; പക്ഷേ (i)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: (i)-ലെ നീണ്ട വാചകം സംശയമുണ്ടാക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'E for Execution – ഓടിക്കുന്നവൻ.'\n• PSC strategy: നീണ്ട പ്രസ്താവനയിൽ ഒരു വാക്കു മാത്രം മാറ്റിയാണു PSC തെറ്റാക്കുന്നത്. പൂർണ്ണരൂപങ്ങൾ കൃത്യമായി പഠിക്കൂ."
+  },
+  "116-2024-M-Q36": {
+    "topic": "Computer – .NET Framework",
+    "correct": "✅ ശരിയുത്തരം: (D) CIL\n• CIL = Common Intermediate Language.\n• C#, VB.NET ഏതായാലും compile ചെയ്താൽ കിട്ടുന്നത് CIL.\n• പിന്നീട് JIT compiler ഇതിനെ machine code ആക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: VB / C# → CIL → JIT → Machine code\n• ⭐ PSC ആവർത്തനം: MSIL-ന്റെ പൂർണ്ണരൂപം 42/2023 M-ൽ; CIL-ന്റെ പഴയ പേരാണ് MSIL.\n• .NET ചുരുക്കപ്പേരുകൾ:\n1. CLR – Common Language Runtime; program പ്രവർത്തിപ്പിക്കുന്നു\n2. CTS – Common Type System; data type-കളുടെ നിയമം\n3. CLS – Common Language Specification; ഭാഷകൾക്കുള്ള പൊതുനിയമം\n4. CIL / MSIL – compile ചെയ്തു കിട്ടുന്ന ഇടനില code\n5. JIT – CIL-നെ machine code ആക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) JIT — Just In Time compiler; CIL-നെ machine code ആക്കുന്നത് ഇതാണ്.\n• 🪤 PSC Trap: Compile എന്ന വാക്കുമായി നേരിട്ടു ബന്ധം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) FCL — Framework Class Library; തയ്യാറാക്കി വച്ച class-കളുടെ ശേഖരം.\n• 🪤 PSC Trap: .NET-ന്റെ ഭാഗമായതിനാൽ.\n\n• (C) DLL — Dynamic Link Library; ഒരു file രൂപം.\n• 🪤 PSC Trap: Compile ചെയ്താൽ .dll file കിട്ടാറുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Intermediate = ഇടനിലക്കാരൻ' – ഭാഷയ്ക്കും machine-നും ഇടയിൽ.\n• PSC strategy: \"language-agnostic\" = ഏതു ഭാഷയ്ക്കും പൊതുവായത് = Common. C-യിൽ തുടങ്ങുന്നതു CIL മാത്രം."
+  },
+  "116-2024-M-Q37": {
+    "topic": "Computer – VB.NET",
+    "correct": "✅ ശരിയുത്തരം: (B) Dim x As String\n• $ എന്ന ചിഹ്നം String-നെ കുറിക്കുന്നു.\n• Dim x$ എന്നാൽ Dim x As String.\n• ഇവയെ type character എന്നു വിളിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: $ = String\n• Type character-കൾ:\n1. $ – String\n2. % – Integer\n3. & – Long\n4. @ – Decimal\n5. ! – Single\n6. # – Double",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Dim x As Integer — Integer-നു % ആണ്.\n• 🪤 PSC Trap: ഏറ്റവും കൂടുതൽ ഉപയോഗിക്കുന്ന type.\n\n• (C) Dim x As Decimal — Decimal-നു @ ആണ്.\n• 🪤 PSC Trap: $ പണത്തെ ഓർമ്മിപ്പിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Dim x As long — Long-നു & ആണ്.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '$-ൽ S ഉണ്ട്, S for String.'\n• PSC strategy: $ ചിഹ്നം dollar അല്ല, S-നു കുറുകെ വരച്ച വരയായി കാണൂ. ഒരിക്കലും miss ആകില്ല."
+  },
+  "116-2024-M-Q38": {
+    "topic": "Computer – VB.NET",
+    "correct": "✅ ശരിയുത്തരം: (C) (ii) only\n• ചോദ്യം തെറ്റായ പ്രസ്താവനയാണ്; (ii) മാത്രം തെറ്റ്.\n• (ii)-ൽ പറഞ്ഞത് Protected-ന്റെ നിർവ്വചനമാണ്, Public-ന്റേതല്ല.\n• (i) ശരി: Protected class member-കൾക്കു മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Public = എല്ലാവർക്കും | Protected = സ്വന്തം + Derived class\n• ⭐ PSC ആവർത്തനം: private, public എന്നിവ 119/2025 M-ൽ; VB.NET modifier Shadows 42/2023 M-ൽ.\n• Access modifier-കൾ:\n1. Public – എവിടെ നിന്നും ഉപയോഗിക്കാം\n2. Private – അതേ class-നുള്ളിൽ മാത്രം\n3. Protected – അതേ class-ലും derived class-ലും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i) and (ii) only — (ii) തെറ്റാണ്; പക്ഷേ (i) ശരിയായ പ്രസ്താവന.\n• 🪤 PSC Trap: (ii) ഉൾപ്പെട്ടതിനാൽ.\n\n• (B) (i) only — (i) ശരിയായ പ്രസ്താവനയാണ്.\n• 🪤 PSC Trap: NOT വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) None — (ii) തെറ്റായതിനാൽ None അല്ല.\n• 🪤 PSC Trap: നിർവ്വചനം കേൾക്കാൻ ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Public park, Protected കുടുംബവീട്, Private diary.'\n• PSC strategy: \"derived class\" എന്നു കണ്ടാൽ Protected. ആ നിർവ്വചനം Public-നു നൽകിയാൽ തെറ്റെന്ന് ഉറപ്പിക്കാം."
+  },
+  "112-2024-M-Q63": {
+    "topic": "Computer – Programming Languages",
+    "correct": "✅ ശരിയുത്തരം: (A) പൈത്തൺ\n• AI-യിൽ ഇന്നു പൊതുവായി ഉപയോഗിക്കുന്ന ഭാഷ Python ആണ്.\n• ലളിതമായ എഴുത്തുരീതിയും ധാരാളം AI library-കളും ഉണ്ട്.\n• Python തയ്യാറാക്കിയത് Guido van Rossum.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: AI = Python\n• ⭐ PSC ആവർത്തനം: TIOBE 2024-ൽ Python മുന്നിലെന്ന് 174/2025 M-ൽ; data science-നു R എന്ന് 72/2023/OL-ൽ.\n• ഭാഷയും ഉപയോഗവും:\n1. Python – AI, data science\n2. R – statistics, data science\n3. LISP – ആദ്യകാല AI\n4. PHP – web server\n5. Java – പൊതുവായ application",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ജാവ — പൊതു ആവശ്യങ്ങൾക്കുള്ള object oriented ഭാഷ.\n• 🪤 PSC Trap: പ്രശസ്തമായ ഭാഷ.\n\n• (C) ലിസ്പ് — ആദ്യകാല AI ഗവേഷണത്തിലെ പ്രധാന ഭാഷ; ഇന്നു പൊതുവായതു Python.\n• 🪤 PSC Trap: പഴയ പുസ്തകങ്ങളിൽ AI ഭാഷ LISP എന്നു കാണാം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) പി എച്ച് പി — Web page-കൾ server-ൽ തയ്യാറാക്കാനുള്ള ഭാഷ.\n• 🪤 PSC Trap: P-യിൽ തുടങ്ങുന്നതിനാൽ Python-മായി മാറിപ്പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'AI-യുടെ പാമ്പാട്ടി' – Python.\n• PSC strategy: \"പൊതുവായ\" എന്ന വാക്ക് ഇന്നത്തെ കാര്യമാണു ചോദിക്കുന്നത്: Python. ആദ്യകാല ഭാഷ ചോദിച്ചാൽ LISP."
+  },
+  "42-2023-M-Q31": {
+    "topic": "Computer – OOP Concepts",
+    "correct": "✅ ശരിയുത്തരം: (B) Abstract Data Types\n• Class ഒരു Abstract Data Type (ADT) ആണ്.\n• User സ്വയം നിർവ്വചിക്കുന്ന data type ആണിത്.\n• Data-യും അതിലെ പ്രവർത്തനങ്ങളും ഒന്നിച്ചു നിർവ്വചിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Class = Abstract Data Type\n• ⭐ PSC ആവർത്തനം: Object class-ന്റെ instance ആണെന്ന് 116/2024 M-ൽ.\n• OOP ആശയങ്ങൾ:\n1. Encapsulation – data-യും function-ഉം ഒരു കെട്ടാക്കുന്നു\n2. Abstraction – ആവശ്യമുള്ളതു മാത്രം കാണിക്കുന്നു\n3. Inheritance – പഴയ class-ന്റെ ഗുണങ്ങൾ പുതിയതിനു കിട്ടുന്നു\n4. Polymorphism – ഒരേ പേര്, പല രൂപം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Structures — C-യിലെ പലതരം data ചേർന്ന type.\n• 🪤 PSC Trap: Class-നോടു സാമ്യമുള്ള എഴുത്തുരീതി – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Union — ഒരേ memory സ്ഥലം പങ്കിടുന്ന member-കളുള്ള type.\n• 🪤 PSC Trap: Structure-നൊപ്പം പഠിക്കുന്ന പേര്.\n\n• (D) Data encapsulation — Data-യും function-ഉം കെട്ടിവെക്കുന്ന ആശയം; class അതിനുള്ള ഉപാധി.\n• 🪤 PSC Trap: Class എന്നു കേട്ടാൽ ഓർമ്മ വരുന്ന വാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Class = ADT' – A, B, C, D പഠിക്കുന്നതും Class-ൽ!\n• PSC strategy: Encapsulation ഒരു ആശയമാണ്, type അല്ല. ചോദ്യം class എന്താണ് എന്നാണ്; ഉത്തരം ADT."
+  },
+  "42-2023-M-Q32": {
+    "topic": "Computer – OOP Concepts",
+    "correct": "✅ ശരിയുത്തരം: (D) All of the above\n• മൂന്നു മേഖലകളിലും OOP ഉപയോഗിക്കുന്നു.\n• സങ്കീർണ്ണമായ വസ്തുക്കളെ object ആയി കാണാനാകുന്നതാണു കാരണം.\n• അതിനാൽ All of the above.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: സങ്കീർണ്ണ വസ്തുക്കൾ = OOP\n• ⭐ PSC ആവർത്തനം: OOP-യുടെ അടിസ്ഥാന ആശയങ്ങൾ 40/2023 M-ൽ.\n• OOP ഉപയോഗിക്കുന്ന മേഖലകൾ:\n1. Object-oriented database\n2. CIM / CAM / CAD\n3. Hypertext, hypermedia\n4. Simulation\n5. AI, expert system",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Object-oriented databases — ശരിയായ മേഖല; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: പേരിൽ തന്നെ object-oriented ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) CIM/CAM/CAD Systems — ശരിയായ മേഖല; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: Engineering വാക്കുകൾ സംശയമുണ്ടാക്കും.\n\n• (C) Hypertext, hypermedia and expertext — ശരിയായ മേഖല; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: അപരിചിതമായ പേരുകൾ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ലോകം മുഴുവൻ object' – അതിനാൽ OOP എല്ലായിടത്തും.\n• PSC strategy: രണ്ടെണ്ണം ശരിയെന്ന് ഉറപ്പായാൽ All of the above തന്നെ. മൂന്നാമത്തേത് അറിയണമെന്നില്ല."
+  },
+  "42-2023-M-Q33": {
+    "topic": "Computer – C++ Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) inline code\n• Inline function compile ചെയ്യുമ്പോൾ inline code ആകുന്നു.\n• Call ചെയ്യുന്ന സ്ഥലത്തു function-ന്റെ code തന്നെ വയ്ക്കുന്നു.\n• ചെറിയ function-കൾക്കു വേഗം കൂട്ടാൻ സഹായിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Inline = വിളിക്കുന്നിടത്തു തന്നെ code\n• Inline-ഉം സാധാരണ function-ഉം:\n1. Inline – call-നു പകരം code വയ്ക്കുന്നു\n2. സാധാരണ function – അവിടേക്കു പോയി തിരികെ വരുന്നു\n3. Inline ഒരു അപേക്ഷ മാത്രം; compiler നിരസിക്കാം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) outline code — inline-ന്റെ വിപരീതം പോലെയുള്ള വാക്ക്.\n• 🪤 PSC Trap: ഒരക്ഷരം മാത്രം മാറിയ രൂപം.\n\n• (C) function code — സാധാരണ function-ന്റെ രീതിയാണ്.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ \"normal function\" എന്നുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) data member code — Data member variable ആണ്; function code അല്ല.\n• 🪤 PSC Trap: Class-മായി ബന്ധമുള്ള വാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'In-line = വരിക്കുള്ളിൽ തന്നെ.'\n• PSC strategy: ചോദ്യത്തിലെ inline എന്ന വാക്കു തന്നെ ഉത്തരത്തിലും. എഴുത്തു സാധാരണ function പോലെ, compile ചെയ്യുമ്പോൾ inline."
+  },
+  "42-2023-M-Q34": {
+    "topic": "Computer – C++ Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Creates an object from an object of the same class\n• Copy constructor അതേ class-ലെ ഒരു object-ൽ നിന്നു പുതിയ object ഉണ്ടാക്കുന്നു.\n• ഉദാഹരണം: Student s2(s1);\n• s1-ന്റെ വിവരങ്ങൾ s2-ലേക്കു പകർത്തുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Copy constructor = അതേ class-ലെ object-ന്റെ പകർപ്പ്\n• ⭐ PSC ആവർത്തനം: Constructor-നു class-ന്റെ പേരെന്ന് 116/2024 M-ൽ; അതു public ആണെന്ന് 106/2022 M-ൽ.\n• Constructor തരങ്ങൾ:\n1. Default – parameter ഇല്ല\n2. Parameterized – parameter ഉണ്ട്\n3. Copy – അതേ class-ലെ object ആണു parameter",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Creates an object from any object — ഏതു object-ൽ നിന്നും പറ്റില്ല; അതേ class-ലേത് ആകണം.\n• 🪤 PSC Trap: \"any\" എന്ന വാക്കു ശ്രദ്ധിക്കാതെ പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Creates an object that is a pointer to the copied object — Pointer അല്ല, പുതിയ object ആണ് ഉണ്ടാകുന്നത്.\n• 🪤 PSC Trap: Copy എന്നാൽ address എന്നു തോന്നും.\n\n• (D) None of the these — ശരിയായ ഉത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Photostat' – അതേ കടലാസിന്റെ പകർപ്പ്.\n• PSC strategy: A-യും B-യും തമ്മിൽ \"same class\" മാത്രമാണു വ്യത്യാസം. ആ വാക്കാണു മാർക്ക്."
+  },
+  "42-2023-M-Q35": {
+    "topic": "Computer – .NET Framework",
+    "correct": "✅ ശരിയുത്തരം: (B) VB.NET\n• VB.NET ഒരു programming language ആണ്; framework-ന്റെ ഘടകമല്ല.\n• CLR, CTS, CLS എന്നിവ .NET framework-ന്റെ ഘടകങ്ങളാണ്.\n• .NET-ൽ C# പോലുള്ള മറ്റു ഭാഷകളും ഉപയോഗിക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: CLR, CTS, CLS = ഘടകം | VB.NET, C# = ഭാഷ\n• ⭐ PSC ആവർത്തനം: CLR-ന്റെ പൂർണ്ണരൂപം 119/2025 M-ൽ; VB.NET ഒരു ഭാഷയാണെന്ന് 40/2023 M-ൽ.\n• .NET ചുരുക്കപ്പേരുകൾ:\n1. CLR – Common Language Runtime; program പ്രവർത്തിപ്പിക്കുന്നു\n2. CTS – Common Type System; data type-കളുടെ നിയമം\n3. CLS – Common Language Specification; ഭാഷകൾക്കുള്ള പൊതുനിയമം\n4. CIL / MSIL – compile ചെയ്തു കിട്ടുന്ന ഇടനില code\n5. JIT – CIL-നെ machine code ആക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) CTS — Common Type System; data type-കളുടെ പൊതുനിയമം.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്ത പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) CLR — Common Language Runtime; program പ്രവർത്തിപ്പിക്കുന്ന ഭാഗം.\n• 🪤 PSC Trap: \"not\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും.\n\n• (D) CLS — Common Language Specification; ഭാഷകൾ പാലിക്കേണ്ട നിയമം.\n• 🪤 PSC Trap: CLR-ഉമായി മാറിപ്പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'C-C-C ഒരു കുടുംബം' – CLR, CTS, CLS; VB പുറത്ത്.\n• PSC strategy: മൂന്നെണ്ണം C-യിൽ തുടങ്ങുന്നു, മൂന്നക്ഷരം. ഒറ്റപ്പെട്ടതു VB.NET."
+  },
+  "42-2023-M-Q36": {
+    "topic": "Computer – VB.NET",
+    "correct": "✅ ശരിയുത്തരം: (A) List Box\n• ListBox items-ന്റെ പട്ടിക നേരിട്ടു കാണിക്കുന്നു.\n• User-ന് അതിൽ നിന്നു തിരഞ്ഞെടുക്കാം.\n• ഒന്നിലധികം item തിരഞ്ഞെടുക്കാനും ക്രമീകരിക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: List കാണിക്കുക = ListBox\n• VB.NET control-കൾ:\n1. ListBox – പട്ടിക മുഴുവൻ കാണിക്കുന്നു\n2. ComboBox – TextBox-ഉം drop-down പട്ടികയും ചേർന്നത്\n3. Button – click ചെയ്യാൻ\n4. Label – എഴുത്തു കാണിക്കാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Combo box — TextBox-ഉം drop-down പട്ടികയും ചേർന്നത്; type ചെയ്യാനും കഴിയും.\n• 🪤 PSC Trap: ഇതിലും പട്ടികയിൽ നിന്നു തിരഞ്ഞെടുക്കാം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) List View — Icon-കളോടെയും column-കളോടെയും item കാണിക്കുന്ന control.\n• 🪤 PSC Trap: പേരിൽ List ഉള്ളതിനാൽ.\n\n• (D) Select list — ഈ പേരിൽ VB.NET-ൽ ഒരു സാധാരണ control ഇല്ല.\n• 🪤 PSC Trap: Select എന്ന വാക്കു ചോദ്യത്തിനു യോജിക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ListBox തുറന്ന menu card, ComboBox മടക്കിവച്ച menu card.'\n• PSC strategy: പട്ടിക മാത്രം പറഞ്ഞാൽ ListBox; type ചെയ്യാനോ drop-down എന്നോ കണ്ടാൽ ComboBox."
+  },
+  "42-2023-M-Q37": {
+    "topic": "Computer – .NET Framework",
+    "correct": "✅ ശരിയുത്തരം: (C) Microsoft Intermediate Language\n• MSIL = Microsoft Intermediate Language.\n• .NET program compile ചെയ്താൽ കിട്ടുന്ന ഇടനില code.\n• ഇപ്പോൾ CIL (Common Intermediate Language) എന്നും പറയുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: MS–Microsoft | I–Intermediate | L–Language\n• ⭐ PSC ആവർത്തനം: CIL ചോദ്യം 116/2024 M-ൽ.\n• .NET ചുരുക്കപ്പേരുകൾ:\n1. CLR – Common Language Runtime; program പ്രവർത്തിപ്പിക്കുന്നു\n2. CTS – Common Type System; data type-കളുടെ നിയമം\n3. CLS – Common Language Specification; ഭാഷകൾക്കുള്ള പൊതുനിയമം\n4. CIL / MSIL – compile ചെയ്തു കിട്ടുന്ന ഇടനില code\n5. JIT – CIL-നെ machine code ആക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Microsoft  Interface Language — I എന്നത് Interface അല്ല.\n• 🪤 PSC Trap: Programming-ൽ പതിവായി കേൾക്കുന്ന വാക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Microsoft Information Language — I എന്നത് Information അല്ല.\n• 🪤 PSC Trap: IT എന്നതിലെ I ഓർമ്മ വരും.\n\n• (D) None of the these — ശരിയായ പൂർണ്ണരൂപം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'I = ഇടനില' – Intermediate.\n• PSC strategy: Source code-നും machine code-നും ഇടയിലായതിനാൽ Intermediate. അർത്ഥം അറിഞ്ഞാൽ പൂർണ്ണരൂപം മറക്കില്ല."
+  },
+  "42-2023-M-Q38": {
+    "topic": "Computer – VB.NET",
+    "correct": "✅ ശരിയുത്തരം: (D) Shadows\n• Shadows modifier base class-ലെ അതേ പേരുള്ള member-നെ derived class-ൽ വീണ്ടും declare ചെയ്യാൻ സഹായിക്കുന്നു.\n• Base class-ലെ member മറയ്ക്കപ്പെടുന്നു; ഇല്ലാതാകുന്നില്ല.\n• VB.NET-ലെ keyword ആണിത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Shadows = നിഴൽ പോലെ മറയ്ക്കുക\n• ⭐ PSC ആവർത്തനം: VB.NET access modifier 116/2024 M-ൽ.\n• VB.NET modifier-കൾ:\n1. Shadows – base member-നെ മറയ്ക്കുന്നു\n2. Overrides – base method-നു പുതിയ രൂപം\n3. Private – അതേ class-ൽ മാത്രം\n4. Protected – derived class-ലും\n5. ReadOnly – മൂല്യം പിന്നീടു മാറ്റാനാവില്ല",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Private — Access നിയന്ത്രിക്കുന്ന modifier; അതേ class-ൽ മാത്രം.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ modifier.\n\n• (B) Read only — മൂല്യം മാറ്റുന്നതു തടയുന്ന modifier.\n• 🪤 PSC Trap: Variable എന്ന വാക്കുമായി ബന്ധം.\n\n• (C) Protected — Derived class-നു access നൽകുന്ന modifier; വീണ്ടും declare ചെയ്യാനുള്ളതല്ല.\n• 🪤 PSC Trap: Derived class എന്നു കണ്ടാൽ ഓർമ്മ വരും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'നിഴൽ വീണാൽ പിന്നിലുള്ളതു കാണില്ല' – Shadows.\n• PSC strategy: \"accessibility-യെ ബാധിക്കില്ല\" എന്ന സൂചന access modifier-കളായ Private, Protected എന്നിവയെ ഒഴിവാക്കുന്നു."
+  },
+  "40-2023-M-Q85": {
+    "topic": "Computer – Language Translators",
+    "correct": "✅ ശരിയുത്തരം: (A) Loader\n• Loader main memory-ൽ എപ്പോഴും ഉണ്ടാകണം.\n• മറ്റു program-കളെ memory-യിലേക്കു കൊണ്ടുവരുന്നത് ഇതാണ്.\n• ബാക്കിയുള്ളവ ആവശ്യമുള്ളപ്പോൾ മാത്രം load ചെയ്യുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Loader = എല്ലാവരെയും RAM-ൽ കയറ്റുന്നയാൾ\n• ⭐ PSC ആവർത്തനം: Linker-ന്റെ ജോലി 120/2022 E-ൽ; loader ഒരു ഓപ്ഷനായി 31/2023 E-ൽ.\n• System program-കൾ:\n1. Loader – program-നെ memory-യിൽ എത്തിക്കുന്നു\n2. Linker – object file-കൾ ചേർത്ത് executable ആക്കുന്നു\n3. Assembler – assembly program machine code ആക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Linker — Object file-കൾ ചേർക്കുമ്പോൾ മാത്രം വേണം.\n• 🪤 PSC Trap: Loader-നൊപ്പം പഠിക്കുന്ന പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Text editor — Text എഴുതുമ്പോൾ മാത്രം തുറക്കുന്നു.\n• 🪤 PSC Trap: പതിവായി ഉപയോഗിക്കുന്നതിനാൽ.\n\n• (D) Assembler — Assembly program മാറ്റുമ്പോൾ മാത്രം വേണം.\n• 🪤 PSC Trap: System software ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Lift operator' – എല്ലാവരെയും കയറ്റാൻ എപ്പോഴും അവിടെ വേണം.\n• PSC strategy: Loader RAM-ൽ ഇല്ലെങ്കിൽ loader-നെ ആരു load ചെയ്യും? ഈ ചോദ്യം ഓർത്താൽ ഉത്തരം ഉറപ്പ്."
+  },
+  "40-2023-M-Q91": {
+    "topic": "Computer – OOP Concepts",
+    "correct": "✅ ശരിയുത്തരം: (C) On ii, iv and v\n• Polymorphism, Encapsulation, Inheritance എന്നിവ OOP-യുടെ അടിസ്ഥാനമാണ്.\n• (ii), (iv), (v) – ഉത്തരം C.\n• Augmentation, Diversion, Orientation എന്നിവ OOP ആശയങ്ങളല്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: A PIE = Abstraction, Polymorphism, Inheritance, Encapsulation\n• ⭐ PSC ആവർത്തനം: Inheritance 116/2024 M-ലും 106/2022 M-ലും; OOP-യിൽ പെടാത്തത് 6/2023/OL-ൽ.\n• OOP ആശയങ്ങൾ:\n1. Encapsulation – data-യും function-ഉം ഒരു കെട്ടാക്കുന്നു\n2. Abstraction – ആവശ്യമുള്ളതു മാത്രം കാണിക്കുന്നു\n3. Inheritance – പഴയ class-ന്റെ ഗുണങ്ങൾ പുതിയതിനു കിട്ടുന്നു\n4. Polymorphism – ഒരേ പേര്, പല രൂപം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) On i, ii and v — Augmentation OOP ആശയമല്ല.\n• 🪤 PSC Trap: ii, v എന്നിവ ശരിയായതിനാൽ.\n\n• (B) On ii, iii and v — Diversion OOP ആശയമല്ല.\n• 🪤 PSC Trap: ii, v ശരി; ഒരെണ്ണം മാത്രം മാറി – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) On i, iii and vi — മൂന്നും OOP ആശയങ്ങളല്ല.\n• 🪤 PSC Trap: Orientation എന്ന വാക്ക് Object Oriented-നെ ഓർമ്മിപ്പിക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'A PIE' – ഒരു കഷണം PIE കഴിച്ച് OOP പഠിക്കാം.\n• PSC strategy: PIE-യിലെ മൂന്നക്ഷരം തിരഞ്ഞാൽ മതി: P (ii), I (v), E (iv)."
+  },
+  "40-2023-M-Q92": {
+    "topic": "Computer – OOP Concepts",
+    "correct": "✅ ശരിയുത്തരം: (B) Bottom - Up\n• C++ bottom-up സമീപനം ഉപയോഗിക്കുന്നു.\n• ആദ്യം ചെറിയ class-കളും object-കളും; പിന്നെ അവ ചേർത്തു വലിയ program.\n• Object oriented ഭാഷകളുടെ പൊതുരീതിയാണിത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: C++ = Bottom-Up | C = Top-Down\n• രണ്ടു സമീപനങ്ങൾ:\n1. Bottom-up – OOP; C++, Java\n2. Top-down – procedural; C, Pascal",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Left - Right — ഇങ്ങനെയൊരു programming സമീപനം ഇല്ല.\n• 🪤 PSC Trap: വായിക്കുന്ന ദിശ ഓർമ്മ വരും.\n\n• (C) Right - Left — ഇതും programming സമീപനമല്ല.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.\n\n• (D) Top - Down — C പോലുള്ള procedural ഭാഷകളുടെ സമീപനം.\n• 🪤 PSC Trap: C-യും C++-ഉം ഒന്നെന്നു കരുതും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '++ മുകളിലേക്കു കൂടുന്നു' – താഴെ നിന്നു മുകളിലേക്ക്.\n• PSC strategy: Left, Right ഉള്ളവ ഉടൻ ഒഴിവാക്കൂ. C-യോ C++-ഓ എന്നു നോക്കിയാൽ ഉത്തരമായി."
+  },
+  "40-2023-M-Q93": {
+    "topic": "Computer – VB.NET",
+    "correct": "✅ ശരിയുത്തരം: (A) an object oriented programming language\n• VB.NET ഒരു object oriented programming language ആണ്.\n• Microsoft വികസിപ്പിച്ചത്.\n• .NET framework-ൽ പ്രവർത്തിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: VB.NET = Object Oriented + .NET\n• ⭐ PSC ആവർത്തനം: VB.NET ചോദ്യങ്ങൾ 119/2025 M, 116/2024 M, 42/2023 M എന്നിവയിൽ.\n• ഭാഷയുടെ തരങ്ങൾ:\n1. Object oriented – VB.NET, C++, Java\n2. Procedural – C, Pascal\n3. Markup – HTML, XML",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) a Markup language — HTML, XML എന്നിവയാണു markup language.\n• 🪤 PSC Trap: .NET എന്നതിലെ net web-നെ ഓർമ്മിപ്പിക്കും.\n\n• (C) a Procedural programming language — C, Pascal എന്നിവയാണു procedural.\n• 🪤 PSC Trap: പഴയ BASIC ഭാഷയുടെ ഓർമ്മ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) None of these — ശരിയായ ഉത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'VB – Visual, Button, Object' – എല്ലാം object.\n• PSC strategy: Form, button, textbox എല്ലാം object ആണ്. അതിനാൽ object oriented."
+  },
+  "40-2023-M-Q94": {
+    "topic": "Computer – VB.NET",
+    "correct": "✅ ശരിയുത്തരം: (B) .aspx\n• Web form-ന്റെ extension .aspx ആണ്.\n• ASP.NET page-കളാണിവ.\n• Server-ൽ പ്രവർത്തിച്ച ശേഷം HTML ആയി browser-ൽ എത്തുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Web form = .aspx\n• ASP file extension-കൾ:\n1. .aspx – web form\n2. .asmx – web service\n3. .asax – application-ന്റെ പൊതു file (Global.asax)\n4. .asp – പഴയ classic ASP page",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) .asax — Application-ന്റെ പൊതു സംഭവങ്ങൾക്കുള്ള file; Global.asax.\n• 🪤 PSC Trap: ഒരേ പോലെയുള്ള അക്ഷരങ്ങൾ.\n\n• (C) .asp — .NET-നു മുൻപുള്ള classic ASP page.\n• 🪤 PSC Trap: .aspx-നോട് ഏറ്റവും സാമ്യം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) .asmx — Web service-നുള്ള file.\n• 🪤 PSC Trap: അവസാന അക്ഷരം x ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'asp + x = പുതിയ ASP' – .NET-ന്റെ page.\n• PSC strategy: .NET web form-നു x വേണം. m = method (service), a = application എന്നും ഓർക്കൂ."
+  },
+  "106-2022-M-Q87": {
+    "topic": "Computer – C++ Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) –15\n• i = –5-ൽ നിന്നു തുടങ്ങുന്നു.\n• i = 0 ആകുമ്പോൾ !i ശരിയാകും; break loop നിർത്തും.\n• sum = –5 –4 –3 –2 –1 = –15.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: !0 = true → break\n• ⭐ PSC ആവർത്തനം: Loop-ൽ sum കണ്ടെത്തൽ 120/2022 E-ൽ (അവിടെ continue).\n• break-ഉം continue-ഉം:\n1. break – loop പൂർണ്ണമായി നിർത്തുന്നു\n2. continue – ആ തവണ മാത്രം ഒഴിവാക്കുന്നു\n3. !i – i പൂജ്യമാകുമ്പോൾ മാത്രം true",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 0 — break ഇല്ലെങ്കിൽ –5 മുതൽ 5 വരെ കൂട്ടിയാൽ 0.\n• 🪤 PSC Trap: break ശ്രദ്ധിക്കാതെ പോയാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) –5 — ആദ്യത്തെ തവണ മാത്രം കൂട്ടിയാൽ –5.\n• 🪤 PSC Trap: break ആദ്യം തന്നെ വരുമെന്നു തോന്നും.\n\n• (D) 15 — 1 മുതൽ 5 വരെയുള്ള തുക; പക്ഷേ loop അവിടെ എത്തുന്നില്ല.\n• 🪤 PSC Trap: ചിഹ്നം വിട്ടുപോയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '! + 0 = STOP' – പൂജ്യം കണ്ടാൽ loop പൊട്ടും.\n• PSC strategy: i-യും sum-ഉം രണ്ടു കോളത്തിൽ എഴുതൂ: –5, –9, –12, –14, –15. പിന്നെ i = 0, break."
+  },
+  "106-2022-M-Q95": {
+    "topic": "Computer – OOP Concepts",
+    "correct": "✅ ശരിയുത്തരം: (C) Inheritance\n• Inheritance ആണു code reusability നൽകുന്നത്.\n• Base class-ലെ code derived class-ൽ വീണ്ടും ഉപയോഗിക്കാം.\n• Single, multiple, multilevel, hierarchical, hybrid എന്നിവ തരങ്ങൾ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Reusability = Inheritance\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 116/2024 M-ൽ; inheritance തരങ്ങൾ 120/2022 E-ൽ.\n• OOP ആശയങ്ങൾ:\n1. Encapsulation – data-യും function-ഉം ഒരു കെട്ടാക്കുന്നു\n2. Abstraction – ആവശ്യമുള്ളതു മാത്രം കാണിക്കുന്നു\n3. Inheritance – പഴയ class-ന്റെ ഗുണങ്ങൾ പുതിയതിനു കിട്ടുന്നു\n4. Polymorphism – ഒരേ പേര്, പല രൂപം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Abstraction — ആവശ്യമുള്ളതു മാത്രം കാണിക്കുന്നു.\n• 🪤 PSC Trap: ആദ്യം കാണുന്ന OOP വാക്ക്.\n\n• (B) Encapsulation — Data-യും function-ഉം ഒന്നിച്ചു കെട്ടുന്നു.\n• 🪤 PSC Trap: Class വീണ്ടും ഉപയോഗിക്കാമല്ലോ എന്നു തോന്നും.\n\n• (D) Polymorphism — ഒരേ പേര്, പല രൂപം.\n• 🪤 PSC Trap: ഒരേ പേരു വീണ്ടും ഉപയോഗിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പാരമ്പര്യ വീട്' – പണിയേണ്ട, ഉപയോഗിച്ചാൽ മതി.\n• PSC strategy: ഓപ്ഷന്റെ ക്രമം മാറിയാലും Reusability = Inheritance മാറില്ല. Guaranteed mark!"
+  },
+  "106-2022-M-Q96": {
+    "topic": "Computer – C++ Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Public\n• Constructor സാധാരണ public ആയി declare ചെയ്യുന്നു.\n• Class-നു പുറത്തു നിന്ന് object ഉണ്ടാക്കാൻ ഇതു വേണം.\n• Object ഉണ്ടാകുമ്പോൾ constructor തനിയെ പ്രവർത്തിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Constructor = Public\n• ⭐ PSC ആവർത്തനം: Constructor-നു class-ന്റെ പേരെന്ന് 116/2024 M-ൽ; copy constructor 42/2023 M-ൽ.\n• Access specifier-കൾ:\n1. Public – എവിടെ നിന്നും ഉപയോഗിക്കാം\n2. Private – അതേ class-നുള്ളിൽ മാത്രം\n3. Protected – അതേ class-ലും derived class-ലും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Private — Private ആയാൽ പുറത്തു നിന്നു സാധാരണ രീതിയിൽ object ഉണ്ടാക്കാനാവില്ല.\n• 🪤 PSC Trap: Class member-കൾ default ആയി private ആയതിനാൽ.\n\n• (C) Protected — Derived class-നു മാത്രം ലഭിക്കും.\n• 🪤 PSC Trap: ഇടത്തരം സുരക്ഷയെന്നു തോന്നും.\n\n• (D) All the above — പ്രത്യേക സാഹചര്യങ്ങളിൽ മറ്റുള്ളവ സാധ്യമാണ്; പക്ഷേ സാധാരണ രീതിയും PSC ഉത്തരവും Public.\n• 🪤 PSC Trap: C++ അതു വിലക്കുന്നില്ല എന്ന അറിവ് – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കടയുടെ വാതിൽ public ആകണം' – എങ്കിലേ ആളു കയറൂ.\n• PSC strategy: പുറത്തു നിന്ന് object ഉണ്ടാക്കണം എന്നു ചിന്തിച്ചാൽ public എന്ന ഉത്തരം കിട്ടും."
+  },
+  "106-2022-M-Q97": {
+    "topic": "Computer – VB.NET",
+    "correct": "✅ ശരിയുത്തരം: (A) Multiple Document Interface\n• MDI = Multiple Document Interface.\n• ഒരു പ്രധാന window-നുള്ളിൽ പല document window തുറക്കാം.\n• പ്രധാന window parent, ഉള്ളിലുള്ളവ child.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: M–Multiple | D–Document | I–Interface\n• MDI-യും SDI-യും:\n1. MDI – Multiple Document Interface; പല document ഒരു window-യിൽ\n2. SDI – Single Document Interface; ഒരു window-യിൽ ഒരു document",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Multiple Design Interface — D എന്നത് Design അല്ല.\n• 🪤 PSC Trap: Form design ചെയ്യുന്ന VB ഓർമ്മ വരും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Manipulated Document Interface — M എന്നത് Manipulated അല്ല.\n• 🪤 PSC Trap: രണ്ടു വാക്കു ശരിയായതിനാൽ.\n\n• (D) Menu Design Interface — M എന്നത് Menu അല്ല.\n• 🪤 PSC Trap: MDI form-ൽ menu ഉള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഒരു മേശ, പല document' – Multiple Document.\n• PSC strategy: വിപരീതം SDI = Single Document. Single-നു വിപരീതം Multiple എന്ന് ഓർത്താൽ മതി."
+  },
+  "61-2022-M-Q91": {
+    "topic": "Computer – OOP Concepts",
+    "correct": "✅ ശരിയുത്തരം: (C) Dynamic binding\n• Dynamic binding-ൽ ഏതു code പ്രവർത്തിക്കണമെന്ന് run-time-ൽ തീരുമാനിക്കുന്നു.\n• Late binding എന്നും പറയുന്നു.\n• C++-ൽ virtual function വഴി സാധ്യമാകുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Dynamic = Run-time | Static = Compile-time\n• ⭐ PSC ആവർത്തനം: Function overloading polymorphism ആണെന്ന് 120/2022 E-ൽ.\n• Binding തരങ്ങൾ:\n1. Static (early) binding – compile-time; function overloading\n2. Dynamic (late) binding – run-time; virtual function",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Polymorphism — ഒരേ പേരിനു പല രൂപം; dynamic binding ഇതിന്റെ ഒരു വഴി മാത്രം.\n• 🪤 PSC Trap: Run-time polymorphism എന്ന പ്രയോഗം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Inheritance — Class-ന്റെ ഗുണങ്ങൾ കൈമാറൽ.\n• 🪤 PSC Trap: Virtual function inheritance-നൊപ്പം വരുന്നതിനാൽ.\n\n• (D) Data abstraction — ആവശ്യമുള്ളതു മാത്രം കാണിക്കൽ.\n• 🪤 PSC Trap: \"not known\" എന്നാൽ മറച്ചത് എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Dynamic = അപ്പോൾ തോന്നുന്നത്' – ഓടുമ്പോൾ തീരുമാനം.\n• PSC strategy: \"until run-time\" എന്നു കണ്ടാൽ dynamic binding. Function call-നെ code-മായി ചേർക്കുന്നതാണു binding."
+  },
+  "61-2022-M-Q92": {
+    "topic": "Computer – C++ Basics",
+    "correct": "✅ ശരിയുത്തരം: (D) Public\n• Member function സാധാരണ public ആയി declare ചെയ്യുന്നു.\n• Data private, function public – ഇതാണു പതിവ്.\n• പുറത്തു നിന്നു data-യിൽ എത്താനുള്ള വഴി public function ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Data = Private | Function = Public\n• ⭐ PSC ആവർത്തനം: Constructor public ആണെന്ന് 106/2022 M-ൽ; private, public എന്നിവ 119/2025 M-ൽ.\n• Access specifier-കൾ:\n1. Public – എവിടെ നിന്നും ഉപയോഗിക്കാം\n2. Private – അതേ class-നുള്ളിൽ മാത്രം\n3. Protected – അതേ class-ലും derived class-ലും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Inline — Code വിളിക്കുന്നിടത്തു വയ്ക്കുന്ന function; access തരമല്ല.\n• 🪤 PSC Trap: Class-നുള്ളിൽ എഴുതിയ function inline ആകാറുള്ളതിനാൽ.\n\n• (B) Nested — ഒന്നിനുള്ളിൽ മറ്റൊന്ന് എന്ന ആശയം; access തരമല്ല.\n• 🪤 PSC Trap: സാങ്കേതിക വാക്ക്.\n\n• (C) Private — സാധാരണ data member-കളാണു private.\n• 🪤 PSC Trap: Data-യും function-ഉം മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ATM: പണം private, button public.'\n• PSC strategy: \"usually\" എന്ന വാക്കു നോക്കൂ; പതിവു രീതിയാണു ചോദ്യം. Function പുറത്തുള്ളവർക്കു വിളിക്കാനുള്ളതാണ്."
+  },
+  "61-2022-M-Q93": {
+    "topic": "Computer – VB.NET",
+    "correct": "✅ ശരിയുത്തരം: (C) Form properties\n• Form properties കാണിക്കുന്നതു Properties window ആണ്.\n• Solution Explorer project-ലെ file-കളും reference-കളും കാണിക്കുന്നു.\n• അതിനാൽ form properties അവിടെ കാണില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Solution Explorer = File-കൾ | Properties window = ഗുണങ്ങൾ\n• VB.NET window-കൾ:\n1. Solution Explorer – project-ലെ file-കൾ\n2. Properties window – control-ന്റെ നിറം, പേര്, വലുപ്പം\n3. Toolbox – form-ൽ വയ്ക്കാനുള്ള control-കൾ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Form file — Form file Solution Explorer-ൽ കാണാം.\n• 🪤 PSC Trap: Form എന്ന വാക്ക് C-യിലും ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Reference folder — Reference-കൾ Solution Explorer-ൽ കാണാം.\n• 🪤 PSC Trap: അധികം ശ്രദ്ധിക്കാത്ത folder.\n\n• (D) Assemble file — Assembly വിവരങ്ങളുള്ള file; project-ന്റെ ഭാഗം.\n• 🪤 PSC Trap: അപരിചിതമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Explorer file തിരയും, Properties സ്വഭാവം പറയും.'\n• PSC strategy: Properties എന്ന വാക്കിനു സ്വന്തം window ഉണ്ട്. \"doesn't\" ശ്രദ്ധിച്ചാൽ C ഉറപ്പ്."
+  },
+  "61-2022-M-Q94": {
+    "topic": "Computer – VB.NET",
+    "correct": "✅ ശരിയുത്തരം: (D) Form\n• CancelButton Form-ന്റെ property ആണ്.\n• Esc key അമർത്തിയാൽ ഏതു button പ്രവർത്തിക്കണമെന്ന് ഇതു നിശ്ചയിക്കുന്നു.\n• Enter key-ക്കു സമാനമായി AcceptButton ഉണ്ട്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Esc = CancelButton | Enter = AcceptButton | രണ്ടും Form-ന്റേത്\n• ⭐ PSC ആവർത്തനം: Form അടയ്ക്കാനുള്ള Me.Close( ) 120/2022 E-ൽ.\n• Form-ന്റെ property-കൾ:\n1. CancelButton – Esc key\n2. AcceptButton – Enter key\n3. Text – form-ന്റെ തലക്കെട്ട്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Label — എഴുത്തു കാണിക്കാനുള്ള control.\n• 🪤 PSC Trap: എല്ലാ form-ലും കാണുന്നതിനാൽ.\n\n• (B) TextBox — User-ന് type ചെയ്യാനുള്ള control.\n• 🪤 PSC Trap: Enter, Esc അമർത്തുന്നത് ഇവിടെയായതിനാൽ.\n\n• (C) Button — Button തിരഞ്ഞെടുക്കപ്പെടുന്നു; പക്ഷേ property form-ന്റേതാണ്.\n• 🪤 PSC Trap: പേരിൽ തന്നെ Button ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Form ആണു യജമാനൻ' – ഏതു button Esc-നു വേണമെന്ന് അയാൾ പറയും.\n• PSC strategy: പേരു കണ്ട് Button എന്ന് അടയാളപ്പെടുത്തരുത്. Form-നു മുഴുവൻ ബാധകമായ ക്രമീകരണമാണിത്."
+  },
+  "26-2022-M-Q53": {
+    "topic": "Computer – Language Translators",
+    "correct": "✅ ശരിയുത്തരം: (A) ഇൻറ്റർപ്രെറ്റർ\n• വരിവരിയായി മൊഴിമാറ്റം നടത്തുന്നത് interpreter ആണ്.\n• ഒരു വരി മാറ്റി, പ്രവർത്തിപ്പിച്ച്, അടുത്ത വരിയിലേക്ക്.\n• തെറ്റു കണ്ടാൽ ആ വരിയിൽ നിൽക്കും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: വരിവരിയായി = Interpreter | മുഴുവനായി = Compiler\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 71/2024 E-ൽ; Perl interpreted ഭാഷയെന്ന് 63/2019 E-ൽ.\n• Translator തരങ്ങൾ:\n1. Compiler – program മുഴുവൻ ഒന്നിച്ചു machine code ആക്കുന്നു\n2. Interpreter – ഓരോ വരിയായി പരിഭാഷപ്പെടുത്തി പ്രവർത്തിപ്പിക്കുന്നു\n3. Assembler – assembly language machine code ആക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) കംപൈലർ — Program മുഴുവൻ ഒന്നിച്ചാണു മാറ്റുന്നത്.\n• 🪤 PSC Trap: ഇതും high level-നെ machine code ആക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) അസ്സെംബ്ലർ — Assembly language ആണു മാറ്റുന്നത്; high level അല്ല.\n• 🪤 PSC Trap: Translator കുടുംബത്തിലെ പേര്.\n\n• (D) ഡീഫ്രാഗ്മെൻഡെർ — Disk-ലെ ചിതറിയ file ഭാഗങ്ങൾ അടുക്കുന്ന utility software.\n• 🪤 PSC Trap: നീണ്ട സാങ്കേതിക പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Interpreter = തത്സമയ പരിഭാഷകൻ' – ഓരോ വാചകവും അപ്പോൾ തന്നെ.\n• PSC strategy: \"line by line\", \"വരിവരിയായി\" എന്നു കണ്ടാൽ interpreter. Guaranteed mark!"
   }
 }
