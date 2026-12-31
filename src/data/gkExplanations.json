@@ -16973,5 +16973,110 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Reader = വായിക്കും | Pointing = ചൂണ്ടും\n• ⭐ PSC ആവർത്തനം: pointing അല്ലാത്തത് 133/2022 M-ലും; pointing device 88/2026 M, 122/2024 M എന്നിവയിൽ.\n• Pointing devices:\n1. Mouse – മേശപ്പുറത്തു നീക്കുന്നത്\n2. Trackball – മുകളിലെ പന്ത് ഉരുട്ടുന്നത്\n3. Joystick – തണ്ട് ചലിപ്പിക്കുന്നത്; games-ൽ\n4. Touch screen – വിരൽ കൊണ്ടു തൊടുന്നത്\n5. Light pen – screen-ൽ ചൂണ്ടുന്ന പേന",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) മൗസ് — ഏറ്റവും സാധാരണമായ pointing device.\n• 🪤 PSC Trap: \"അല്ലാത്തത്\" എന്നതു വിട്ടുപോയാൽ.\n\n• (B) ടച്ച് സ്ക്രീൻ — തൊട്ടു സ്ഥാനം കാണിക്കുന്ന pointing device.\n• 🪤 PSC Trap: Screen എന്ന വാക്കു കണ്ടാൽ output മാത്രമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ജോയ് സ്റ്റിക്ക് — തണ്ട് ചലിപ്പിച്ചു pointer നീക്കുന്നു; pointing device.\n• 🪤 PSC Trap: Games-നു മാത്രമെന്ന ധാരണ.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Reader വായിക്കും, ചൂണ്ടില്ല.'\n• PSC strategy: നാലും input വിഭാഗത്തിൽ വരും; അതിനാൽ input / output നോക്കരുത്, ചൂണ്ടുന്നോ എന്നു മാത്രം നോക്കൂ."
+  },
+  "102-2025-M-Q60": {
+    "topic": "Computer – Output Devices",
+    "correct": "✅ ശരിയുത്തരം: (B) പ്രിന്റർ\n• കടലാസിൽ അച്ചടിച്ചു കിട്ടുന്ന output ആണു hard copy.\n• അതു തരുന്നത് പ്രിന്റർ.\n• Screen-ൽ കാണുന്നത് soft copy; തൊടാൻ കഴിയില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Hard copy = കടലാസിൽ | Soft copy = Screen-ൽ\n• ⭐ PSC ആവർത്തനം: Hard copy എന്താണെന്ന് 54/2017 E, 18/2017/OL എന്നിവയിലും.\n• Output രണ്ടു തരം:\n1. Hard copy – Printer, Plotter\n2. Soft copy – Monitor, Speaker",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) മോണിറ്റർ — Output തന്നെ; പക്ഷേ screen-ൽ കാണുന്ന soft copy.\n• 🪤 PSC Trap: Output device എന്നു മാത്രം നോക്കിയാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) സ്പീക്കർ — ശബ്ദമായി കേൾപ്പിക്കുന്ന output device; കടലാസിൽ ഒന്നും തരില്ല.\n• 🪤 PSC Trap: ഇതും output ആണല്ലോ എന്ന ചിന്ത.\n\n• (D) കീബോർഡ് — വിവരം computer-ലേക്കു നൽകുന്ന input device.\n• 🪤 PSC Trap: \"ഹാർഡ്\" എന്ന വാക്കു കണ്ടു hardware എന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Hard = കയ്യിൽ പിടിക്കാം' – കടലാസ് പിടിക്കാം, screen-ലെ ചിത്രം പിടിക്കാനാവില്ല.\n• PSC strategy: മൂന്ന് output devices ഉണ്ട്; \"ഹാർഡ് കോപ്പി\" എന്ന വാക്കാണ് ഉത്തരം തീരുമാനിക്കുന്നത്."
+  },
+  "135-2024-M-Q60": {
+    "topic": "Computer – Printers and Plotters",
+    "correct": "✅ ശരിയുത്തരം: (A) ഡോട്മെട്രിക്സ് പ്രിന്റർ\n• ഡോട്മെട്രിക്സ് പ്രിന്റർ ribbon-ൽ അടിച്ചാണു അച്ചടിക്കുന്നത്; അതിനാൽ impact printer.\n• ആ അടിയുടെ മർദ്ദം താഴെ വച്ച കടലാസിലേക്കും എത്തും.\n• അതുകൊണ്ടു carbon പകർപ്പുകൾ ഒരുമിച്ചു കിട്ടുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Carbon copy = അടി വേണം = Impact = Dot matrix\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 52/2023 M, 182/2026/OL എന്നിവയിലും; കാരണം 6/2023/OL-ൽ.\n• Printer രണ്ടു തരം:\n1. Impact – Dot matrix, Daisy wheel, Line printer\n2. Non-impact – Inkjet, Laser, Thermal",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ഇൻക്ജെറ്റ് പ്രിന്റർ — മഷിത്തുള്ളികൾ തെറിപ്പിക്കുന്നു; കടലാസിൽ അടിക്കുന്നില്ല.\n• 🪤 PSC Trap: വീടുകളിൽ കൂടുതലായി കാണുന്ന printer.\n\n• (C) ലേസർ പ്രിന്റർ — Laser-ഉം toner-ഉം ഉപയോഗിക്കുന്നു; മർദ്ദം കൊണ്ടു പകർപ്പെടുക്കാൻ കഴിയില്ല.\n• 🪤 PSC Trap: ഏറ്റവും മികച്ച printer എല്ലാം ചെയ്യുമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) തെർമൽ പ്രിന്റർ — ചൂടു കൊണ്ടാണു അച്ചടിക്കുന്നത്; അടിയില്ല.\n• 🪤 PSC Trap: ബിൽ അച്ചടിക്കുന്നതിനാൽ പകർപ്പും തരുമെന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പേന അമർത്തി എഴുതിയാൽ carbon-ൽ പതിയും' – അമർത്തുന്ന printer dot matrix.\n• PSC strategy: Carbon എന്നു കണ്ടാൽ impact printer തിരയൂ. നാലിൽ impact ഒന്നേയുള്ളൂ. Guaranteed mark!"
+  },
+  "128-2024-M-Q59": {
+    "topic": "Computer – Output Devices",
+    "correct": "✅ ശരിയുത്തരം: (D) മൈക്രോഫോൺ\n• മൈക്രോഫോൺ ശബ്ദം computer-ലേക്കു നൽകുന്നു; അതിനാൽ input device.\n• ഹെഡ്ഫോണും സ്പീക്കറും ശബ്ദം പുറത്തു കേൾപ്പിക്കുന്നു.\n• സൗണ്ട് കാർഡ് digital വിവരത്തെ ശബ്ദമാക്കി speaker-ലേക്കു നൽകുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Mic = ശബ്ദം അകത്തേക്ക് | Speaker = ശബ്ദം പുറത്തേക്ക്\n• ⭐ PSC ആവർത്തനം: output അല്ലാത്തത് 102/2024 M, 83/2018 E എന്നിവയിലും.\n• Output / Input:\n1. Output – Monitor, Printer, Plotter, Speaker, Headphone\n2. Input – Keyboard, Mouse, Scanner, Microphone, Light pen\n3. രണ്ടും – Touch screen",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഹെഡ്ഫോൺ — ശബ്ദം ചെവിയിൽ കേൾപ്പിക്കുന്ന output device.\n• 🪤 PSC Trap: Mic ഉള്ള headset-മായി മാറിപ്പോകും.\n\n• (B) സ്പീക്കർ — ശബ്ദം പുറത്തു കേൾപ്പിക്കുന്ന output device.\n• 🪤 PSC Trap: \"പെടാത്തത്\" എന്നതു വിട്ടുപോയാൽ.\n\n• (C) സൌണ്ട് കാർഡ് — ശബ്ദത്തിന്റെ input-ഉം output-ഉം കൈകാര്യം ചെയ്യുന്നു; output ഭാഗം ഉള്ളതിനാൽ PSC ഇതിനെ ഒഴിവാക്കിയില്ല.\n• 🪤 PSC Trap: പുറത്തു കാണാത്ത card ആയതിനാൽ output അല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Mic-ൽ നമ്മൾ പറയും, Speaker നമ്മോടു പറയും.'\n• PSC strategy: സംശയമുള്ള സൗണ്ട് കാർഡിൽ കുടുങ്ങരുത്; ഉറപ്പായും input ആയത് മൈക്രോഫോൺ ആണ്."
+  },
+  "108-2024-M-Q12": {
+    "topic": "Computer – Output Devices",
+    "correct": "✅ ശരിയുത്തരം: (D) Printer\n• Printer വിവരം കടലാസിൽ അച്ചടിച്ചു തരുന്ന output device ആണ്.\n• അതു തരുന്നതിനെ hard copy എന്നു പറയും.\n• ബാക്കി മൂന്നും computer-ലേക്കു വിവരം നൽകുന്ന input devices.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Printer = Output = Hard copy\n• ⭐ PSC ആവർത്തനം: Printer ഉത്തരമായി 6/2023/OL, 13/2017/OL എന്നിവയിലും.\n• Output / Input:\n1. Output – Monitor, Printer, Plotter, Speaker, Headphone\n2. Input – Keyboard, Mouse, Scanner, Microphone, Light pen\n3. രണ്ടും – Touch screen",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Keyboard — അക്ഷരങ്ങളും അക്കങ്ങളും നൽകുന്ന input device.\n• 🪤 PSC Trap: ഏറ്റവും പരിചയമുള്ള ഉപകരണം.\n\n• (B) Mouse — Pointer നീക്കുന്ന input device.\n• 🪤 PSC Trap: Screen-ൽ മാറ്റം കാണുന്നതിനാൽ output എന്നു തോന്നും.\n\n• (C) Light pen — Screen-ൽ ചൂണ്ടാൻ ഉപയോഗിക്കുന്ന input device.\n• 🪤 PSC Trap: Light എന്ന വാക്കു കണ്ടാൽ പ്രകാശം പുറത്തു തരുമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Print എടുത്തു' എന്നല്ലേ പറയാറ് – computer-ൽ നിന്നു പുറത്തെടുക്കുന്നത് output.\n• PSC strategy: ഓരോന്നിനും ചോദിക്കൂ: വിവരം അകത്തേക്കോ പുറത്തേക്കോ? പുറത്തേക്ക് ഒന്നേയുള്ളൂ."
+  },
+  "108-2024-M-Q17": {
+    "topic": "Computer – Printers and Plotters",
+    "correct": "✅ ശരിയുത്തരം: (B) Dots Per Inch\n• DPI = Dots Per Inch.\n• ഒരു inch-ൽ എത്ര മഷിക്കുത്തുകൾ അച്ചടിക്കുന്നു എന്ന് ഇതു പറയുന്നു.\n• DPI കൂടുമ്പോൾ അച്ചടിയുടെ വ്യക്തത കൂടും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: D–Dots | P–Per | I–Inch\n• ⭐ PSC ആവർത്തനം: dpi ഒരു ഓപ്ഷനായി 4/2023 M-ൽ.\n• അളവുകൾ:\n1. Printer speed – ppm (pages per minute)\n2. Print resolution – dpi (dots per inch)\n3. Screen-ലെ pixel സാന്ദ്രത – PPI (pixels per inch)\n4. Refresh rate – Hz",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Dots Processing Inch — P എന്നത് Processing അല്ല, Per ആണ്.\n• 🪤 PSC Trap: Computer-മായി ബന്ധമുള്ള വാക്കായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Diagram Per Inch — D എന്നത് Diagram അല്ല, Dots ആണ്.\n• 🪤 PSC Trap: Per Inch ശരിയായതിനാൽ മുഴുവൻ ശരിയെന്നു തോന്നും.\n\n• (D) None of these — Dots Per Inch എന്ന ശരിയുത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: പൂർണ്ണരൂപം ഉറപ്പില്ലാത്തവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Dot dot dot… ഒരു inch-ൽ എത്ര dot?' – DPI.\n• PSC strategy: അളവുകളിൽ നടുവിലെ P മിക്കപ്പോഴും Per ആണ്: dpi, ppi, ppm. ഇത് ഓർത്തിരുന്നാൽ miss ആകില്ല."
+  },
+  "52-2023-M-Q31": {
+    "topic": "Computer – Printers and Plotters",
+    "correct": "✅ ശരിയുത്തരം: (A) ഡോട്ട് മാട്രിക്സ് പ്രിന്റർ\n• ഡോട്ട് മാട്രിക്സ് പ്രിന്റർ ചെറിയ pin-കൾ ribbon-ൽ അടിച്ച് അക്ഷരം ഉണ്ടാക്കുന്നു.\n• കടലാസിൽ അടിക്കുന്നതിനാൽ impact printer.\n• അടിയുടെ മർദ്ദം കൊണ്ടു carbon കോപ്പിയും കിട്ടും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Impact + Carbon copy = Dot matrix\n• ⭐ PSC ആവർത്തനം: 135/2024 M, 182/2026/OL എന്നിവയിൽ carbon copy; 26/2022 M, 83/2025 M എന്നിവയിൽ impact printer.\n• Printer രണ്ടു തരം:\n1. Impact – Dot matrix, Daisy wheel, Line printer\n2. Non-impact – Inkjet, Laser, Thermal",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ഇങ്ക്ജറ്റ് പ്രിന്റർ — മഷിത്തുള്ളികൾ തെറിപ്പിക്കുന്ന non-impact printer.\n• 🪤 PSC Trap: Ink ഉള്ളതിനാൽ കടലാസിൽ തൊടുമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ലേസർ പ്രിന്റർ — Toner ഉപയോഗിക്കുന്ന non-impact printer.\n• 🪤 PSC Trap: Photocopy പോലെ പ്രവർത്തിക്കുന്നതിനാൽ copy എന്ന വാക്കിൽ കുടുങ്ങും.\n\n• (D) തെർമൽ പ്രിന്റർ — ചൂടു കൊണ്ട് അച്ചടിക്കുന്ന non-impact printer.\n• 🪤 PSC Trap: അപരിചിതമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Dot matrix – ഡക് ഡക് ഡക്!' – ശബ്ദമുണ്ടെങ്കിൽ അടിയുണ്ട്; അടിയുണ്ടെങ്കിൽ impact.\n• PSC strategy: ഇംപാക്റ്റ്, കാർബൺ എന്നീ രണ്ടു സൂചനയും ഒരേ ഉത്തരത്തിലേക്കാണ്."
+  },
+  "42-2023-M-Q16": {
+    "topic": "Computer – Printers and Plotters",
+    "correct": "✅ ശരിയുത്തരം: (D) Plotter\n• Vector graphics വരകൾ കൊണ്ട് ഉണ്ടാക്കുന്ന ചിത്രങ്ങളാണ്.\n• Plotter പേന ചലിപ്പിച്ചു തുടർച്ചയായ വരകൾ വരയ്ക്കുന്നു.\n• Building plan, map, engineering drawing എന്നിവയ്ക്ക് ഉപയോഗിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Vector = വര = Plotter | Raster = കുത്ത് = Printer\n• ⭐ PSC ആവർത്തനം: Plotter graphics-നു മികച്ചതെന്ന് 29/2019 E-ൽ; output device ആയി 22/2022 M-ൽ.\n• Graphics രണ്ടു തരം:\n1. Vector – വരകളും രൂപങ്ങളും; വലുതാക്കിയാലും വ്യക്തത കുറയില്ല\n2. Raster – pixel / കുത്തുകൾ; വലുതാക്കിയാൽ വ്യക്തത കുറയും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Laser printer — കുത്തുകൾ ചേർത്തു ചിത്രം ഉണ്ടാക്കുന്ന raster രീതി.\n• 🪤 PSC Trap: High quality printer ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Teleprinter — ദൂരെ നിന്നു വരുന്ന text സന്ദേശം അച്ചടിക്കുന്നു; graphics-നുള്ളതല്ല.\n• 🪤 PSC Trap: പഴയ പേര് ആയതിനാൽ സംശയം.\n\n• (C) Thermal printer — ചൂടു കൊണ്ടു കുത്തുകളായി അച്ചടിക്കുന്നു.\n• 🪤 PSC Trap: അപരിചിതമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Vector-ൽ വര, Plotter-ൽ പേന' – വരയ്ക്കാൻ പേന വേണം.\n• PSC strategy: മൂന്ന് ഓപ്ഷന്റെ അവസാനം printer; വ്യത്യസ്തമായ Plotter ആണു vector-ന്റെ കൂട്ട്."
+  },
+  "38-2023-M-Q11": {
+    "topic": "Computer – Monitors and Display",
+    "correct": "✅ ശരിയുത്തരം: (D) Output Unit\n• VDU = Visual Display Unit, അതായത് monitor.\n• Computer തരുന്ന ഫലം screen-ൽ കാണിക്കുന്നു.\n• അതിനാൽ ഇത് output unit.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: VDU = Monitor = Output\n• ⭐ PSC ആവർത്തനം: VDU-ന്റെ പൂർണ്ണരൂപം 4/2020 E-ൽ; monitor-ന്റെ മറ്റൊരു പേരായി 54/2017 E-ൽ.\n• Computer-ന്റെ ഭാഗങ്ങൾ:\n1. Input unit – Keyboard, Mouse\n2. CPU – ALU, Control Unit\n3. Memory – RAM, ROM\n4. Output unit – VDU, Printer",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Input Unit — വിവരം അകത്തേക്കു നൽകുന്ന ഭാഗം; VDU കാണിക്കുക മാത്രം ചെയ്യുന്നു.\n• 🪤 PSC Trap: Keyboard-നൊപ്പം എപ്പോഴും കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Storage Unit — വിവരം സ്ഥിരമായി സൂക്ഷിക്കുന്ന ഭാഗം; ഉദാ: hard disk.\n• 🪤 PSC Trap: Unit എന്ന പൊതുവാക്ക്.\n\n• (C) Memory Unit — പ്രവർത്തിക്കുമ്പോൾ വിവരം വയ്ക്കുന്ന ഭാഗം; ഉദാ: RAM.\n• 🪤 PSC Trap: VDU, CPU പോലുള്ള ചുരുക്കെഴുത്തുകൾ കൂട്ടിക്കുഴയ്ക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Visual = കാണാൻ' – കാണാൻ തരുന്നത് output.\n• PSC strategy: ചുരുക്കെഴുത്തു വികസിപ്പിച്ചാൽ മതി: Display എന്നു കണ്ടാൽ output."
+  },
+  "38-2023-M-Q45": {
+    "topic": "Computer – Printers and Plotters",
+    "correct": "✅ ശരിയുത്തരം: (C) Laser Printer\n• നാലിലും മികച്ച ഗുണമേന്മ laser printer-ന്.\n• Laser കൊണ്ടു രൂപം ഉണ്ടാക്കി toner എന്ന പൊടിമഷി കടലാസിൽ പതിപ്പിക്കുന്നു.\n• വേഗവും വ്യക്തതയും കൂടുതൽ; ശബ്ദം കുറവ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: High quality + വേഗം = Laser printer\n• ⭐ PSC ആവർത്തനം: laser non-impact ആണെന്ന് 141/2021 M-ൽ; graphics-ന്റെ ഗുണമേന്മ 29/2019 E-ൽ.\n• Printer-ഉം മഷിയും:\n1. Laser – Toner\n2. Inkjet – ദ്രാവക മഷി\n3. Dot matrix – Ribbon\n4. Thermal – ചൂടറിയുന്ന പ്രത്യേക കടലാസ്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Dot matrix printer — Pin-കൾ അടിച്ചു കുത്തുകളായി അച്ചടിക്കുന്നു; ഗുണമേന്മ കുറവ്.\n• 🪤 PSC Trap: വ്യാപകമായി ഉപയോഗിച്ചിരുന്നതിനാൽ.\n\n• (B) Inkjet printer — നല്ല അച്ചടി തരും; എങ്കിലും PSC-യുടെ ഉത്തരം laser.\n• 🪤 PSC Trap: Colour photo ഓർമ്മ വരും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Line printer — ഒരു വരി മുഴുവൻ ഒരുമിച്ച് അച്ചടിക്കുന്ന impact printer; വേഗമാണു ഗുണം.\n• 🪤 PSC Trap: വേഗവും ഗുണമേന്മയും ഒന്നെന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Laser പോലെ കൃത്യം' – കൃത്യതയാണു ഗുണമേന്മ.\n• PSC strategy: Impact printers (A, D) ആദ്യം വെട്ടൂ. ബാക്കി രണ്ടിൽ high quality എന്നു കണ്ടാൽ laser."
+  },
+  "16-2023-M-Q12": {
+    "topic": "Computer – Monitors and Display",
+    "correct": "✅ ശരിയുത്തരം: (B) Organic Light Emitting Diode\n• OLED = Organic Light Emitting Diode.\n• Organic എന്നത് ഇതിൽ ഉപയോഗിക്കുന്ന ജൈവ സംയുക്തങ്ങളെ സൂചിപ്പിക്കുന്നു.\n• ഓരോ pixel-ഉം സ്വയം പ്രകാശിക്കുന്നതിനാൽ backlight വേണ്ട.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: O–Organic | L–Light | E–Emitting | D–Diode\n• Display പൂർണ്ണരൂപങ്ങൾ:\n1. LCD – Liquid Crystal Display\n2. LED – Light Emitting Diode\n3. OLED – Organic Light Emitting Diode\n4. CRT – Cathode Ray Tube",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Open Light Emitting Diode — O എന്നത് Open അല്ല.\n• 🪤 PSC Trap: Open source പോലുള്ള പ്രയോഗങ്ങൾ ഓർമ്മ വരും.\n\n• (C) Output Light Emitting Diode — O എന്നത് Output അല്ല.\n• 🪤 PSC Trap: Monitor ഒരു output device ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Original Light Emitting Diode — O എന്നത് Original അല്ല.\n• 🪤 PSC Trap: LED-യുടെ ആദ്യരൂപമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Organic പച്ചക്കറി പോലെ Organic LED' – O = Organic.\n• PSC strategy: നാലിലും Light Emitting Diode ഒന്നു തന്നെ; O എന്ന ഒറ്റ അക്ഷരത്തിനാണു മാർക്ക്."
+  },
+  "4-2023-M-Q11": {
+    "topic": "Computer – Printers and Plotters",
+    "correct": "✅ ശരിയുത്തരം: (B) Inkjet printer\n• Inkjet printer മഷിത്തുള്ളികൾ കടലാസിലേക്കു തെറിപ്പിക്കുന്നു.\n• Print head കടലാസിൽ അടിക്കുന്നില്ല; അതിനാൽ non-impact.\n• Laser, thermal printers-ഉം non-impact ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: അടിയില്ല = Non-impact\n• ⭐ PSC ആവർത്തനം: Non-impact 141/2021 M-ലും; impact 26/2022 M, 83/2025 M എന്നിവയിൽ.\n• Printer രണ്ടു തരം:\n1. Impact – Dot matrix, Daisy wheel, Line printer\n2. Non-impact – Inkjet, Laser, Thermal",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Dot-Matrix printer — Pin-കൾ ribbon-ൽ അടിക്കുന്ന impact printer.\n• 🪤 PSC Trap: Printer എന്നാൽ ആദ്യം ഓർക്കുന്ന പേര്.\n\n• (C) Daisy wheel printer — അക്ഷരങ്ങളുള്ള ചക്രം ribbon-ൽ അടിക്കുന്ന impact printer.\n• 🪤 PSC Trap: പൂവിന്റെ പേരു കേട്ടാൽ മൃദുവെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) All of these — Dot matrix-ഉം daisy wheel-ഉം impact ആയതിനാൽ ശരിയല്ല.\n• 🪤 PSC Trap: മൂന്നും printer ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'I-L-T' – Inkjet, Laser, Thermal: മൂന്നും non-impact.\n• PSC strategy: ഒരു ഓപ്ഷൻ impact എന്ന് ഉറപ്പായാൽ All of these ഉടൻ വെട്ടാം."
+  },
+  "4-2023-M-Q28": {
+    "topic": "Computer – Printers and Plotters",
+    "correct": "✅ ശരിയുത്തരം: (A) ppm\n• ppm = pages per minute.\n• ഒരു മിനിറ്റിൽ എത്ര page അച്ചടിക്കും എന്നതാണു printer-ന്റെ വേഗം.\n• dpi വേഗമല്ല, അച്ചടിയുടെ വ്യക്തതയാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ppm = വേഗം | dpi = വ്യക്തത\n• ⭐ PSC ആവർത്തനം: DPI-യുടെ പൂർണ്ണരൂപം 108/2024 M-ൽ.\n• അളവുകൾ:\n1. Printer speed – ppm (pages per minute)\n2. Print resolution – dpi (dots per inch)\n3. Screen-ലെ pixel സാന്ദ്രത – PPI (pixels per inch)\n4. Refresh rate – Hz",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) dpi — dots per inch; അച്ചടിയുടെ resolution.\n• 🪤 PSC Trap: Printer-മായി ബന്ധമുള്ള അളവു തന്നെ, പക്ഷേ വേഗമല്ല – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Hz — ആവൃത്തിയുടെ (frequency) അളവ്.\n• 🪤 PSC Trap: Processor-ന്റെ വേഗം GHz-ൽ പറയുന്നതിനാൽ.\n\n• (D) Megabytes — വിവരത്തിന്റെ അളവ്; ഉദാ: file size.\n• 🪤 PSC Trap: Computer-ൽ എപ്പോഴും കേൾക്കുന്ന അളവ്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ppm-ലെ m = minute' – മിനിറ്റുണ്ടെങ്കിൽ വേഗം.\n• PSC strategy: വേഗത്തിൽ സമയം ഉണ്ടാകണം. dpi-യിൽ inch മാത്രം; അതു വേഗമല്ല."
+  },
+  "4-2023-M-Q38": {
+    "topic": "Computer – Monitors and Display",
+    "correct": "✅ ശരിയുത്തരം: (B) Liquid Crystal Display\n• LCD = Liquid Crystal Display.\n• Liquid crystals സ്വയം പ്രകാശിക്കില്ല; പിന്നിൽ backlight വേണം.\n• Monitor, calculator, digital watch എന്നിവയിൽ കാണാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: L–Liquid | C–Crystal | D–Display\n• ⭐ PSC ആവർത്തനം: OLED-ന്റെ പൂർണ്ണരൂപം 16/2023 M-ൽ; VDU-ന്റേത് 4/2020 E-ൽ.\n• Display പൂർണ്ണരൂപങ്ങൾ:\n1. LCD – Liquid Crystal Display\n2. LED – Light Emitting Diode\n3. OLED – Organic Light Emitting Diode\n4. VDU – Visual Display Unit",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Light Crystal Display — L എന്നത് Light അല്ല, Liquid ആണ്.\n• 🪤 PSC Trap: LED-യിലെ L = Light ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Laser Crystal Display — L എന്നത് Laser അല്ല.\n• 🪤 PSC Trap: Laser printer ഓർമ്മ വരും.\n\n• (D) None of the above — Liquid Crystal Display എന്ന ശരിയുത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: പൂർണ്ണരൂപം ഉറപ്പില്ലാത്തവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'LCD-യിൽ C ഉണ്ട് – Crystal; അതിനൊപ്പം Liquid. LED-യിൽ E ഉണ്ട് – Emitting; അതിനൊപ്പം Light.'\n• PSC strategy: LCD-യും LED-യും ഒരുമിച്ചു പഠിക്കൂ; L മാറിപ്പോകുന്നതാണു സ്ഥിരം തെറ്റ്."
+  },
+  "133-2022-M-Q13": {
+    "topic": "Computer – Monitors and Display",
+    "correct": "✅ ശരിയുത്തരം: (D) PPI\n• PSC-യുടെ ഉത്തരം PPI = Pixels Per Inch.\n• ഒരു inch-ൽ എത്ര pixel ഉണ്ട് എന്ന് ഇതു പറയുന്നു.\n• PPI കൂടുമ്പോൾ ചിത്രം കൂടുതൽ വ്യക്തമാകും.\n• ആകെ pixel എണ്ണമായും resolution പറയാറുണ്ട്; ഉദാ: 1920 × 1080.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Screen = PPI | Printer = DPI\n• ⭐ PSC ആവർത്തനം: pixel എണ്ണമാണു resolution എന്ന് 141/2021 M-ൽ; ചിത്രത്തിന്റെ വ്യക്തത 48/2026 E-ൽ.\n• അളവുകൾ:\n1. Printer speed – ppm (pages per minute)\n2. Print resolution – dpi (dots per inch)\n3. Screen-ലെ pixel സാന്ദ്രത – PPI (pixels per inch)\n4. Refresh rate – Hz",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Hz — Monitor-ന്റെ refresh rate അളക്കുന്നത്; resolution അല്ല.\n• 🪤 PSC Trap: Monitor-ന്റെ വിവരങ്ങളിൽ Hz എപ്പോഴും കാണാം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Bytes — Memory-യുടെയും file-ന്റെയും അളവ്.\n• 🪤 PSC Trap: Computer-ലെ പൊതു അളവ്.\n\n• (C) Gigahertz — Processor-ന്റെ clock speed അളക്കുന്നത്.\n• 🪤 PSC Trap: വലിയ അളവായതിനാൽ ഗുണമേന്മയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'P for Pixel, P for Picture' – ചിത്രത്തിന്റെ വ്യക്തത PPI-ൽ.\n• PSC strategy: Hz-ഉം GHz-ഉം ആവൃത്തി; ഒരേ തരം രണ്ടും വെട്ടാം. Pixel ഉള്ളത് PPI മാത്രം."
+  },
+  "26-2022-M-Q52": {
+    "topic": "Computer – Printers and Plotters",
+    "correct": "✅ ശരിയുത്തരം: (D) ഡോട്ട് മാട്രിക്സ് പ്രിന്റർ\n• ഡോട്ട് മാട്രിക്സ് പ്രിന്ററിലെ pin-കൾ ribbon-ൽ അടിച്ച് അച്ചടിക്കുന്നു.\n• ഭൗതികമായി അടിക്കുന്നതിനാൽ impact printer.\n• ബാക്കി മൂന്നും കടലാസിൽ അടിക്കാത്ത non-impact printers.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Impact = അടി = Dot matrix\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 83/2025 M, 52/2023 M എന്നിവയിലും; non-impact 4/2023 M, 141/2021 M എന്നിവയിൽ.\n• Printer രണ്ടു തരം:\n1. Impact – Dot matrix, Daisy wheel, Line printer\n2. Non-impact – Inkjet, Laser, Thermal",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഇങ്ക്ജെറ്റ് പ്രിന്റർ — മഷിത്തുള്ളികൾ തെറിപ്പിക്കുന്ന non-impact printer.\n• 🪤 PSC Trap: Jet എന്ന വാക്കു ശക്തമായ അടിയെന്നു തോന്നിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ലേസർ പ്രിന്റർ — Laser-ഉം toner-ഉം ഉപയോഗിക്കുന്ന non-impact printer.\n• 🪤 PSC Trap: ഏറ്റവും പ്രശസ്തമായ printer ആയതിനാൽ.\n\n• (C) തെർമൽ പ്രിന്റർ — ചൂടു കൊണ്ട് അച്ചടിക്കുന്ന non-impact printer.\n• 🪤 PSC Trap: Head കടലാസിനോടു ചേരുന്നതിനാൽ അടിയെന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'I-L-T' (Inkjet, Laser, Thermal) = non-impact; ബാക്കിയുള്ളത് അടിക്കുന്നവൻ!\n• PSC strategy: I-L-T മൂന്നും ഓപ്ഷനിൽ കണ്ടാൽ impact ഉത്തരം dot matrix തന്നെ. ഒരിക്കലും miss ആകില്ല."
   }
 }
