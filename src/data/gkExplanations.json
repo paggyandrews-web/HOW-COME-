@@ -16812,5 +16812,166 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Ubuntu–OS | MySQL–DBMS | GIMP–Image | Impress–Slides\n• ⭐ PSC ആവർത്തനം: GIMP 82/2026 M, 114/2024 M, 79/2025 M എന്നിവയിലും.\n• തരവും ഉദാഹരണവും:\n1. OS – Ubuntu, Windows\n2. DBMS – MySQL, MS Access\n3. Image editor – GIMP, Photoshop\n4. Presentation – Impress, PowerPoint",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i)-(a), (ii)-(d), (iii)-(c), (iv)-(b) — നാലു ജോഡിയും തെറ്റ്.\n• 🪤 PSC Trap: പട്ടികയിലെ ആദ്യത്തേത് ആദ്യത്തേതിനോടു തന്നെ ചേർക്കുന്നവർക്ക്.\n\n• (B) (i)-(b), (ii)-(a), (iii)-(d), (iv)-(c) — ഉബുണ്ടുവും ജിംപും ശരി; ഇംപ്രസും MySQL-ഉം പരസ്പരം മാറി.\n• 🪤 PSC Trap: ആദ്യ ജോഡി ശരിയായതിനാൽ ബാക്കി നോക്കില്ല – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) (i)-(c), (ii)-(b), (iii)-(d), (iv)-(a) — ജിംപും ഇംപ്രസും ശരി; ഉബുണ്ടുവും MySQL-ഉം പരസ്പരം മാറി.\n• 🪤 PSC Trap: അവസാന രണ്ടു ജോഡികൾ ശരിയായതിനാൽ ഉറപ്പു തോന്നും.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'MySQL-ലെ SQL = database-ന്റെ ഭാഷ; GIMP-ലെ I = Image.'\n• PSC strategy: ഉബുണ്ടു = OS (i-b) എന്നതുകൊണ്ട് A, D വെട്ടാം; MySQL = DBMS എന്നതുകൊണ്ട് B-യും പോകും."
+  },
+  "88-2026-M-Q61": {
+    "topic": "Computer – Pointing Devices",
+    "correct": "✅ ശരിയുത്തരം: (B) ജോയ്സ്റ്റിക്ക്\n• Screen-ലെ pointer-നെ നീക്കാനും സ്ഥാനം ചൂണ്ടിക്കാണിക്കാനും സഹായിക്കുന്നവയാണ് pointing devices.\n• ജോയ്സ്റ്റിക്കിന്റെ തണ്ട് ചലിപ്പിക്കുന്ന ദിശയിലേക്കു pointer നീങ്ങുന്നു.\n• Computer games-ലാണ് ഇതു കൂടുതലായി ഉപയോഗിക്കുന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Pointing device = pointer നീക്കുന്ന input device\n• ⭐ PSC ആവർത്തനം: pointing device 122/2024 M, 136/2021 M, 133/2022 M എന്നിവയിലും.\n• Pointing devices:\n1. Mouse – മേശപ്പുറത്തു നീക്കുന്നത്\n2. Trackball – മുകളിലെ പന്ത് ഉരുട്ടുന്നത്\n3. Joystick – തണ്ട് ചലിപ്പിക്കുന്നത്; games-ൽ\n4. Touch screen – വിരൽ കൊണ്ടു തൊടുന്നത്\n5. Light pen – screen-ൽ ചൂണ്ടുന്ന പേന",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) വെബ്ക്യാം — ദൃശ്യം computer-ലേക്കു നൽകുന്ന input device; pointer നീക്കില്ല.\n• 🪤 PSC Trap: Input ആണ് എന്നതുകൊണ്ടു മാത്രം ശരിയെന്നു തോന്നും.\n\n• (C) മൈക്രോഫോൺ — ശബ്ദം computer-ലേക്കു നൽകുന്ന input device.\n• 🪤 PSC Trap: ഇതും input തന്നെ; \"പോയിന്റിങ്ങ്\" എന്ന വാക്കു വിട്ടുപോയാൽ വീഴും.\n\n• (D) സ്കാനർ — കടലാസിലെ ചിത്രവും എഴുത്തും digital ആക്കുന്ന input device.\n• 🪤 PSC Trap: ഏറ്റവും പരിചയമുള്ള input device ആയതുകൊണ്ട് – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Stick പിടിച്ചു തിരിച്ചാൽ pointer കൂടെ പോരും' – Joystick.\n• PSC strategy: നാലും input devices ആണ്. അതിനാൽ \"പോയിന്റിങ്ങ്\" എന്ന വാക്കിലാണു മാർക്ക്."
+  },
+  "173-2025-M-Q19": {
+    "topic": "Computer – MICR, OCR and OMR",
+    "correct": "✅ ശരിയുത്തരം: (A) MICR\n• MICR = Magnetic Ink Character Recognition.\n• Cheque-ന്റെ താഴെയുള്ള അക്കങ്ങൾ കാന്തിക മഷിയിലാണ് അച്ചടിക്കുന്നത്; MICR reader അതു വായിക്കുന്നു.\n• അതുകൊണ്ടു cheque വേഗത്തിലും കൃത്യമായും തരംതിരിക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Magnetic ink + Bank cheque = MICR\n• ⭐ PSC ആവർത്തനം: Cheque–MICR ബന്ധം 116/2024 M, 141/2021 M എന്നിവയിലും; പൂർണ്ണരൂപം 40/2023 M-ൽ.\n• വായിക്കുന്ന ഉപകരണങ്ങൾ:\n1. MICR – കാന്തിക മഷിയിലെ അക്ഷരങ്ങൾ; bank cheque\n2. OCR – അച്ചടിച്ച അക്ഷരങ്ങൾ editable text ആക്കാൻ\n3. OMR – കറുപ്പിച്ച bubble; PSC ഉത്തരക്കടലാസ്\n4. Barcode reader – വരകളുള്ള code; കടകളിലെ സാധനങ്ങൾ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) OCR — അച്ചടിച്ച അക്ഷരങ്ങൾ പ്രകാശം ഉപയോഗിച്ചു തിരിച്ചറിയുന്നു; കാന്തിക മഷി വേണ്ട.\n• 🪤 PSC Trap: MICR-ലും OCR-ലും \"Character Recognition\" ഉണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) OMR — കറുപ്പിച്ച bubble-കളും അടയാളങ്ങളും വായിക്കുന്നു.\n• 🪤 PSC Trap: മൂന്നക്ഷരമുള്ള സമാന ചുരുക്കെഴുത്ത്.\n\n• (D) SCANNER — കടലാസിന്റെ ചിത്രം പകർത്തുന്ന പൊതു ഉപകരണം.\n• 🪤 PSC Trap: Cheque-ഉം scan ചെയ്യുമല്ലോ എന്ന ചിന്ത.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'M for Magnetic, M for Money' – പണവുമായി ബന്ധമുള്ളതു MICR.\n• PSC strategy: Magnetic ink അല്ലെങ്കിൽ cheque എന്നു കണ്ടാൽ നേരെ MICR. Guaranteed mark!"
+  },
+  "149-2025-M-Q59": {
+    "topic": "Computer – Barcode, QR Code and Biometric",
+    "correct": "✅ ശരിയുത്തരം: (B) QR കോഡ് റീഡർ\n• QR = Quick Response.\n• QR code ദ്വിമാനമാണ് (2D): നീളത്തിലും കുത്തനെയും വിവരം സൂക്ഷിക്കുന്നു.\n• സാധാരണ barcode-ൽ വിവരം ഒരു ദിശയിൽ മാത്രം (1D).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Barcode = 1D വരകൾ | QR code = 2D ചതുരങ്ങൾ\n• Code-കളും വായിക്കുന്ന ഉപകരണവും:\n1. 1D code – Barcode reader\n2. 2D code – QR code reader\n3. കാന്തിക മഷി – MICR\n4. അച്ചടിച്ച അക്ഷരം – OCR",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ബാർകോഡ് റീഡർ — കറുത്ത വരകളുള്ള ഏകമാന (1D) code വായിക്കുന്നു.\n• 🪤 PSC Trap: സാധനങ്ങളിലെ code എന്നു കണ്ടാൽ ആദ്യം ഓർക്കുക barcode ആണ് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) MICR — Bank cheque-ലെ കാന്തിക മഷിയിലുള്ള അക്ഷരങ്ങൾ വായിക്കുന്നു.\n• 🪤 PSC Trap: Code വായിക്കുന്ന ഉപകരണം എന്ന സാമ്യം.\n\n• (D) OCR — അച്ചടിച്ച അക്ഷരങ്ങളെ text ആക്കുന്നു.\n• 🪤 PSC Trap: Scan എന്ന വാക്കു കണ്ടാൽ തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Bar ഒരു വര – 1D; QR ഒരു ചതുരം – 2D.'\n• PSC strategy: \"ദ്വിമാന\" എന്ന ഒറ്റ വാക്കാണു barcode-നെയും QR-നെയും വേർതിരിക്കുന്നത്."
+  },
+  "54-2025-M-Q59": {
+    "topic": "Computer – Input Devices",
+    "correct": "✅ ശരിയുത്തരം: (A) (ii), (iii), (iv)\n• (ii) ശരി: RAM volatile memory ആണ്; വൈദ്യുതി പോയാൽ വിവരം നഷ്ടമാകും.\n• (iii) ശരി: OpenOffice Base ഒരു database software ആണ്.\n• (iv) ശരി: MICR ഒരു input device ആണ്.\n• (i), (v) തെറ്റ്: Plotter output device; Windows ഒരു operating system, അതായത് system software.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Plotter = Output | Windows = System software\n• ⭐ PSC ആവർത്തനം: Plotter input അല്ല എന്ന ആശയം 112/2024 M, 84/2022 M, 16/2023 M എന്നിവയിലും.\n• പട്ടിക ശരിയാക്കിയാൽ:\n1. Plotter – Output device\n2. RAM – Volatile memory\n3. OpenOffice Base – Database software\n4. MICR – Input device\n5. Microsoft Windows – System software",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) (ii), (iii), (v) — (v) തെറ്റാണ്; (iv) വിട്ടുപോയി.\n• 🪤 PSC Trap: Windows എപ്പോഴും ഉപയോഗിക്കുന്നതിനാൽ application എന്നു തോന്നും.\n\n• (C) (i), (ii), (iii) — (i) തെറ്റാണ്; plotter വരച്ചു പുറത്തു തരുന്ന output device.\n• 🪤 PSC Trap: Plotter-നെ input എന്നു തെറ്റിദ്ധരിക്കുന്നവർക്ക്.\n\n• (D) (ii), (iii), (iv), (v) — (ii), (iii), (iv) ശരി; കൂടെ തെറ്റായ (v) ചേർത്തിരിക്കുന്നു.\n• 🪤 PSC Trap: ശരിയായ മൂന്നും ഇതിലുണ്ട് – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Plotter plot ചെയ്തു പുറത്തു തരും' – Output.\n• PSC strategy: തെറ്റെന്ന് ഉറപ്പുള്ള (v) ആദ്യം വെട്ടൂ: B, D പോകും. (i) വെട്ടിയാൽ C-യും പോകും."
+  },
+  "32-2025-M-Q63": {
+    "topic": "Computer – Input Devices",
+    "correct": "✅ ശരിയുത്തരം: (D) സ്കാനർ\n• കടലാസിലെ ചിത്രവും എഴുത്തും digital രൂപത്തിൽ computer-ലേക്കു നൽകുന്നത് സ്കാനർ.\n• വിവരം അകത്തേക്കു പോകുന്നതിനാൽ input device.\n• ബാക്കി മൂന്നും computer-ൽ നിന്നു വിവരം പുറത്തു തരുന്നവ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: അകത്തേക്ക് = Input | പുറത്തേക്ക് = Output\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 141/2021 M-ൽ; സ്കാനർ ഉത്തരമായി 34/2023 M, 47/2024 E എന്നിവയിലും.\n• Input / Output:\n1. Input – Keyboard, Mouse, Scanner, Microphone\n2. Output – Monitor, Printer, Plotter, Speaker\n3. രണ്ടും – Touch screen",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) പ്രിന്റർ — വിവരം കടലാസിൽ അച്ചടിച്ചു തരുന്ന output device.\n• 🪤 PSC Trap: സ്കാനറും പ്രിന്ററും ഒരേ യന്ത്രത്തിൽ കാണാറുണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) പ്ലോട്ടർ — വലിയ drawing-കളും map-കളും വരച്ചു തരുന്ന output device.\n• 🪤 PSC Trap: അധികം പരിചയമില്ലാത്ത പേര്.\n\n• (C) സ്പീക്കർ — ശബ്ദം പുറത്തു കേൾപ്പിക്കുന്ന output device.\n• 🪤 PSC Trap: ശബ്ദം നൽകുന്ന microphone-മായി മാറിപ്പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Scanner അകത്തേക്ക് എടുക്കും, Printer പുറത്തേക്കു കൊടുക്കും.'\n• PSC strategy: ഓരോ ഉപകരണത്തിനും ചോദിക്കൂ: വിവരം computer-ലേക്കു പോകുന്നോ, പുറത്തേക്കു വരുന്നോ?"
+  },
+  "122-2024-M-Q62": {
+    "topic": "Computer – Pointing Devices",
+    "correct": "✅ ശരിയുത്തരം: (B) മൗസ്\n• Mouse നീക്കുമ്പോൾ screen-ലെ pointer-ഉം നീങ്ങുന്നു; അതിനാൽ pointing device.\n• Click ചെയ്തു തിരഞ്ഞെടുക്കാനും drag ചെയ്തു നീക്കാനും കഴിയും.\n• ഏറ്റവും സാധാരണമായ pointing device ഇതാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Mouse = Pointing + Input\n• ⭐ PSC ആവർത്തനം: pointing device ചോദ്യം 88/2026 M, 136/2021 M, 133/2022 M എന്നിവയിലും.\n• Pointing devices:\n1. Mouse – മേശപ്പുറത്തു നീക്കുന്നത്\n2. Trackball – മുകളിലെ പന്ത് ഉരുട്ടുന്നത്\n3. Joystick – തണ്ട് ചലിപ്പിക്കുന്നത്; games-ൽ\n4. Touch screen – വിരൽ കൊണ്ടു തൊടുന്നത്\n5. Light pen – screen-ൽ ചൂണ്ടുന്ന പേന",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) കീ ബോർഡ് — അക്ഷരങ്ങളും അക്കങ്ങളും type ചെയ്തു നൽകുന്ന input device.\n• 🪤 PSC Trap: Mouse-നൊപ്പം എപ്പോഴും കാണുന്ന ഉപകരണം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) സ്കാനർ — കടലാസിലെ വിവരം digital ആക്കുന്നു; pointer നീക്കില്ല.\n• 🪤 PSC Trap: Input ആണ് എന്ന പകുതി ശരി.\n\n• (D) OMR — കറുപ്പിച്ച bubble-കൾ വായിക്കുന്ന input device.\n• 🪤 PSC Trap: ചുരുക്കെഴുത്തു കണ്ടാൽ പ്രത്യേക ഉപകരണമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Mouse-ന്റെ വാല് പിടിച്ചാൽ pointer ഓടും!'\n• PSC strategy: Pointing എന്നു ചോദിച്ചാൽ screen-ൽ ചൂണ്ടാൻ പറ്റുന്നതേത് എന്നു മാത്രം നോക്കൂ."
+  },
+  "116-2024-M-Q14": {
+    "topic": "Computer – MICR, OCR and OMR",
+    "correct": "✅ ശരിയുത്തരം: (C) MICR\n• Bank-കൾ cheque തരംതിരിക്കാൻ MICR സാങ്കേതികവിദ്യ ഉപയോഗിക്കുന്നു.\n• Cheque-ന്റെ താഴെ കാന്തിക മഷിയിൽ അച്ചടിച്ച അക്കങ്ങൾ യന്ത്രം വായിക്കുന്നു.\n• മഷിക്കു മുകളിൽ പാടോ ഒപ്പോ വീണാലും വായിക്കാൻ കഴിയുന്നതാണു ഗുണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Banking + Cheque = MICR\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 173/2025 M, 141/2021 M എന്നിവയിൽ; MICR fonts 83/2025 M-ൽ.\n• വായിക്കുന്ന ഉപകരണങ്ങൾ:\n1. MICR – കാന്തിക മഷിയിലെ അക്ഷരങ്ങൾ; bank cheque\n2. OCR – അച്ചടിച്ച അക്ഷരങ്ങൾ editable text ആക്കാൻ\n3. OMR – കറുപ്പിച്ച bubble; PSC ഉത്തരക്കടലാസ്\n4. Barcode reader – വരകളുള്ള code; കടകളിലെ സാധനങ്ങൾ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) OMR — കറുപ്പിച്ച അടയാളങ്ങൾ വായിക്കുന്നു; പരീക്ഷാ ഉത്തരക്കടലാസിൽ.\n• 🪤 PSC Trap: O, M, R എന്ന അക്ഷരങ്ങൾ MICR-നോടു സാമ്യം.\n\n• (B) OCR — അച്ചടിച്ച അക്ഷരങ്ങളെ text ആക്കുന്നു.\n• 🪤 PSC Trap: Cheque-ലും അക്ഷരങ്ങളാണല്ലോ എന്ന ചിന്ത – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) All of the above — Cheque processing-നു പേരുകേട്ടത് MICR മാത്രം.\n• 🪤 PSC Trap: മൂന്നും വായിക്കുന്ന ഉപകരണങ്ങൾ ആയതിനാൽ സുരക്ഷിതമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Cheque-ൽ കാന്തം, കാന്തത്തിൽ Magnetic' – Magnetic Ink ഉള്ളത് MICR-ൽ മാത്രം.\n• PSC strategy: All of the above കണ്ട് മയങ്ങരുത്; \"cheque\" എന്ന വാക്ക് MICR-ന്റെ ഒപ്പാണ്."
+  },
+  "116-2024-M-Q18": {
+    "topic": "Computer – Input Devices",
+    "correct": "✅ ശരിയുത്തരം: (D) Monitor\n• Monitor വിവരം screen-ൽ കാണിച്ചു തരുന്ന output device ആണ്.\n• VDU (Visual Display Unit) എന്നും പറയും.\n• Trackball, microphone, touch screen എന്നിവയിലൂടെ വിവരം computer-ലേക്കു നൽകാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Monitor = VDU = Output\n• ⭐ PSC ആവർത്തനം: VDU input അല്ല എന്ന ചോദ്യം 4/2023 M-ൽ; input അല്ലാത്തത് 112/2024 M, 16/2023 M എന്നിവയിലും.\n• Input / Output:\n1. Input – Keyboard, Mouse, Scanner, Microphone\n2. Output – Monitor, Printer, Plotter, Speaker\n3. രണ്ടും – Touch screen",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Trackball — Pointer നീക്കുന്ന input device.\n• 🪤 PSC Trap: അപരിചിതമായ പേരായതിനാൽ input അല്ലെന്നു തോന്നും.\n\n• (B) Microphone — ശബ്ദം computer-ലേക്കു നൽകുന്ന input device.\n• 🪤 PSC Trap: Speaker-മായി മാറിപ്പോകും.\n\n• (C) Touch screen — തൊട്ടു നിർദ്ദേശം നൽകാം; input-ഉം output-ഉം ആണ്.\n• 🪤 PSC Trap: Screen എന്ന വാക്കു കണ്ടാൽ output മാത്രമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Monitor കാണിക്കും, കേൾക്കില്ല' – പുറത്തേക്കു മാത്രം.\n• PSC strategy: Touch screen രണ്ടും ചെയ്യും; Monitor output മാത്രം. അപ്പോൾ ഉത്തരം ഉറപ്പ്."
+  },
+  "116-2024-M-Q19": {
+    "topic": "Computer – MICR, OCR and OMR",
+    "correct": "✅ ശരിയുത്തരം: (B) OCR\n• PSC-യുടെ ഉത്തരം OCR.\n• OCR = Optical Character Recognition / Reader.\n• കത്തിലെ PIN code-ഉം യാത്രാ ticket-ഉം അച്ചടിച്ച അക്ഷരങ്ങളും അക്കങ്ങളുമാണ്; അതു വായിക്കുന്നത് OCR.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: അച്ചടിച്ച അക്ഷരം / അക്കം വായിക്കാൻ = OCR\n• ⭐ PSC ആവർത്തനം: OCR-ന്റെ ഉപയോഗം 60/2025 M, 61/2022 M എന്നിവയിലും; പൂർണ്ണരൂപം 108/2021 E-ൽ.\n• ഉപയോഗം നോക്കി ഓർക്കാം:\n1. PIN code, ticket – OCR\n2. Bank cheque – MICR\n3. പരീക്ഷാ ഉത്തരക്കടലാസ് – OMR\n4. കടയിലെ സാധനങ്ങൾ – Barcode reader",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) OMR — അക്ഷരമല്ല, കറുപ്പിച്ച അടയാളമാണു വായിക്കുന്നത്.\n• 🪤 PSC Trap: OCR-ഉം OMR-ഉം തമ്മിൽ ഒരക്ഷരത്തിന്റെ വ്യത്യാസം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Scanner — ചിത്രമായി പകർത്തും; അക്ഷരം തിരിച്ചറിയാൻ OCR വേണം.\n• 🪤 PSC Trap: വായിക്കുന്നത് എന്ന പൊതു അർത്ഥം.\n\n• (D) Digitiser — കൈകൊണ്ടു വരയ്ക്കുന്നതു digital ആക്കുന്ന ഉപകരണം.\n• 🪤 PSC Trap: Digit എന്ന വാക്കു കണ്ട് അക്കം വായിക്കുമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'C for Character, M for Mark' – OCR അക്ഷരം, OMR അടയാളം.\n• PSC strategy: വായിക്കേണ്ടത് അക്ഷരമോ, അടയാളമോ, കാന്തിക മഷിയോ എന്നു നോക്കിയാൽ മൂന്നും തെറ്റില്ല."
+  },
+  "112-2024-M-Q59": {
+    "topic": "Computer – Input Devices",
+    "correct": "✅ ശരിയുത്തരം: (C) പ്ലോട്ടർ\n• പ്ലോട്ടർ വിവരം വരച്ചു പുറത്തു തരുന്ന output device ആണ്.\n• Building plan, map, engineering drawing എന്നിവ വലിയ കടലാസിൽ വരയ്ക്കാൻ ഉപയോഗിക്കുന്നു.\n• ബാക്കി മൂന്നും computer-ലേക്കു വിവരം നൽകുന്നവ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Plotter = വലിയ drawing വരയ്ക്കുന്ന Output device\n• ⭐ PSC ആവർത്തനം: Plotter ഉത്തരമായി 84/2022 M, 16/2023 M, 5/2022/OL എന്നിവയിലും.\n• Input / Output:\n1. Input – Keyboard, Mouse, Scanner, Microphone\n2. Output – Monitor, Printer, Plotter, Speaker\n3. രണ്ടും – Touch screen",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) കീബോർഡ് — അക്ഷരങ്ങളും അക്കങ്ങളും നൽകുന്ന input device.\n• 🪤 PSC Trap: ചോദ്യം \"ഉൾപ്പെടാത്തത്\" എന്നതു വിട്ടുപോയാൽ.\n\n• (B) ട്രാക്ബോൾ — Pointer നീക്കുന്ന input device.\n• 🪤 PSC Trap: അപരിചിതമായ പേര് ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ബാർകോഡ് റീഡർ — സാധനങ്ങളിലെ വരകളുള്ള code വായിക്കുന്ന input device.\n• 🪤 PSC Trap: കടയിൽ ബിൽ വരുന്നതുമായി ബന്ധിപ്പിച്ച് output എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Plotter = Plot വരയ്ക്കുന്ന ചിത്രകാരൻ' – വരച്ചതു പുറത്തേക്ക്.\n• PSC strategy: Input അല്ലാത്തത് എന്നു ചോദിക്കുമ്പോൾ PSC-യുടെ ഇഷ്ട ഉത്തരം Plotter. ഇത് ഓർത്തിരുന്നാൽ miss ആകില്ല."
+  },
+  "108-2024-M-Q23": {
+    "topic": "Computer – Input Devices",
+    "correct": "✅ ശരിയുത്തരം: (D) Both Input and Output\n• Touch screen വിവരം കാണിക്കുന്നു – അതു output.\n• വിരൽ കൊണ്ടു തൊട്ടു നിർദ്ദേശം നൽകാം – അതു input.\n• അതിനാൽ രണ്ടു വിഭാഗത്തിലും പെടും; ഉദാ: smartphone, ATM.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Touch screen = കാണിക്കും + കേൾക്കും = Input + Output\n• ⭐ PSC ആവർത്തനം: touch screen input വിഭാഗത്തിൽ 116/2024 M-ൽ; pointing device ആയി 136/2021 M, 133/2022 M എന്നിവയിൽ.\n• Input / Output:\n1. Input – Keyboard, Mouse, Scanner, Microphone\n2. Output – Monitor, Printer, Plotter, Speaker\n3. രണ്ടും – Touch screen",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Input — തൊട്ടു നിർദ്ദേശം നൽകുന്നത് input തന്നെ; പക്ഷേ കാണിക്കുന്നതു വിട്ടുപോയി.\n• 🪤 PSC Trap: Touch എന്ന വാക്കു മാത്രം നോക്കിയാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Output — കാണിക്കുന്നത് output തന്നെ; പക്ഷേ തൊടുന്നതു വിട്ടുപോയി.\n• 🪤 PSC Trap: Screen എന്ന വാക്കു മാത്രം നോക്കിയാൽ.\n\n• (C) Memory — വിവരം സൂക്ഷിക്കുന്ന ഉപകരണമല്ല.\n• 🪤 PSC Trap: Phone-ലെ memory-മായി കൂട്ടിക്കുഴയ്ക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Touch = Input, Screen = Output' – പേരിൽ തന്നെ രണ്ടും!\n• PSC strategy: ഒരു ഓപ്ഷനിൽ \"Both\" കണ്ടാൽ രണ്ടു ജോലിയും ചെയ്യുന്നുണ്ടോ എന്നു പരിശോധിക്കൂ."
+  },
+  "237-2023-M-Q40": {
+    "topic": "Computer – Audio Recording Software",
+    "correct": "✅ ശരിയുത്തരം: (A) (i) മാത്രം\n• Audacity ശബ്ദം record ചെയ്യാനും edit ചെയ്യാനുമുള്ള സൗജന്യ software ആണ്.\n• അതിനാൽ (i) മാത്രം ശരി.\n• ദൃശ്യം record ചെയ്യുന്നതും ചിത്രം വരയ്ക്കുന്നതും ഇതിന്റെ ജോലിയല്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Audacity = Audio\n• Software-ഉം ജോലിയും:\n1. Audacity – ശബ്ദം\n2. GIMP – ചിത്രം\n3. LibreOffice Impress – slides\n4. MySQL – database",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) (ii) മാത്രം — ദൃശ്യമല്ല, ശബ്ദമാണു record ചെയ്യുന്നത്.\n• 🪤 PSC Trap: ശബ്ദവും ദൃശ്യവും \"record\" എന്ന ഒരേ വാക്കിൽ വരും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) (iii) മാത്രം — ചിത്രം വരയ്ക്കാൻ GIMP പോലുള്ളവയാണ്.\n• 🪤 PSC Trap: പേര് അറിയാത്തവർ ഊഹിക്കും.\n\n• (D) (ii) & (iii) — (ii), (iii) രണ്ടും തെറ്റ്.\n• 🪤 PSC Trap: രണ്ടു പ്രസ്താവന ചേർന്നാൽ കൂടുതൽ ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'AUDacity – AUDio' – ആദ്യ മൂന്നക്ഷരം തന്നെ ഉത്തരം.\n• PSC strategy: മൂന്നു പ്രസ്താവനയും ഒരേ software-നെക്കുറിച്ചാണ്; പേരിലെ Audio കണ്ടാൽ ഉത്തരം കിട്ടി."
+  },
+  "138-2023-M-Q60": {
+    "topic": "Computer – Barcode, QR Code and Biometric",
+    "correct": "✅ ശരിയുത്തരം: (B) ബയോമെട്രിക് സെൻസർ\n• വിരലടയാളം, മുഖം, കണ്ണിലെ iris എന്നിവ ഓരോരുത്തർക്കും വ്യത്യസ്തമാണ്.\n• അവ തിരിച്ചറിയുന്ന input device ആണു biometric sensor.\n• ഉദാ: office-ലെ വിരലടയാള attendance.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Bio (ജീവൻ) + Metric (അളവ്) = ശരീരം അളന്നു തിരിച്ചറിയൽ\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 135/2026/OL, 130/2023/OL എന്നിവയിലും.\n• Biometric-ന് ഉപയോഗിക്കുന്നവ:\n1. വിരലടയാളം\n2. മുഖം\n3. Iris\n4. ശബ്ദം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ക്യു ആർ കോഡ് റീഡർ — ചതുരത്തിലുള്ള 2D code വായിക്കുന്നു.\n• 🪤 PSC Trap: Phone-ൽ scan ചെയ്യുന്ന പരിചയം.\n\n• (C) ഒപ്റ്റിക്കൽ മാർക്ക് റീഡർ — കറുപ്പിച്ച അടയാളങ്ങൾ വായിക്കുന്നു.\n• 🪤 PSC Trap: \"മാർക്ക്\" എന്നതു ശരീരത്തിലെ അടയാളമെന്നു തോന്നും.\n\n• (D) സ്കാനർ — കടലാസിലെ വിവരം digital ആക്കുന്ന പൊതു ഉപകരണം.\n• 🪤 PSC Trap: Fingerprint scanner എന്ന പ്രയോഗം കാരണം – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Bio-data-യിൽ നിങ്ങൾ; Biometric-ലും നിങ്ങൾ!'\n• PSC strategy: ശാരീരിക സവിശേഷത എന്നു കണ്ടാൽ biometric. PSC വാക്കു മാറ്റാതെ ആവർത്തിക്കുന്ന ചോദ്യം."
+  },
+  "40-2023-M-Q81": {
+    "topic": "Computer – MICR, OCR and OMR",
+    "correct": "✅ ശരിയുത്തരം: (C) Magnetic Ink Character Recognition\n• MICR = Magnetic Ink Character Recognition.\n• Magnetic Ink – കാന്തിക മഷി; Character Recognition – അക്ഷരം തിരിച്ചറിയൽ.\n• Bank cheque-ലെ അക്കങ്ങൾ വായിക്കാനാണ് ഉപയോഗം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: M–Magnetic | I–Ink | C–Character | R–Recognition\n• ⭐ PSC ആവർത്തനം: പൂർണ്ണരൂപം 10/2020/OL-ലും; cheque ഉപയോഗം 173/2025 M, 116/2024 M എന്നിവയിൽ.\n• പൂർണ്ണരൂപങ്ങൾ:\n1. MICR – Magnetic Ink Character Recognition\n2. OCR – Optical Character Recognition\n3. OMR – Optical Mark Recognition\n4. QR – Quick Response",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Magnetic Ink Credit Recognition — C എന്നത് Credit അല്ല, Character ആണ്.\n• 🪤 PSC Trap: Bank-മായി ബന്ധമുള്ളതിനാൽ Credit എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Magnetic Ink Card Reader — C എന്നത് Card അല്ല; കാന്തിക മഷിയിലെ അക്ഷരമാണു വായിക്കുന്നത്.\n• 🪤 PSC Trap: ATM card-ലെ magnetic strip ഓർമ്മ വരും.\n\n• (D) Magnetic Ink Code Reader — C എന്നത് Code അല്ല.\n• 🪤 PSC Trap: Cheque-ലെ \"MICR code\" എന്ന പ്രയോഗം കാരണം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: OCR-ലും MICR-ലും C ഒന്നു തന്നെ: Character.\n• PSC strategy: നാലിലും Magnetic Ink ഉണ്ട്; അതിനാൽ C, R എന്നിവ മാത്രം പരിശോധിക്കൂ."
+  },
+  "36-2023-M-Q62": {
+    "topic": "Computer – Input Devices",
+    "correct": "✅ ശരിയുത്തരം: (D) കീബോർഡ്\n• അക്ഷരങ്ങൾ, അക്കങ്ങൾ, ചിഹ്നങ്ങൾ എന്നിവ type ചെയ്തു നൽകുന്നത് കീബോർഡ്.\n• Text രൂപത്തിൽ വിവരം നൽകാനുള്ള പ്രധാന input device ഇതാണ്.\n• Function keys (F1–F12) ഇതിന്റെ മുകൾ നിരയിലാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Text നൽകാൻ = Keyboard\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 91/2026 M, 130/2023/OL എന്നിവയിലും.\n• എന്തു നൽകാൻ ഏത് ഉപകരണം:\n1. Text – Keyboard\n2. ശബ്ദം – Microphone\n3. ചിത്രം – Digital camera, Scanner\n4. സ്ഥാനം ചൂണ്ടാൻ – Mouse, Joystick",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഡിജിറ്റൽ ക്യാമറ — ചിത്രങ്ങൾ നൽകുന്ന input device.\n• 🪤 PSC Trap: ഇതും input ആണ്; text എന്ന വാക്കു വിട്ടുപോയാൽ.\n\n• (B) ജോയ്സ്റ്റിക് — Pointer നീക്കുന്ന input device; games-ൽ.\n• 🪤 PSC Trap: Input device എന്ന പൊതുസ്വഭാവം.\n\n• (C) മൈക്രോസോഫ്ട്വേർഡ് — ഇത് ഉപകരണമല്ല, word processing software ആണ്.\n• 🪤 PSC Trap: Text എന്നു കേട്ടാൽ Word ഓർമ്മ വരും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Key അമർത്തിയാൽ അക്ഷരം' – Keyboard.\n• PSC strategy: ചോദ്യം \"ഉപകരണം\" എന്നാണ്; software ആയ Word ആദ്യമേ വെട്ടാം."
+  },
+  "34-2023-M-Q63": {
+    "topic": "Computer – Input Devices",
+    "correct": "✅ ശരിയുത്തരം: (C) സ്കാനർ\n• സ്കാനർ കടലാസിലെ ചിത്രവും എഴുത്തും digital ആക്കി computer-ലേക്കു നൽകുന്നു.\n• അതിനാൽ input device.\n• Printer-ഉം plotter-ഉം output; Blu-ray വിവരം സൂക്ഷിക്കുന്ന optical disc.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Scanner = Input\n• ⭐ PSC ആവർത്തനം: സ്കാനർ ഉത്തരമായി 32/2025 M, 141/2021 M, 47/2024 E എന്നിവയിലും.\n• ഉപകരണങ്ങൾ മൂന്നു തരം:\n1. Input – Scanner, Keyboard, Mouse\n2. Output – Printer, Plotter, Monitor\n3. Storage – Blu-ray, DVD, Hard disk",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) പ്രിന്റർ — വിവരം കടലാസിൽ അച്ചടിച്ചു തരുന്ന output device.\n• 🪤 PSC Trap: Scanner-ഉം printer-ഉം ഒരേ യന്ത്രത്തിൽ കാണാറുണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) പ്ലോറ്റെർ — വലിയ drawing വരച്ചു തരുന്ന output device.\n• 🪤 PSC Trap: അപരിചിതമായ പേര്.\n\n• (D) ബ്ലൂ-റേ ഡിവിഡി — വിവരം സൂക്ഷിക്കുന്ന optical storage.\n• 🪤 PSC Trap: Disc computer-ലേക്ക് ഇടുന്നതിനാൽ input എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Scan = Send in' – S കണ്ടാൽ അകത്തേക്ക്.\n• PSC strategy: Output രണ്ടും (A, B) വെട്ടൂ; സൂക്ഷിക്കുന്ന D-യും വെട്ടിയാൽ ബാക്കി സ്കാനർ."
+  },
+  "16-2023-M-Q17": {
+    "topic": "Computer – Input Devices",
+    "correct": "✅ ശരിയുത്തരം: (C) Flatbed Plotter\n• Flatbed plotter ഒരു output device ആണ്.\n• പരന്ന പ്രതലത്തിൽ വച്ച കടലാസിൽ പേന ചലിപ്പിച്ചു വരയ്ക്കുന്നു.\n• Graphic tablet, scanner, biometric sensor എന്നിവ വിവരം അകത്തേക്കു നൽകുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Plotter ഏതായാലും = Output\n• ⭐ PSC ആവർത്തനം: Plotter ഉത്തരമായി 112/2024 M, 84/2022 M, 5/2022/OL എന്നിവയിലും.\n• Plotter രണ്ടു തരം:\n1. Flatbed plotter – കടലാസ് പരന്ന പ്രതലത്തിൽ\n2. Drum plotter – കടലാസ് ഉരുളയിൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Graphic Tablet — പേന കൊണ്ടു വരയ്ക്കുന്നതു computer-ലേക്കു നൽകുന്ന input device.\n• 🪤 PSC Trap: Graphic എന്നു കണ്ടാൽ ചിത്രം പുറത്തു തരുമെന്നു തോന്നും.\n\n• (B) Scanner — കടലാസിലെ വിവരം digital ആക്കുന്ന input device.\n• 🪤 PSC Trap: \"Flatbed scanner\" എന്നും ഉണ്ട്; flatbed എന്ന വാക്കു കുഴപ്പിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Biometric Sensor — വിരലടയാളം പോലുള്ളവ തിരിച്ചറിയുന്ന input device.\n• 🪤 PSC Trap: പുതിയ സാങ്കേതികവിദ്യ ആയതിനാൽ സംശയം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Flatbed നോക്കണ്ട, Plotter നോക്കൂ' – Plotter പുറത്തേക്ക്.\n• PSC strategy: Flatbed എന്നതു രൂപം മാത്രം. അവസാന വാക്കാണ് (scanner / plotter) input-ഓ output-ഓ എന്നു പറയുന്നത്."
+  },
+  "4-2023-M-Q12": {
+    "topic": "Computer – Input Devices",
+    "correct": "✅ ശരിയുത്തരം: (D) VDU\n• VDU = Visual Display Unit, അതായത് monitor.\n• വിവരം കാണിച്ചു തരുന്ന output device.\n• Web camera, scanner, OMR എന്നിവ input devices.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: VDU = Monitor = Output\n• ⭐ PSC ആവർത്തനം: Monitor input അല്ല എന്ന ചോദ്യം 116/2024 M-ൽ; VDU ഓപ്ഷനായി 29/2023/OL-ലും.\n• ചുരുക്കെഴുത്തുകൾ:\n1. VDU – Output\n2. OMR – Input\n3. OCR – Input\n4. MICR – Input",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Web camera — ദൃശ്യം computer-ലേക്കു നൽകുന്ന input device.\n• 🪤 PSC Trap: ചിത്രം screen-ൽ കാണുന്നതിനാൽ output എന്നു തോന്നും.\n\n• (B) Scanner — കടലാസിലെ വിവരം digital ആക്കുന്ന input device.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ not വിട്ടുപോയാൽ.\n\n• (C) OMR — കറുപ്പിച്ച bubble വായിക്കുന്ന input device.\n• 🪤 PSC Trap: VDU-വും OMR-ഉം ചുരുക്കെഴുത്ത്; പൂർണ്ണരൂപം അറിയില്ലെങ്കിൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Visual Display – കണ്ണിനു കാണാൻ' – അപ്പോൾ output.\n• PSC strategy: ചുരുക്കെഴുത്തു കണ്ടാൽ വികസിപ്പിക്കൂ: Display എന്നു വന്നാൽ output, Reader എന്നു വന്നാൽ input."
+  },
+  "4-2023-M-Q36": {
+    "topic": "Computer – Input Devices",
+    "correct": "✅ ശരിയുത്തരം: (C) Cooling fan\n• Keyboard, mouse, scanner എന്നിവ input devices.\n• Cooling fan വിവരം നൽകുന്നില്ല; computer-ന്റെ ചൂടു കുറയ്ക്കുന്ന ഭാഗമാണ്.\n• അതിനാൽ കൂട്ടത്തിൽ പെടാത്തത് cooling fan.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: മൂന്ന് Input + ഒന്ന് അല്ല\n• ⭐ PSC ആവർത്തനം: ഒറ്റയാനെ കണ്ടെത്താനുള്ള ചോദ്യം 84/2022 M, 54/2017 E എന്നിവയിലും.\n• CPU cabinet-നുള്ളിലെ ഭാഗങ്ങൾ:\n1. Motherboard\n2. Processor\n3. RAM\n4. SMPS\n5. Cooling fan",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Keyboard — Text നൽകുന്ന input device.\n• 🪤 PSC Trap: മറ്റുള്ളവയിൽ നിന്നു വ്യത്യസ്തമായി type ചെയ്യുന്നതിനാൽ.\n\n• (B) Mouse — Pointer നീക്കുന്ന input device.\n• 🪤 PSC Trap: ഇതു മാത്രം pointing device ആണെന്ന ചിന്ത.\n\n• (D) Scanner — കടലാസിലെ വിവരം നൽകുന്ന input device.\n• 🪤 PSC Trap: സാധാരണ computer-നൊപ്പം വരാത്തതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Fan കാറ്റു തരും, data തരില്ല!'\n• PSC strategy: ആദ്യം മൂന്നെണ്ണത്തിന്റെ പൊതുസ്വഭാവം കണ്ടെത്തൂ; ഇവിടെ input. ബാക്കി വരുന്നത് ഉത്തരം."
+  },
+  "133-2022-M-Q12": {
+    "topic": "Computer – Pointing Devices",
+    "correct": "✅ ശരിയുത്തരം: (D) Punch card reader\n• Punch card reader കടലാസ് card-ലെ ദ്വാരങ്ങൾ വായിക്കുന്ന input device ആണ്.\n• അതിന് screen-ൽ ഒരു സ്ഥാനം ചൂണ്ടാൻ കഴിയില്ല.\n• ആദ്യകാല computer-കളിൽ വിവരം നൽകാൻ ഉപയോഗിച്ചിരുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Reader = വായിക്കും | Pointing = ചൂണ്ടും\n• ⭐ PSC ആവർത്തനം: pointing അല്ലാത്തത് 136/2021 M-ലും; pointing device 88/2026 M, 122/2024 M എന്നിവയിൽ.\n• Pointing devices:\n1. Mouse – മേശപ്പുറത്തു നീക്കുന്നത്\n2. Trackball – മുകളിലെ പന്ത് ഉരുട്ടുന്നത്\n3. Joystick – തണ്ട് ചലിപ്പിക്കുന്നത്; games-ൽ\n4. Touch screen – വിരൽ കൊണ്ടു തൊടുന്നത്\n5. Light pen – screen-ൽ ചൂണ്ടുന്ന പേന",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Mouse — ഏറ്റവും സാധാരണമായ pointing device.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ not വിട്ടുപോയാൽ.\n\n• (B) Touch Screen — വിരൽ കൊണ്ടു തൊട്ടു സ്ഥാനം കാണിക്കുന്നു; pointing device.\n• 🪤 PSC Trap: Pointer കാണാത്തതിനാൽ pointing അല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Track ball — പന്ത് ഉരുട്ടി pointer നീക്കുന്നു; pointing device.\n• 🪤 PSC Trap: അപരിചിതമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Reader വായിക്കും, ചൂണ്ടില്ല.'\n• PSC strategy: പേരിന്റെ അവസാനം Reader ഉണ്ടെങ്കിൽ അതു pointing device അല്ല. ഈ സൂത്രം 136/2021 M-ലും പ്രവർത്തിക്കും!"
+  },
+  "84-2022-M-Q37": {
+    "topic": "Computer – Input Devices",
+    "correct": "✅ ശരിയുത്തരം: (D) പ്ലോട്ടർ\n• സ്കാനർ, ബാർകോഡ് റീഡർ, ഒപ്റ്റിക്കൽ മാർക്ക് റീഡർ എന്നിവ input devices.\n• പ്ലോട്ടർ വരച്ചു പുറത്തു തരുന്ന output device.\n• അതിനാൽ ഒറ്റപ്പെട്ടത് പ്ലോട്ടർ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: മൂന്ന് Input + Plotter = ഒറ്റയാൻ\n• ⭐ PSC ആവർത്തനം: Plotter ഉത്തരമായി 112/2024 M, 16/2023 M എന്നിവയിലും; ഒറ്റയാൻ ചോദ്യം 4/2023 M-ൽ.\n• Input / Output:\n1. Input – Keyboard, Mouse, Scanner, Microphone\n2. Output – Monitor, Printer, Plotter, Speaker\n3. രണ്ടും – Touch screen",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) സ്കാനർ — കടലാസിലെ വിവരം നൽകുന്ന input device.\n• 🪤 PSC Trap: പേരിൽ Reader ഇല്ലാത്തതിനാൽ ഒറ്റയാനെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ബാർകോഡ് റീഡർ — വരകളുള്ള code വായിക്കുന്ന input device.\n• 🪤 PSC Trap: കടകളിൽ മാത്രം കാണുന്നതിനാൽ.\n\n• (C) ഒപ്റ്റിക്കൽ മാർക്ക് റീഡർ — കറുപ്പിച്ച അടയാളം വായിക്കുന്ന input device.\n• 🪤 PSC Trap: പരീക്ഷയിൽ മാത്രം കേട്ട പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'മൂന്നു പേർ വായിക്കും, ഒരാൾ വരയ്ക്കും' – വരയ്ക്കുന്നവൻ ഒറ്റയാൻ.\n• PSC strategy: ഒറ്റയാൻ ചോദ്യത്തിൽ input / output വ്യത്യാസം ആദ്യം പരിശോധിക്കൂ."
+  },
+  "61-2022-M-Q81": {
+    "topic": "Computer – MICR, OCR and OMR",
+    "correct": "✅ ശരിയുത്തരം: (C) image\n• OCR software ചിത്രത്തിലുള്ള (image) അക്ഷരങ്ങൾ തിരിച്ചറിയുന്നു.\n• അവയെ ASCII പോലുള്ള character code ആക്കി മാറ്റുന്നു.\n• അതോടെ scan ചെയ്ത page edit ചെയ്യാവുന്ന text ആകും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Image → OCR → Text (ASCII)\n• ⭐ PSC ആവർത്തനം: അച്ചടിച്ചത് editable text ആക്കുന്ന കാര്യം 60/2025 M, 141/2026/OL എന്നിവയിലും.\n• OCR-ന്റെ വഴി:\n1. Page scan ചെയ്യുന്നു\n2. Image കിട്ടുന്നു\n3. OCR അക്ഷരങ്ങൾ തിരിച്ചറിയുന്നു\n4. Edit ചെയ്യാവുന്ന text കിട്ടുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) audio — ശബ്ദം text ആക്കുന്നത് speech recognition ആണ്.\n• 🪤 PSC Trap: Text ആക്കുന്ന മറ്റൊരു സാങ്കേതികവിദ്യയുമായി മാറിപ്പോകും.\n\n• (B) video — OCR-നു വേണ്ടത് അക്ഷരങ്ങളുടെ നിശ്ചല ചിത്രമാണ്.\n• 🪤 PSC Trap: ദൃശ്യം എന്ന പൊതു അർത്ഥം.\n\n• (D) EBCDIC — ASCII പോലെ മറ്റൊരു character code മാത്രം.\n• 🪤 PSC Trap: ASCII എന്നു കണ്ടാൽ code-നെ code ആക്കുന്നെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'O for Optical' – കാണുന്നതിനെ വായിക്കും; കാണുന്നത് image.\n• PSC strategy: Optical = പ്രകാശം / കാഴ്ച. അതിനാൽ audio-യും EBCDIC-ഉം ഉടൻ വെട്ടാം."
+  },
+  "136-2021-M-Q42": {
+    "topic": "Computer – Pointing Devices",
+    "correct": "✅ ശരിയുത്തരം: (C) ബാർ കോഡ് റീഡർ\n• ബാർ കോഡ് റീഡർ സാധനങ്ങളിലെ വരകളുള്ള code വായിക്കുന്ന input device ആണ്.\n• അതു screen-ലെ pointer നീക്കില്ല.\n• മൗസ്, ടച്ച് സ്ക്രീൻ, ജോയ് സ്റ്റിക്ക് എന്നിവ pointing devices.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Reader = വായിക്കും | Pointing = ചൂണ്ടും\n• ⭐ PSC ആവർത്തനം: pointing അല്ലാത്തത് 133/2022 M-ലും; pointing device 88/2026 M, 122/2024 M എന്നിവയിൽ.\n• Pointing devices:\n1. Mouse – മേശപ്പുറത്തു നീക്കുന്നത്\n2. Trackball – മുകളിലെ പന്ത് ഉരുട്ടുന്നത്\n3. Joystick – തണ്ട് ചലിപ്പിക്കുന്നത്; games-ൽ\n4. Touch screen – വിരൽ കൊണ്ടു തൊടുന്നത്\n5. Light pen – screen-ൽ ചൂണ്ടുന്ന പേന",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) മൗസ് — ഏറ്റവും സാധാരണമായ pointing device.\n• 🪤 PSC Trap: \"അല്ലാത്തത്\" എന്നതു വിട്ടുപോയാൽ.\n\n• (B) ടച്ച് സ്ക്രീൻ — തൊട്ടു സ്ഥാനം കാണിക്കുന്ന pointing device.\n• 🪤 PSC Trap: Screen എന്ന വാക്കു കണ്ടാൽ output മാത്രമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ജോയ് സ്റ്റിക്ക് — തണ്ട് ചലിപ്പിച്ചു pointer നീക്കുന്നു; pointing device.\n• 🪤 PSC Trap: Games-നു മാത്രമെന്ന ധാരണ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Reader വായിക്കും, ചൂണ്ടില്ല.'\n• PSC strategy: നാലും input വിഭാഗത്തിൽ വരും; അതിനാൽ input / output നോക്കരുത്, ചൂണ്ടുന്നോ എന്നു മാത്രം നോക്കൂ."
   }
 }
