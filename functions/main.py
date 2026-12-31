@@ -12,6 +12,7 @@ Also: question_report_alert / question_report_fallback_alert send each "Report t
 to the owner's Telegram (set up with shop-setup/14 TELEGRAM REPORT ALERTS.bat).
 And: daily_mock_polls posts the day's mock test to the Telegram channel as quiz polls,
 and daily_mock_revision posts an older mock again every morning (set up with shop-setup/15 DAILY MOCK POLLS.bat).
+And: psc_updates posts new keralapsc.gov.in uploads (notifications, lists, answer keys) to the same channel.
 
 Secrets (set once with `firebase functions:secrets:set NAME`):
   RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET, WHATSAPP_TOKEN, WHATSAPP_APP_SECRET, TELEGRAM_BOT_TOKEN,
@@ -26,6 +27,7 @@ from firebase_admin import firestore, initialize_app, messaging, storage
 from google.api_core.exceptions import AlreadyExists
 from firebase_functions import firestore_fn, https_fn, options, params, scheduler_fn
 
+import psc_feed
 import stamping
 
 initialize_app()
@@ -759,6 +761,39 @@ def daily_mock_polls(event: scheduler_fn.ScheduledEvent) -> None:
                           timeout_sec=300, secrets=[TG_QUIZ_TOKEN], retry_count=3, min_backoff_seconds=360)
 def daily_mock_revision(event: scheduler_fn.ScheduledEvent) -> None:
     post_todays_polls("REVISION")
+
+
+# ------------------------------------------------------------------ keralapsc.gov.in uploads -> Telegram channel (2026-12-31)
+# Every 30 minutes, 7 AM to 9:30 PM. The very first run only records what is already on the PSC pages and posts nothing.
+PSC_MAX_POSTS = 15   # in one run; the rest go out in the next run
+
+
+@scheduler_fn.on_schedule(schedule="*/30 7-21 * * *", timezone=scheduler_fn.Timezone("Asia/Kolkata"),
+                          timeout_sec=600, max_instances=1, secrets=[TG_QUIZ_TOKEN])
+def psc_updates(event: scheduler_fn.ScheduledEvent) -> None:
+    ref = db().collection("telegramLog").document("psc-updates")
+    log = ref.get().to_dict() or {}
+    new, quiet, read, problems = psc_feed.collect(log.get("seen") or [], log.get("pages") or [],
+                                                  today=datetime.datetime.now(IST).date())
+    if read:
+        ref.set({"pages": firestore.ArrayUnion(read), "checkedAt": now(),
+                 **({"seen": firestore.ArrayUnion(quiet)} if quiet else {})}, merge=True)
+    posted = 0
+    for item in new[:PSC_MAX_POSTS]:
+        try:
+            # Only new notifications ring the phone.
+            tg_post("sendMessage", {"text": psc_feed.message(item), "parse_mode": "HTML",
+                                    "link_preview_options": {"is_disabled": True},
+                                    "disable_notification": item["kind"] != "New Notification"})
+        except Exception as e:   # not marked as seen, so the next run tries it again
+            problems.append(f"{item['title'][:80]}: {e}")
+            continue
+        ref.set({"seen": firestore.ArrayUnion(item["ids"])}, merge=True)
+        posted += 1
+        time.sleep(4)
+    print(f"PSC updates: {posted} posted, {len(new) - posted} waiting, {len(quiet)} recorded only, {len(read)} pages read")
+    if problems:
+        raise RuntimeError("PSC updates problems: " + " | ".join(problems))
 
 
 # ------------------------------------------------------------------ question report -> Telegram (2026-12-15)
