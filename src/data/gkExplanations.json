@@ -17078,5 +17078,327 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Impact = അടി = Dot matrix\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 83/2025 M, 52/2023 M എന്നിവയിലും; non-impact 4/2023 M, 141/2021 M എന്നിവയിൽ.\n• Printer രണ്ടു തരം:\n1. Impact – Dot matrix, Daisy wheel, Line printer\n2. Non-impact – Inkjet, Laser, Thermal",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഇങ്ക്ജെറ്റ് പ്രിന്റർ — മഷിത്തുള്ളികൾ തെറിപ്പിക്കുന്ന non-impact printer.\n• 🪤 PSC Trap: Jet എന്ന വാക്കു ശക്തമായ അടിയെന്നു തോന്നിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ലേസർ പ്രിന്റർ — Laser-ഉം toner-ഉം ഉപയോഗിക്കുന്ന non-impact printer.\n• 🪤 PSC Trap: ഏറ്റവും പ്രശസ്തമായ printer ആയതിനാൽ.\n\n• (C) തെർമൽ പ്രിന്റർ — ചൂടു കൊണ്ട് അച്ചടിക്കുന്ന non-impact printer.\n• 🪤 PSC Trap: Head കടലാസിനോടു ചേരുന്നതിനാൽ അടിയെന്നു കരുതും.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'I-L-T' (Inkjet, Laser, Thermal) = non-impact; ബാക്കിയുള്ളത് അടിക്കുന്നവൻ!\n• PSC strategy: I-L-T മൂന്നും ഓപ്ഷനിൽ കണ്ടാൽ impact ഉത്തരം dot matrix തന്നെ. ഒരിക്കലും miss ആകില്ല."
+  },
+  "85-2026-M-Q59": {
+    "topic": "Computer – Cache Memory and Registers",
+    "correct": "✅ ശരിയുത്തരം: (B) SRAM\n• Cache memory-യായി ഉപയോഗിക്കുന്നത് SRAM (Static RAM).\n• Data നിലനിർത്താൻ refresh വേണ്ട; അതിനാൽ DRAM-നേക്കാൾ വേഗം.\n• വില കൂടുതലായതിനാൽ ചെറിയ അളവിൽ മാത്രം ഉപയോഗിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: SRAM = Cache | DRAM = Main memory\n• ⭐ PSC ആവർത്തനം: SRAM–Cache ജോഡി 48/2026 E-ൽ; DRAM-ന്റെ refresh 54/2026 M-ൽ.\n• SRAM-ഉം DRAM-ഉം:\n1. SRAM – refresh വേണ്ട, വേഗം കൂടുതൽ, വില കൂടുതൽ\n2. DRAM – refresh വേണം, വേഗം കുറവ്, വില കുറവ്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) DRAM — Main memory-യായി ഉപയോഗിക്കുന്നു; തുടർച്ചയായ refresh വേണം.\n• 🪤 PSC Trap: RAM തന്നെ ആയതിനാൽ ഒരക്ഷരത്തിൽ മാർക്ക് പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ROM — Computer തുടങ്ങാനുള്ള നിർദ്ദേശങ്ങൾ സ്ഥിരമായി സൂക്ഷിക്കുന്നു.\n• 🪤 PSC Trap: പരിചയമുള്ള പേര്.\n\n• (D) EEPROM — വൈദ്യുതി കൊണ്ടു മായ്ച്ചെഴുതാവുന്ന ROM.\n• 🪤 PSC Trap: നീണ്ട പേരു കണ്ടാൽ ആധുനികമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'S for Speed, S for SRAM' – വേഗമുള്ളതു cache-ന്.\n• PSC strategy: \"ഉയർന്ന വേഗത\", \"കാഷ്\" എന്നീ രണ്ടു സൂചനയും SRAM-ലേക്കാണ്."
+  },
+  "82-2026-M-Q82": {
+    "topic": "Computer – RAM and ROM",
+    "correct": "✅ ശരിയുത്തരം: (B) Only statement I is wrong\n• I തെറ്റ്: ROM non-volatile ആണ്; വൈദ്യുതി പോയാലും വിവരം നിലനിൽക്കും.\n• II ശരി: Hard disk non-volatile ആണ്.\n• III ശരി: RAM-നു ROM-നേക്കാൾ വേഗമുണ്ട്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ROM = Non-volatile | RAM = Volatile\n• ⭐ PSC ആവർത്തനം: ROM വിവരം നിലനിർത്തുമെന്ന് 93/2026 M-ൽ; ROM non-volatile എന്ന് 32/2019/OL-ലും.\n• Volatile / Non-volatile:\n1. Volatile – RAM (SRAM, DRAM), Cache, Register\n2. Non-volatile – ROM, Hard disk, Flash memory, CD, DVD",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Statement I and II are correct — II ശരി, പക്ഷേ I തെറ്റ്.\n• 🪤 PSC Trap: പകുതി ശരിയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) All statements are wrong — II, III ശരിയായതിനാൽ ഇതു ശരിയല്ല.\n• 🪤 PSC Trap: I തെറ്റെന്നു കണ്ടാൽ ബാക്കിയും സംശയിക്കും.\n\n• (D) All statements are correct — I തെറ്റായതിനാൽ ഇതു ശരിയല്ല.\n• 🪤 PSC Trap: വേഗത്തിൽ വായിച്ചാൽ non വിട്ടുപോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'RAM മറക്കും, ROM ഓർക്കും.'\n• PSC strategy: I തെറ്റെന്ന് ഉറപ്പായാൽ A-യും D-യും പോയി. Hard disk സ്ഥിരം എന്ന് അറിഞ്ഞാൽ C-യും പോകും."
+  },
+  "54-2026-M-Q44": {
+    "topic": "Computer – RAM and ROM",
+    "correct": "✅ ശരിയുത്തരം: (B) DRAM\n• DRAM = Dynamic RAM.\n• ഓരോ bit-ഉം ഒരു capacitor-ലെ charge ആയാണു സൂക്ഷിക്കുന്നത്; അതു പതുക്കെ ചോരും.\n• അതിനാൽ ഇടയ്ക്കിടെ refresh ചെയ്യണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Dynamic = മാറിക്കൊണ്ടിരിക്കും = Refresh വേണം\n• ⭐ PSC ആവർത്തനം: DRAM volatile ആണെന്ന് 63/2019 E-ൽ; SRAM cache ആയി 85/2026 M-ൽ.\n• SRAM-ഉം DRAM-ഉം:\n1. SRAM – refresh വേണ്ട, വേഗം കൂടുതൽ, cache-ൽ\n2. DRAM – refresh വേണം, വേഗം കുറവ്, main memory-ൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) SRAM — Static RAM; വൈദ്യുതി ഉള്ളിടത്തോളം refresh ഇല്ലാതെ data നിലനിർത്തും.\n• 🪤 PSC Trap: SRAM-ഉം DRAM-ഉം തമ്മിൽ മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ROM — വൈദ്യുതി ഇല്ലെങ്കിലും വിവരം സൂക്ഷിക്കും.\n• 🪤 PSC Trap: Memory എന്ന പൊതുവാക്ക്.\n\n• (D) Flash — Pen drive, memory card എന്നിവയിലെ non-volatile memory.\n• 🪤 PSC Trap: മായ്ച്ചെഴുതാവുന്നതിനാൽ പുതുക്കൽ വേണമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'D for Drip' – charge ചോരും, വീണ്ടും നിറയ്ക്കണം.\n• PSC strategy: ROM-ഉം Flash-ഉം non-volatile ആയതിനാൽ refresh വേണ്ട. ബാക്കി രണ്ടിൽ Dynamic ആണ് ഉത്തരം."
+  },
+  "49-2026-M-Q59": {
+    "topic": "Computer – Memory Units",
+    "correct": "✅ ശരിയുത്തരം: (D) 1024 ബൈറ്റ്സ്\n• 1 KB (Kilobyte) = 1024 ബൈറ്റ്സ്.\n• 2¹⁰ = 1024 ആയതിനാലാണ് ഈ സംഖ്യ.\n• ബിറ്റിൽ പറഞ്ഞാൽ 1024 × 8 = 8192 bits.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: B വലുത് = Byte | KB = 1024 Bytes\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 33/2018/OL-ൽ; 2 KB ചോദ്യം 108/2024 M, 97/2024 M എന്നിവയിൽ.\n• Memory units:\n1. 1 Byte = 8 bits\n2. 1 KB = 1024 Bytes\n3. 1 MB = 1024 KB\n4. 1 GB = 1024 MB\n5. 1 TB = 1024 GB\n6. 1 PB = 1024 TB",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 1000 ബിറ്റ്സ് — Bit അല്ല, byte ആണ്; സംഖ്യയും 1024 ആണ്.\n• 🪤 PSC Trap: Kilo എന്നാൽ 1000 എന്ന ശീലം.\n\n• (B) 1024 ബിറ്റ്സ് — സംഖ്യ ശരി, unit തെറ്റ്; 1024 bits = 128 bytes.\n• 🪤 PSC Trap: 1024 കണ്ട ഉടൻ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) 1000 ബൈറ്റ്സ് — Computer memory-ൽ PSC സ്വീകരിക്കുന്നത് 1024 ആണ്.\n• 🪤 PSC Trap: Kilogram, kilometre എന്നിവയിലെ 1000 ഓർമ്മ വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '10-24 ഒരു തീയതി പോലെ ഓർക്കൂ' – ഓരോ പടിയിലും 1024.\n• PSC strategy: ആദ്യം സംഖ്യ (1024), പിന്നെ unit (ബൈറ്റ്). രണ്ടും നോക്കിയിട്ടേ അടയാളപ്പെടുത്താവൂ."
+  },
+  "003-2026-M-Q60": {
+    "topic": "Computer – Primary Memory",
+    "correct": "✅ ശരിയുത്തരം: (B) പ്രോഗ്രാമുകൾ പ്രവർത്തിപ്പിക്കാൻ CPU-വിന് ആവശ്യമായ വേഗത്തിലുള്ള ആക്സസ് ഇത് നൽകുന്നു.\n• Program പ്രവർത്തിക്കുമ്പോൾ CPU-വിന് നിർദ്ദേശങ്ങൾ വേഗത്തിൽ കിട്ടണം.\n• അതിനായി program secondary memory-ൽ നിന്നു RAM-ലേക്കു load ചെയ്യുന്നു.\n• Primary memory CPU-വിനു നേരിട്ടു വായിക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Primary memory = CPU-വിന്റെ വേഗമുള്ള പണിമേശ\n• ⭐ PSC ആവർത്തനം: Memory-ലേക്കു load ചെയ്യുന്ന കാര്യം 72/2023/OL-ൽ; primary memory-യുടെ വേഗം 25/2025 M-ൽ.\n• Primary-യും Secondary-യും:\n1. Primary – വേഗം കൂടുതൽ, ശേഷി കുറവ്; RAM, ROM\n2. Secondary – വേഗം കുറവ്, ശേഷി കൂടുതൽ; Hard disk",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഷട്ട്ഡൗൺ സമയത്തും ഇത് ഡാറ്റ ശാശ്വതമായി സംഭരിക്കുന്നു. — RAM-ലെ data shutdown ചെയ്താൽ നഷ്ടമാകും; ശാശ്വതമായി സൂക്ഷിക്കുന്നതു secondary memory.\n• 🪤 PSC Trap: സംഭരണം എന്ന വാക്കു കണ്ടാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) സെക്കൻഡറി മെമ്മറിയേക്കാൾ കൂടുതൽ ഡാറ്റ ഇത് സംഭരിക്കാൻ കഴിയും. — ശേഷി കൂടുതൽ secondary memory-ക്കാണ്.\n• 🪤 PSC Trap: Primary എന്നാൽ വലുതെന്നു തോന്നും.\n\n• (D) പ്രിന്റ് ചെയ്യുന്നതിന് മുമ്പ് ഔട്ട്പുട്ട് നിലനിർത്താൻ മാത്രമേ ഇത് ഉപയോഗിക്കുന്നുള്ളൂ. — Program-കളും data-യും സൂക്ഷിക്കുന്നു; print-നു വേണ്ടി മാത്രമല്ല.\n• 🪤 PSC Trap: \"മാത്രമേ\" എന്ന വാക്കു ശ്രദ്ധിക്കാതെ പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അലമാര = Hard disk, മേശ = RAM' – പണിയെടുക്കുന്നതു മേശപ്പുറത്ത്.\n• PSC strategy: \"മാത്രമേ\" പോലുള്ള കടുത്ത വാക്കുള്ള ഓപ്ഷൻ മിക്കപ്പോഴും തെറ്റാണ്."
+  },
+  "173-2025-M-Q11": {
+    "topic": "Computer – Secondary Storage",
+    "correct": "✅ ശരിയുത്തരം: (D) Cache Memory\n• Cache memory CPU-നും RAM-നും ഇടയിലുള്ള വേഗമേറിയ താത്കാലിക memory ആണ്.\n• അതു secondary storage അല്ല.\n• Hard disk, CD ROM, flash memory എന്നിവ വിവരം സ്ഥിരമായി സൂക്ഷിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Secondary = സ്ഥിരം | Cache = താത്കാലികം\n• ⭐ PSC ആവർത്തനം: secondary അല്ലാത്തത് 85/2022/OL-ലും; secondary-യുടെ ഉദാഹരണം 80/2022 M-ൽ.\n• Secondary storage മൂന്നു തരം:\n1. Magnetic – Hard disk, Floppy disk, Magnetic tape\n2. Optical – CD, DVD, Blu-ray\n3. Flash – Pen drive, Memory card, SSD",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Hard Disk — ഏറ്റവും സാധാരണമായ secondary storage.\n• 🪤 PSC Trap: NOT വിട്ടുപോയാൽ.\n\n• (B) CD ROM — Optical secondary storage.\n• 🪤 PSC Trap: ROM എന്ന വാക്കു കണ്ടാൽ primary memory എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Flash Memory — Pen drive, memory card എന്നിവയിൽ ഉപയോഗിക്കുന്നു.\n• 🪤 PSC Trap: Memory എന്ന പേരുള്ളതിനാൽ primary എന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Cache ക്യാഷ് പോലെ – കയ്യിൽ കുറച്ച്, ബാങ്കിൽ (hard disk) കൂടുതൽ.'\n• PSC strategy: CD ROM-ലെ ROM കണ്ടു പേടിക്കണ്ട; അതു disc ആണ്, chip അല്ല."
+  },
+  "132-2025-M-Q12": {
+    "topic": "Computer – Cache Memory and Registers",
+    "correct": "✅ ശരിയുത്തരം: (C) CACHE\n• ഓപ്ഷനുകളിൽ ഏറ്റവും വേഗം CACHE-ന്.\n• CPU-വിനോടു ചേർന്ന് ഇടയ്ക്കിടെ വേണ്ട data സൂക്ഷിക്കുന്നു.\n• Register ഓപ്ഷനിൽ ഉണ്ടെങ്കിൽ അതിനാണു കൂടുതൽ വേഗം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Register > Cache > RAM > Hard disk\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 122/2025 M, 110/2021 M, 116/2024 M എന്നിവയിലും; register ഉത്തരമായി 154/2017 E-ൽ.\n• വേഗത്തിന്റെ ക്രമം:\n1. Register – CPU-നുള്ളിൽ; ഏറ്റവും വേഗം\n2. Cache – CPU-നും RAM-നും ഇടയിൽ\n3. RAM – main memory\n4. Hard disk – ഏറ്റവും വേഗം കുറവ്, ശേഷി കൂടുതൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ROM — സ്ഥിരമായ നിർദ്ദേശങ്ങൾ സൂക്ഷിക്കുന്നു; cache-നേക്കാൾ വേഗം കുറവ്.\n• 🪤 PSC Trap: Computer തുടങ്ങുന്നത് ഇതിൽ നിന്നായതിനാൽ.\n\n• (B) RAM — Main memory; cache-നേക്കാൾ വേഗം കുറവ്.\n• 🪤 PSC Trap: വേഗം കൂട്ടാൻ RAM കൂട്ടുമല്ലോ എന്ന ചിന്ത – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) BIOS — Computer തുടങ്ങാൻ സഹായിക്കുന്ന program; memory തരമല്ല.\n• 🪤 PSC Trap: ചുരുക്കെഴുത്തു കണ്ടു memory എന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Cash കയ്യിലുണ്ടെങ്കിൽ കാര്യം വേഗം നടക്കും' – Cache.\n• PSC strategy: Register ഓപ്ഷനിൽ ഉണ്ടോ എന്ന് ആദ്യം നോക്കൂ; ഇല്ലെങ്കിൽ cache. Guaranteed mark!"
+  },
+  "132-2025-M-Q17": {
+    "topic": "Computer – Optical Storage",
+    "correct": "✅ ശരിയുത്തരം: (A) 4.7 GB\n• ഒരു വശത്ത് ഒരു layer ഉള്ള സാധാരണ DVD-യുടെ ശേഷി 4.7 GB.\n• രണ്ടു layer ഉള്ളതിന് ഏകദേശം 8.5 GB.\n• CD-യുടെ ശേഷി ഏകദേശം 700 MB മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: CD 700 MB < DVD 4.7 GB < Blu-ray 25 GB\n• ⭐ PSC ആവർത്തനം: Blu-ray-യുടെ ശേഷി 141/2021 M-ൽ; DVD-യുടെ പൂർണ്ണരൂപം 12/2020/OL-ൽ.\n• ശേഷി ഓർക്കാം:\n1. Floppy disk – 1.44 MB\n2. CD – 700 MB\n3. DVD – 4.7 GB\n4. Blu-ray – 25 GB",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) 2.2 GB — സാധാരണ DVD-യുടെ ശേഷിയല്ല.\n• 🪤 PSC Trap: GB ആയതിനാൽ സാധ്യത തോന്നും.\n\n• (C) 700 MB — ഇതു CD-യുടെ ശേഷിയാണ്.\n• 🪤 PSC Trap: CD-യും DVD-യും കാഴ്ചയിൽ ഒരുപോലെ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) 900 MB — DVD-യുടെ ശേഷി GB-യിലാണ്.\n• 🪤 PSC Trap: CD-യേക്കാൾ അല്പം കൂടുതലെന്ന ഊഹം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'DVD-യിൽ സിനിമ മുഴുവൻ കൊള്ളണം – 4.7 GB.'\n• PSC strategy: CD, DVD, Blu-ray എന്നീ മൂന്നു സംഖ്യകളും ഒരുമിച്ചു പഠിക്കൂ; PSC ഒന്നിന്റെ സംഖ്യ മറ്റൊന്നിന്റെ കെണിയാക്കും."
+  },
+  "125-2025-M-Q61": {
+    "topic": "Computer – Primary Memory",
+    "correct": "✅ ശരിയുത്തരം: (A) രജിസ്റ്റർ, ക്യാഷ്, റാം, ഹാർഡ് ഡിസ്ക്\n• കുറഞ്ഞതിൽ നിന്ന്: രജിസ്റ്റർ → ക്യാഷ് → റാം → ഹാർഡ് ഡിസ്ക്.\n• രജിസ്റ്ററിൽ ഏതാനും bytes മാത്രം; ഹാർഡ് ഡിസ്കിൽ TB വരെ.\n• ശേഷി കൂടുമ്പോൾ വേഗം കുറയുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ശേഷി കൂടും ↔ വേഗം കുറയും\n• ⭐ PSC ആവർത്തനം: ഏറ്റവും ചെറിയ memory register എന്ന് 133/2022 M-ൽ.\n• ശേഷിയുടെ ആരോഹണ ക്രമം:\n1. Register\n2. Cache\n3. RAM\n4. Hard disk",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ക്യാഷ്, രജിസ്റ്റർ, ഹാർഡ് ഡിസ്ക്, റാം — രജിസ്റ്റർ ക്യാഷിനേക്കാൾ ചെറുതാണ്; ഹാർഡ് ഡിസ്ക് റാമിനേക്കാൾ വലുതാണ്.\n• 🪤 PSC Trap: രണ്ടിടത്തും അടുത്തടുത്തുള്ളവ മാറ്റിയിരിക്കുന്നു – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഹാർഡ് ഡിസ്ക്, ക്യാഷ്, രജിസ്റ്റർ, റാം — ഏറ്റവും വലുതായ ഹാർഡ് ഡിസ്കിൽ നിന്നു തുടങ്ങുന്നു.\n• 🪤 PSC Trap: ആരോഹണവും അവരോഹണവും മാറിപ്പോകും.\n\n• (D) റാം, ക്യാഷ്, രജിസ്റ്റർ, ഹാർഡ് ഡിസ്ക് — റാം മൂന്നാമതാണു വരേണ്ടത്.\n• 🪤 PSC Trap: ഹാർഡ് ഡിസ്ക് അവസാനം ശരിയായതിനാൽ സംശയിക്കില്ല.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പോക്കറ്റ്, പേഴ്സ്, ബാഗ്, വീട്' – Register, Cache, RAM, Hard disk.\n• PSC strategy: ആദ്യം രജിസ്റ്ററും അവസാനം ഹാർഡ് ഡിസ്കും വരണം; ഈ ഒറ്റ നിബന്ധന A മാത്രമേ പാലിക്കുന്നുള്ളൂ."
+  },
+  "122-2025-M-Q54": {
+    "topic": "Computer – Cache Memory and Registers",
+    "correct": "✅ ശരിയുത്തരം: (A) കാഷെ\n• നാലിലും വേഗം കൂടുതൽ കാഷെ മെമ്മറിക്ക്.\n• CPU-വിനു വീണ്ടും വീണ്ടും വേണ്ട data ഇവിടെ വയ്ക്കുന്നു.\n• റാമിലേക്കു പോകേണ്ട സമയം ഇതു ലാഭിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Register > Cache > RAM > Hard disk\n• ⭐ PSC ആവർത്തനം: 132/2025 M, 110/2021 M, 116/2024 M എന്നിവയിലും ഇതേ ആശയം.\n• വേഗത്തിന്റെ ക്രമം:\n1. Register – CPU-നുള്ളിൽ; ഏറ്റവും വേഗം\n2. Cache – CPU-നും RAM-നും ഇടയിൽ\n3. RAM – main memory\n4. Hard disk – ഏറ്റവും വേഗം കുറവ്, ശേഷി കൂടുതൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ഹാർഡ് ഡിസ്ക് — സ്ഥിരമായി സൂക്ഷിക്കാനുള്ളത്; വേഗം കുറവ്.\n• 🪤 PSC Trap: ഏറ്റവും വലിയതാണു മികച്ചതെന്നു തോന്നും.\n\n• (C) യുഎസ്ബി — ഉപകരണങ്ങൾ ബന്ധിപ്പിക്കുന്ന രീതി; USB drive secondary storage.\n• 🪤 PSC Trap: Fast USB എന്ന പരസ്യങ്ങൾ.\n\n• (D) റാം — വേഗമുണ്ട്; എങ്കിലും കാഷെയേക്കാൾ കുറവ്.\n• 🪤 PSC Trap: വേഗം എന്നാൽ RAM എന്ന ശീലം – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കയ്യിലെ cash എടുക്കാൻ സമയം വേണ്ട' – Cache.\n• PSC strategy: Cache-ഉം RAM-ഉം ഒരുമിച്ചു കണ്ടാൽ എപ്പോഴും cache."
+  },
+  "115-2025-M-Q59": {
+    "topic": "Computer – Primary Memory",
+    "correct": "✅ ശരിയുത്തരം: (C) റാം\n• മെയിൻ മെമ്മറി എന്നു വിളിക്കുന്നത് റാം.\n• CPU ഇപ്പോൾ ഉപയോഗിക്കുന്ന program-ഉം data-യും ഇവിടെയാണ്.\n• വൈദ്യുതി പോയാൽ ഇതിലെ വിവരം നഷ്ടമാകും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Main memory = Primary memory = RAM\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 28/2019 E, 69/2026 M എന്നിവയിലും; main memory അല്ലാത്തത് 4/2020 E-ൽ.\n• Main memory-യും Secondary-യും:\n1. Main – RAM\n2. Secondary – Hard disk, CD, DVD",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഹാർഡ് ഡിസ്ക് — Secondary memory; സ്ഥിരമായി സൂക്ഷിക്കാൻ.\n• 🪤 PSC Trap: വിവരം മുഴുവൻ ഇവിടെയായതിനാൽ main എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) സി.ഡി. — Optical secondary storage.\n• 🪤 PSC Trap: പരിചയമുള്ള പേര്.\n\n• (D) ഡി.വി.ഡി — CD-യേക്കാൾ ശേഷിയുള്ള optical secondary storage.\n• 🪤 PSC Trap: CD-യും DVD-യും ഒരേ തരം; രണ്ടും വെട്ടാം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Main വേദി RAM; അണിയറ Hard disk.'\n• PSC strategy: CD-യും DVD-യും ഒരേ വിഭാഗം; അതിനാൽ രണ്ടും ഉത്തരമാകില്ല. ബാക്കി രണ്ടിൽ CPU നേരിട്ടു വായിക്കുന്നത് റാം."
+  },
+  "25-2025-M-Q30": {
+    "topic": "Computer – Primary Memory",
+    "correct": "✅ ശരിയുത്തരം: (D) മുകളിൽ പറഞ്ഞ എല്ലാം\n• A ശരി: data-യും നിർദ്ദേശങ്ങളും സൂക്ഷിക്കുന്നതു memory.\n• B ശരി: primary memory-ക്കു വേഗം കൂടുതൽ, ശേഷി കുറവ്.\n• C ശരി: റോം, ഫ്ലാഷ്, ഹാർഡ് ഡ്രൈവ് എന്നിവ non-volatile.\n• മൂന്നും ശരിയായതിനാൽ ഉത്തരം D.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: മൂന്നും ശരി → മുകളിൽ പറഞ്ഞ എല്ലാം\n• ⭐ PSC ആവർത്തനം: വേഗത്തിലുള്ള access 3/2026 M-ൽ; non-volatile ആയ ROM 120/2022 E-ൽ.\n• Volatile / Non-volatile:\n1. Volatile – RAM (SRAM, DRAM), Cache, Register\n2. Non-volatile – ROM, Hard disk, Flash memory, CD, DVD",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) മെമ്മറി ഉപകരണങ്ങൾ പ്രോസസിംഗിനായി ഡാറ്റയും നിർദ്ദേശങ്ങളും സംഭരിക്കാൻ ഉപയോഗിക്കുന്നു — ശരിയായ പ്രസ്താവന; പക്ഷേ B, C എന്നിവയും ശരി.\n• 🪤 PSC Trap: ആദ്യത്തേതു ശരിയെന്നു കണ്ടാൽ ഉടൻ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) പ്രൈമറി മെമ്മറി വേഗമേറിയതാണെങ്കിലും, ഇത് സാധാരണയായി സെക്കന്ററി മെമ്മറിയെ അപേക്ഷിച്ച് ചെറിയ സംഭരണശേഷി മാത്രമേയുള്ളു — ശരിയായ പ്രസ്താവന; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: പഠിച്ച കാര്യം അതേപടി കാണുന്നതിനാൽ.\n\n• (C) റോമും ഫ്ലാഷ് മെമ്മറിയും ഹാർഡ് ഡ്രൈവുകളും നോൺ-വോളറ്റൈൽ മെമ്മറിയുടെ ഉദാഹരണങ്ങളാണ് — ശരിയായ പ്രസ്താവന; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ഉദാഹരണങ്ങൾ മൂന്നും ശരിയായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'രണ്ടെണ്ണം ശരിയെങ്കിൽ നാലാമൻ ജയിച്ചു!'\n• PSC strategy: \"എല്ലാം\" എന്ന ഓപ്ഷൻ ഉണ്ടെങ്കിൽ രണ്ടു പ്രസ്താവന ശരിയെന്ന് ഉറപ്പിച്ചാൽ മതി."
+  },
+  "173-2024-M-Q59": {
+    "topic": "Computer – RAM and ROM",
+    "correct": "✅ ശരിയുത്തരം: (A) റാം\n• PSC-യുടെ ഉത്തരം റാം.\n• വൈദ്യുതി പോയാൽ വിവരം നഷ്ടമാകുന്നതാണു volatile memory.\n• സാങ്കേതികമായി ക്യാഷും volatile ആണ്; volatile-നു PSC ആവർത്തിക്കുന്ന ഉദാഹരണം റാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Volatile = വൈദ്യുതി പോയാൽ മായും = RAM\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 139/2021 M, 141/2021 M എന്നിവയിൽ; RAM അസ്ഥിരമെന്ന് 93/2026 M-ൽ.\n• Volatile / Non-volatile:\n1. Volatile – RAM (SRAM, DRAM), Cache, Register\n2. Non-volatile – ROM, Hard disk, Flash memory, CD, DVD",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ക്യാഷ് മെമ്മറി — ഇതും വൈദ്യുതി പോയാൽ മായും; എങ്കിലും ഉത്തരസൂചികയിൽ റാം ആണ്.\n• 🪤 PSC Trap: അറിവുള്ളവരെയും കുഴപ്പിക്കുന്ന ഓപ്ഷൻ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) റോം — വൈദ്യുതി പോയാലും വിവരം നിലനിൽക്കുന്ന non-volatile memory.\n• 🪤 PSC Trap: RAM-ഉം ROM-ഉം പേരിൽ സാമ്യം.\n\n• (D) സെക്കണ്ടറി മെമ്മറി — ഹാർഡ് ഡിസ്ക് പോലുള്ളവ; വിവരം സ്ഥിരമായി സൂക്ഷിക്കുന്നു.\n• 🪤 PSC Trap: വാക്കിന്റെ അർത്ഥം അറിയാത്തവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Volatile = Vanish' – രണ്ടും V; current പോയാൽ മായും.\n• PSC strategy: റാമും ക്യാഷും ഒരുമിച്ചു വന്നാൽ, പാഠപുസ്തകത്തിലെ ആദ്യ ഉദാഹരണമായ റാം തിരഞ്ഞെടുക്കൂ."
+  },
+  "117-2024-M-Q62": {
+    "topic": "Computer – Optical Storage",
+    "correct": "✅ ശരിയുത്തരം: (A) ബ്ലൂറേ ഡിസ്ക്\n• ബ്ലൂറേ ഡിസ്ക് laser പ്രകാശം ഉപയോഗിച്ചു വായിക്കുന്നു; അതിനാൽ optical.\n• നീല-വയലറ്റ് laser ഉപയോഗിക്കുന്നതിനാലാണ് ഈ പേര്.\n• ഒരു layer-ന് 25 GB ശേഷി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Optical = പ്രകാശം = CD, DVD, Blu-ray\n• ⭐ PSC ആവർത്തനം: optical storage 133/2022 M, 106/2022 M, 63/2019 E എന്നിവയിലും; Blu-ray ശേഷി 141/2021 M-ൽ.\n• Storage മൂന്നു തരം:\n1. Magnetic – Hard disk, Floppy disk, Magnetic tape\n2. Optical – CD, DVD, Blu-ray\n3. Flash – Pen drive, Memory card, SSD",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) പെൻ ഡ്രൈവ് — Flash memory ഉപയോഗിക്കുന്നു; laser ഇല്ല.\n• 🪤 PSC Trap: കൊണ്ടുനടക്കാവുന്ന storage എന്ന സാമ്യം.\n\n• (C) ഹാർഡ് ഡിസ്ക് — കാന്തികത ഉപയോഗിക്കുന്ന magnetic storage.\n• 🪤 PSC Trap: ഡിസ്ക് എന്ന വാക്ക് രണ്ടിലും ഉണ്ട് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) മെമ്മറി കാർഡ് — Flash memory ഉപയോഗിക്കുന്നു.\n• 🪤 PSC Trap: ചെറിയ storage-ന്റെ പൊതു ഉദാഹരണം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Ray = രശ്മി = പ്രകാശം = Optical' – Blu-ray.\n• PSC strategy: പേരിൽ ഡിസ്ക് ഉണ്ടോ എന്നല്ല, വായിക്കുന്നതു പ്രകാശം കൊണ്ടാണോ എന്നു നോക്കൂ."
+  },
+  "116-2024-M-Q16": {
+    "topic": "Computer – RAM and ROM",
+    "correct": "✅ ശരിയുത്തരം: (B) Erasable Programmable Read Only Memory\n• EPROM = Erasable Programmable Read Only Memory.\n• Ultraviolet പ്രകാശം കൊണ്ടു മായ്ച്ചു വീണ്ടും program ചെയ്യാം.\n• വൈദ്യുതി കൊണ്ടു മായ്ക്കാവുന്നത് EEPROM.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: E–Erasable | P–Programmable | ROM–Read Only Memory\n• ⭐ PSC ആവർത്തനം: PROM-ന്റെ പൂർണ്ണരൂപം 52/2024 M-ൽ; EEPROM-ന്റേത് 118/2022 E-ൽ.\n• ROM തരങ്ങൾ:\n1. PROM – ഒരിക്കൽ മാത്രം program ചെയ്യാം\n2. EPROM – ultraviolet പ്രകാശം കൊണ്ടു മായ്ക്കാം\n3. EEPROM – വൈദ്യുതി കൊണ്ടു മായ്ക്കാം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Electronically Programmable Read Only Memory — E എന്നത് Electronically അല്ല, Erasable ആണ്.\n• 🪤 PSC Trap: EEPROM-ലെ Electrically-യുമായി മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Electronically Primary Read Only Memory — E-യും P-യും തെറ്റ്.\n• 🪤 PSC Trap: Primary memory എന്ന പ്രയോഗം ഓർമ്മ വരും.\n\n• (D) Erasable Primary Read Only Memory — E ശരി; P എന്നത് Primary അല്ല, Programmable ആണ്.\n• 🪤 PSC Trap: ആദ്യ വാക്കു ശരിയായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'E ഒന്നെങ്കിൽ Erasable; E രണ്ടെങ്കിൽ Electrically Erasable.'\n• PSC strategy: P എപ്പോഴും Programmable: അതോടെ C-യും D-യും പോകും. ബാക്കി E മാത്രം നോക്കൂ."
+  },
+  "116-2024-M-Q17": {
+    "topic": "Computer – RAM and ROM",
+    "correct": "✅ ശരിയുത്തരം: (A) Single in-line memory module\n• SIMM = Single In-line Memory Module.\n• RAM chips ഘടിപ്പിച്ച ചെറിയ circuit board ആണിത്.\n• പിന്നീട് DIMM (Dual In-line Memory Module) ഇതിന്റെ സ്ഥാനം നേടി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: S–Single | I–In-line | M–Memory | M–Module\n• Memory module-കൾ:\n1. SIMM – Single In-line Memory Module\n2. DIMM – Dual In-line Memory Module",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Single in-line module memory — Memory-യും Module-ഉം സ്ഥാനം മാറി.\n• 🪤 PSC Trap: വാക്കുകളെല്ലാം ശരി, ക്രമം മാത്രം തെറ്റ് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Single in-line mass module — M എന്നത് Mass അല്ല, Memory ആണ്.\n• 🪤 PSC Trap: Mass storage എന്ന പ്രയോഗം ഓർമ്മ വരും.\n\n• (D) Single in-line module mass — Memory എന്ന വാക്കേ ഇല്ല.\n• 🪤 PSC Trap: Module കണ്ടാൽ ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ആദ്യം Memory, പിന്നെ Module' – അക്ഷരമാലയിലും Me, Mo എന്ന ക്രമം.\n• PSC strategy: RAM-മായി ബന്ധമുള്ളതിനാൽ Memory നിർബന്ധം; C, D ഉടൻ വെട്ടാം."
+  },
+  "116-2024-M-Q20": {
+    "topic": "Computer – Cache Memory and Registers",
+    "correct": "✅ ശരിയുത്തരം: (C) Cache memory\n• Cache memory-ക്കാണു RAM-നേക്കാൾ വേഗം.\n• Cache SRAM കൊണ്ടും main memory DRAM കൊണ്ടുമാണ്.\n• CPU-വിനോടു കൂടുതൽ അടുത്താണു cache.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Cache (SRAM) > RAM (DRAM)\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 132/2025 M, 122/2025 M, 110/2021 M എന്നിവയിലും; SRAM cache ആയി 85/2026 M-ൽ.\n• വേഗത്തിന്റെ ക്രമം:\n1. Register – CPU-നുള്ളിൽ; ഏറ്റവും വേഗം\n2. Cache – CPU-നും RAM-നും ഇടയിൽ\n3. RAM – main memory\n4. Hard disk – ഏറ്റവും വേഗം കുറവ്, ശേഷി കൂടുതൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) RAM — Main memory; ശേഷി കൂടുതൽ, വേഗം cache-നേക്കാൾ കുറവ്.\n• 🪤 PSC Trap: വേഗം എന്നാൽ RAM എന്ന പരസ്യ ധാരണ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Both are of same speed — രണ്ടും volatile ആണെങ്കിലും വേഗം ഒന്നല്ല.\n• 🪤 PSC Trap: രണ്ടും താത്കാലിക memory ആയതിനാൽ.\n\n• (D) None — Cache എന്ന ശരിയുത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: ഉറപ്പില്ലാത്തവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പോക്കറ്റിലെ cash ബാങ്കിലെ പണത്തേക്കാൾ വേഗം കിട്ടും.'\n• PSC strategy: CPU-വിനോട് അടുക്കുന്തോറും വേഗം കൂടും. ഈ ഒറ്റ നിയമം മതി."
+  },
+  "114-2024-M-Q81": {
+    "topic": "Computer – Secondary Storage",
+    "correct": "✅ ശരിയുത്തരം: (B) SCSI hard drives\n• PSC-യുടെ ഉത്തരം SCSI hard drives.\n• SCSI = Small Computer System Interface.\n• ഒരേ സമയം പല ജോലികൾ വരുമ്പോൾ IDE-യേക്കാൾ മികച്ചതായതിനാൽ server-കളിലും video ജോലികൾക്കും ഉപയോഗിച്ചിരുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: പഴയ drive-കളിൽ വേഗം = SCSI\n• Interface പൂർണ്ണരൂപങ്ങൾ:\n1. IDE – Integrated Drive Electronics\n2. EIDE – Enhanced IDE\n3. SCSI – Small Computer System Interface",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) IDE hard drives — സാധാരണ computer-കളിൽ ഉപയോഗിച്ചിരുന്ന പഴയ interface.\n• 🪤 PSC Trap: വീട്ടിലെ computer-ൽ കണ്ട പരിചയം.\n\n• (C) Optical drives — CD, DVD drive-കൾ; hard drive-നേക്കാൾ വേഗം കുറവ്.\n• 🪤 PSC Trap: സിനിമ DVD-യിൽ വരുന്നതിനാൽ video എന്നു കണ്ടാൽ തോന്നും.\n\n• (D) EIDE hard drives — IDE-യുടെ മെച്ചപ്പെട്ട രൂപം.\n• 🪤 PSC Trap: Enhanced എന്ന വാക്കു കണ്ടാൽ ഏറ്റവും മികച്ചതെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'SCSI – സ്കസി: S for Speed, S for Server.'\n• PSC strategy: IDE-യും EIDE-യും ഒരേ കുടുംബം; വ്യത്യസ്തനായ SCSI-യാണ് ഉത്തരം."
+  },
+  "114-2024-M-Q84": {
+    "topic": "Computer – RAM and ROM",
+    "correct": "✅ ശരിയുത്തരം: (A) ROM\n• Computer തുടങ്ങാനുള്ള നിർദ്ദേശങ്ങൾ ROM-ലാണ്.\n• വൈദ്യുതി ഇല്ലാത്തപ്പോഴും അവ നിലനിൽക്കുന്നതിനാലാണിത്.\n• ഈ program-നെ BIOS എന്നു പറയും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Boot = BIOS = ROM\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 71/2024 E, 33/2018/OL എന്നിവയിലും.\n• Computer തുടങ്ങുമ്പോൾ:\n1. Power ഓൺ ആകുന്നു\n2. ROM-ലെ BIOS പ്രവർത്തിക്കുന്നു\n3. Hardware പരിശോധിക്കുന്നു (POST)\n4. Operating system RAM-ലേക്കു load ആകുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) RAM — തുടങ്ങുന്ന സമയത്ത് ഇത് ഒഴിഞ്ഞിരിക്കും; volatile ആണ്.\n• 🪤 PSC Trap: OS പിന്നീട് ഇവിടേക്കു വരുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Cache — CPU-വിന്റെ താത്കാലിക വേഗമേറിയ memory.\n• 🪤 PSC Trap: വേഗം വേണമല്ലോ എന്ന ചിന്ത.\n\n• (D) Register — CPU-നുള്ളിലെ വളരെ ചെറിയ താത്കാലിക memory.\n• 🪤 PSC Trap: CPU തന്നെ തുടങ്ങിവയ്ക്കുമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ROM = രാവിലെ ഉണർത്തുന്ന alarm' – computer-നെ ഉണർത്തുന്നത് ROM.\n• PSC strategy: RAM, Cache, Register മൂന്നും volatile; current വന്ന നിമിഷം വിവരമുള്ളത് ROM-ൽ മാത്രം."
+  },
+  "108-2024-M-Q13": {
+    "topic": "Computer – Memory Units",
+    "correct": "✅ ശരിയുത്തരം: (C) 2048\n• 1 KB = 1024 bytes.\n• 2 KB = 2 × 1024 = 2048 bytes.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: KB → Bytes: 1024 കൊണ്ടു ഗുണിക്കുക\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 97/2024 M, 29/2023/OL എന്നിവയിൽ; 1 KB 49/2026 M-ൽ.\n• Memory units:\n1. 1 Byte = 8 bits\n2. 1 KB = 1024 Bytes\n3. 1 MB = 1024 KB\n4. 1 GB = 1024 MB\n5. 1 TB = 1024 GB\n6. 1 PB = 1024 TB",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 512 — 1024-ന്റെ പകുതി; അര KB.\n• 🪤 PSC Trap: 2 കൊണ്ടു ഗുണിക്കുന്നതിനു പകരം ഹരിച്ചാൽ.\n\n• (B) 1024 — ഇത് 1 KB മാത്രം.\n• 🪤 PSC Trap: 1024 കണ്ട ഉടൻ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) 256 — കാൽ KB; 2⁸ = 256.\n• 🪤 PSC Trap: Computer-ൽ പരിചയമുള്ള സംഖ്യ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '10-24-ന്റെ ഇരട്ടി 20-48.'\n• PSC strategy: ചോദ്യത്തിലെ 2 വട്ടമിടൂ. ഗുണിക്കാൻ മറന്നാൽ B-യിൽ വീഴും."
+  },
+  "97-2024-M-Q61": {
+    "topic": "Computer – Memory Units",
+    "correct": "✅ ശരിയുത്തരം: (D) 2048\n• 1 KB = 1024 ബൈറ്റ്സ്.\n• 2 KB = 2 × 1024 = 2048 ബൈറ്റ്സ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: KB → Bytes: 1024 കൊണ്ടു ഗുണിക്കുക\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 108/2024 M, 29/2023/OL എന്നിവയിൽ; 1 KB 33/2018/OL-ൽ.\n• Memory units:\n1. 1 Byte = 8 bits\n2. 1 KB = 1024 Bytes\n3. 1 MB = 1024 KB\n4. 1 GB = 1024 MB\n5. 1 TB = 1024 GB\n6. 1 PB = 1024 TB",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 2000 — 1 KB = 1000 എന്നെടുത്താൽ കിട്ടുന്നത്; PSC ഉപയോഗിക്കുന്നത് 1024.\n• 🪤 PSC Trap: Kilo = 1000 എന്ന ശീലം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) 2020 — ഒരു കണക്കിലും വരാത്ത സംഖ്യ.\n• 🪤 PSC Trap: 1024-നോട് സാമ്യം തോന്നിക്കാൻ.\n\n• (C) 2024 — 1000 + 1024; തെറ്റായ കൂട്ടൽ.\n• 🪤 PSC Trap: അവസാനത്തെ 24 കണ്ടാൽ ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '24-ന്റെ ഇരട്ടി 48' – അതിനാൽ 2048.\n• PSC strategy: അവസാന രണ്ടക്കം നോക്കിയാൽ മതി: 24 × 2 = 48. ഒറ്റ ഓപ്ഷൻ മാത്രം!"
+  },
+  "94-2024-M-Q59": {
+    "topic": "Computer – Memory Units",
+    "correct": "✅ ശരിയുത്തരം: (B) ഗിഗാബൈറ്റ്\n• ക്രമം: ബൈറ്റ് → കിലോബൈറ്റ് → മെഗാബൈറ്റ് → ഗിഗാബൈറ്റ് → ടെറാബൈറ്റ്.\n• ഓരോ പടിയിലും 1024 മടങ്ങു കൂടുന്നു.\n• 1 GB = 1024 MB; 1 TB = 1024 GB.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: K → M → G → T → P → E → Z → Y\n• ⭐ PSC ആവർത്തനം: 1 TB = 1024 GB എന്ന് 133/2022 M, 26/2022 M എന്നിവയിൽ; ZB 87/2025/OL-ൽ.\n• ചെറുതിൽ നിന്നു വലുതിലേക്ക്:\n1. Kilobyte (KB)\n2. Megabyte (MB)\n3. Gigabyte (GB)\n4. Terabyte (TB)\n5. Petabyte (PB)\n6. Exabyte (EB)\n7. Zettabyte (ZB)\n8. Yottabyte (YB)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) പെറ്റാബൈറ്റ് — ടെറാബൈറ്റിനു ശേഷം വരുന്നത്.\n• 🪤 PSC Trap: വലിയ unit എന്നു മാത്രം അറിയുന്നവർക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) സെറ്റാബൈറ്റ് — പെറ്റാബൈറ്റിനും എക്സാബൈറ്റിനും ശേഷം വരുന്നത്.\n• 🪤 PSC Trap: അപരിചിതമായ പേര്.\n\n• (D) നാനോബൈറ്റ് — Memory unit അല്ല; nano എന്നാൽ വളരെ ചെറുത്.\n• 🪤 PSC Trap: Nano technology എന്ന പരിചയം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Kili Muttayittu, Ganapathi Thinnu' – K, M, G, T.\n• PSC strategy: Phone-ലെ storage ഓർക്കൂ: MB-യിൽ photo, GB-യിൽ memory, TB-യിൽ hard disk."
+  },
+  "52-2024-M-Q61": {
+    "topic": "Computer – RAM and ROM",
+    "correct": "✅ ശരിയുത്തരം: (C) Programmable Read-Only Memory\n• PROM = Programmable Read-Only Memory.\n• നിർമ്മാണത്തിനു ശേഷം ഉപയോക്താവിന് ഒരിക്കൽ മാത്രം program ചെയ്യാം.\n• പിന്നീടു മായ്ക്കാൻ കഴിയില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: P–Programmable | ROM–Read Only Memory\n• ⭐ PSC ആവർത്തനം: EPROM-ന്റെ പൂർണ്ണരൂപം 116/2024 M-ൽ; EEPROM-ന്റേത് 118/2022 E-ൽ.\n• ROM തരങ്ങൾ:\n1. PROM – ഒരിക്കൽ മാത്രം program ചെയ്യാം\n2. EPROM – ultraviolet പ്രകാശം കൊണ്ടു മായ്ക്കാം\n3. EEPROM – വൈദ്യുതി കൊണ്ടു മായ്ക്കാം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Program Read-Only Memory — Program അല്ല, Programmable ആണ്.\n• 🪤 PSC Trap: ഒരു വാക്കിന്റെ അവസാനം മാത്രം വ്യത്യാസം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Primary Read-Only Memory — P എന്നത് Primary അല്ല.\n• 🪤 PSC Trap: ROM ഒരു primary memory ആയതിനാൽ.\n\n• (D) Program Read-Output Memory — O എന്നത് Output അല്ല, Only ആണ്.\n• 🪤 PSC Trap: Input-Output എന്ന പ്രയോഗം ഓർമ്മ വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Program ചെയ്യ-ABLE' – ചെയ്യാൻ കഴിയുന്നത്.\n• PSC strategy: A-യും C-യും തമ്മിൽ \"able\" മാത്രമാണു വ്യത്യാസം. നാലു ഓപ്ഷനും മുഴുവൻ വായിച്ചിട്ടേ അടയാളപ്പെടുത്താവൂ."
+  },
+  "148-2023-M-Q45": {
+    "topic": "Computer – Memory Units",
+    "correct": "✅ ശരിയുത്തരം: (A) Mega Bytes\n• MB = Mega Bytes (Megabyte).\n• 1 MB = 1024 KB.\n• Mega എന്നാൽ ഏകദേശം പത്തു ലക്ഷം (million).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: M = Mega | 1 MB = 1024 KB\n• ⭐ PSC ആവർത്തനം: 1 MB = 1024 KB എന്ന് 18/2017/OL-ൽ.\n• Memory units:\n1. 1 Byte = 8 bits\n2. 1 KB = 1024 Bytes\n3. 1 MB = 1024 KB\n4. 1 GB = 1024 MB\n5. 1 TB = 1024 GB\n6. 1 PB = 1024 TB",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Mini Bytes — Mini എന്നൊരു memory unit ഇല്ല.\n• 🪤 PSC Trap: M-ൽ തുടങ്ങുന്ന പരിചിത വാക്ക്.\n\n• (C) Micro Bytes — Micro എന്നാൽ പത്തു ലക്ഷത്തിൽ ഒന്ന്; വളരെ ചെറുത്.\n• 🪤 PSC Trap: Microprocessor, Microsoft എന്നിവ ഓർമ്മ വരും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Milli Bytes — Milli എന്നാൽ ആയിരത്തിൽ ഒന്ന്.\n• 🪤 PSC Trap: Millimetre-ലെ m ഓർമ്മ വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Mega sale = വലിയ sale' – Mega വലുത്.\n• PSC strategy: Mini, Micro, Milli മൂന്നും ചെറുതിനെ കുറിക്കുന്നു; memory unit വലുതാകണം. അപ്പോൾ Mega."
+  },
+  "135-2023-M-Q81": {
+    "topic": "Computer – Secondary Storage",
+    "correct": "✅ ശരിയുത്തരം: (D) Solid State Drive\n• SSD = Solid State Drive.\n• Flash memory ഉപയോഗിക്കുന്നു; ചലിക്കുന്ന ഭാഗങ്ങളില്ല.\n• അതിനാൽ hard disk-നേക്കാൾ വേഗം കൂടുതൽ, ശബ്ദമില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: S–Solid | S–State | D–Drive\n• ⭐ PSC ആവർത്തനം: ഇതേ പൂർണ്ണരൂപം 31/2023 E-ൽ; ചലിക്കുന്ന ഭാഗമില്ലെന്ന് 182/2026/OL-ൽ.\n• HDD-യും SSD-യും:\n1. HDD – കറങ്ങുന്ന magnetic disk; വേഗം കുറവ്\n2. SSD – flash memory; വേഗം കൂടുതൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) System Software Device — S എന്നത് System, Software എന്നിവയല്ല.\n• 🪤 PSC Trap: System software എന്ന പരിചിത പ്രയോഗം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) System Safety Drive — Drive ശരി; ബാക്കി തെറ്റ്.\n• 🪤 PSC Trap: അവസാന വാക്കു ശരിയായതിനാൽ.\n\n• (C) Software Speed Diagnosis — Storage-മായി ബന്ധമില്ലാത്ത പേര്.\n• 🪤 PSC Trap: Speed എന്ന വാക്ക് SSD-യുടെ വേഗം ഓർമ്മിപ്പിക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Solid – ഉറച്ചത്, അനങ്ങില്ല' – ചലിക്കുന്ന ഭാഗമില്ലാത്ത drive.\n• PSC strategy: Storage ഉപകരണമായതിനാൽ D = Drive; B-യും D-യും മാത്രം ബാക്കി. Solid ഓർത്താൽ മാർക്ക് ഉറപ്പ്."
+  },
+  "54-2026-M-Q42": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (A) 1 ഉം 3 ഉം മാത്രം\n• 1 ശരി: Application software പ്രവർത്തിക്കാനുള്ള വേദി ഒരുക്കുന്നതു system software ആണ്.\n• 2 തെറ്റ്: Application software hardware-മായി ബന്ധപ്പെടുന്നതു system software വഴിയാണ്.\n• 3 ശരി: Utility program-കൾ system software-ന്റെ ഭാഗമാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: User → Application software → System software → Hardware\n• ⭐ PSC ആവർത്തനം: Utility software system software ആണെന്ന് 81/2023 M-ലും.\n• System software-ന്റെ ഭാഗങ്ങൾ:\n1. Operating system – Windows, Linux, Unix, DOS\n2. Language processor – Compiler, Interpreter, Assembler\n3. Device driver – hardware ഉപകരണങ്ങളെ പ്രവർത്തിപ്പിക്കാൻ\n4. Utility – Antivirus, Disk defragmenter, File compression",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) 1 ഉം 2 ഉം മാത്രം — 1 ശരി, പക്ഷേ 2 തെറ്റ്.\n• 🪤 PSC Trap: \"നേരിട്ട്\" എന്ന വാക്കു ശ്രദ്ധിക്കാതെ പോയാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) 2 ഉം 3 ഉം മാത്രം — 3 ശരി, പക്ഷേ 2 തെറ്റ്; ശരിയായ 1 വിട്ടുപോയി.\n• 🪤 PSC Trap: പകുതി ശരിയായ ഓപ്ഷൻ.\n\n• (D) 1, 2 & 3 — 2 തെറ്റായതിനാൽ മൂന്നും ശരിയാകില്ല.\n• 🪤 PSC Trap: എല്ലാം ശരിയെന്നു തോന്നുന്ന ഒഴുക്കിലാണു പ്രസ്താവനകൾ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'System software ഒരു പാലം' – പാലമില്ലാതെ application-ന് hardware-ൽ എത്താനാവില്ല.\n• PSC strategy: 2 തെറ്റെന്നു കണ്ടാൽ B, C, D മൂന്നും ഒറ്റയടിക്കു പോകും. ബാക്കി A മാത്രം."
+  },
+  "49-2026-M-Q60": {
+    "topic": "Computer – Free and Open Source Software",
+    "correct": "✅ ശരിയുത്തരം: (C) മോസില്ല ഫയർഫോക്സ്\n• Mozilla Firefox ഒരു open source web browser ആണ്.\n• അതിന്റെ source code ആർക്കും കാണാം, മാറ്റം വരുത്താം.\n• ബാക്കി മൂന്നും proprietary software ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Open source = Source code എല്ലാവർക്കും തുറന്നത്\n• ⭐ PSC ആവർത്തനം: Firefox free and open source ആണെന്ന് 77/2021 E-ൽ; open source-ന്റെ അർത്ഥം 38/2024 E-ൽ.\n• Open source-ഉം Proprietary-യും:\n1. Free / Open source – Linux, Firefox, GIMP, MySQL, Apache\n2. Proprietary – Windows, MS Office, Photoshop",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) എം എസ്സ് ഓഫീസ് — Microsoft-ന്റെ proprietary office package.\n• 🪤 PSC Trap: എല്ലാ computer-ലും കാണുന്നതിനാൽ free എന്നു തോന്നും.\n\n• (B) അഡോബ് ഫോട്ടോഷോപ്പ് — Adobe-യുടെ proprietary image editor.\n• 🪤 PSC Trap: GIMP-ഉമായി മാറിപ്പോകും; open source ആയതു GIMP ആണ്.\n\n• (D) സ്കൈപ്പ് — Microsoft-ന്റെ proprietary calling software; 2025 മെയ് മാസത്തിൽ നിർത്തലാക്കി.\n• 🪤 PSC Trap: പണം കൊടുക്കാതെ ഉപയോഗിച്ചിരുന്നതിനാൽ open source എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Fire-Fox – തുറന്ന കാട്ടിലെ കുറുക്കൻ' – open source browser.\n• PSC strategy: സൗജന്യമായി കിട്ടുന്നതെല്ലാം open source അല്ല. Source code തുറന്നതാണോ എന്നു നോക്കൂ."
+  },
+  "043-2026-M-Q43": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (B) iii മാത്രം\n• ചോദ്യം തെറ്റായ പ്രസ്താവനയാണ്; iii മാത്രം തെറ്റ്.\n• Compiler-ഉം assembler-ഉം system software ആണ്; application package അല്ല.\n• i, ii, iv എന്നിവ ശരിയാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Compiler, Assembler, Interpreter = System software\n• ⭐ PSC ആവർത്തനം: Compiler-ഉം assembler-ഉം system software ആണെന്ന് 115/2024 E-ൽ; compiler 133/2022 M-ലും.\n• System / Application:\n1. System software – Operating system, Compiler, Interpreter, Assembler, Device driver, Utility\n2. Application software – Word processor, Spreadsheet, Browser, Photoshop, Tally",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) i ഉം ii ഉം മാത്രം — i, ii രണ്ടും ശരിയായ പ്രസ്താവനകളാണ്.\n• 🪤 PSC Trap: \"തെറ്റ്\" എന്നതു \"ശരി\" എന്നു വായിച്ചാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ii ഉം iv ഉം മാത്രം — ii, iv രണ്ടും ശരിയാണ്; Word, Excel എന്നിവ application package തന്നെ.\n• 🪤 PSC Trap: ചോദ്യം മറന്നാൽ ശരിയായവ അടയാളപ്പെടുത്തും.\n\n• (D) i ഉം iii ഉം iv ഉം മാത്രം — iii തെറ്റാണ്, പക്ഷേ i, iv ശരിയാണ്.\n• 🪤 PSC Trap: iii ഉൾപ്പെട്ടതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Compiler പരിഭാഷകൻ, അയാൾ system-ന്റെ ആൾ.'\n• PSC strategy: \"തെറ്റ് ഏത്\" എന്നു കണ്ടാൽ ആ വാക്കിനു താഴെ വരയിടൂ. iii തെറ്റെന്ന് അറിഞ്ഞാൽ A-യും C-യും പോകും; i ശരിയെന്നു കണ്ടാൽ D-യും."
+  },
+  "173-2025-M-Q16": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (B) Software\n• Text Editor ഒരു software ആണ്.\n• Plain text എഴുതാനും തിരുത്താനും ഉപയോഗിക്കുന്നു.\n• ഉദാഹരണം: Windows-ലെ Notepad.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Text Editor = എഴുതാനുള്ള Software\n• Hardware-ഉം Software-ഉം:\n1. Hardware – തൊട്ടുനോക്കാവുന്നത്; Processor, Keyboard, Printer\n2. Software – program-കൾ; Text editor, Browser, Operating system",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Processor — CPU; അതു hardware ആണ്.\n• 🪤 PSC Trap: Word Processor എന്ന പേര് ഓർമ്മ വരും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Peripheral — Computer-ഉമായി ഘടിപ്പിക്കുന്ന hardware ഉപകരണം; ഉദാഹരണം printer.\n• 🪤 PSC Trap: കട്ടിയുള്ള സാങ്കേതിക വാക്ക്.\n\n• (D) Operating System — Computer-നെ മുഴുവൻ നിയന്ത്രിക്കുന്ന system software; text editor അതിൽ പ്രവർത്തിക്കുന്ന ഒരു program മാത്രം.\n• 🪤 PSC Trap: Notepad Windows-നൊപ്പം കിട്ടുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Editor-നെ തൊടാനാവില്ല' – തൊടാനാവാത്തതു software.\n• PSC strategy: ആദ്യം hardware ആണോ software ആണോ എന്നു നോക്കൂ. Processor-ഉം Peripheral-ഉം hardware ആയതിനാൽ ഉടൻ പോകും."
+  },
+  "128-2025-M-Q59": {
+    "topic": "Computer – Free and Open Source Software",
+    "correct": "✅ ശരിയുത്തരം: (A) എല്ലാം ശരിയാണ്\n• i ശരി: Freedom 2 – പകർപ്പുകൾ വിതരണം ചെയ്യാനുള്ള സ്വാതന്ത്ര്യം.\n• ii ശരി: Shareware വാങ്ങുന്നതിനു മുൻപു പരീക്ഷിച്ചു നോക്കാം.\n• iii ശരി: GNU/Linux free and open source software ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: 0 – Run | 1 – Study & Change | 2 – Copy | 3 – Modified copy\n• ⭐ PSC ആവർത്തനം: FOSS-ന്റെ പൂർണ്ണരൂപം 76/2023 E-ൽ; GNU/Linux FOSS ആണെന്ന് 77/2021 E-ൽ.\n• Free software-ന്റെ നാലു സ്വാതന്ത്ര്യങ്ങൾ:\n1. Freedom 0 – ഏത് ആവശ്യത്തിനും പ്രവർത്തിപ്പിക്കാം\n2. Freedom 1 – source code പഠിക്കാം, മാറ്റാം\n3. Freedom 2 – പകർപ്പുകൾ വിതരണം ചെയ്യാം\n4. Freedom 3 – മാറ്റം വരുത്തിയ പതിപ്പു വിതരണം ചെയ്യാം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) i മാത്രം ശരി — i ശരിയാണ്; പക്ഷേ ii, iii എന്നിവയും ശരിയാണ്.\n• 🪤 PSC Trap: ഒന്നാമത്തേതു കണ്ട ഉടൻ അടയാളപ്പെടുത്തും.\n\n• (C) ii, iii മാത്രം ശരിയാണ് — ii, iii ശരി; പക്ഷേ i-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: Freedom നമ്പർ 0-ൽ തുടങ്ങുന്നത് അറിയാത്തവർ i തെറ്റെന്നു കരുതും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) എല്ലാം തെറ്റാണ് — മൂന്നും ശരിയായതിനാൽ ഇതു നേരെ വിപരീതം.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഓടിക്കൂ, പഠിക്കൂ, പകർത്തൂ, പുതുക്കി പങ്കിടൂ' – 0, 1, 2, 3.\n• PSC strategy: എണ്ണം 1-ൽ അല്ല, 0-ൽ തുടങ്ങുന്നു. ഇത് ഓർത്തിരുന്നാൽ i ശരിയെന്ന് ഉറപ്പിക്കാം."
+  },
+  "79-2025-M-Q59": {
+    "topic": "Computer – Utility Software",
+    "correct": "✅ ശരിയുത്തരം: (B) യൂട്ടിലിറ്റി സോഫ്റ്റ്‌വെയർ\n• Antivirus ഒരു utility software ആണ്.\n• Virus പോലുള്ള ദോഷകരമായ program-കൾ കണ്ടെത്തി നീക്കുന്നു.\n• Computer-ന്റെ പരിപാലനമാണ് utility software-ന്റെ ജോലി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Utility = Computer-ന്റെ പരിപാലനം\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 68/2025 M-ൽ; 130/2023/OL-ലും antivirus = utility.\n• Utility software ഉദാഹരണങ്ങൾ:\n1. Antivirus – virus കണ്ടെത്തി നീക്കുന്നു\n2. Disk defragmenter – ചിതറിയ file ഭാഗങ്ങൾ അടുക്കിവെക്കുന്നു\n3. File compression – file-ന്റെ വലുപ്പം കുറയ്ക്കുന്നു (WinZip)\n4. Backup – data-യുടെ പകർപ്പു സൂക്ഷിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഓപ്പറേറ്റിംഗ് സിസ്റ്റം — Computer-നെ മുഴുവൻ നിയന്ത്രിക്കുന്ന software; Windows, Linux.\n• 🪤 PSC Trap: Antivirus Windows-നൊപ്പവും വരുന്നതിനാൽ.\n\n• (C) ആപ്ലിക്കേഷൻ സോഫ്റ്റ്‌വെയർ — ഉപയോക്താവിന്റെ പ്രത്യേക ജോലിക്കുള്ളത്; Word, Excel.\n• 🪤 PSC Trap: Antivirus നമ്മൾ install ചെയ്യുന്നതിനാൽ application എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഫ്രീ സോഫ്റ്റ്‌വെയർ — ഉപയോഗിക്കാനും മാറ്റാനും പങ്കിടാനും സ്വാതന്ത്ര്യമുള്ള software; ഇതു license-നെ കുറിക്കുന്നു.\n• 🪤 PSC Trap: സൗജന്യ antivirus-കൾ ഉള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Utility = വീട്ടിലെ watchman' – കാവലും വൃത്തിയാക്കലും.\n• PSC strategy: Antivirus കണ്ടാൽ utility. PSC പല തവണ ചോദിച്ചതാണ്; ഓപ്ഷന്റെ ക്രമം മാറും, ഉത്തരം മാറില്ല."
+  },
+  "68-2025-M-Q59": {
+    "topic": "Computer – Utility Software",
+    "correct": "✅ ശരിയുത്തരം: (C) യൂട്ടിലിറ്റി സോഫ്ട്വെയർ\n• Antivirus ഒരു utility software ആണ്.\n• Computer-നെ virus-ൽ നിന്നു സംരക്ഷിക്കുന്നു.\n• Utility software system software-ന്റെ ഭാഗമായി കണക്കാക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Antivirus = Utility software\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 79/2025 M-ൽ; 130/2023/OL-ലും antivirus = utility.\n• Utility software ഉദാഹരണങ്ങൾ:\n1. Antivirus – virus കണ്ടെത്തി നീക്കുന്നു\n2. Disk defragmenter – ചിതറിയ file ഭാഗങ്ങൾ അടുക്കിവെക്കുന്നു\n3. File compression – file-ന്റെ വലുപ്പം കുറയ്ക്കുന്നു (WinZip)\n4. Backup – data-യുടെ പകർപ്പു സൂക്ഷിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഓപ്പറേറ്റിംഗ് സിസ്റ്റം — Hardware-ഉം program-കളും നിയന്ത്രിക്കുന്ന പ്രധാന system software.\n• 🪤 PSC Trap: Utility-യും operating system-ഉം system software ആയതിനാൽ.\n\n• (B) ആപ്ലിക്കേഷൻ സോഫ്ട്വെയർ — ഉപയോക്താവിന്റെ പ്രത്യേക ജോലിക്കുള്ളത്; Word, Tally.\n• 🪤 PSC Trap: രണ്ടാമതായി കാണുന്ന പരിചിത പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഫ്രീ സോഫ്ട്വെയർ — ഉപയോഗത്തിനും പങ്കിടലിനും സ്വാതന്ത്ര്യം നൽകുന്ന software.\n• 🪤 PSC Trap: Free antivirus എന്ന പരസ്യം ഓർമ്മ വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Virus-നു മരുന്ന്, computer-നു utility.'\n• PSC strategy: Antivirus, defragmenter, compression, backup – നാലും utility. ഒരുമിച്ചു പഠിച്ചാൽ ഒരിക്കലും miss ആകില്ല."
+  },
+  "134-2024-M-Q61": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (D) (i)-(3), (ii)-(1), (iii)-(4), (iv)-(2)\n• Operating system – Android.\n• Browser – Firefox.\n• Input device – Joystick; Output device – Plotter.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Android = OS | Firefox = Browser | Joystick = Input | Plotter = Output\n• ⭐ PSC ആവർത്തനം: Firefox system software അല്ലെന്ന് 149/2024 E-ൽ; application ആണെന്ന് 42/2023 M-ൽ.\n• ഓരോ വിഭാഗത്തിന്റെയും ഉദാഹരണങ്ങൾ:\n1. Operating system – Windows, Linux, Android\n2. Browser – Firefox, Chrome, Edge\n3. Input device – Keyboard, Mouse, Joystick, Scanner\n4. Output device – Monitor, Printer, Plotter",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i)-(1), (ii)-(2), (iii)-(3), (iv)-(4) — നാലു ജോഡിയും തെറ്റ്; Firefox operating system അല്ല.\n• 🪤 PSC Trap: ക്രമത്തിൽ 1, 2, 3, 4 വരുന്നതിനാൽ.\n\n• (B) (i)-(4), (ii)-(3), (iii)-(2), (iv)-(1) — Joystick operating system അല്ല; Android browser-ഉം അല്ല.\n• 🪤 PSC Trap: വേഗത്തിൽ നോക്കുമ്പോൾ എല്ലാം ഒരുപോലെ തോന്നും.\n\n• (C) (i)-(3), (ii)-(4), (iii)-(2), (iv)-(1) — ആദ്യ ജോഡി മാത്രം ശരി; plotter output device ആണ്.\n• 🪤 PSC Trap: (i)-(3) ശരിയായതിനാൽ ബാക്കി നോക്കാതെ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Joystick കൈകൊണ്ടു കൊടുക്കും (input), Plotter വരച്ചു തരും (output).'\n• PSC strategy: (i)-(3) ഉറപ്പിച്ചാൽ C-യും D-യും മാത്രം ബാക്കി. (ii)-(1) കൂടി നോക്കിയാൽ D ഉറപ്പ്. Guaranteed mark!"
+  },
+  "116-2024-M-Q12": {
+    "topic": "Computer – Operating System",
+    "correct": "✅ ശരിയുത്തരം: (C) Operating system\n• Hardware-നും user-നും ഇടയിലെ പാലമാണ് operating system.\n• Memory, file, ഉപകരണങ്ങൾ എന്നിവ നിയന്ത്രിക്കുന്നു.\n• ഉദാഹരണം: Windows, Linux, Unix.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: User ↔ Operating System ↔ Hardware\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 23/2025/OL-ൽ.\n• Operating system-ന്റെ പ്രധാന ജോലികൾ:\n1. Process management\n2. Memory management\n3. File management\n4. Device management",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) System software — Operating system ഉൾപ്പെടുന്ന വലിയ വിഭാഗം; compiler, driver എന്നിവയും ഇതിലുണ്ട്.\n• 🪤 PSC Trap: OS ഒരു system software ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Application software — പ്രത്യേക ജോലിക്കുള്ള software; operating system-നു മുകളിൽ പ്രവർത്തിക്കുന്നു.\n• 🪤 PSC Trap: User നേരിട്ടു കാണുന്നത് ഇതായതിനാൽ.\n\n• (D) Driver — ഒരു പ്രത്യേക ഉപകരണത്തെ operating system-ഉമായി ബന്ധിപ്പിക്കുന്ന program.\n• 🪤 PSC Trap: Hardware എന്ന വാക്കു കണ്ടാൽ driver ഓർമ്മ വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'OS = Our Setu (സേതു)' – user-നും hardware-നും ഇടയിലെ പാലം.\n• PSC strategy: \"Bridge\", \"interface\" എന്നീ വാക്കുകൾ user-നും hardware-നും ഇടയിൽ വന്നാൽ operating system. പൊതുവിഭാഗമല്ല, കൃത്യമായ പേരു തിരഞ്ഞെടുക്കൂ."
+  },
+  "114-2024-M-Q83": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (B) DOS\n• DOS = Disk Operating System.\n• അത് ഒരു operating system ആണ്; അതായത് system software.\n• Spreadsheet, word processor, Paint എന്നിവ application software ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DOS-ലെ OS = Operating System\n• ⭐ PSC ആവർത്തനം: Word processor application ആണെന്ന് 47/2024 E-ലും 6/2023/OL-ലും.\n• System / Application:\n1. System software – Operating system, Compiler, Interpreter, Assembler, Device driver, Utility\n2. Application software – Word processor, Spreadsheet, Browser, Photoshop, Tally",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Spread sheet — കണക്കു പട്ടികകൾക്കുള്ള application software; ഉദാഹരണം Excel.\n• 🪤 PSC Trap: \"not\" വിട്ടുപോയാൽ ആദ്യം കാണുന്ന ശരി – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Word Processor — Document തയ്യാറാക്കാനുള്ള application software; ഉദാഹരണം MS Word.\n• 🪤 PSC Trap: Processor എന്ന വാക്ക് hardware എന്നു തോന്നിക്കും.\n\n• (D) Paint — ചിത്രം വരയ്ക്കാനുള്ള application software.\n• 🪤 PSC Trap: Windows-നൊപ്പം കിട്ടുന്നതിനാൽ system software എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'D-OS – പേരിൽ തന്നെ OS.'\n• PSC strategy: \"not\" എന്ന വാക്കിനു വട്ടമിടൂ. പേരിന്റെ അവസാനം OS കണ്ടാൽ system software: DOS, CentOS, macOS."
+  },
+  "109-2024-M-Q61": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (A) ആപ്ലിക്കേഷൻ സോഫ്റ്റ്‌വെയർ\n• ഒരു നിശ്ചിത ജോലിക്കു വേണ്ടിയുള്ളതാണ് application software.\n• ഉപയോക്താവിന്റെ ആവശ്യം നിറവേറ്റുന്നു.\n• ഉദാഹരണം: MS Word, Excel, Tally.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Application = നിശ്ചിത ജോലി | System = Computer പ്രവർത്തനം\n• ⭐ PSC ആവർത്തനം: Software-ന്റെ രണ്ടു പ്രധാന തരങ്ങൾ 5/2022/OL-ൽ.\n• Application software-ഉം ജോലിയും:\n1. Word processor – document തയ്യാറാക്കൽ\n2. Spreadsheet – കണക്കും പട്ടികയും\n3. Presentation – slide show\n4. Tally – accounting",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) സിസ്റ്റം സോഫ്റ്റ്‌വെയർ — Computer-ന്റെ മൊത്തം പ്രവർത്തനം നിയന്ത്രിക്കുന്നു; Windows, Linux.\n• 🪤 PSC Trap: Software എന്നു കേട്ടാൽ ആദ്യം ഓർക്കുന്ന പേര്.\n\n• (C) യൂട്ടിലിറ്റി സോഫ്റ്റ്‌വെയർ — Computer-ന്റെ പരിപാലനത്തിനുള്ളത്; antivirus, defragmenter.\n• 🪤 PSC Trap: ഇവയ്ക്കും ഓരോ ജോലിയുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) യൂസർ — Computer ഉപയോഗിക്കുന്ന വ്യക്തി; software അല്ല.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'App = ഒരു ജോലിക്ക് ഒരു app' – phone-ലെ app-കൾ പോലെ.\n• PSC strategy: \"നിർദ്ദിഷ്ട ജോലി\", \"specific task\" എന്നു കണ്ടാൽ application software."
+  },
+  "94-2024-M-Q60": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (D) i, iii, iv ഇവ മാത്രം ശരിയാണ്\n• i ശരി: Edge – Microsoft-ന്റെ browser.\n• ii തെറ്റ്: Photoshop – Adobe-യുടേത്.\n• iii ശരി: Mac OS – Apple; iv ശരി: Android – Google.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Photoshop = Adobe\n• ⭐ PSC ആവർത്തനം: Photoshop application software ആണെന്ന് 29/2023/OL-ൽ; Android operating system ആണെന്ന് 134/2024 M-ൽ.\n• Software-ഉം കമ്പനിയും:\n1. Microsoft – Windows, MS Office, Edge\n2. Adobe – Photoshop\n3. Apple – macOS, Safari\n4. Google – Android, Chrome",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) i, iv ഇവ മാത്രം ശരിയാണ് — i, iv ശരി; പക്ഷേ iii-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: ശരിയായവ മാത്രമുള്ളതിനാൽ; \"മാത്രം\" ശ്രദ്ധിക്കൂ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) i, ii, iii ഇവ മാത്രം ശരിയാണ് — ii തെറ്റായതിനാൽ ഇതു ശരിയല്ല.\n• 🪤 PSC Trap: Photoshop Windows-ൽ കാണുന്നതിനാൽ Microsoft എന്നു തോന്നും.\n\n• (C) ii, iii, iv ഇവ മാത്രം ശരിയാണ് — ഇതിലും തെറ്റായ ii ഉണ്ട്; ശരിയായ i വിട്ടുപോയി.\n• 🪤 PSC Trap: iii, iv ശരിയായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Photo-യ്ക്ക് Adobe' – PDF Reader-ഉം Photoshop-ഉം ഒരേ വീട്ടിൽ നിന്ന്.\n• PSC strategy: ii തെറ്റെന്നു കണ്ടാൽ B-യും C-യും പോയി. പിന്നെ iii നോക്കിയാൽ D ഉറപ്പ്."
+  },
+  "59-2024-M-Q43": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (A) Windows\n• Windows ഒരു operating system ആണ്.\n• Operating system system software-ൽ പെടുന്നു.\n• Windows നിർമ്മിച്ചതു Microsoft.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Windows = Operating system = System software\n• ⭐ PSC ആവർത്തനം: Windows system software ആണെന്ന് 17/2025/OL-ൽ; application അല്ലെന്ന് 29/2023/OL-ൽ.\n• System software-ന്റെ ഭാഗങ്ങൾ:\n1. Operating system – Windows, Linux, Unix, DOS\n2. Language processor – Compiler, Interpreter, Assembler\n3. Device driver – hardware ഉപകരണങ്ങളെ പ്രവർത്തിപ്പിക്കാൻ\n4. Utility – Antivirus, Disk defragmenter, File compression",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) My SQL — Database management system; data സൂക്ഷിക്കാനും തിരയാനും.\n• 🪤 PSC Trap: SQL എന്ന സാങ്കേതിക പേരു കണ്ടാൽ system എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) VLC Player — Audio, video എന്നിവ play ചെയ്യാനുള്ള application software.\n• 🪤 PSC Trap: Player എന്നതു computer-ന്റെ ഭാഗമെന്നു തോന്നും.\n\n• (D) MS Word — Document തയ്യാറാക്കാനുള്ള application software.\n• 🪤 PSC Trap: Windows-ഉം Word-ഉം Microsoft-ന്റേതായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Window തുറന്നാലേ വീട്ടിൽ വെളിച്ചം' – operating system ഉണ്ടെങ്കിലേ ബാക്കി program പ്രവർത്തിക്കൂ.\n• PSC strategy: ഓപ്ഷനുകളിൽ operating system തിരയൂ. അതു കണ്ടാൽ system software ഉറപ്പ്."
+  },
+  "81-2023-M-Q40": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (D) Database Management Software\n• Database Management Software (DBMS) application software വിഭാഗത്തിലാണു വരുന്നത്.\n• Data സൂക്ഷിക്കാനും തിരയാനും പുതുക്കാനും ഉപയോഗിക്കുന്നു.\n• ഉദാഹരണം: MS Access, MySQL.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: System software = OS + Driver + Utility + Language processor\n• ⭐ PSC ആവർത്തനം: Device driver system software ആണെന്ന് 33/2018/OL-ലും 127/2022 E-ലും.\n• System software-ന്റെ ഭാഗങ്ങൾ:\n1. Operating system – Windows, Linux, Unix, DOS\n2. Language processor – Compiler, Interpreter, Assembler\n3. Device driver – hardware ഉപകരണങ്ങളെ പ്രവർത്തിപ്പിക്കാൻ\n4. Utility – Antivirus, Disk defragmenter, File compression",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Operating System — System software-ന്റെ പ്രധാന ഉദാഹരണം.\n• 🪤 PSC Trap: \"not\" കാണാതെ പോയാൽ ആദ്യം അടയാളപ്പെടുത്തും.\n\n• (B) Device Drivers — Hardware ഉപകരണങ്ങളെ പ്രവർത്തിപ്പിക്കാൻ സഹായിക്കുന്ന system software.\n• 🪤 PSC Trap: Device എന്ന വാക്ക് hardware എന്നു തോന്നിക്കും.\n\n• (C) Utility Software — പരിപാലനത്തിനുള്ള system software.\n• 🪤 PSC Trap: Utility-യെ application എന്നു കരുതുന്നവർക്ക് – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Data-യ്ക്ക് ഒരു അലമാര' – DBMS നമ്മുടെ ജോലിക്ക്, system-ന്റെ ജോലിക്കല്ല.\n• PSC strategy: Management എന്ന വാക്കു കണ്ടു system software എന്നു കരുതരുത്. ആർക്കു വേണ്ടിയുള്ള ജോലി എന്നു നോക്കൂ."
+  },
+  "42-2023-M-Q18": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (A) CentOS\n• CentOS ഒരു Linux operating system ആണ്.\n• Red Hat Enterprise Linux-നെ അടിസ്ഥാനമാക്കിയുള്ളത്.\n• Operating system ആയതിനാൽ application software അല്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Cent-OS = Operating System\n• ⭐ PSC ആവർത്തനം: Firefox system software അല്ലെന്ന് 149/2024 E-ൽ; DOS application അല്ലെന്ന് 114/2024 M-ൽ.\n• System / Application:\n1. System software – Operating system, Compiler, Interpreter, Assembler, Device driver, Utility\n2. Application software – Word processor, Spreadsheet, Browser, Photoshop, Tally",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Canva — Poster, design എന്നിവ തയ്യാറാക്കാനുള്ള application.\n• 🪤 PSC Trap: പുതിയ പേരായതിനാൽ സംശയം തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Firefox — Web browser; application software.\n• 🪤 PSC Trap: Internet-ന്റെ ഭാഗമെന്നു കരുതും.\n\n• (D) MS Office — Word, Excel, PowerPoint എന്നിവയടങ്ങിയ application package.\n• 🪤 PSC Trap: Microsoft എന്നു കേട്ടാൽ Windows ഓർമ്മ വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Cent-OS – വാലിൽ OS.'\n• PSC strategy: അപരിചിതമായ പേരു കണ്ടാൽ പേടിക്കേണ്ട; പേരിൽ OS ഉണ്ടോ എന്നു നോക്കൂ. ഉത്തരം അവിടെയുണ്ട്."
+  },
+  "38-2023-M-Q13": {
+    "topic": "Computer – Utility Software",
+    "correct": "✅ ശരിയുത്തരം: (C) WinZip\n• WinZip ഒരു file compression program ആണ്.\n• File-ന്റെ വലുപ്പം കുറച്ച് .zip രൂപത്തിലാക്കുന്നു.\n• Compression program-കൾ utility software-ൽ പെടുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Zip = ചുരുക്കുക = Compression\n• ⭐ PSC ആവർത്തനം: Utility software ചോദ്യങ്ങൾ 79/2025 M, 68/2025 M എന്നിവയിൽ; Tally-യുടെ ഉപയോഗം 182/2026/OL-ൽ.\n• Program-ഉം ഉപയോഗവും:\n1. WinZip – file compression\n2. Unix – operating system\n3. Lotus 1-2-3 – spreadsheet\n4. Tally – accounting",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Unix — Operating system ആണ്.\n• 🪤 PSC Trap: പഴയ, സാങ്കേതികമായ പേര്.\n\n• (B) Lotus123 — Spreadsheet program ആണ്; Excel-നു മുൻപു പ്രശസ്തം.\n• 🪤 PSC Trap: 123 എന്ന സംഖ്യ കണ്ടാൽ എന്തോ പ്രത്യേക program എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Tally — Accounting software ആണ്.\n• 🪤 PSC Trap: എല്ലാവർക്കും പരിചയമുള്ള പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Bag-ന്റെ zip വലിച്ചാൽ സാധനം ഒതുങ്ങും' – WinZip file ഒതുക്കും.\n• PSC strategy: പേരിലെ Zip തന്നെ സൂചന. ബാക്കി മൂന്നിന്റെയും ഉപയോഗം കൂടി പഠിച്ചാൽ നാലു ചോദ്യത്തിനുള്ള ഉത്തരമായി."
+  },
+  "38-2023-M-Q35": {
+    "topic": "Computer – Utility Software",
+    "correct": "✅ ശരിയുത്തരം: (D) Utility Software\n• Disk Defragmenter ഒരു utility software ആണ്.\n• Hard disk-ൽ ചിതറിക്കിടക്കുന്ന file ഭാഗങ്ങൾ അടുത്തടുത്താക്കുന്നു.\n• അതോടെ file വായിക്കാനുള്ള വേഗം കൂടുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: De-fragment = ചിതറിയതു ചേർക്കുക\n• ⭐ PSC ആവർത്തനം: 130/2023/OL-ൽ antivirus = utility; അവിടെ disk defragmenter ഒരു ഓപ്ഷൻ ആയിരുന്നു.\n• Utility software ഉദാഹരണങ്ങൾ:\n1. Antivirus – virus കണ്ടെത്തി നീക്കുന്നു\n2. Disk defragmenter – ചിതറിയ file ഭാഗങ്ങൾ അടുക്കിവെക്കുന്നു\n3. File compression – file-ന്റെ വലുപ്പം കുറയ്ക്കുന്നു (WinZip)\n4. Backup – data-യുടെ പകർപ്പു സൂക്ഷിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Database Program — Data ചിട്ടയായി സൂക്ഷിക്കാനുള്ളത്; MS Access.\n• 🪤 PSC Trap: Disk-ലെ data എന്ന ബന്ധം തോന്നും.\n\n• (B) Presentation Program — Slide show തയ്യാറാക്കാനുള്ളത്; PowerPoint.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.\n\n• (C) Operatory System — Operating system computer-നെ മുഴുവൻ നിയന്ത്രിക്കുന്നു; defragmenter ഒരു ചെറിയ ഉപകരണം മാത്രം.\n• 🪤 PSC Trap: Windows-നൊപ്പം കിട്ടുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അലങ്കോലമായ അലമാര അടുക്കിവെക്കൽ' – Defragmenter.\n• PSC strategy: അടുക്കൽ, വൃത്തിയാക്കൽ, സംരക്ഷണം – ഇത്തരം ജോലി കണ്ടാൽ utility software."
+  },
+  "4-2023-M-Q47": {
+    "topic": "Computer – Firmware",
+    "correct": "✅ ശരിയുത്തരം: (D) BIOS\n• BIOS = Basic Input Output System.\n• Motherboard-ലെ ROM / flash chip-ൽ സ്ഥിരമായി സൂക്ഷിക്കുന്ന software ആണ്.\n• Computer on ചെയ്യുമ്പോൾ ആദ്യം പ്രവർത്തിക്കുന്നത് ഇതാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Firmware = Hardware chip-ൽ ഉറപ്പിച്ച Software\n• ⭐ PSC ആവർത്തനം: Hardware-നും software-നും ഇടയിലുള്ളതു firmware എന്ന് 108/2021 E-ൽ.\n• \"-ware\" കുടുംബം:\n1. Hardware – തൊടാവുന്ന ഭാഗങ്ങൾ\n2. Software – program-കൾ\n3. Firmware – chip-ൽ ഉറപ്പിച്ച program; BIOS\n4. Freeware – സൗജന്യമായി ഉപയോഗിക്കാവുന്നത്\n5. Malware – ദോഷകരമായ program",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ransom ware — File-കൾ പൂട്ടി പണം ആവശ്യപ്പെടുന്ന malware.\n• 🪤 PSC Trap: പേരിന്റെ അവസാനം \"ware\" ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Word Processor — Document തയ്യാറാക്കാനുള്ള application software.\n• 🪤 PSC Trap: Processor എന്ന വാക്ക് hardware ബന്ധം തോന്നിക്കും.\n\n• (C) Whats App — Message അയയ്ക്കാനുള്ള application.\n• 🪤 PSC Trap: ദിവസവും ഉപയോഗിക്കുന്ന പരിചിത പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Firm = ഉറച്ചത്' – chip-ൽ ഉറച്ചിരിക്കുന്ന software.\n• PSC strategy: Firmware എന്നു കണ്ടാൽ BIOS തിരയൂ. രണ്ടും ഒരുമിച്ച് ഓർത്തിരുന്നാൽ Guaranteed mark!"
+  },
+  "133-2022-M-Q19": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (C) Web browser\n• Web browser ഒരു application software ആണ്.\n• Web page-കൾ കാണാൻ ഉപയോഗിക്കുന്നു.\n• ഉദാഹരണം: Firefox, Chrome, Edge.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Browser = Application | Compiler, Interpreter = System\n• ⭐ PSC ആവർത്തനം: Firefox system software അല്ലെന്ന് 149/2024 E-ൽ; compiler, interpreter എന്നിവ system software ആണെന്ന് 115/2024 E-ൽ.\n• System / Application:\n1. System software – Operating system, Compiler, Interpreter, Assembler, Device driver, Utility\n2. Application software – Word processor, Spreadsheet, Browser, Photoshop, Tally",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Operating system — System software-ന്റെ പ്രധാന ഉദാഹരണം.\n• 🪤 PSC Trap: \"not\" വിട്ടുപോയാൽ ആദ്യം അടയാളപ്പെടുത്തും.\n\n• (B) Compiler — High level program മുഴുവനായി machine code-ലേക്കു മാറ്റുന്ന system software.\n• 🪤 PSC Trap: Program എഴുതുന്നവർ മാത്രം ഉപയോഗിക്കുന്നതിനാൽ application എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Interpreter — Program ഓരോ വരിയായി പരിഭാഷപ്പെടുത്തി പ്രവർത്തിപ്പിക്കുന്ന system software.\n• 🪤 PSC Trap: Compiler-ഉമായുള്ള വ്യത്യാസത്തിൽ കുടുങ്ങും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Browser നമുക്കു വേണ്ടി, Compiler computer-നു വേണ്ടി.'\n• PSC strategy: Compiler, Interpreter, Assembler – മൂന്നു പരിഭാഷകരും എപ്പോഴും system software."
+  },
+  "80-2022-M-Q37": {
+    "topic": "Computer – System and Application Software",
+    "correct": "✅ ശരിയുത്തരം: (C) iii & iv\n• iii Excel – spreadsheet; application software.\n• iv GIMP – image editor; application software.\n• Windows-ഉം Linux-ഉം operating system ആണ്; അതായത് system software.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Excel, GIMP = Application | Windows, Linux = System\n• ⭐ PSC ആവർത്തനം: Excel application software ആണെന്ന് 29/2023/OL-ലും 32/2019/OL-ലും.\n• System / Application:\n1. System software – Operating system, Compiler, Interpreter, Assembler, Device driver, Utility\n2. Application software – Word processor, Spreadsheet, Browser, Photoshop, Tally",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) i & ii — രണ്ടും operating system; system software.\n• 🪤 PSC Trap: ഒരേ കൂട്ടത്തിൽ പെട്ട ജോഡിയായതിനാൽ ഉത്തരമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ii & iii — Excel ശരി, പക്ഷേ Linux system software ആണ്.\n• 🪤 PSC Trap: പകുതി ശരി.\n\n• (D) i, ii & iv — GIMP മാത്രം ശരി; Windows, Linux എന്നിവ system software.\n• 🪤 PSC Trap: കൂടുതൽ എണ്ണമുള്ള ഓപ്ഷൻ സുരക്ഷിതമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'GIMP-ൽ I-M = IMage' – ചിത്രം തിരുത്താനുള്ള application.\n• PSC strategy: Windows (i) system software എന്ന് ഉറപ്പിച്ചാൽ A-യും D-യും പോയി. Linux-ഉം അങ്ങനെ തന്നെ; ബാക്കി C."
+  },
+  "110-2021-M-Q62": {
+    "topic": "Computer – Free and Open Source Software",
+    "correct": "✅ ശരിയുത്തരം: (C) Windows\n• Windows Microsoft-ന്റെ proprietary software ആണ്.\n• അതിന്റെ source code പൊതുവായി ലഭ്യമല്ല; license വേണം.\n• MySQL, GIMP, Apache എന്നിവ free software ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Windows = Proprietary | Linux = Free\n• ⭐ PSC ആവർത്തനം: GIMP free and open source ആണെന്ന് 77/2021 E-ൽ; അവിടെ FOSS അല്ലാത്തത് MS Office.\n• Free-യും Proprietary-യും:\n1. Free / Open source – Linux, Firefox, GIMP, MySQL, Apache\n2. Proprietary – Windows, MS Office, Photoshop",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) MySQL — Free software ആയി ലഭിക്കുന്ന database management system.\n• 🪤 PSC Trap: Oracle കമ്പനിയുടെ കീഴിലായതിനാൽ proprietary എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) GIMP — Free software ആയ image editor.\n• 🪤 PSC Trap: Photoshop-ഉമായി മാറിപ്പോകും.\n\n• (D) Apache — Free software ആയ web server.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്ത പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Window-യ്ക്കു വില കൊടുക്കണം, Linux-നു വേണ്ട.'\n• PSC strategy: Microsoft-ന്റെ Windows, MS Office എന്നിവ കണ്ടാൽ proprietary. \"അല്ലാത്തത്\" എന്ന വാക്കു മറക്കരുത്."
   }
 }
