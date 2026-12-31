@@ -16245,5 +16245,488 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Hyperlink – എന്തിലും | Action button – തയ്യാർ shape\n• ⭐ PSC ആവർത്തനം: hyperlink എന്താണെന്ന് 130/2023 OL-ൽ; അതിന്റെ shortcut 132/2025 M-ൽ.\n• പതിവ് action buttons:\n1. Back or Previous\n2. Forward or Next\n3. Beginning, End\n4. Home\n5. Sound",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) A hyperlink can only connect to web pages, while an action button can connect to slides — Hyperlink web-ലേക്കു മാത്രമല്ല; slide-ലേക്കും file-ലേക്കും ആകാം.\n• 🪤 PSC Trap: link എന്നാൽ website എന്ന ശീലം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Action buttons work only in Normal view, while hyperlinks work to slide show view — രണ്ടും പ്രവർത്തിക്കുന്നതു slide show സമയത്ത്.\n• 🪤 PSC Trap: രണ്ടിനെയും വേർതിരിക്കാൻ ഒരു കാരണം തേടുന്നവർക്ക്.\n\n• (D) There is no difference; both function identically — രണ്ടും click ചെയ്താൽ കൊണ്ടുപോകും; പക്ഷേ രൂപത്തിൽ വ്യത്യാസമുണ്ട്.\n• 🪤 PSC Trap: ഫലം ഒരുപോലെ ആയതിനാൽ.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Hyperlink സ്റ്റിക്കർ, എവിടെയും ഒട്ടിക്കാം; Action button റെഡിമെയ്ഡ് സ്വിച്ച്.'\n• PSC strategy: only, no difference എന്നീ വാക്കുകളുള്ള A, C, D വെട്ടിയാൽ B മാത്രം ബാക്കി."
+  },
+  "173-2025-M-Q49": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (A) Kiosk Mode\n• Kiosk mode-ൽ presentation തനിയെ ഓടും; അവസാന slide കഴിഞ്ഞാൽ വീണ്ടും ആദ്യം മുതൽ.\n• Esc അമർത്തുന്നതുവരെ അത് ആവർത്തിക്കും.\n• Slide തനിയെ മാറാൻ ഓരോ slide-നും സമയം (timing) നേരത്തേ കൊടുക്കണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Kiosk = തനിയെ ഓടും + Esc വരെ ആവർത്തിക്കും\n• Set Up Slide Show-ലെ മൂന്നു show types:\n1. Presented by a speaker (full screen)\n2. Browsed by an individual (window)\n3. Browsed at a kiosk (full screen)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Presenter View — അവതാരകനു മാത്രം notes-ഉം അടുത്ത slide-ഉം കാണിക്കുന്ന view.\n• 🪤 PSC Trap: Presenter എന്ന വാക്കു കേട്ടാൽ show നടത്തുന്നത് ഇതാണെന്നു തോന്നും.\n\n• (C) Custom Slide show — തിരഞ്ഞെടുത്ത slides മാത്രം, ഇഷ്ടമുള്ള ക്രമത്തിൽ കാണിക്കാൻ.\n• 🪤 PSC Trap: ഇതും ഒരു show setting ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Reading View — Presentation ഒരു window-യിൽ വായിച്ചുനോക്കാനുള്ള view.\n• 🪤 PSC Trap: തനിയെ വായിച്ചുപോകും എന്നു തെറ്റിദ്ധരിക്കാം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Kiosk = കടയിലെ പരസ്യ സ്ക്രീൻ' – ആരും തൊടാതെ ഓടിക്കൊണ്ടേയിരിക്കും.\n• PSC strategy: automatically, without manual എന്നീ വാക്കുകൾ കണ്ടാൽ Kiosk ഉറപ്പിക്കാം."
+  },
+  "173-2025-M-Q50": {
+    "topic": "Computer – PowerPoint Views",
+    "correct": "✅ ശരിയുത്തരം: (A) (ii) and (iii) only\n• (ii) ശരി: Slide Sorter-ൽ slides വലിച്ചു (drag) ക്രമം മാറ്റാം. ചോദ്യത്തിലെ Recording എന്നത് Reordering എന്നതിന്റെ അച്ചടിപ്പിശകായി കാണാം.\n• (iii) ശരി: പല slides ഒരുമിച്ചു select ചെയ്ത് ഒരേ transition കൊടുക്കാം.\n• (iv) തെറ്റ്: slide-ലെ text മാറ്റാൻ Normal view വേണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Slide Sorter = ക്രമം + Transition; Text edit = Normal\n• ⭐ PSC ആവർത്തനം: Slide Sorter 135/2023 M, 148/2023 M, 022/2022 M, 115/2024 E എന്നിവയിലും.\n• പ്രധാന views:\n1. Normal – slide തയ്യാറാക്കാനും edit ചെയ്യാനും\n2. Slide Sorter – ക്രമം മാറ്റാൻ\n3. Notes Page – speaker notes കാണാൻ\n4. Slide Show – full screen അവതരണം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) (i), (ii) and (iii) only — (i) തെറ്റ്; orientation മാറ്റുന്നത് Design tab-ലെ setting വഴിയാണ്, Slide Sorter-ന്റെ ജോലിയല്ല.\n• 🪤 PSC Trap: എല്ലാ slides-നെയും ബാധിക്കുന്ന കാര്യമായതിനാൽ Sorter-ൽ ആണെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) (ii), (iii) and (iv) only — (iv) തെറ്റ്; ഇവിടെ slides ചെറുചിത്രങ്ങൾ മാത്രം, ഉള്ളിലെ text മാറ്റാനാവില്ല.\n• 🪤 PSC Trap: Slide കാണുന്നതുകൊണ്ട് edit ചെയ്യാമെന്നു കരുതും.\n\n• (D) All (i), (ii), (iii) and (iv) — (i), (iv) രണ്ടും തെറ്റായതിനാൽ ഇതും തെറ്റ്.\n• 🪤 PSC Trap: എല്ലാം ശരിയെന്ന എളുപ്പവഴി തേടുന്നവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Sorter = ചീട്ട് നിരത്തൽ' – ചീട്ടിന്റെ സ്ഥാനം മാറ്റാം, അതിലെ ചിത്രം മാറ്റാനാവില്ല.\n• PSC strategy: (iv) തെറ്റെന്ന് ഉറപ്പിച്ചാൽ C, D വെട്ടാം; പിന്നെ (i) മാത്രം നോക്കിയാൽ മതി."
+  },
+  "132-2025-M-Q45": {
+    "topic": "Computer – PowerPoint Animation and Transition",
+    "correct": "✅ ശരിയുത്തരം: (D) Rotation\n• PowerPoint-ലെ animation തരങ്ങൾ നാലാണ്: Entrance, Emphasis, Exit, Motion Paths.\n• Rotation എന്നൊരു തരം ഇല്ല.\n• Object കറക്കുന്ന effect-ന്റെ പേര് Spin; അത് Emphasis-ന്റെ ഉള്ളിലാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Animation = Entrance + Emphasis + Exit + Motion Path\n• ⭐ PSC ആവർത്തനം: motion path എന്താണെന്ന് 81/2023 M-ൽ ചോദിച്ചു.\n• നാലു തരങ്ങൾ:\n1. Entrance – object വരുന്നു\n2. Emphasis – ഉള്ളതിനെ എടുത്തുകാട്ടുന്നു\n3. Exit – object പോകുന്നു\n4. Motion Paths – ഒരു വഴിയിലൂടെ നീങ്ങുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Entrance — Object slide-ലേക്കു കടന്നുവരുന്ന effect; ശരിയായ തരം.\n• 🪤 PSC Trap: not വായിക്കാതെ ആദ്യം കണ്ട ശരി അടയാളപ്പെടുത്തും.\n\n• (B) Emphasis — Slide-ലുള്ള object-നെ എടുത്തുകാട്ടുന്ന effect; ശരിയായ തരം.\n• 🪤 PSC Trap: font-ലെ emphasis ആണെന്നു കരുതി ഇത് animation അല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Exit — Object slide-ൽ നിന്നു പോകുന്ന effect; ശരിയായ തരം.\n• 🪤 PSC Trap: program അടയ്ക്കുന്ന Exit ആണെന്നു തോന്നാം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വന്നു, മിന്നി, നടന്നു, പോയി' – Entrance, Emphasis, Motion Path, Exit.\n• PSC strategy: is not ചോദ്യങ്ങളിൽ ശരിയായവ മൂന്നും വെട്ടുക; ബാക്കിയുള്ളത് ഉത്തരം."
+  },
+  "132-2025-M-Q46": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (A) .pptx\n• PowerPoint 2007 മുതൽ default extension .pptx ആണ്.\n• അവസാനത്തെ x, Office 2007-ൽ വന്ന XML അടിസ്ഥാനമായ file format-നെ കാണിക്കുന്നു.\n• അതിനു മുമ്പ് .ppt ആയിരുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: 2007 മുതൽ x ചേർക്കുക: .ppt → .pptx\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 16/2023 M, 38/2023 M, 050/2023 OL എന്നിവയിലും.\n• Office 2007 മുതലുള്ള extensions:\n1. Word – .docx\n2. Excel – .xlsx\n3. PowerPoint – .pptx",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) .ppt — PowerPoint 97–2003 പതിപ്പുകളുടെ extension.\n• 🪤 PSC Trap: പഴയ പരിചിതമായ പേര്; 2007 ശ്രദ്ധിക്കാത്തവർ വീഴും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) .ppx — PowerPoint-ന്റെ extension അല്ല.\n• 🪤 PSC Trap: .pptx-ൽ നിന്ന് ഒരു അക്ഷരം കുറച്ചത്; വേഗം വായിച്ചാൽ തെറ്റും.\n\n• (D) .pptm — Macro അടങ്ങിയ presentation-ന്റെ extension; default അല്ല.\n• 🪤 PSC Trap: 2007-ൽ തന്നെ ഉള്ളതായതിനാൽ സംശയം വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'x വന്നാൽ പുതിയത്, m വന്നാൽ Macro.'\n• PSC strategy: ചോദ്യത്തിലെ version നോക്കുക: 2003 വരെ .ppt, 2007 മുതൽ .pptx."
+  },
+  "132-2025-M-Q47": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (B) To apply formatting to all slides in the presentation\n• Slide Master-ൽ മാറ്റം വരുത്തിയാൽ അത് presentation-ലെ slides-ലെല്ലാം വരും.\n• Font, നിറം, background, logo എന്നിവ ഒരിടത്തു ക്രമീകരിക്കാം.\n• View tab-ലാണ് Slide Master.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Slide Master = ഒരിടത്തു മാറ്റം, എല്ലാ slide-ലും ഫലം\n• ⭐ PSC ആവർത്തനം: 148/2023 M-ലും 130/2023 OL-ലും Slide Master ചോദിച്ചു.\n• മൂന്നു masters:\n1. Slide Master – slides\n2. Handout Master – അച്ചടിക്കുന്ന handouts\n3. Notes Master – notes pages",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) To add animations to objects on a slide — ഇത് Animations tab-ന്റെ ജോലി.\n• 🪤 PSC Trap: master എന്നാൽ എല്ലാം നിയന്ത്രിക്കുന്നതെന്നു തോന്നും.\n\n• (C) To insert multimedia files into a presentation — Video, audio എന്നിവ ചേർക്കുന്നത് Insert tab വഴി.\n• 🪤 PSC Trap: master-ൽ ചിത്രം ചേർക്കാമെന്നതിനാൽ സംശയം വരും.\n\n• (D) To set the slide timings for the presentation — സമയം ക്രമീകരിക്കുന്നത് Rehearse Timings വഴി.\n• 🪤 PSC Trap: ഇതും എല്ലാ slides-നെയും ബാധിക്കുന്നതായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Master പറഞ്ഞാൽ class മുഴുവൻ അനുസരിക്കും' – Slide Master മാറിയാൽ slides എല്ലാം മാറും.\n• PSC strategy: all slides എന്നു കണ്ടാൽ Slide Master ഓർക്കുക."
+  },
+  "132-2025-M-Q48": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (C) F5\n• F5 അമർത്തിയാൽ ആദ്യ slide മുതൽ show തുടങ്ങും.\n• നിൽക്കുന്ന slide മുതൽ വേണമെങ്കിൽ Shift + F5.\n• Show നിർത്താൻ Esc.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: F5 = First മുതൽ | Shift + F5 = ഇപ്പോഴത്തേതു മുതൽ\n• ⭐ PSC ആവർത്തനം: F5 പലതവണ വന്നു: 4/2023 M, 42/2023 M, 135/2023 M, 115/2024 E.\n• Slide show keys:\n1. F5 – ആദ്യ slide മുതൽ\n2. Shift + F5 – ഇപ്പോഴത്തെ slide മുതൽ\n3. Esc – show നിർത്താൻ\n4. Ctrl + M – പുതിയ slide",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) F1 — Help തുറക്കാനുള്ള key.\n• 🪤 PSC Trap: ആദ്യത്തെ function key ആയതിനാൽ തുടക്കം എന്നു തോന്നും.\n\n• (B) F2 — PowerPoint-ൽ show തുടങ്ങാനുള്ള key അല്ല.\n• 🪤 PSC Trap: F1, F5 എന്നിവയ്ക്കിടയിൽ സംശയമുള്ളവർക്ക്.\n\n• (D) F9 — Excel-ൽ വീണ്ടും കണക്കുകൂട്ടാനുള്ള (Calculate) key.\n• 🪤 PSC Trap: Excel-ഉം PowerPoint-ഉം കൂടിക്കുഴയുന്നവർക്ക് – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അഞ്ചു വിരലും വീശി show തുടങ്ങാം' – F5.\n• PSC strategy: from the beginning എന്നാൽ F5; from the current slide എന്നാൽ Shift + F5."
+  },
+  "132-2025-M-Q49": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (D) Using a 3D effect\n• Format Background-ൽ Solid fill, Gradient fill, Picture or texture fill എന്നിവയുണ്ട്.\n• 3D effect background-നുള്ളതല്ല.\n• 3-D effects കൊടുക്കുന്നത് shape പോലുള്ള objects-നാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Background = Solid + Gradient + Picture/Texture\n• ⭐ PSC ആവർത്തനം: background fill എല്ലാ slides-ലും മാറ്റാൻ Master slide എന്ന് 130/2023 OL-ൽ.\n• Background fill വഴികൾ:\n1. Solid fill – ഒറ്റ നിറം\n2. Gradient fill – നിറം പതുക്കെ മാറുന്നത്\n3. Picture or texture fill – ചിത്രം അല്ലെങ്കിൽ texture",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Using a solid color — ഒറ്റ നിറം background ആയി കൊടുക്കാം; ശരിയായ വഴി.\n• 🪤 PSC Trap: not വിട്ടുപോയാൽ ആദ്യം കണ്ട ശരി തിരഞ്ഞെടുക്കും.\n\n• (B) Using a gradient fill — നിറം പതുക്കെ മാറുന്ന background; ശരിയായ വഴി.\n• 🪤 PSC Trap: gradient shape-നു മാത്രമെന്നു കരുതും.\n\n• (C) Using a picture or texture fill — ചിത്രമോ texture-ഓ background ആക്കാം; ശരിയായ വഴി.\n• 🪤 PSC Trap: ചിത്രം Insert tab വഴി മാത്രമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ചുമരിന് പെയിന്റോ wallpaper-ഓ അടിക്കാം; ചുമർ 3D ആക്കാനാവില്ല.'\n• PSC strategy: fill എന്ന വാക്കുള്ളവ background-നു ചേരും; effect എന്നത് object-ന്."
+  },
+  "132-2025-M-Q50": {
+    "topic": "Computer – PowerPoint Hyperlinks",
+    "correct": "✅ ശരിയുത്തരം: (A) Ctrl + K\n• Text അല്ലെങ്കിൽ object select ചെയ്ത് Ctrl + K അമർത്തിയാൽ Insert Hyperlink തുറക്കും.\n• Insert tab → Hyperlink വഴിയും ചെയ്യാം.\n• Word, Excel എന്നിവയിലും ഇതേ shortcut.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Link → Ctrl + K\n• ⭐ PSC ആവർത്തനം: ഇതേ shortcut 4/2023 M-ലും ചോദിച്ചു.\n• Ctrl shortcuts:\n1. Ctrl + K – Hyperlink\n2. Ctrl + H – Replace\n3. Ctrl + J – Justify\n4. Ctrl + L – Align Left",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Ctrl + H — Replace-നുള്ള shortcut.\n• 🪤 PSC Trap: Hyperlink-ന്റെ ആദ്യ അക്ഷരം H – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Ctrl + J — Text justify ചെയ്യാനുള്ള shortcut.\n• 🪤 PSC Trap: K-യുടെ തൊട്ടടുത്ത അക്ഷരം.\n\n• (D) Ctrl + L — Text ഇടത്തേക്കു ചേർക്കാനുള്ള (Align Left) shortcut.\n• 🪤 PSC Trap: Link-ന്റെ ആദ്യ അക്ഷരം L എന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'linK-ന്റെ അവസാന അക്ഷരം K' – Ctrl + K.\n• PSC strategy: ആദ്യ അക്ഷരം നോക്കി H, L തിരഞ്ഞെടുക്കരുത്; അവ വേറെ ജോലിക്കാണ്."
+  },
+  "119-2025-M-Q80": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (C) Custom slideshow\n• Custom slide show-യിൽ വേണ്ട slides മാത്രം തിരഞ്ഞെടുത്ത് ഇഷ്ടമുള്ള ക്രമം കൊടുക്കാം.\n• യഥാർത്ഥ presentation-ലെ ക്രമം മാറുന്നില്ല.\n• Slide Show tab → Custom Slide Show.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Custom Show = എന്റെ slides, എന്റെ ക്രമം\n• ⭐ PSC ആവർത്തനം: custom show-യിലേക്കു hyperlink കൊടുക്കാമെന്ന് 173/2025 M-ൽ.\n• Slide Show tab-ലെ പ്രധാന കാര്യങ്ങൾ:\n1. From Beginning – F5\n2. From Current Slide – Shift + F5\n3. Custom Slide Show – തിരഞ്ഞെടുത്ത ക്രമം\n4. Rehearse Timings – ഓരോ slide-ന്റെയും സമയം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Slideshow — ഉള്ള ക്രമത്തിൽ തന്നെ slides കാണിക്കും.\n• 🪤 PSC Trap: ഒന്നൊന്നായി കാണിക്കുന്നത് ഇതായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Rehearse timings — ഓരോ slide-നും എത്ര സമയം എന്നു രേഖപ്പെടുത്താൻ; ക്രമം മാറ്റാനല്ല.\n• 🪤 PSC Trap: control എന്ന വാക്കു സമയനിയന്ത്രണമായി വായിക്കും.\n\n• (D) Change slide number — Slide-ൽ കാണിക്കുന്ന നമ്പർ മാത്രം മാറും; ക്രമം മാറില്ല.\n• 🪤 PSC Trap: നമ്പർ മാറ്റിയാൽ ക്രമം മാറുമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Custom = തുന്നിച്ച ഉടുപ്പ്' – നമ്മുടെ അളവിന്, നമ്മുടെ ക്രമത്തിന്.\n• PSC strategy: order എന്നാൽ Custom show; time എന്നാൽ Rehearse Timings."
+  },
+  "54-2025-M-Q60": {
+    "topic": "Computer – Office Shortcuts and Calc Functions",
+    "correct": "✅ ശരിയുത്തരം: (D) (i), (ii), (iii), (iv), (v)\n• (i) Ctrl + M പുതിയ slide ചേർക്കും; (ii) Writer-ൽ table Insert menu വഴി ചേർക്കാം.\n• (iii) Calc file extension .ods; (iv) ശരാശരിക്ക് AVERAGE( ).\n• (v) PSC ശരിയായി എടുത്തിരിക്കുന്നു. കൃത്യമായി പറഞ്ഞാൽ COUNT( ) എണ്ണുന്നത് സംഖ്യകളുള്ള cells മാത്രം; blank അല്ലാത്ത എല്ലാം എണ്ണാൻ COUNTA( ).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: COUNT = സംഖ്യകൾ | COUNTA = blank അല്ലാത്തതെല്ലാം\n• ⭐ PSC ആവർത്തനം: COUNTA( ) 61/2022 M, 022/2022 M, 115/2024 E എന്നിവയിൽ; Ctrl + M 81/2023 M, 148/2023 M എന്നിവയിൽ.\n• OpenOffice file extensions:\n1. Writer – .odt\n2. Calc – .ods\n3. Impress – .odp",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (ii), (iii) — (i), (iv) എന്നിവയും ശരിയാണ്; അവ വിട്ടുപോയി.\n• 🪤 PSC Trap: OpenOffice മാത്രം നോക്കി Ctrl + M വിട്ടുകളയും.\n\n• (B) (i), (iii), (iv) — (ii) ശരിയാണ്; അതു വിട്ടുപോയി.\n• 🪤 PSC Trap: (v)-ൽ സംശയിക്കുന്നവർ ഇതിലെത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) (ii), (iii), (v) — (i), (iv) എന്നിവ വിട്ടുപോയി.\n• 🪤 PSC Trap: average( ) എന്ന എളുപ്പ പ്രസ്താവന ഇല്ലാത്തതു ശ്രദ്ധിക്കില്ല.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'COUNTA-യിലെ A = All' – എഴുത്തും സംഖ്യയും എല്ലാം എണ്ണും.\n• PSC strategy: (i), (ii), (iii), (iv) നാലും ശരിയെന്ന് ഉറപ്പായാൽ നാലും ഉള്ള option D മാത്രം."
+  },
+  "116-2024-M-Q29": {
+    "topic": "Computer – PowerPoint Animation and Transition",
+    "correct": "✅ ശരിയുത്തരം: (B) Slide Transition\n• ഒരു slide-ൽ നിന്ന് അടുത്തതിലേക്കു മാറുമ്പോഴുള്ള effect ആണ് transition.\n• Slide-നുള്ളിലെ text-നും object-നും കൊടുക്കുന്നത് animation.\n• ഒരേ transition എല്ലാ slides-നും ഒരുമിച്ചു കൊടുക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Slide മാറുമ്പോൾ = Transition | ഉള്ളിലെ object = Animation\n• ⭐ PSC ആവർത്തനം: 82/2026 M, 4/2023 M, 148/2023 M, 106/2022 M എന്നിവയിലും transition ചോദിച്ചു.\n• വേർതിരിച്ചു പഠിക്കാം:\n1. Transition – slide-കൾക്കിടയിൽ\n2. Animation – slide-നുള്ളിൽ\n3. Orientation – slide-ന്റെ കിടപ്പ്\n4. Slide Show – full screen അവതരണം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Slide Animation — Slide-ലെ text, object എന്നിവയുടെ ചലനം.\n• 🪤 PSC Trap: രണ്ടും visual effect ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Slide Orientation — Landscape അല്ലെങ്കിൽ Portrait എന്ന കിടപ്പ്.\n• 🪤 PSC Trap: -tion എന്ന ഒരേ അവസാനം.\n\n• (D) Slide Show — Slides full screen-ൽ കാണിക്കുന്നത്; effect അല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ during a presentation കണ്ടു തെറ്റും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Transition = Train മാറിക്കയറൽ' – ഒരു slide-ൽ നിന്ന് അടുത്തതിലേക്ക്.\n• PSC strategy: one slide to the next എന്നു കണ്ടാൽ Transition; text or objects എന്നു കണ്ടാൽ Animation."
+  },
+  "116-2024-M-Q30": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (C) F5\n• F5 presentation ആദ്യ slide മുതൽ തുടങ്ങും.\n• Slide Show tab → From Beginning എന്നതിന്റെ shortcut ആണിത്.\n• Shift + F5 ഇപ്പോഴത്തെ slide മുതൽ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Start = F5\n• ⭐ PSC ആവർത്തനം: ഇതേ വർഷം 108/2024 M-ലും 115/2024 E-ലും F5 വന്നു.\n• Slide show keys:\n1. F5 – ആദ്യ slide മുതൽ\n2. Shift + F5 – ഇപ്പോഴത്തെ slide മുതൽ\n3. Esc – show നിർത്താൻ\n4. Ctrl + M – പുതിയ slide",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Alt + F5 — വെറും F5 മതി; Alt ചേർത്തുള്ളത് PSC ചോദിക്കുന്ന സാധാരണ shortcut അല്ല.\n• 🪤 PSC Trap: F5 കണ്ടാലുടൻ ആദ്യ option അടയാളപ്പെടുത്തും.\n\n• (B) Ctrl + F5 — സാധാരണ slide show തുടങ്ങാനുള്ള key അല്ല.\n• 🪤 PSC Trap: shortcut എന്നാൽ Ctrl വേണമെന്ന ശീലം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) F10 — Ribbon-ലെ key tips കാണിക്കാനുള്ള key.\n• 🪤 PSC Trap: function key ആയതിനാൽ സംശയം വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'F5 ഒറ്റയ്ക്കു വന്നാലേ show തുടങ്ങൂ.'\n• PSC strategy: മൂന്ന് option-ലും F5 ഉണ്ട്; കൂടെ മറ്റൊരു key ഇല്ലാത്തത് തിരഞ്ഞെടുക്കുക."
+  },
+  "114-2024-M-Q97": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (B) SHIFT F5\n• Shift + F5 നിൽക്കുന്ന slide-ൽ നിന്നു show തുടങ്ങും.\n• F5 മാത്രം അമർത്തിയാൽ ആദ്യ slide മുതൽ തുടങ്ങും.\n• Slide Show tab → From Current Slide എന്നതിന്റെ shortcut ആണിത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Shift + F5 = ഇവിടെ നിന്ന് | F5 = ആദ്യം മുതൽ\n• ⭐ PSC ആവർത്തനം: F5 പലതവണ വന്നിട്ടുണ്ട് (135/2023 M, 4/2023 M); ഇവിടെ current slide എന്നതാണു മാറ്റം.\n• Slide show keys:\n1. F5 – ആദ്യ slide മുതൽ\n2. Shift + F5 – ഇപ്പോഴത്തെ slide മുതൽ\n3. Esc – show നിർത്താൻ\n4. Ctrl + M – പുതിയ slide",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) F5 — ആദ്യ slide മുതൽ തുടങ്ങാനുള്ള key.\n• 🪤 PSC Trap: from the current slide വായിക്കാതെ F5 അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Ctrl F5 — Current slide-ൽ നിന്നു തുടങ്ങാനുള്ള key അല്ല.\n• 🪤 PSC Trap: Shift ആണോ Ctrl ആണോ എന്ന സംശയം.\n\n• (D) Ctrl Home — ആദ്യത്തെ slide-ലേക്കു പോകാനുള്ള shortcut.\n• 🪤 PSC Trap: slide-ലേക്കു പോകുന്ന key ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Shift = മാറ്റം' – തുടങ്ങുന്ന സ്ഥലം ആദ്യത്തിൽ നിന്ന് ഇവിടേക്കു മാറ്റി.\n• PSC strategy: beginning ആണോ current ആണോ എന്ന് അടിവരയിട്ടു വായിക്കുക. Guaranteed mark!"
+  },
+  "114-2024-M-Q98": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (D) Design tab\n• Themes ഉള്ളത് Design tab-ൽ.\n• നിറം, font, effects, background എന്നിവ ഒരുമിച്ചു നൽകുന്നതാണ് theme.\n• ഒറ്റ click-ൽ എല്ലാ slides-നും ഒരേ രൂപം കിട്ടും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Theme = Design tab\n• ⭐ PSC ആവർത്തനം: theme എന്താണെന്ന് 115/2024 E-ൽ; slide size Design-ൽ എന്ന് 148/2023 M-ൽ.\n• Tab-ഉം ജോലിയും:\n1. Insert – picture, table, chart, text box\n2. Design – themes, slide size, background\n3. Transitions – slide മാറുമ്പോഴുള്ള effect\n4. Animations – object-ന്റെ ചലനം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Insert tab — Picture, chart, text box, hyperlink എന്നിവ ചേർക്കാൻ.\n• 🪤 PSC Trap: theme ചേർക്കുകയാണെന്നു കരുതും.\n\n• (B) Animation tab — Object-നു ചലനം കൊടുക്കാൻ.\n• 🪤 PSC Trap: ഭംഗി കൂട്ടുന്ന tab ആയതിനാൽ.\n\n• (C) Transition tab — Slide മാറുമ്പോഴുള്ള effect കൊടുക്കാൻ.\n• 🪤 PSC Trap: theme പോലെ എല്ലാ slides-നും കൊടുക്കാവുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Theme ഒരു ഡിസൈൻ ഉടുപ്പ്' – അതു Design tab-ൽ തന്നെ.\n• PSC strategy: രൂപം (look) എന്നാൽ Design; ചലനം എന്നാൽ Transitions അല്ലെങ്കിൽ Animations."
+  },
+  "108-2024-M-Q43": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (A) Landscape\n• PowerPoint slide default ആയി Landscape (വീതി കൂടുതൽ) ആണ്.\n• Portrait വേണമെങ്കിൽ Design tab വഴി മാറ്റാം.\n• Word document-ന്റെ default Portrait ആണെന്നതും ഓർക്കുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: PowerPoint = Landscape | Word = Portrait\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 133/2022 M, 098/2024 E, 029/2023 OL എന്നിവയിലും.\n• Orientation രണ്ടു തരം:\n1. Landscape – വീതി കൂടുതൽ, കിടപ്പ്\n2. Portrait – ഉയരം കൂടുതൽ, നിൽപ്പ്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Portrait — ഉയരം കൂടിയ രീതി; Word-ന്റെ default.\n• 🪤 PSC Trap: Word-ലെ ശീലം ഇവിടെയും പ്രയോഗിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Vertical — Orientation setting-ന്റെ പേരല്ല; Portrait-നെ സൂചിപ്പിക്കുന്ന വാക്കുപോലെ മാത്രം.\n• 🪤 PSC Trap: Portrait-ന് മറ്റൊരു പേരായി തോന്നും.\n\n• (D) None of the above — Landscape ശരിയായതിനാൽ ഇതു തെറ്റ്.\n• 🪤 PSC Trap: ഉറപ്പില്ലാത്തവർ None-ലേക്കു പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Slide = TV സ്ക്രീൻ' – TV എപ്പോഴും കിടപ്പാണ്, Landscape.\n• PSC strategy: PowerPoint എന്നാൽ Landscape, Word എന്നാൽ Portrait. ഒരിക്കലും miss ആകില്ല."
+  },
+  "108-2024-M-Q44": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Presentation Program\n• Microsoft PowerPoint ഒരു presentation program ആണ്.\n• Slides തയ്യാറാക്കി full screen ആയി അവതരിപ്പിക്കാൻ ഉപയോഗിക്കുന്നു.\n• OpenOffice-ലെ സമാന program: Impress.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: PowerPoint = Presentation\n• ⭐ PSC ആവർത്തനം: 029/2023 OL-ൽ presentation-നുള്ള application ചോദിച്ചപ്പോഴും PowerPoint.\n• MS Office programs:\n1. Word – Word processor\n2. Excel – Spreadsheet\n3. PowerPoint – Presentation\n4. Access – Database",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Spreadsheet Program — Spreadsheet program ആണ് MS Excel.\n• 🪤 PSC Trap: Office-ലെ മറ്റൊരു program – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Database Program — Database program ആണ് MS Access.\n• 🪤 PSC Trap: Office package-ൽ ഉള്ളതായതിനാൽ.\n\n• (D) All of the above — PowerPoint ഒരു ജോലിക്കു മാത്രം; അതിനാൽ തെറ്റ്.\n• 🪤 PSC Trap: Office മുഴുവനായി ചിന്തിച്ചാൽ ഇതു ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Point പറഞ്ഞു Present ചെയ്യാൻ PowerPoint.'\n• PSC strategy: Program-ഉം ജോലിയും ജോഡിയായി പഠിച്ചാൽ ഇതൊരു free mark."
+  },
+  "108-2024-M-Q45": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Slide\n• Presentation-ലെ ഓരോ page-നും slide എന്നു പറയുന്നു.\n• പല slides ചേർന്നതാണ് ഒരു presentation.\n• പുതിയ slide ചേർക്കാൻ Ctrl + M.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: PowerPoint page = Slide\n• ⭐ PSC ആവർത്തനം: 130/2023 OL-ലും ഒരു page എന്നതിന് Slide ഉത്തരം.\n• Program-ഉം page-ഉം:\n1. Word – Page\n2. Excel – Worksheet\n3. PowerPoint – Slide",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Sheet — Excel-ലെ worksheet-നു പറയുന്ന പേര്.\n• 🪤 PSC Trap: page എന്നതിന് അടുത്ത വാക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Document — Word-ൽ ഉണ്ടാക്കുന്ന file.\n• 🪤 PSC Trap: page എന്നു കേട്ടാൽ Word ഓർക്കും.\n\n• (D) None of the above — Slide ശരിയായതിനാൽ ഇതു തെറ്റ്.\n• 🪤 PSC Trap: ചോദ്യത്തിന്റെ വാചകം കണ്ടു സംശയിക്കുന്നവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'PowerPoint-ൽ page തെന്നി നീങ്ങും' – slide.\n• PSC strategy: Sheet = Excel, Slide = PowerPoint. രണ്ടും S; മാറിപ്പോകരുത്."
+  },
+  "108-2024-M-Q46": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (A) Using F5 key\n• Slide show തുടങ്ങാൻ F5.\n• ആദ്യ slide മുതലാണ് തുടങ്ങുന്നത്.\n• നിർത്താൻ Esc.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: തുടങ്ങാൻ F5, നിർത്താൻ Esc\n• ⭐ PSC ആവർത്തനം: 38/2023 M, 81/2023 M, 148/2023 M, 141/2021 M എന്നിവയിലും F5.\n• പ്രധാന keys:\n1. F1 – Help\n2. F5 – Slide show\n3. F7 – Spelling\n4. Shift + F9 – Gridlines",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Using F3 key — Show തുടങ്ങാനുള്ള key അല്ല.\n• 🪤 PSC Trap: F5-നോടു സാമ്യമുള്ള number.\n\n• (C) Using F1 key — Help തുറക്കാനുള്ള key.\n• 🪤 PSC Trap: ആദ്യത്തെ function key ആയതിനാൽ.\n\n• (D) Using F6 key — Show തുടങ്ങാനുള്ള key അല്ല; 006/2023 OL-ൽ ഇതുതന്നെ തെറ്റായ command ആയി ചോദിച്ചു.\n• 🪤 PSC Trap: F5-ന്റെ തൊട്ടടുത്ത key – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അഞ്ചു മണിക്ക് show' – F5.\n• PSC strategy: Slide show + function key എന്നാൽ F5. Guaranteed mark!"
+  },
+  "108-2024-M-Q47": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (A) Esc key\n• ഓടുന്ന slide show നിർത്തി edit ചെയ്യുന്ന screen-ലേക്കു മടങ്ങാൻ Esc.\n• Esc = Escape, അതായത് പുറത്തുകടക്കുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Start F5 | Stop Esc\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 102/2024 M, 022/2022 M, 029/2023 OL, 050/2023 OL എന്നിവയിലും.\n• Shortcuts:\n1. Esc – show നിർത്താൻ\n2. Ctrl + O – file തുറക്കാൻ\n3. Ctrl + N – പുതിയ presentation\n4. Ctrl + K – hyperlink",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Ctrl + O — ഉള്ള file തുറക്കാനുള്ള (Open) shortcut.\n• 🪤 PSC Trap: O എന്നത് Out അല്ലെങ്കിൽ Off എന്നു വായിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Ctrl + N — പുതിയ presentation തുടങ്ങാൻ (New).\n• 🪤 PSC Trap: N എന്നത് eNd ആണെന്നു തോന്നാം.\n\n• (D) Ctrl + K — Hyperlink ചേർക്കാൻ.\n• 🪤 PSC Trap: അധികം പരിചയമില്ലാത്ത shortcut ആയതിനാൽ സംശയം വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Show-യിൽ നിന്ന് Escape!' – Esc.\n• PSC strategy: stop, end, exit എന്നീ മൂന്നു വാക്കുകൾക്കും ഉത്തരം Esc."
+  },
+  "108-2024-M-Q48": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (A) F1\n• PowerPoint-ൽ Help തുറക്കാൻ F1.\n• Word, Excel എന്നിവയിലും Help-ന് F1 തന്നെ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Help = F1\n• ⭐ PSC ആവർത്തനം: 82/2026 M-ലെ shortcut match ചോദ്യത്തിലും Help ഉണ്ടായിരുന്നു.\n• പ്രധാന keys:\n1. F1 – Help\n2. F5 – Slide show\n3. F7 – Spelling\n4. Shift + F9 – Gridlines",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) F2 — Help-നുള്ള key അല്ല.\n• 🪤 PSC Trap: F1-ന്റെ തൊട്ടടുത്ത key – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) F3 — Help-നുള്ള key അല്ല.\n• 🪤 PSC Trap: ക്രമത്തിലുള്ള number കൊടുത്തു കുഴപ്പിക്കാൻ.\n\n• (D) F4 — അവസാനം ചെയ്ത കാര്യം ആവർത്തിക്കാനുള്ള (Repeat) key.\n• 🪤 PSC Trap: ഉപയോഗമുള്ള key ആയതിനാൽ സംശയം വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'സഹായം ഒന്നാമത്' – Help F1.\n• PSC strategy: ഏത് Office program ചോദിച്ചാലും Help എന്നാൽ F1."
+  },
+  "108-2024-M-Q49": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) Insert -> Text Box\n• Slide-ൽ text box ചേർക്കാൻ Insert → Text Box.\n• Placeholder ഇല്ലാത്തിടത്തും ഇഷ്ടമുള്ള സ്ഥലത്ത് text എഴുതാം.\n• Picture, chart എന്നിവയും Insert-ൽ തന്നെ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: പുതിയതു ചേർക്കാൻ = Insert\n• ⭐ PSC ആവർത്തനം: Insert menu 098/2024 E, 029/2023 OL എന്നിവയിലും ചോദിച്ചു.\n• Insert-ൽ ഉള്ളവ:\n1. Table\n2. Picture\n3. Chart\n4. Text Box\n5. Hyperlink",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) View -> Text Box — Views, Slide Master, gridlines എന്നിവയ്ക്ക്.\n• 🪤 PSC Trap: box കാണാൻ View എന്നു തോന്നും.\n\n• (B) Tools -> Text Box — Text box ഇവിടെയല്ല; പഴയ പതിപ്പുകളിൽ Spelling പോലുള്ളവയ്ക്കുള്ള menu.\n• 🪤 PSC Trap: text box ഒരു tool ആണെന്നു കരുതും.\n\n• (D) Format -> Text Box — ഉള്ള text-നെയും object-നെയും ഭംഗിയാക്കാൻ; പുതിയതു ചേർക്കാനല്ല.\n• 🪤 PSC Trap: text എന്നു കേട്ടാൽ Format ഓർക്കും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അകത്തു കയറ്റാൻ Insert.'\n• PSC strategy: create, add എന്നീ വാക്കുകൾ കണ്ടാൽ ആദ്യം Insert നോക്കുക."
+  },
+  "108-2024-M-Q50": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (D) All of the above\n• ഒരു presentation-ൽ slides മാത്രമല്ല; handouts, speaker’s notes, outline എന്നിവയും ഉണ്ടാകും.\n• A, B, C മൂന്നും ശരിയായതിനാൽ All of the above.\n• ഇവ ഓരോന്നും print ചെയ്യാനും കഴിയും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Presentation = Slides + Handouts + Notes + Outline\n• ഓരോന്നും എന്ത്:\n1. Slides – സദസ്സ് കാണുന്ന pages\n2. Handouts – സദസ്സിനു കൊടുക്കുന്ന print\n3. Speaker’s notes – അവതാരകനുള്ള കുറിപ്പ്\n4. Outline – slides-ലെ text-ന്റെ ചുരുക്കരൂപം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Slides and Handouts — ശരിയാണ്, പക്ഷേ പൂർണമല്ല.\n• 🪤 PSC Trap: Slides എന്നു കണ്ടാലുടൻ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Speaker’s notes — ഇതും presentation-ന്റെ ഭാഗം; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: notes വേറെ file ആണെന്നു കരുതും.\n\n• (C) Outlines — ഇതും ഭാഗം തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: outline Word-ലേതു മാത്രമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'SHNO' – Slides, Handouts, Notes, Outline.\n• PSC strategy: രണ്ട് option ശരിയെന്ന് ഉറപ്പായാൽ All of the above തന്നെ."
+  },
+  "148-2023-M-Q11": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (A) Slide Master\n• Slide Master-ൽ വെച്ച logo അല്ലെങ്കിൽ text, slides-ൽ ഒരേ സ്ഥാനത്തു തനിയെ വരും.\n• ഓരോ slide-ലും വീണ്ടും ചേർക്കേണ്ട.\n• View tab → Slide Master.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: എല്ലാ slide-ലും ഒരേ സ്ഥാനം = Slide Master\n• ⭐ PSC ആവർത്തനം: 132/2025 M, 130/2023 OL എന്നിവയിലും Slide Master.\n• മൂന്നു masters:\n1. Slide Master – slides\n2. Handout Master – അച്ചടിക്കുന്ന handouts\n3. Notes Master – notes pages",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Notes Master — Notes page-ന്റെ രൂപം ക്രമീകരിക്കാൻ.\n• 🪤 PSC Trap: Master എന്ന ഒരേ വാക്ക്.\n\n• (C) Handout Master — Print എടുക്കുന്ന handout-ന്റെ രൂപം ക്രമീകരിക്കാൻ.\n• 🪤 PSC Trap: handout-ലും slides കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) None of the above — Slide Master ശരിയായതിനാൽ ഇതു തെറ്റ്.\n• 🪤 PSC Trap: മൂന്നു masters കണ്ടു കുഴങ്ങുന്നവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Master ഒരു അച്ച്' – അച്ചിൽ കൊത്തിയത് എല്ലാ slide-ലും പതിയും.\n• PSC strategy: ചോദ്യത്തിൽ every slide എങ്കിൽ Slide Master; print എങ്കിൽ Handout Master."
+  },
+  "148-2023-M-Q33": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (A) Shift+F9\n• Gridlines കാണിക്കാനും മറയ്ക്കാനും Shift + F9.\n• Objects നേരെ നിരത്താൻ സഹായിക്കുന്ന വരകളാണ് gridlines.\n• ഇവ print-ൽ വരില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Grid = Shift + F9 | Guides = Alt + F9\n• ⭐ PSC ആവർത്തനം: gridlines എന്താണെന്ന് 42/2023 M-ൽ ചോദിച്ചു.\n• ഒരുമിച്ചു പഠിക്കാം:\n1. Shift + F9 – Gridlines\n2. Alt + F9 – Guides\n3. View tab-ലെ Gridlines – ഇതേ ഫലം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Ctrl+F9 — Gridlines-നുള്ള key അല്ല.\n• 🪤 PSC Trap: F9 ശരി, Ctrl തെറ്റ് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Shift+F8 — Gridlines-നുള്ള key അല്ല.\n• 🪤 PSC Trap: Shift ശരി, F8 തെറ്റ്.\n\n• (D) Ctrl+F9 — B-യിൽ കൊടുത്ത അതേ key; Gridlines-നുള്ളതല്ല.\n• 🪤 PSC Trap: ചോദ്യപേപ്പറിൽ B-യും D-യും ഒന്നുതന്നെ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഒമ്പതു കള്ളിയുള്ള grid' – 3 × 3 = 9, Shift + F9.\n• PSC strategy: രണ്ട് option ഒരുപോലെ ആണെങ്കിൽ രണ്ടും ഉത്തരമാകില്ല; B, D ഉടൻ വെട്ടാം."
+  },
+  "148-2023-M-Q40": {
+    "topic": "Computer – PowerPoint Views",
+    "correct": "✅ ശരിയുത്തരം: (C) slide sorter view\n• Slide Sorter view-യിൽ slides ചെറുചിത്രങ്ങളായി ഒരുമിച്ചു കാണാം.\n• വലിച്ചുമാറ്റി (drag) ക്രമം എളുപ്പത്തിൽ മാറ്റാം.\n• Delete, copy എന്നിവയും ഇവിടെ എളുപ്പം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Reorganize = Slide Sorter\n• ⭐ PSC ആവർത്തനം: 173/2025 M, 135/2023 M, 022/2022 M, 115/2024 E എന്നിവയിലും ഇതേ ആശയം.\n• പ്രധാന views:\n1. Normal – slide തയ്യാറാക്കാനും edit ചെയ്യാനും\n2. Slide Sorter – ക്രമം മാറ്റാൻ\n3. Notes Page – speaker notes കാണാൻ\n4. Slide Show – full screen അവതരണം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) normal — ഒരു slide എടുത്തു തയ്യാറാക്കാനും edit ചെയ്യാനും.\n• 🪤 PSC Trap: ഇടതുവശത്തെ ചെറുചിത്രങ്ങൾ മാറ്റാമെന്നതിനാൽ; പക്ഷേ best അല്ല – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) outline view — Slides-ലെ text മാത്രം പട്ടികയായി കാണാൻ.\n• 🪤 PSC Trap: മൊത്തം ഉള്ളടക്കം കാണുന്നതിനാൽ.\n\n• (D) reading view — Presentation ഒരു window-യിൽ വായിച്ചുനോക്കാൻ.\n• 🪤 PSC Trap: slides ഓടിച്ചുനോക്കാമെന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Sort ചെയ്യാൻ Sorter.'\n• PSC strategy: reorganize, rearrange, reorder എന്നീ മൂന്നു വാക്കുകൾക്കും Slide Sorter."
+  },
+  "148-2023-M-Q43": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) Ctrl+M\n• Presentation-ൽ പുതിയ slide ചേർക്കാൻ Ctrl + M.\n• Home tab → New Slide വഴിയും ചേർക്കാം.\n• Ctrl + N പുതിയ slide അല്ല, പുതിയ presentation ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Slide = Ctrl + M | Presentation = Ctrl + N\n• ⭐ PSC ആവർത്തനം: Ctrl + M 81/2023 M, 4/2023 M, 133/2022 M, 141/2021 M എന്നിവയിലും.\n• ഒരുമിച്ചു പഠിക്കാം:\n1. പുതിയ slide – Ctrl + M\n2. പുതിയ presentation – Ctrl + N\n3. Slide-ന്റെ പകർപ്പ് – Ctrl + D\n4. File തുറക്കാൻ – Ctrl + O",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ctrl+N — പുതിയ presentation തുറക്കാനുള്ള shortcut.\n• 🪤 PSC Trap: New എന്നതിന്റെ N ഓർത്തു വീഴും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Ctrt+K — Hyperlink ചേർക്കാനുള്ള Ctrl + K.\n• 🪤 PSC Trap: Insert ചെയ്യുന്ന മറ്റൊരു shortcut ആയതിനാൽ.\n\n• (D) Ctrl+O — ഉള്ള file തുറക്കാനുള്ള (Open) shortcut.\n• 🪤 PSC Trap: പരിചിതമായ shortcut ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'M = More slides' – ഒരു slide കൂടി വേണമെങ്കിൽ Ctrl + M.\n• PSC strategy: new slide എന്നോ new presentation എന്നോ ആണെന്ന് ആദ്യം നോക്കുക."
+  },
+  "148-2023-M-Q44": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (C) Design\n• Slide-ന്റെ വലുപ്പം മാറ്റാൻ Design tab.\n• PowerPoint 2007-ൽ ഇത് Design → Page Setup; പുതിയ പതിപ്പുകളിൽ Design → Slide Size.\n• Themes, background എന്നിവയും Design-ൽ തന്നെ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Slide-ന്റെ രൂപം, വലുപ്പം = Design\n• ⭐ PSC ആവർത്തനം: themes Design tab-ൽ എന്ന് 114/2024 M-ൽ; Slide Orientation Design-ൽ എന്ന് 013/2017 OL-ൽ.\n• Design tab-ൽ ഉള്ളവ:\n1. Themes\n2. Slide size\n3. Slide orientation\n4. Background styles",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Home — New Slide, Layout, font, paragraph എന്നിവയ്ക്ക്.\n• 🪤 PSC Trap: Layout Home-ൽ ഉള്ളതിനാൽ size-ഉം അവിടെയെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Edit — പഴയ പതിപ്പുകളിലെ menu; copy, paste പോലുള്ളവയ്ക്ക്.\n• 🪤 PSC Trap: change എന്നതു edit ആയി വായിക്കും.\n\n• (D) View — കാണുന്ന രീതി (views, zoom) മാറ്റാൻ മാത്രം.\n• 🪤 PSC Trap: Zoom ചെയ്യുമ്പോൾ slide വലുതായി കാണും; വലുപ്പം മാറുന്നില്ല.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഉടുപ്പിന്റെ size തീരുമാനിക്കുന്നതു Designer' – slide size Design-ൽ.\n• PSC strategy: theme, size, orientation, background – നാലിനും ഉത്തരം Design."
+  },
+  "148-2023-M-Q47": {
+    "topic": "Computer – PowerPoint Animation and Transition",
+    "correct": "✅ ശരിയുത്തരം: (A) Slide Transition\n• Slide show-യിൽ ഒരു slide മാറി അടുത്തതു വരുമ്പോഴുള്ള effect ആണ് Slide Transition.\n• ഇതു മുഴുവൻ slide-നും ബാധകം; ഉള്ളിലെ object-നല്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Slide മാറുമ്പോൾ = Transition\n• ⭐ PSC ആവർത്തനം: 116/2024 M, 4/2023 M, 106/2022 M, 82/2026 M എന്നിവയിലും.\n• വേർതിരിച്ചു പഠിക്കാം:\n1. Transition – slide-കൾക്കിടയിൽ\n2. Animation – slide-നുള്ളിലെ text, object\n3. Custom Show – slides തിരഞ്ഞെടുത്തു കാണിക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Slide Animation — Slide-നുള്ളിലെ text, object എന്നിവയുടെ ചലനം.\n• 🪤 PSC Trap: effect എന്നു കണ്ടാൽ animation ഓർക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Custom Transition — PowerPoint-ൽ ഇങ്ങനെയൊരു പ്രത്യേക പേരില്ല.\n• 🪤 PSC Trap: ശരിയായ വാക്കിനു മുന്നിൽ Custom ചേർത്തു കുഴപ്പിക്കാൻ.\n\n• (D) Custom Animation — Object-ന് ഇഷ്ടമുള്ള animation കൊടുക്കാനുള്ളത്.\n• 🪤 PSC Trap: പഴയ പതിപ്പുകളിലെ പരിചിതമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Train മാറിക്കയറൽ = Transition; coach-ന് അകത്തെ ചലനം = Animation.'\n• PSC strategy: slide changes എന്നു കണ്ടാൽ Transition. Guaranteed mark!"
+  },
+  "148-2023-M-Q48": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (C) F5\n• F5 slide show ആദ്യ slide മുതൽ തുടങ്ങും.\n• നിൽക്കുന്ന slide മുതലാണെങ്കിൽ Shift + F5.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Start show = F5\n• ⭐ PSC ആവർത്തനം: F5 135/2023 M, 42/2023 M, 38/2023 M, 108/2024 M, 132/2025 M എന്നിങ്ങനെ പലതവണ.\n• പ്രധാന function keys:\n1. F1 – Help\n2. F4 – അവസാനം ചെയ്തത് ആവർത്തിക്കാൻ\n3. F5 – Slide show\n4. F7 – Spelling",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) F1 — Help തുറക്കാനുള്ള key.\n• 🪤 PSC Trap: തുടക്കം എന്നാൽ ഒന്ന് എന്നു തോന്നും.\n\n• (B) f2 — Shape-ഉം അതിലെ text-ഉം മാറിമാറി select ചെയ്യാനുള്ള key.\n• 🪤 PSC Trap: Excel-ൽ cell edit ചെയ്യുന്ന F2 പരിചിതമായതിനാൽ.\n\n• (D) F10 — Ribbon-ലെ key tips കാണിക്കാനുള്ള key.\n• 🪤 PSC Trap: ribbon-ലേക്കു പോകുന്ന key ആയതിനാൽ സംശയം വരും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കൈയിലെ അഞ്ചു വിരൽ വീശി show തുടങ്ങൂ' – F5.\n• PSC strategy: start, run, view slide show – ഏതു വാക്കായാലും F5."
+  },
+  "135-2023-M-Q94": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (D) F5\n• ആദ്യ slide മുതൽ presentation തുടങ്ങാൻ F5.\n• Slide Show tab → From Beginning ഇതേ ജോലി ചെയ്യും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: F5 = First slide മുതൽ\n• ⭐ PSC ആവർത്തനം: F5 42/2023 M, 38/2023 M, 108/2024 M, 132/2025 M എന്നിങ്ങനെ പലതവണ.\n• Slide show keys:\n1. F5 – ആദ്യ slide മുതൽ\n2. Shift + F5 – ഇപ്പോഴത്തെ slide മുതൽ\n3. Esc – show നിർത്താൻ\n4. Ctrl + M – പുതിയ slide",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) F2 — Shape-ഉം text-ഉം മാറിമാറി select ചെയ്യാനുള്ള key.\n• 🪤 PSC Trap: ചെറിയ number തുടക്കത്തെ കുറിക്കുമെന്നു തോന്നും.\n\n• (B) F3 — Presentation തുടങ്ങാനുള്ള key അല്ല.\n• 🪤 PSC Trap: ക്രമത്തിലുള്ള number കൊടുത്തു കുഴപ്പിക്കാൻ.\n\n• (C) F4 — അവസാനം ചെയ്ത കാര്യം ആവർത്തിക്കാൻ.\n• 🪤 PSC Trap: F5-ന്റെ തൊട്ടടുത്ത key – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'F = First, 5 = അഞ്ചു മണിക്ക് show' – F5.\n• PSC strategy: beginning എന്നാൽ F5; current slide എന്നാൽ Shift + F5."
+  },
+  "135-2023-M-Q95": {
+    "topic": "Computer – PowerPoint Views",
+    "correct": "✅ ശരിയുത്തരം: (B) Slide Sorter View\n• Slide Sorter View-യിൽ slides ചെറുചിത്രങ്ങളായി നിരന്നു കാണാം.\n• വലിച്ചുമാറ്റി (drag) ക്രമം മാറ്റാം.\n• Slides കൂടുതലുള്ള presentation-ൽ ഏറ്റവും സൗകര്യം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Rearrange = Slide Sorter\n• ⭐ PSC ആവർത്തനം: 148/2023 M, 173/2025 M, 022/2022 M, 115/2024 E എന്നിവയിലും.\n• പ്രധാന views:\n1. Normal – slide തയ്യാറാക്കാനും edit ചെയ്യാനും\n2. Slide Sorter – ക്രമം മാറ്റാൻ\n3. Notes Page – speaker notes കാണാൻ\n4. Slide Show – full screen അവതരണം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Normal View — ഒരു slide edit ചെയ്യാനുള്ള പ്രധാന view.\n• 🪤 PSC Trap: ഇടതുവശത്തെ ചെറുചിത്രങ്ങളും മാറ്റാമെന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Reading View — Presentation വായിച്ചുനോക്കാൻ മാത്രം.\n• 🪤 PSC Trap: slides ഓരോന്നായി കാണുന്നതിനാൽ.\n\n• (D) Slide Master View — എല്ലാ slides-ന്റെയും പൊതുരൂപം ക്രമീകരിക്കാൻ.\n• 🪤 PSC Trap: Slide എന്നു തുടങ്ങുന്ന പേര്; modify എന്ന വാക്കും ചേരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Sorter = അടുക്കിവെക്കുന്നയാൾ.'\n• PSC strategy: order, rearrange എന്നു കണ്ടാൽ Slide Sorter; formatting എന്നു കണ്ടാൽ Slide Master."
+  },
+  "81-2023-M-Q18": {
+    "topic": "Computer – PowerPoint Animation and Transition",
+    "correct": "✅ ശരിയുത്തരം: (B) It is a path to move an item on the slide\n• Motion path എന്നാൽ slide-ലെ ഒരു object നീങ്ങേണ്ട വഴി.\n• നേർരേഖ, വളവ് തുടങ്ങിയ വഴികൾ കൊടുക്കാം; സ്വന്തമായി വരയ്ക്കാനും കഴിയും.\n• PowerPoint-ലെ നാല് animation തരങ്ങളിൽ ഒന്നാണിത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Motion path = object നീങ്ങുന്ന വഴി\n• ⭐ PSC ആവർത്തനം: animation തരങ്ങൾ 132/2025 M-ൽ ചോദിച്ചു.\n• Animation തരങ്ങൾ:\n1. Entrance – വരുന്നു\n2. Emphasis – എടുത്തുകാട്ടുന്നു\n3. Exit – പോകുന്നു\n4. Motion Paths – വഴിയിലൂടെ നീങ്ങുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) It is the path where the power point file is saved — അത് file path (file ഇരിക്കുന്ന folder-ന്റെ വഴി).\n• 🪤 PSC Trap: computer-ൽ path എന്നാൽ file path എന്ന ശീലം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) It is the order in which animation appears on the slide — Animation വരുന്ന ക്രമം വേറെ കാര്യമാണ്.\n• 🪤 PSC Trap: animation-നോടു ബന്ധമുള്ളതിനാൽ ശരിയെന്നു തോന്നും.\n\n• (D) None of these — B ശരിയായതിനാൽ ഇതു തെറ്റ്.\n• 🪤 PSC Trap: പേര് പരിചയമില്ലാത്തവർ None-ലേക്കു പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Motion = ചലനം, Path = വഴി' – ചലിക്കുന്ന വഴി.\n• PSC strategy: പേരിന്റെ അർത്ഥം പിരിച്ചു വായിച്ചാൽ ഉത്തരം കിട്ടും."
+  },
+  "81-2023-M-Q22": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Ctrl+M\n• പുതിയ slide ചേർക്കാൻ Ctrl + M.\n• Home tab → New Slide വഴിയും ചേർക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: New Slide = Ctrl + M\n• ⭐ PSC ആവർത്തനം: 148/2023 M, 4/2023 M, 16/2023 M, 54/2025 M എന്നിവയിലും.\n• ഒരുമിച്ചു പഠിക്കാം:\n1. പുതിയ slide – Ctrl + M\n2. പുതിയ presentation – Ctrl + N\n3. Slide-ന്റെ പകർപ്പ് – Ctrl + D\n4. File തുറക്കാൻ – Ctrl + O",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ctrl+N — പുതിയ presentation തുറക്കാൻ.\n• 🪤 PSC Trap: New എന്നു കേട്ടാൽ N അമർത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Shift+M — Shift + M വലിയക്ഷരം M ടൈപ്പ് ചെയ്യും; shortcut അല്ല.\n• 🪤 PSC Trap: M ശരി, Shift തെറ്റ്.\n\n• (D) Shift+N — Shift + N വലിയക്ഷരം N ടൈപ്പ് ചെയ്യും; shortcut അല്ല.\n• 🪤 PSC Trap: N-ഉം Shift-ഉം ചേർത്തു സംശയം കൂട്ടാൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'M = More' – ഒരു slide കൂടി.\n• PSC strategy: Shift + അക്ഷരം = വലിയക്ഷരം; അതിനാൽ C, D ഉടൻ വെട്ടാം."
+  },
+  "81-2023-M-Q23": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (B) F5\n• Slideshow ഓടിക്കാൻ F5.\n• നിർത്താൻ Esc; അടുത്ത slide-ലേക്കു പോകാൻ Spacebar.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: F5 തുടങ്ങും → Spacebar നീക്കും → Esc നിർത്തും\n• ⭐ PSC ആവർത്തനം: F5 135/2023 M, 42/2023 M, 38/2023 M, 108/2024 M, 132/2025 M എന്നിങ്ങനെ പലതവണ.\n• Show-യുടെ മൂന്നു ഘട്ടം:\n1. തുടങ്ങാൻ – F5\n2. അടുത്ത slide – Spacebar, Enter, Page Down\n3. നിർത്താൻ – Esc",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) F6 — Window-യിലെ ഭാഗങ്ങൾക്കിടയിൽ മാറാനുള്ള key.\n• 🪤 PSC Trap: F5-ന്റെ തൊട്ടടുത്ത key; 006/2023 OL-ലും ഇതേ കെണി.\n\n• (C) Esc — Slideshow നിർത്താനുള്ള key.\n• 🪤 PSC Trap: slideshow-യുമായി ബന്ധമുള്ളതിനാൽ.\n\n• (D) Spacebar — Show തുടങ്ങിയ ശേഷം അടുത്ത slide-ലേക്കു പോകാൻ.\n• 🪤 PSC Trap: video player-ൽ play ചെയ്യുന്നതു Spacebar ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'F5 വണ്ടി start, Space മുന്നോട്ട്, Esc brake.'\n• PSC strategy: run = start; run, advance, stop എന്നിവ വേർതിരിച്ചു വായിക്കുക."
+  },
+  "81-2023-M-Q24": {
+    "topic": "Computer – PowerPoint Views",
+    "correct": "✅ ശരിയുത്തരം: (D) Outline View\n• Status bar-ന്റെ വലതുഭാഗത്തെ view buttons: Normal, Slide Sorter, Reading View, Slide Show.\n• Outline View-ന് അവിടെ button ഇല്ല.\n• PowerPoint 2013 മുതൽ Outline View കിട്ടുന്നത് View tab-ൽ നിന്ന്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Status bar = Normal + Sorter + Reading + Show\n• Status bar-ലെ view buttons:\n1. Normal\n2. Slide Sorter\n3. Reading View\n4. Slide Show",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Reading View — Status bar-ൽ ഉള്ള button.\n• 🪤 PSC Trap: അധികം ഉപയോഗിക്കാത്തതിനാൽ ഇല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Slide Show — Status bar-ൽ ഉള്ള button; ഇപ്പോഴത്തെ slide മുതൽ show തുടങ്ങും.\n• 🪤 PSC Trap: show-ക്ക് F5 മാത്രമെന്നു കരുതും.\n\n• (C) Slide Sorter — Status bar-ൽ ഉള്ള button.\n• 🪤 PSC Trap: View tab-ൽ മാത്രമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'താഴെ നാലു കൂട്ടുകാർ: Normal, Sorter, Reading, Show' – Outline പുറത്ത്.\n• PSC strategy: not found ചോദ്യങ്ങളിൽ ഉള്ളവ മൂന്നും വെട്ടുക."
+  },
+  "81-2023-M-Q26": {
+    "topic": "Computer – PowerPoint Animation and Transition",
+    "correct": "✅ ശരിയുത്തരം: (A) Movement\n• PowerPoint-ലെ animation തരങ്ങൾ: Entrance, Emphasis, Exit, Motion Paths.\n• Movement എന്ന പേരിൽ ഒരു option ഇല്ല.\n• ചലനത്തിനുള്ള തരത്തിന്റെ ശരിയായ പേര് Motion Paths.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Animation = Entrance + Emphasis + Exit + Motion Paths\n• ⭐ PSC ആവർത്തനം: 132/2025 M-ലും ഇതേ രീതിയിൽ; അവിടെ ഇല്ലാത്തത് Rotation.\n• നാലു തരങ്ങൾ:\n1. Entrance – വരുന്നു\n2. Emphasis – എടുത്തുകാട്ടുന്നു\n3. Exit – പോകുന്നു\n4. Motion Paths – നീങ്ങുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Entrance — Object slide-ലേക്കു വരുന്ന effect; ശരിയായ option.\n• 🪤 PSC Trap: not വിട്ടുപോയാൽ ഇത് അടയാളപ്പെടുത്തും.\n\n• (C) Exit — Object slide-ൽ നിന്നു പോകുന്ന effect; ശരിയായ option.\n• 🪤 PSC Trap: program അടയ്ക്കുന്ന Exit എന്നു തോന്നാം.\n\n• (D) Emphasis — Object-നെ എടുത്തുകാട്ടുന്ന effect; ശരിയായ option.\n• 🪤 PSC Trap: ചലനമായി തോന്നാത്ത വാക്കായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'മൂന്ന് E-യും ഒരു M-ഉം' – Entrance, Emphasis, Exit, Motion Paths.\n• PSC strategy: E-യിൽ തുടങ്ങുന്ന മൂന്നും ശരി; ബാക്കിയുള്ളത് ഉത്തരം."
+  },
+  "81-2023-M-Q35": {
+    "topic": "Computer – PowerPoint Views",
+    "correct": "✅ ശരിയുത്തരം: (A) Reading View\n• തന്ന നാലിൽ slide സ്ക്രീൻ നിറഞ്ഞു കാണിക്കുന്നത് Reading View.\n• Edit ചെയ്യാനുള്ള ഭാഗങ്ങൾ മറഞ്ഞ്, presentation വായിച്ചുനോക്കാൻ പാകത്തിൽ കാണാം.\n• സദസ്സിനു മുന്നിൽ full screen അവതരണത്തിന് Slide Show (F5); അത് ഇവിടെ option-ൽ ഇല്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: വായിച്ചുനോക്കാൻ Reading View | അവതരിപ്പിക്കാൻ Slide Show\n• Views:\n1. Normal – edit\n2. Slide Sorter – ക്രമം\n3. Notes Page – notes\n4. Reading View – വായിച്ചുനോക്കാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Normal — Slide-നൊപ്പം thumbnails, notes, ribbon എന്നിവയും കാണാം.\n• 🪤 PSC Trap: slide വലുതായി കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Slide Sorter — പല slides ചെറുചിത്രങ്ങളായി കാണാം.\n• 🪤 PSC Trap: slides നിറഞ്ഞ screen ആയതിനാൽ.\n\n• (D) Notes Page — Slide-ഉം താഴെ അതിന്റെ notes-ഉം ഒരു page-ൽ.\n• 🪤 PSC Trap: Page എന്നു കേട്ടാൽ മുഴുവൻ എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വായിക്കുമ്പോൾ പുസ്തകം മാത്രം മുന്നിൽ' – Reading View.\n• PSC strategy: full screen ചോദ്യത്തിൽ ആദ്യം Slide Show നോക്കുക; അതില്ലെങ്കിൽ Reading View."
+  },
+  "42-2023-M-Q29": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (B) Gridlines\n• Slide-ൽ ഒരേ അകലത്തിലുള്ള, print-ൽ വരാത്ത കുത്തുവരകളാണ് Gridlines.\n• Objects നേരെ നിരത്താൻ സഹായിക്കും.\n• View tab-ൽ നിന്നോ Shift + F9 കൊണ്ടോ കാണിക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Regular intervals + dotted = Gridlines\n• ⭐ PSC ആവർത്തനം: gridlines-ന്റെ shortcut 148/2023 M-ൽ ചോദിച്ചു.\n• View tab-ലെ സഹായികൾ:\n1. Ruler – അളവുകോൽ\n2. Gridlines – കള്ളികളായ കുത്തുവരകൾ (Shift + F9)\n3. Guides – നീക്കാവുന്ന വരകൾ (Alt + F9)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) View tab — Gridlines കാണിക്കാനുള്ള tab; വരകളല്ല.\n• 🪤 PSC Trap: Gridlines ഇരിക്കുന്ന സ്ഥലം തന്നെ option ആക്കി.\n\n• (C) Guides — നമുക്കു നീക്കാവുന്ന വരകൾ; ഒരേ അകലത്തിൽ നിരന്നവയല്ല.\n• 🪤 PSC Trap: ഇതും objects നിരത്താൻ സഹായിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Ruler — അളവു കാണിക്കുന്ന scale.\n• 🪤 PSC Trap: spaced intervals എന്നതു scale-ലെ അടയാളമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കണക്കു ബുക്കിലെ കള്ളികൾ = Gridlines.'\n• PSC strategy: regularly spaced എന്ന വാക്കാണ് Guides-ൽ നിന്നു വേർതിരിക്കുന്നത്."
+  },
+  "42-2023-M-Q30": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (A) F5\n• ആദ്യ slide മുതൽ show ഓടിക്കാൻ F5 മാത്രം മതി.\n• Shift + F5 നിൽക്കുന്ന slide മുതൽ തുടങ്ങും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: F5 = Beginning | Shift + F5 = Current\n• ⭐ PSC ആവർത്തനം: F5 / Shift + F5 വ്യത്യാസം 114/2024 M-ലും.\n• Slide show keys:\n1. F5 – ആദ്യ slide മുതൽ\n2. Shift + F5 – ഇപ്പോഴത്തെ slide മുതൽ\n3. Esc – show നിർത്താൻ\n4. Ctrl + M – പുതിയ slide",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Shift+F5 — ഇപ്പോഴത്തെ slide മുതൽ തുടങ്ങാൻ.\n• 🪤 PSC Trap: from the beginning ശ്രദ്ധിക്കാത്തവർക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Ctrl+F5 — ആദ്യം മുതൽ തുടങ്ങാനുള്ള key അല്ല.\n• 🪤 PSC Trap: shortcut-ൽ Ctrl വേണമെന്ന ശീലം.\n\n• (D) Alt+F5 — PSC ചോദിക്കുന്ന From Beginning key അല്ല; അതു F5 മാത്രം.\n• 🪤 PSC Trap: F5 ഉള്ളതിനാൽ ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഒറ്റയ്ക്ക് F5 = ഒന്നാം slide.'\n• PSC strategy: നാല് option-ലും F5; beginning എന്നാൽ കൂടെ ഒന്നുമില്ലാത്തത്."
+  },
+  "40-2023-M-Q90": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (B) Template\n• നേരത്തേ തയ്യാറാക്കിയ രൂപവും ശൈലിയുമുള്ള മാതൃകയാണ് Template.\n• അതു തുറന്നു സ്വന്തം ഉള്ളടക്കം ചേർത്താൽ മതി.\n• PowerPoint template-ന്റെ extension .potx.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Readymade design = Template\n• ⭐ PSC ആവർത്തനം: 098/2024 E, 050/2023 OL എന്നിവയിലും Template ഉത്തരം.\n• വേർതിരിച്ചു പഠിക്കാം:\n1. Template – തയ്യാറാക്കിയ മാതൃക file\n2. Theme – നിറം, font, effects\n3. Layout – ഒരു slide-ലെ placeholders-ന്റെ ക്രമീകരണം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Auto style — Readymade presentation മാതൃകയുടെ പേരല്ല.\n• 🪤 PSC Trap: style എന്ന വാക്കു ചോദ്യത്തിലും ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Wizard — ഒരു ജോലി പടിപടിയായി ചെയ്യാൻ സഹായിക്കുന്ന സംവിധാനം.\n• 🪤 PSC Trap: എളുപ്പത്തിൽ ചെയ്യാൻ സഹായിക്കുന്നതായതിനാൽ.\n\n• (D) Pre-formatting — PowerPoint-ൽ ഇങ്ങനെയൊരു feature പേരില്ല.\n• 🪤 PSC Trap: readymade എന്നതിന്റെ അർത്ഥം പോലെ തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Template = കല്യാണക്കത്തിന്റെ മാതൃക' – പേരു മാത്രം മാറ്റിയാൽ മതി.\n• PSC strategy: readymade, pre-designed എന്നീ വാക്കുകൾ കണ്ടാൽ Template."
+  },
+  "38-2023-M-Q15": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) Alt + N + P\n• Alt + N Insert tab തുറക്കും; പിന്നെ P അമർത്തിയാൽ Picture.\n• PowerPoint 2007-ലെ ribbon key tips അനുസരിച്ചുള്ള ക്രമമാണിത്.\n• Keys ഒന്നിനു പിറകെ ഒന്നായി അമർത്തിയാൽ മതി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Alt → N (iNsert) → P (Picture)\n• ⭐ PSC ആവർത്തനം: picture ചേർക്കാനുള്ള menu Insert എന്ന് 098/2024 E, 029/2023 OL എന്നിവയിൽ.\n• Picture ചേർക്കുന്ന വഴി:\n1. Insert tab → Picture\n2. Alt, N, P (PowerPoint 2007)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Alt + I + P — PowerPoint 2003-ലെ Insert menu-വിന്റെ വഴി.\n• 🪤 PSC Trap: Insert-ന്റെ ആദ്യ അക്ഷരം I – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Alt + Shift + P — Picture ചേർക്കാനുള്ള key അല്ല.\n• 🪤 PSC Trap: P ഉള്ളതിനാൽ ശരിയെന്നു തോന്നും.\n\n• (D) Alt + P — Insert tab തുറക്കാതെ Picture കിട്ടില്ല.\n• 🪤 PSC Trap: P = Picture എന്ന എളുപ്പവഴി.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'iNsert-ലെ N' – രണ്ടാമത്തെ അക്ഷരം ഓർക്കുക.\n• PSC strategy: 2007 മുതൽ Insert tab-ന്റെ key tip N ആണ്, I അല്ല."
+  },
+  "38-2023-M-Q43": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (B) 9\n• PowerPoint 2007-ലെ default theme-ൽ 9 slide layouts ഉണ്ട്.\n• Home tab → Layout അല്ലെങ്കിൽ New Slide dropdown-ൽ ഇവ കാണാം.\n• മറ്റൊരു theme അല്ലെങ്കിൽ template എടുത്താൽ എണ്ണം മാറാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: PowerPoint 2007 = 9 layouts\n• പ്രധാന layouts:\n1. Title Slide\n2. Title and Content\n3. Section Header\n4. Two Content\n5. Blank",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 24 — Default layouts ഇത്രയും ഇല്ല.\n• 🪤 PSC Trap: വലിയ number കണ്ടാൽ കൂടുതൽ features എന്നു തോന്നും.\n\n• (C) 12 — ശരിയായ എണ്ണം 9.\n• 🪤 PSC Trap: ഒരു dozen എന്ന പരിചിതമായ എണ്ണം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) 14 — ശരിയായ എണ്ണം 9.\n• 🪤 PSC Trap: ഉറപ്പില്ലാത്തവർ നടുവിലെ number തിരഞ്ഞെടുക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '2007: 2 + 7 = 9' – 2007-ൽ 9 layouts!\n• PSC strategy: Version-നൊപ്പം number ഓർക്കുക; മുകളിലെ കണക്ക് മതി. ഒരിക്കലും miss ആകില്ല."
+  },
+  "38-2023-M-Q44": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) .pptx\n• PowerPoint 2007-ൽ save ചെയ്യുന്ന presentation-ന്റെ extension .pptx.\n• 2003 വരെ .ppt ആയിരുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: 2007 മുതൽ = .pptx\n• ⭐ PSC ആവർത്തനം: 16/2023 M, 132/2025 M, 050/2023 OL എന്നിവയിലും ഇതേ ചോദ്യം.\n• PowerPoint extensions:\n1. .pptx – presentation\n2. .ppsx – നേരിട്ട് show ആയി തുറക്കുന്നത്\n3. .potx – template\n4. .pptm – macro ഉള്ളത്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) .ppt7 — ഇങ്ങനെയൊരു extension PowerPoint-ന് ഇല്ല.\n• 🪤 PSC Trap: 2007-ലെ 7 ചേർത്തു കുഴപ്പിക്കാൻ.\n\n• (B) .ppt — PowerPoint 97–2003-ന്റെ extension.\n• 🪤 PSC Trap: പഴയ പരിചിതമായ പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) .ppts — PowerPoint extension അല്ല; show file .ppsx അല്ലെങ്കിൽ .pps.\n• 🪤 PSC Trap: .pps-നോടു സാമ്യം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പുതിയ Office-ന് വാലിൽ ഒരു x.'\n• PSC strategy: .docx, .xlsx, .pptx – മൂന്നും ഒരുമിച്ചു പഠിക്കുക."
+  },
+  "38-2023-M-Q46": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (A) F5\n• Slide show തുടങ്ങാനുള്ള function key F5.\n• നിർത്താൻ Esc.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Slide show = F5\n• ⭐ PSC ആവർത്തനം: F5 135/2023 M, 42/2023 M, 108/2024 M, 132/2025 M എന്നിങ്ങനെ പലതവണ.\n• പ്രധാന function keys:\n1. F1 – Help\n2. F4 – അവസാനം ചെയ്തത് ആവർത്തിക്കാൻ\n3. F5 – Slide show\n4. F7 – Spelling",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) F7 — Spelling പരിശോധിക്കാനുള്ള key.\n• 🪤 PSC Trap: ഇതും PowerPoint-ൽ ഉപയോഗമുള്ള key – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) F1 — Help തുറക്കാനുള്ള key.\n• 🪤 PSC Trap: ആദ്യത്തെ function key.\n\n• (D) F2 — Shape-ഉം text-ഉം മാറിമാറി select ചെയ്യാൻ.\n• 🪤 PSC Trap: Excel-ലെ F2 പരിചിതമായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '1 സഹായം, 5 show, 7 spelling.'\n• PSC strategy: F1, F5, F7 മൂന്നും പഠിച്ചാൽ ഈ ഭാഗം മുഴുവൻ കൈയിൽ."
+  },
+  "38-2023-M-Q47": {
+    "topic": "Computer – PowerPoint SmartArt and Media",
+    "correct": "✅ ശരിയുത്തരം: (C) .avi\n• .avi (Audio Video Interleave) ഒരു video format ആണ്; അതിനാൽ picture ആയി ചേർക്കാനാവില്ല.\n• Video ആയി Insert → Video (2007-ൽ Movie) വഴി ചേർക്കാം.\n• .gif, .bmp എന്നിവ picture formats.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: .avi = Video | .gif, .bmp = Picture\n• File formats:\n1. Picture – .jpg, .png, .gif, .bmp\n2. Video – .avi, .mp4, .wmv\n3. Audio – .mp3, .wav",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) .gif — Picture format; animated ചിത്രങ്ങൾക്കും ഉപയോഗിക്കും.\n• 🪤 PSC Trap: ചലിക്കുന്നതിനാൽ video എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) .bmp — Bitmap എന്ന picture format.\n• 🪤 PSC Trap: ഇപ്പോൾ അധികം കാണാത്തതിനാൽ സംശയം വരും.\n\n• (D) All of these — .gif, .bmp എന്നിവ ചേർക്കാവുന്നതിനാൽ തെറ്റ്.\n• 🪤 PSC Trap: cannot വിട്ടുപോയി all തിരഞ്ഞെടുക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'aVi-യിലെ V = Video.'\n• PSC strategy: as a picture എന്ന വാക്കാണു താക്കോൽ; AVI ചേർക്കാം, പക്ഷേ video ആയി."
+  },
+  "38-2023-M-Q49": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (B) Esc\n• Esc slide show നിർത്തും; അടുത്ത slide-ലേക്കു പോകില്ല.\n• Enter, Page Down, Down arrow മൂന്നും മുന്നോട്ടു നീക്കും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Esc = നിർത്തുക, മുന്നോട്ടല്ല\n• ⭐ PSC ആവർത്തനം: Esc show നിർത്താനെന്ന് 108/2024 M, 102/2024 M, 022/2022 M എന്നിവയിൽ.\n• അടുത്ത slide-ലേക്കു പോകാനുള്ള keys:\n1. Enter\n2. Spacebar\n3. Page Down\n4. Down arrow, Right arrow\n5. N",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Enter — അടുത്ത slide-ലേക്കോ animation-ലേക്കോ നീക്കും.\n• 🪤 PSC Trap: typing-ൽ പുതിയ വരിക്കുള്ള key ആയതിനാൽ.\n\n• (C) Page down — അടുത്ത slide-ലേക്കു നീക്കും.\n• 🪤 PSC Trap: page എന്നതു document-നു മാത്രമെന്നു കരുതും.\n\n• (D) Down arrow — അടുത്ത slide-ലേക്കു നീക്കും.\n• 🪤 PSC Trap: Right arrow മാത്രമെന്നു കരുതും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Down എന്നു കണ്ടാൽ മുന്നോട്ട്, Escape എന്നാൽ പുറത്തേക്ക്.'\n• PSC strategy: not used എന്നത് അടിവരയിടുക; പിന്നെ Esc മാത്രം വേറിട്ടു നിൽക്കും."
+  },
+  "16-2023-M-Q43": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (D) Adding a new slide in the slide presentation.\n• Ctrl + M പുതിയ slide ചേർക്കും.\n• ഇപ്പോൾ select ചെയ്ത slide-ന്റെ തൊട്ടുപിന്നിലാണ് അതു വരുന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Ctrl + M = New Slide\n• ⭐ PSC ആവർത്തനം: 148/2023 M, 81/2023 M, 4/2023 M, 133/2022 M എന്നിവയിലും.\n• ഒരുമിച്ചു പഠിക്കാം:\n1. പുതിയ slide – Ctrl + M\n2. പുതിയ presentation – Ctrl + N\n3. Slide-ന്റെ പകർപ്പ് – Ctrl + D\n4. File തുറക്കാൻ – Ctrl + O",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Deleting the current slide in the presentation. — Slide select ചെയ്തു Delete അമർത്തണം.\n• 🪤 PSC Trap: shortcut-ന്റെ ജോലി ഓർമ്മയില്ലാത്തവർക്ക്.\n\n• (B) Merging the two slides together in the presentation. — രണ്ടു slides ചേർക്കുന്ന ജോലി Ctrl + M-നില്ല.\n• 🪤 PSC Trap: M = Merge എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Removes the entire slides in the presentation. — എല്ലാ slides-ഉം നീക്കുന്ന shortcut അല്ല.\n• 🪤 PSC Trap: remove-ലെ m കണ്ടു സംശയിക്കാം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'M = Merge അല്ല, More' – ഒരു slide കൂടി.\n• PSC strategy: ചോദ്യം തിരിച്ചും വരാം: key തന്നു ജോലി, ജോലി തന്നു key."
+  },
+  "16-2023-M-Q44": {
+    "topic": "Computer – PowerPoint Views",
+    "correct": "✅ ശരിയുത്തരം: (A) (i), (ii), (iii) only\n• Normal, Slide Sorter, Notes Master എന്നിവ View tab-ൽ കാണാം.\n• Slide Orientation ഒരു view അല്ല; slide-ന്റെ കിടപ്പു മാറ്റുന്ന setting ആണ്, Design tab-ൽ.\n• അതിനാൽ (i), (ii), (iii) മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Orientation = Design, View അല്ല\n• ⭐ PSC ആവർത്തനം: views 133/2022 M, 022/2022 M എന്നിവയിലും; Slide Orientation Design-ൽ എന്ന് 013/2017 OL-ൽ.\n• PowerPoint 2007 View tab-ൽ:\n1. Normal\n2. Slide Sorter\n3. Notes Page\n4. Slide Show\n5. Slide Master, Handout Master, Notes Master",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) (ii), (iii), (iv) only — (iv) view അല്ല; (i) വിട്ടുപോയി.\n• 🪤 PSC Trap: (iv)-ലെ view എന്ന വാക്കു വിശ്വസിക്കും.\n\n• (C) (ii) and (iii) only — (i) Normal view കൂടി ശരിയാണ്.\n• 🪤 PSC Trap: Normal സാധാരണ അവസ്ഥ മാത്രമെന്നു കരുതും.\n\n• (D) All the above (i), (ii), (iii) and (iv) — (iv) തെറ്റായതിനാൽ ഇതും തെറ്റ്.\n• 🪤 PSC Trap: എല്ലാത്തിന്റെയും അവസാനം view ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Orientation ഒരു കിടപ്പാണ്, കാഴ്ചയല്ല.'\n• PSC strategy: (iv) തെറ്റെന്ന് അറിഞ്ഞാൽ B, D വെട്ടാം; Normal ശരിയായതിനാൽ A."
+  },
+  "16-2023-M-Q45": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (B) Start the slide show\n• F5 slide show തുടങ്ങാനുള്ള key ആണ്.\n• ആദ്യ slide മുതൽ തുടങ്ങും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: F5 = Start show\n• ⭐ PSC ആവർത്തനം: F5 135/2023 M, 42/2023 M, 38/2023 M, 108/2024 M, 132/2025 M എന്നിങ്ങനെ പലതവണ.\n• Key-യും ജോലിയും:\n1. F5 – show തുടങ്ങാൻ\n2. Esc – show നിർത്താൻ\n3. F7 – spelling\n4. Insert → Chart – chart ചേർക്കാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Spell check — Spell check-ന് F7.\n• 🪤 PSC Trap: ഇതും function key-യുടെ ജോലി.\n\n• (C) Insert a chart in the given presentation — Chart ചേർക്കുന്നത് Insert tab വഴി.\n• 🪤 PSC Trap: Excel-ൽ F11 chart ഉണ്ടാക്കുന്നതിനാൽ സംശയം വരും.\n\n• (D) End the slide show — Show നിർത്തുന്നത് Esc.\n• 🪤 PSC Trap: Start-ഉം End-ഉം വേഗത്തിൽ മാറി വായിക്കും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '5 = Start, 7 = Spell.'\n• PSC strategy: start ആണോ end ആണോ എന്ന് അവസാനം വരെ വായിക്കുക."
+  },
+  "16-2023-M-Q46": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (A) Order 1, 2, 3 is correct\n• ക്രമം: Design tab → Slide Orientation → Portrait.\n• ആദ്യം tab, പിന്നെ button, ഒടുവിൽ option.\n• ചോദ്യത്തിൽ ക്രമം തെറ്റാണെന്നു പറയുന്നുണ്ടെങ്കിലും തന്ന 1, 2, 3 തന്നെയാണു ശരി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Tab → Button → Option\n• ⭐ PSC ആവർത്തനം: Slide Orientation Design tab-ൽ എന്ന് 013/2017 OL-ൽ; default Landscape എന്ന് 108/2024 M-ൽ.\n• Portrait ആക്കാനുള്ള പടികൾ:\n1. Design tab എടുക്കുക\n2. Slide Orientation click ചെയ്യുക\n3. Portrait തിരഞ്ഞെടുക്കുക",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Order 2, 1, 3 is correct — Design tab തുറക്കാതെ Slide Orientation കിട്ടില്ല.\n• 🪤 PSC Trap: ആദ്യത്തെ രണ്ടു പടി മാറ്റിവെച്ചു.\n\n• (C) Order 3, 2, 1 is correct — പൂർണമായി തലതിരിഞ്ഞ ക്രമം.\n• 🪤 PSC Trap: ക്രമം തെറ്റാണെന്നു ചോദ്യം പറയുന്നതിനാൽ തിരിച്ചിടും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Order 1, 3, 2 is correct — Slide Orientation തുറന്നാലേ Portrait കാണൂ.\n• 🪤 PSC Trap: അവസാനത്തെ രണ്ടു പടി മാറ്റിവെച്ചു.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വാതിൽ, മുറി, അലമാര' – tab, button, option.\n• PSC strategy: ചോദ്യത്തിലെ വാചകം കണ്ടു 1, 2, 3 വെട്ടിക്കളയരുത്; സ്വയം ചെയ്തുനോക്കി ഉറപ്പിക്കുക."
+  },
+  "16-2023-M-Q47": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) .pptx\n• PowerPoint 2007-ന്റെ default extension .pptx.\n• 2003 വരെ .ppt ആയിരുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: PowerPoint 2007 = .pptx\n• ⭐ PSC ആവർത്തനം: 38/2023 M, 132/2025 M, 050/2023 OL എന്നിവയിലും ഇതേ ചോദ്യം.\n• Office 2007 മുതലുള്ള extensions:\n1. Word – .docx\n2. Excel – .xlsx\n3. PowerPoint – .pptx",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) .html — Web page file-ന്റെ extension.\n• 🪤 PSC Trap: പരിചിതമായ extension ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) .txt — Notepad-ൽ ഉണ്ടാക്കുന്ന വെറും text file.\n• 🪤 PSC Trap: slide-ലും text ഉള്ളതിനാൽ.\n\n• (D) .http — http ഒരു file extension അല്ല; web page എത്തിക്കുന്ന protocol ആണ്.\n• 🪤 PSC Trap: മുന്നിൽ dot ചേർത്ത് extension പോലെയാക്കി.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'PPT = PowerPoint, x = പുതിയത്.'\n• PSC strategy: ppt എന്ന അക്ഷരങ്ങളുള്ള ഒരേയൊരു option B. Free mark!"
+  },
+  "16-2023-M-Q48": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Both (i) and (ii) are true\n• (i) ശരി: chart സംഖ്യകളെ ചിത്രമാക്കി താരതമ്യം എളുപ്പമാക്കുന്നു.\n• (ii) ശരി: Bar, Column, Pie, Line, Area, Surface എല്ലാം PowerPoint 2007-ൽ ഉണ്ട്.\n• Insert tab → Chart വഴി ചേർക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Chart = Data കാണാൻ + താരതമ്യം ചെയ്യാൻ\n• ⭐ PSC ആവർത്തനം: chart ചേർക്കാനുള്ള menu Insert എന്ന് 098/2024 E, 029/2023 OL എന്നിവയിൽ.\n• ഏതു chart എന്തിന്:\n1. Column, Bar – താരതമ്യം\n2. Line – കാലത്തിനൊത്ത മാറ്റം\n3. Pie – ആകെയുള്ളതിന്റെ പങ്ക്\n4. Area – മാറ്റത്തിന്റെ അളവ്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Both (i) and (ii) are false — രണ്ടും ശരിയായതിനാൽ ഇതു തെറ്റ്.\n• 🪤 PSC Trap: ഉറപ്പില്ലാത്തവരെ കുഴപ്പിക്കാൻ.\n\n• (C) (i) is true and (ii) is false — (ii)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: Surface chart പരിചയമില്ലാത്തതിനാൽ (ii) തെറ്റെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) (i) is false and (ii) is true — (i)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: chart അലങ്കാരത്തിനു മാത്രമെന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Pie മുറിച്ചു പങ്കിടാം, Line-ലൂടെ സഞ്ചരിക്കാം, Column ഉയരം നോക്കാം.'\n• PSC strategy: പട്ടികയിൽ ഒരു അപരിചിത പേരു കണ്ടതുകൊണ്ടു മാത്രം പ്രസ്താവന തെറ്റാക്കരുത്."
+  },
+  "16-2023-M-Q49": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (D) View\n• PowerPoint 2007-ൽ Macros button View tab-ൽ ഉണ്ട്.\n• ആവർത്തിച്ചു ചെയ്യുന്ന ജോലി തനിയെ ചെയ്യിക്കാനുള്ള നിർദ്ദേശങ്ങളാണ് macro.\n• Developer tab-ലും macro ഉണ്ട്; പക്ഷേ ആ tab ആദ്യം മറഞ്ഞിരിക്കും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Macro = View tab\n• View tab-ൽ ഉള്ളവ:\n1. Presentation views\n2. Slide Master, Handout Master, Notes Master\n3. Ruler, Gridlines\n4. Zoom\n5. Macros",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Design — Themes, page setup, background എന്നിവയ്ക്ക്.\n• 🪤 PSC Trap: പ്രധാന tab ആയതിനാൽ.\n\n• (B) Format — Shape, picture എന്നിവ select ചെയ്യുമ്പോൾ വരുന്ന tab.\n• 🪤 PSC Trap: പഴയ പതിപ്പിലെ Format menu ഓർമ്മയുള്ളവർക്ക്.\n\n• (C) Review — Spelling, comments, protect എന്നിവയ്ക്ക്.\n• 🪤 PSC Trap: പരിശോധനാ ഉപകരണങ്ങൾ ഉള്ളതിനാൽ macro-യും ഇവിടെയെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Macro കാണണോ? View നോക്കൂ.'\n• PSC strategy: Developer option-ൽ ഇല്ലെങ്കിൽ macro എന്നാൽ View."
+  },
+  "16-2023-M-Q50": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (D) (i) or (iii)\n• (i) ശരി: Ctrl + N പുതിയ presentation തുറക്കും.\n• (iii) ശരി: Office Button → New.\n• (ii) Ctrl + M പുതിയ slide മാത്രം; (iv) Prepare തയ്യാറായ file പങ്കിടാൻ ഒരുക്കാനുള്ളത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Ctrl + N = New presentation | Ctrl + M = New slide\n• ⭐ PSC ആവർത്തനം: Ctrl + M ഇതേ പേപ്പറിന്റെ Q43-ലും; presentation ഉണ്ടാക്കുന്ന വഴികൾ 106/2022 M-ലും.\n• Office Button-ൽ ഉള്ളവ:\n1. New\n2. Open\n3. Save, Save As\n4. Print\n5. Prepare",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i) or (ii) — Ctrl + M പുതിയ slide ചേർക്കാൻ മാത്രം.\n• 🪤 PSC Trap: N-ഉം M-ഉം അടുത്തടുത്ത അക്ഷരങ്ങൾ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) (i) or (iv) — Prepare പുതിയ presentation ഉണ്ടാക്കില്ല.\n• 🪤 PSC Trap: Prepare എന്നാൽ തയ്യാറാക്കുക എന്ന അർത്ഥം.\n\n• (C) (ii) and (iii) — (ii) തെറ്റ്; (i) വിട്ടുപോയി.\n• 🪤 PSC Trap: (iii) ശരിയായതിനാൽ പകുതി ഉറപ്പു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'N = New file, M = More slides.'\n• PSC strategy: (ii) തെറ്റെന്ന് ഉറപ്പായാൽ A, C രണ്ടും പോയി."
+  },
+  "4-2023-M-Q14": {
+    "topic": "Computer – PowerPoint Animation and Transition",
+    "correct": "✅ ശരിയുത്തരം: (C) Slide Transition\n• ഒരു slide-ൽ നിന്ന് അടുത്തതിലേക്കു മാറുമ്പോഴുള്ള പ്രത്യേക effect ആണ് Slide Transition.\n• PowerPoint 2007-ൽ ഇത് Animations tab-ൽ; 2010 മുതൽ സ്വന്തം Transitions tab.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Slide → Slide = Transition\n• ⭐ PSC ആവർത്തനം: 116/2024 M, 148/2023 M, 106/2022 M, 82/2026 M എന്നിവയിലും.\n• വേർതിരിച്ചു പഠിക്കാം:\n1. Transition – slide-കൾക്കിടയിൽ\n2. Animation – slide-നുള്ളിലെ text, object\n3. Theme – slide-ന്റെ നിറം, font, effects",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Slide Animation — Slide-നുള്ളിലെ കാര്യങ്ങളുടെ ചലനം.\n• 🪤 PSC Trap: special effect എന്നു കണ്ടാൽ animation ഓർക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Custom Animation — ഓരോ object-നും ഇഷ്ടമുള്ള ചലനം കൊടുക്കാൻ.\n• 🪤 PSC Trap: പഴയ പതിപ്പുകളിലെ പരിചിതമായ പേര്.\n\n• (D) Custom Transition — PowerPoint-ൽ ഇങ്ങനെയൊരു പ്രത്യേക പേരില്ല.\n• 🪤 PSC Trap: Transition ശരി, Custom തെറ്റ്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Trans = അപ്പുറത്തേക്ക്' – ഒരു slide-ൽ നിന്ന് അപ്പുറത്തെ slide-ലേക്ക്.\n• PSC strategy: one slide to another എന്ന വാക്കു മതി, Transition ഉറപ്പിക്കാം."
+  },
+  "4-2023-M-Q19": {
+    "topic": "Computer – PowerPoint Font Effects",
+    "correct": "✅ ശരിയുത്തരം: (D) Strike through\n• PowerPoint 2003 വരെ Font box-ൽ Strikethrough ഉണ്ടായിരുന്നില്ല; Word-ൽ മാത്രം.\n• Underline, Shadow, Emboss എന്നിവ അവിടെ ഉണ്ടായിരുന്നു.\n• പുതിയ പതിപ്പുകളിൽ Strikethrough ഉണ്ട്; അതിനാൽ ഈ ചോദ്യം പഴയ പതിപ്പ് അനുസരിച്ചു വായിക്കുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: പഴയ PowerPoint: Strikethrough ഇല്ല, Word-ൽ ഉണ്ട്\n• പഴയ PowerPoint-ലെ font effects:\n1. Underline\n2. Shadow\n3. Emboss\n4. Superscript, Subscript",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Underline — Font box-ൽ ഉണ്ടായിരുന്ന effect.\n• 🪤 PSC Trap: എല്ലായിടത്തും ഉള്ളതായതിനാൽ എളുപ്പം വെട്ടാം.\n\n• (B) Shadow — Font box-ൽ ഉണ്ടായിരുന്ന effect; അക്ഷരത്തിനു നിഴൽ.\n• 🪤 PSC Trap: shape-നു മാത്രമെന്നു തോന്നും.\n\n• (C) Emboss — Font box-ൽ ഉണ്ടായിരുന്ന effect; അക്ഷരം പൊങ്ങിനിൽക്കും.\n• 🪤 PSC Trap: ഇപ്പോഴത്തെ Font box-ൽ കാണാത്തതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Slide-ൽ വെട്ടിയെഴുത്തു വേണ്ട' – Strike through ഇല്ല.\n• PSC strategy: except കണ്ടാൽ ഉള്ളവ വെട്ടുക. Emboss option-ൽ ഉണ്ടെങ്കിൽ പഴയ പതിപ്പിനെക്കുറിച്ചാണു ചോദ്യം."
+  },
+  "4-2023-M-Q22": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Ctrl + M\n• ഇപ്പോഴത്തെ presentation-ൽ പുതിയ slide ചേർക്കാൻ Ctrl + M.\n• Home tab → New Slide ഇതേ ഫലം തരും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: New slide = Ctrl + M\n• ⭐ PSC ആവർത്തനം: 148/2023 M, 81/2023 M, 133/2022 M, 141/2021 M എന്നിവയിലും.\n• ഒരുമിച്ചു പഠിക്കാം:\n1. പുതിയ slide – Ctrl + M\n2. പുതിയ presentation – Ctrl + N\n3. Slide-ന്റെ പകർപ്പ് – Ctrl + D\n4. File തുറക്കാൻ – Ctrl + O",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ctrl + N — പുതിയ presentation തുറക്കാൻ.\n• 🪤 PSC Trap: new എന്ന വാക്കു കണ്ടാൽ N – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Ctrl + O — ഉള്ള file തുറക്കാൻ (Open).\n• 🪤 PSC Trap: പരിചിതമായ shortcut.\n\n• (D) Ctrl + K — Hyperlink ചേർക്കാൻ.\n• 🪤 PSC Trap: insert ചെയ്യുന്ന shortcut തന്നെ ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'M = More slides.'\n• PSC strategy: in current presentation എന്നു കണ്ടാൽ Ctrl + N വെട്ടാം."
+  },
+  "4-2023-M-Q27": {
+    "topic": "Computer – PowerPoint Hyperlinks",
+    "correct": "✅ ശരിയുത്തരം: (A) Ctrl + K\n• Text അല്ലെങ്കിൽ object select ചെയ്ത് Ctrl + K.\n• Insert tab → Hyperlink വഴിയും ചേർക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Hyperlink = Ctrl + K\n• ⭐ PSC ആവർത്തനം: ഇതേ shortcut 132/2025 M-ലും.\n• Ctrl shortcuts:\n1. Ctrl + K – Hyperlink\n2. Ctrl + H – Replace\n3. Ctrl + A – Select All\n4. Ctrl + O – Open",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Ctrl + H — Replace-നുള്ള shortcut.\n• 🪤 PSC Trap: Hyperlink-ന്റെ ആദ്യ അക്ഷരം H – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Ctrl + A — എല്ലാം select ചെയ്യാൻ.\n• 🪤 PSC Trap: Add എന്നതിന്റെ A എന്നു തോന്നും.\n\n• (D) Ctrl + O — File തുറക്കാൻ.\n• 🪤 PSC Trap: link തുറക്കുക എന്ന അർത്ഥത്തിൽ കുഴങ്ങും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'linK-ന്റെ അവസാനം K.'\n• PSC strategy: H എന്ന എളുപ്പവഴി കെണിയാണ്; Ctrl + K ഉറപ്പിക്കുക."
+  },
+  "4-2023-M-Q42": {
+    "topic": "Computer – PowerPoint Slide Show",
+    "correct": "✅ ശരിയുത്തരം: (B) F5\n• ആദ്യ slide മുതൽ കാണാൻ F5.\n• ഇപ്പോഴത്തെ slide മുതലാണെങ്കിൽ Shift + F5.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Beginning = F5\n• ⭐ PSC ആവർത്തനം: F5 135/2023 M, 42/2023 M, 38/2023 M, 108/2024 M, 132/2025 M എന്നിവയിലും.\n• Slide show keys:\n1. F5 – ആദ്യ slide മുതൽ\n2. Shift + F5 – ഇപ്പോഴത്തെ slide മുതൽ\n3. Esc – show നിർത്താൻ\n4. Ctrl + M – പുതിയ slide",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) F3 — Slide show തുടങ്ങാനുള്ള key അല്ല.\n• 🪤 PSC Trap: F5-നോട് അടുത്ത number.\n\n• (C) F7 — Spelling പരിശോധിക്കാൻ.\n• 🪤 PSC Trap: PowerPoint-ൽ ഉപയോഗമുള്ള key ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) F11 — Slide show തുടങ്ങാനുള്ള key അല്ല.\n• 🪤 PSC Trap: browser-ൽ full screen-ന് F11 ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'F5 = Film 5 മണിക്ക്.'\n• PSC strategy: view, run, start – ഏതു വാക്കായാലും beginning എന്നാൽ F5."
+  },
+  "133-2022-M-Q44": {
+    "topic": "Computer – PowerPoint Views",
+    "correct": "✅ ശരിയുത്തരം: (D) All the above\n• Normal, Slide Show, Notes Page മൂന്നും PowerPoint views ആണ്.\n• അതിനാൽ All the above.\n• നാലാമത്തെ പ്രധാന view: Slide Sorter.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Views = Normal + Sorter + Notes Page + Slide Show\n• ⭐ PSC ആവർത്തനം: views 16/2023 M, 022/2022 M എന്നിവയിലും; അവിടെ ഇല്ലാത്തത് Simple View.\n• പ്രധാന views:\n1. Normal – slide തയ്യാറാക്കാനും edit ചെയ്യാനും\n2. Slide Sorter – ക്രമം മാറ്റാൻ\n3. Notes Page – speaker notes കാണാൻ\n4. Slide Show – full screen അവതരണം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Normal view — ശരിയാണ്, പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ആദ്യം കാണുന്ന ശരി അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Slide show view — ഇതും ഒരു view; ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: show ഒരു view അല്ലെന്നു കരുതും.\n\n• (C) Notes page view — ഇതും ഒരു view; ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: അധികം ഉപയോഗിക്കാത്തതിനാൽ സംശയിക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'NSNS' – Normal, Sorter, Notes, Show.\n• PSC strategy: is/are എന്നു കണ്ടാൽ ഒന്നിലധികം ഉത്തരം ആകാം; അവസാന option വരെ വായിക്കുക."
+  },
+  "133-2022-M-Q45": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Presentation 1\n• PowerPoint തുറക്കുമ്പോൾ പുതിയ file-ന്റെ പേര് Presentation1.\n• Save ചെയ്യുമ്പോൾ ഇഷ്ടമുള്ള പേരു കൊടുക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: PowerPoint → Presentation1\n• Default file names:\n1. Word – Document1\n2. Excel – Book1\n3. PowerPoint – Presentation1\n4. Notepad – Untitled",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Untitled 1 — Untitled എന്നതു Notepad പോലുള്ള program-കളിൽ.\n• 🪤 PSC Trap: പേരിടാത്തത് എന്ന അർത്ഥം ചേരുന്നതിനാൽ.\n\n• (C) Book 1 — Excel workbook-ന്റെ default പേര്.\n• 🪤 PSC Trap: Office-ലെ മറ്റൊരു default പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Document 1 — Word file-ന്റെ default പേര്.\n• 🪤 PSC Trap: Word കൂടുതൽ പരിചിതമായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Word എഴുതുന്നത് Document, Excel കണക്കു Book, PowerPoint Presentation.'\n• PSC strategy: മൂന്ന് Office പേരുകളും ഒരുമിച്ചു പഠിക്കുക; ഏതു ചോദിച്ചാലും മാർക്ക്."
+  },
+  "133-2022-M-Q46": {
+    "topic": "Computer – PowerPoint Views",
+    "correct": "✅ ശരിയുത്തരം: (A) Slide sorter view\n• Slide Sorter View-യിൽ presentation-ലെ slides ചെറുചിത്രങ്ങളായി ഒരുമിച്ചു കാണാം.\n• ക്രമം മാറ്റാനും delete ചെയ്യാനും ഇവിടെ എളുപ്പം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: എല്ലാ slides-ഉം ഒരുമിച്ച് = Slide Sorter\n• ⭐ PSC ആവർത്തനം: 050/2023 OL-ലും ഇതേ ആശയം; ക്രമം മാറ്റാൻ എന്ന രീതിയിൽ 135/2023 M, 148/2023 M.\n• പ്രധാന views:\n1. Normal – slide തയ്യാറാക്കാനും edit ചെയ്യാനും\n2. Slide Sorter – ക്രമം മാറ്റാൻ\n3. Notes Page – speaker notes കാണാൻ\n4. Slide Show – full screen അവതരണം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Slide show view — ഒരു സമയം ഒരു slide മാത്രം, full screen-ൽ.\n• 🪤 PSC Trap: entire presentation കാണിക്കുന്നത് show ആണെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Outline view — Slides-ലെ text മാത്രം പട്ടികയായി.\n• 🪤 PSC Trap: മൊത്തം ഉള്ളടക്കം കാണാമെന്നതിനാൽ.\n\n• (D) Normal view — ഒരു slide വലുതായി, edit ചെയ്യാൻ.\n• 🪤 PSC Trap: വശത്തു thumbnails കാണുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Sorter = കല്യാണ album ഒറ്റനോട്ടത്തിൽ.'\n• PSC strategy: at a time എന്ന വാക്കാണു താക്കോൽ – എല്ലാം ഒരേ സമയം, Sorter."
+  },
+  "133-2022-M-Q47": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (A) Place holders\n• Slide-ൽ text വെക്കാനുള്ള കുത്തുവര പെട്ടികളാണ് placeholders.\n• Title, content എന്നിവയ്ക്ക് layout അനുസരിച്ചു placeholders വരും.\n• Picture, chart, table എന്നിവയും ഇവയിൽ വെക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Slide-ലെ കുത്തുവര പെട്ടി = Placeholder\n• ⭐ PSC ആവർത്തനം: 029/2023 OL-ൽ dotted areas എന്നു ചോദിച്ചപ്പോഴും ഉത്തരം Placeholders.\n• ഒരുമിച്ചു പഠിക്കാം:\n1. Placeholder – ഉള്ളടക്കം വെക്കുന്ന പെട്ടി\n2. Layout – placeholders-ന്റെ ക്രമീകരണം\n3. Text Box – നമ്മൾ സ്വയം ചേർക്കുന്ന പെട്ടി",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Object holders — PowerPoint-ൽ ഇങ്ങനെയൊരു പേരില്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ objects എന്ന വാക്ക് option-ലും.\n\n• (C) Auto layouts — Placeholders നിരത്തുന്ന രീതിയാണു layout; പെട്ടിയല്ല.\n• 🪤 PSC Trap: slide-ന്റെ ഘടനയുമായി ബന്ധമുള്ളതിനാൽ.\n\n• (D) Text holders — PowerPoint-ൽ ഇങ്ങനെയൊരു പേരില്ല.\n• 🪤 PSC Trap: hold text എന്ന ചോദ്യവാചകം അതുപോലെ option ആക്കി – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Place hold ചെയ്യുക = സീറ്റു പിടിക്കുക' – text-നു സീറ്റു പിടിച്ച പെട്ടി.\n• PSC strategy: ചോദ്യത്തിലെ വാക്ക് അതേപടി ആവർത്തിക്കുന്ന option സംശയിക്കുക."
+  },
+  "133-2022-M-Q48": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Ctrl + M\n• പുതിയ slide ചേർക്കാൻ Ctrl + M.\n• Ctrl + N പുതിയ presentation; Ctrl + S save.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: M = slide | N = presentation | S = save\n• ⭐ PSC ആവർത്തനം: 148/2023 M, 81/2023 M, 4/2023 M, 141/2021 M എന്നിവയിലും.\n• ഒരുമിച്ചു പഠിക്കാം:\n1. പുതിയ slide – Ctrl + M\n2. പുതിയ presentation – Ctrl + N\n3. Slide-ന്റെ പകർപ്പ് – Ctrl + D\n4. File തുറക്കാൻ – Ctrl + O",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Ctrl + N — പുതിയ presentation തുറക്കാൻ.\n• 🪤 PSC Trap: new എന്നാൽ N – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Ctrl + S — File save ചെയ്യാൻ.\n• 🪤 PSC Trap: Slide-ന്റെ ആദ്യ അക്ഷരം S.\n\n• (D) All of the above — A, C എന്നിവ തെറ്റായതിനാൽ ഇതും തെറ്റ്.\n• 🪤 PSC Trap: ഉറപ്പില്ലാത്തവർ All-ലേക്കു പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'S = Slide അല്ല, Save; M = More slides.'\n• PSC strategy: Ctrl + S എല്ലാവർക്കും അറിയാം save ആണെന്ന്; അതോടെ C, D പോയി."
+  },
+  "133-2022-M-Q49": {
+    "topic": "Computer – PowerPoint SmartArt and Media",
+    "correct": "✅ ശരിയുത്തരം: (D) all of the above\n• PowerPoint-ൽ ചിത്രവും ശബ്ദവും ചേർക്കാം.\n• .jpg, .gif എന്നിവ ചിത്രം; .wav ശബ്ദം.\n• മൂന്നും ചേരുന്നതിനാൽ All of the above.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Show = Picture + Sound + Video\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 141/2021 M, 098/2024 E എന്നിവയിലും.\n• File formats:\n1. Picture – .jpg, .gif, .png, .bmp\n2. Audio – .wav, .mp3\n3. Video – .avi, .wmv",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) .jpg — ചേർക്കാം, പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ picture format – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) .gif — ചേർക്കാം, പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: animated ചിത്രം ആയതിനാൽ show-ക്ക് ഇതെന്നു തോന്നും.\n\n• (C) .wav — ചേർക്കാം, പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ശബ്ദം ചേർക്കാനാവില്ലെന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'WAV = Wave, ശബ്ദതരംഗം.'\n• PSC strategy: രണ്ടെണ്ണം ശരിയെന്ന് ഉറപ്പായാൽ All of the above."
+  },
+  "133-2022-M-Q50": {
+    "topic": "Computer – PowerPoint Slide Design",
+    "correct": "✅ ശരിയുത്തരം: (A) Landscape\n• Slide-ന്റെ default orientation Landscape (വീതി കൂടുതൽ).\n• മാറ്റാൻ Design tab → Slide Orientation (2007).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Slide = Landscape\n• ⭐ PSC ആവർത്തനം: 108/2024 M, 098/2024 E, 029/2023 OL എന്നിവയിലും ഇതേ ചോദ്യം.\n• Default orientation:\n1. PowerPoint slide – Landscape\n2. Word page – Portrait",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Portrait — ഉയരം കൂടിയ രീതി; Word-ന്റെ default.\n• 🪤 PSC Trap: Word-ലെ ശീലം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Vertical — Orientation option-ന്റെ പേരല്ല.\n• 🪤 PSC Trap: Portrait-ന്റെ അർത്ഥം പോലെ തോന്നും.\n\n• (D) None of these — Landscape ശരിയായതിനാൽ തെറ്റ്.\n• 🪤 PSC Trap: ഉറപ്പില്ലാത്തവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Land പരന്നുകിടക്കും' – Landscape.\n• PSC strategy: PowerPoint Landscape, Word Portrait – ജോഡിയായി ഓർക്കുക."
+  },
+  "106-2022-M-Q93": {
+    "topic": "Computer – PowerPoint Animation and Transition",
+    "correct": "✅ ശരിയുത്തരം: (D) Slide transition\n• ഒരു slide പോയി അടുത്തതു വരുന്നതിനിടയിലുള്ള effect ആണ് Slide Transition.\n• വേഗവും ശബ്ദവും കൂടി ക്രമീകരിക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: രണ്ടു slides-ന്റെ ഇടയിൽ = Transition\n• ⭐ PSC ആവർത്തനം: 116/2024 M, 148/2023 M, 4/2023 M, 022/2022 M എന്നിവയിലും.\n• വേർതിരിച്ചു പഠിക്കാം:\n1. Transition – slide-കൾക്കിടയിൽ\n2. Animation – slide-നുള്ളിലെ text, object\n3. Theme – slide-ന്റെ നിറം, font, effects",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Animation objects — Animation കൊടുത്ത text, picture തുടങ്ങിയവ; slide-നുള്ളിലേത്.\n• 🪤 PSC Trap: motion effects എന്ന വാക്ക് animation-ലേക്കു നയിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Animation scheme — പഴയ പതിപ്പുകളിലെ readymade animation കൂട്ടം.\n• 🪤 PSC Trap: effect-മായി ബന്ധമുള്ളതിനാൽ.\n\n• (C) Slide design — Slide-ന്റെ രൂപം; ചലനമല്ല.\n• 🪤 PSC Trap: Slide എന്ന വാക്കു പൊതുവായുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഒരാൾ ഇറങ്ങി, അടുത്തയാൾ കയറി' – ഇടയിലെ നിമിഷം Transition.\n• PSC strategy: exits, enters എന്നീ വാക്കുകൾ കണ്ട് Entrance/Exit animation എന്നു കരുതരുത്; slide ആണു മാറുന്നത്."
+  },
+  "106-2022-M-Q94": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (D) All of above\n• പുതിയ presentation തുടങ്ങാൻ മൂന്നു വഴികളും ഉണ്ട്.\n• Blank – ശൂന്യമായി; existing – പഴയതിൽ നിന്ന്; template – തയ്യാറായ മാതൃകയിൽ നിന്ന്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: New = Blank + Existing + Template\n• ⭐ PSC ആവർത്തനം: Ctrl + N, Office Button → New എന്നിവ 16/2023 M-ൽ.\n• പുതിയ presentation വഴികൾ:\n1. Blank presentation (Ctrl + N)\n2. From existing presentation\n3. From design template",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Blank presentation — ശരിയായ വഴി, പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ഏറ്റവും സാധാരണ വഴി ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) From existing presentation — ശരിയായ വഴി, പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: existing എന്നാൽ പുതിയതല്ലെന്നു കരുതും.\n\n• (C) From design template — ശരിയായ വഴി, പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: template രൂപത്തിനു മാത്രമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പുതിയ വീട്: ഒഴിഞ്ഞ പറമ്പിൽ, പഴയ വീടു പുതുക്കി, റെഡി plan നോക്കി.'\n• PSC strategy: can be created from എന്ന ചോദ്യത്തിൽ രണ്ടെണ്ണം ശരിയായാൽ All."
+  },
+  "61-2022-M-Q90": {
+    "topic": "Computer – PowerPoint Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) CTRL + D\n• Ctrl + D = Duplicate; select ചെയ്ത slide-ന്റെ അതേ പകർപ്പ് ഉടൻ കിട്ടും.\n• Ctrl + C copy മാത്രം ചെയ്യും; പകർപ്പു കാണാൻ Ctrl + V കൂടി വേണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Ctrl + D = Ctrl + C + Ctrl + V ഒറ്റയടിക്ക്\n• Ctrl shortcuts:\n1. Ctrl + D – Duplicate\n2. Ctrl + C – Copy\n3. Ctrl + B – Bold\n4. Ctrl + E – Center",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) CTRL + B — അക്ഷരം കട്ടിയാക്കാൻ (Bold).\n• 🪤 PSC Trap: പരിചിതമായ shortcut.\n\n• (B) CTRL + C — Clipboard-ലേക്കു copy ചെയ്യും; ഇതുകൊണ്ടു മാത്രം പുതിയ slide വരില്ല.\n• 🪤 PSC Trap: copy എന്ന വാക്കു ചോദ്യത്തിൽ തന്നെ ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) CTRL + E — Text നടുവിലാക്കാൻ (Center).\n• 🪤 PSC Trap: Exact-ന്റെ ആദ്യ അക്ഷരം E.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'D = Duplicate, Double.'\n• PSC strategy: exact copy of current slide എന്നാൽ Duplicate – Ctrl + D."
   }
 }
