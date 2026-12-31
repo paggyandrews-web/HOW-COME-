@@ -16728,5 +16728,89 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Ctrl + D = Ctrl + C + Ctrl + V ഒറ്റയടിക്ക്\n• Ctrl shortcuts:\n1. Ctrl + D – Duplicate\n2. Ctrl + C – Copy\n3. Ctrl + B – Bold\n4. Ctrl + E – Center",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) CTRL + B — അക്ഷരം കട്ടിയാക്കാൻ (Bold).\n• 🪤 PSC Trap: പരിചിതമായ shortcut.\n\n• (B) CTRL + C — Clipboard-ലേക്കു copy ചെയ്യും; ഇതുകൊണ്ടു മാത്രം പുതിയ slide വരില്ല.\n• 🪤 PSC Trap: copy എന്ന വാക്കു ചോദ്യത്തിൽ തന്നെ ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) CTRL + E — Text നടുവിലാക്കാൻ (Center).\n• 🪤 PSC Trap: Exact-ന്റെ ആദ്യ അക്ഷരം E.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'D = Duplicate, Double.'\n• PSC strategy: exact copy of current slide എന്നാൽ Duplicate – Ctrl + D."
+  },
+  "82-2026-M-Q96": {
+    "topic": "Computer – Image Editors and Other Packages",
+    "correct": "✅ ശരിയുത്തരം: (C) GNU Image Manipulation Program\n• GIMP = GNU Image Manipulation Program.\n• ചിത്രങ്ങൾ edit ചെയ്യാനുള്ള free, open source software ആണിത്.\n• GNU ഒരു free software project-ന്റെ പേരാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: G = GNU, I = Image, M = Manipulation, P = Program\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 026/2020 E-യിലും; GIMP-ന്റെ extension 114/2024 M-ൽ.\n• GIMP-നെക്കുറിച്ച് ഓർക്കാൻ:\n1. തരം – Image editor\n2. സ്വന്തം file extension – .xcf\n3. Animation export – .gif",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Graphical Image Manipulation Program — G എന്നത് Graphical അല്ല, GNU ആണ്.\n• 🪤 PSC Trap: ചിത്രവുമായി ചേരുന്ന വാക്കായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Graphical Image Mixing Program — G-യും M-ഉം തെറ്റ്; Mixing അല്ല, Manipulation.\n• 🪤 PSC Trap: ചിത്രങ്ങൾ കൂട്ടിച്ചേർക്കുന്നതിനാൽ Mixing എന്നു തോന്നും.\n\n• (D) Graphical Image Multifunction Program — G-യും M-ഉം തെറ്റ്; Multifunction അല്ല.\n• 🪤 PSC Trap: പല ജോലികൾ ചെയ്യുന്നതിനാൽ ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'GNU-വിന്റെ ചിത്രപ്പണിക്കാരൻ' – GIMP.\n• PSC strategy: Graphical ഇല്ലാത്ത ഒരേയൊരു option C; GNU കണ്ടാൽ ഉറപ്പിക്കാം."
+  },
+  "54-2026-M-Q43": {
+    "topic": "Computer – Application Software Packages",
+    "correct": "✅ ശരിയുത്തരം: (C) 1-B, 2-A, 3-D, 4-C\n• മെയിൽ ലയനം (Mail Merge) – വേഡ് പ്രോസസർ (1-B).\n• പിവറ്റ് പട്ടിക (Pivot Table) – സ്പ്രെഡ്ഷീറ്റ് (2-A).\n• റിപ്പോർട്ട് ജനറേഷൻ – ഡാറ്റാബേസ് പാക്കേജ് (3-D); സ്ലൈഡ് മാസ്റ്റർ – പ്രസന്റേഷൻ (4-C).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Mail Merge–Word | Pivot–Excel | Report–Access | Slide Master–PowerPoint\n• ⭐ PSC ആവർത്തനം: Slide Master 148/2023 M, 132/2025 M എന്നിവയിലും.\n• Package-ഉം feature-ഉം:\n1. Word processor – Mail Merge\n2. Spreadsheet – Pivot Table, Chart\n3. Database – Table, Query, Form, Report\n4. Presentation – Slide Master, Transition",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 1-B, 2-C, 3-D, 4-A — പിവറ്റ് പട്ടികയും സ്ലൈഡ് മാസ്റ്ററും പരസ്പരം മാറിപ്പോയി.\n• 🪤 PSC Trap: ആദ്യത്തേതും മൂന്നാമത്തേതും ശരിയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) 1-C, 2-B, 3-D, 4-A — റിപ്പോർട്ട് ഒഴികെ മൂന്നും തെറ്റ്.\n• 🪤 PSC Trap: പട്ടിക എന്നു കേട്ടാൽ Word-ലെ table ഓർക്കും.\n\n• (D) 1-D, 2-A, 3-C, 4-B — പിവറ്റ് പട്ടിക ഒഴികെ മൂന്നും തെറ്റ്.\n• 🪤 PSC Trap: 2-A ശരിയായതിനാൽ ബാക്കി നോക്കാതെ അടയാളപ്പെടുത്തും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കത്ത് Word-ൽ, കണക്ക് Excel-ൽ, റിപ്പോർട്ട് Database-ൽ, Slide PowerPoint-ൽ.'\n• PSC strategy: സ്ലൈഡ് മാസ്റ്റർ = പ്രസന്റേഷൻ (4-C) ആദ്യം ഉറപ്പിക്കുക; അതുള്ളത് C-യിൽ മാത്രം."
+  },
+  "119-2025-M-Q77": {
+    "topic": "Computer – File Menu",
+    "correct": "✅ ശരിയുത്തരം: (D) Saves the file first time and get a copy of file if different name is given second time\n• ആദ്യമായി save ചെയ്യുമ്പോൾ Save As വഴി പേരും സ്ഥലവും കൊടുക്കാം.\n• പിന്നീട് മറ്റൊരു പേരു കൊടുത്താൽ പുതിയ പകർപ്പ് ഉണ്ടാകും; പഴയ file അതേപടി ഇരിക്കും.\n• രണ്ടു കാര്യവും പറയുന്നത് D മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Save = അതേ file | Save As = പുതിയ പേര്, പുതിയ പകർപ്പ്\n• ഒരുമിച്ചു പഠിക്കാം:\n1. Save (Ctrl + S) – അതേ file പുതുക്കും\n2. Save As – പേര്, സ്ഥലം, format മാറ്റാം\n3. പുതിയ file-ൽ Save അമർത്തിയാലും ആദ്യം പേരു ചോദിക്കും",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Saves a file always — Save ചെയ്യുന്നതു ശരി; പക്ഷേ പകർപ്പിന്റെ കാര്യം പറയുന്നില്ല.\n• 🪤 PSC Trap: Save എന്ന വാക്കു കണ്ട് ഉറപ്പിക്കും.\n\n• (B) Get copies of file always — എപ്പോഴും പകർപ്പ് ഉണ്ടാകണമെന്നില്ല; അതേ പേരു കൊടുത്താൽ പഴയത് മാറ്റിയെഴുതും.\n• 🪤 PSC Trap: always എന്ന വാക്കു ശ്രദ്ധിക്കില്ല.\n\n• (C) Get a copy of file if different filename is given — ശരിയുടെ പകുതി മാത്രം; ആദ്യ save വിട്ടുപോയി.\n• 🪤 PSC Trap: പകർപ്പിന്റെ കാര്യം ശരിയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Save As = മറ്റൊരു പേരിൽ ഇരട്ടക്കുട്ടി.'\n• PSC strategy: പകുതി ശരിയും മുഴുവൻ ശരിയും ഒരുമിച്ചു വന്നാൽ മുഴുവൻ പറയുന്നത് തിരഞ്ഞെടുക്കുക."
+  },
+  "79-2025-M-Q61": {
+    "topic": "Computer – Image Editors and Other Packages",
+    "correct": "✅ ശരിയുത്തരം: (A) gif\n• GIMP-ൽ animation കിട്ടാൻ .gif ഫോർമാറ്റിൽ export ചെയ്യണം.\n• Export box-ൽ As animation എന്നത് tick ചെയ്യണം.\n• ഓരോ layer-ഉം animation-ലെ ഓരോ frame ആകും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: GIMP animation = GIF (layer = frame)\n• ⭐ PSC ആവർത്തനം: GIMP 82/2026 M, 114/2024 M എന്നിവയിലും.\n• Format-കൾ:\n1. gif – ചിത്രം, animation\n2. png, jpeg – നിശ്ചല ചിത്രം\n3. mpeg – video",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) mpeg — Video format ആണ്.\n• 🪤 PSC Trap: ചലിക്കുന്നത് എന്നാൽ video എന്നു കരുതും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) png — നിശ്ചല ചിത്രത്തിന്റെ format.\n• 🪤 PSC Trap: GIMP-ൽ സാധാരണ ഉപയോഗിക്കുന്നതിനാൽ.\n\n• (D) jpeg — നിശ്ചല ചിത്രത്തിന്റെ, photo-കൾക്കുള്ള format.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ picture format.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'WhatsApp-ൽ അയക്കുന്ന ചലിക്കുന്ന GIF ഓർക്കുക.'\n• PSC strategy: image editor + animation എന്നാൽ gif. Guaranteed mark!"
+  },
+  "128-2024-M-Q60": {
+    "topic": "Computer – File Formats",
+    "correct": "✅ ശരിയുത്തരം: (C) പോർട്ടബിൾ ഡോക്യുമെന്റ് ഫോർമാറ്റ്\n• PDF = Portable Document Format.\n• ഏതു computer-ലും phone-ലും ഒരേ രൂപത്തിൽ കാണാം; അതാണ് Portable.\n• Adobe ആണ് ഇതു വികസിപ്പിച്ചത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: P = Portable, D = Document, F = Format\n• പൂർണ്ണരൂപങ്ങൾ:\n1. PDF – Portable Document Format\n2. PNG – Portable Network Graphics\n3. JPEG – Joint Photographic Experts Group",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) പർച്ചേയ്സ് ഡാറ്റാ ഫോർമാറ്റ് — മൂന്നിൽ Format മാത്രം ശരി.\n• 🪤 PSC Trap: പർച്ചേയ്സ്, ഡാറ്റ എന്നിവ പരിചിത വാക്കുകൾ.\n\n• (B) പെർമനന്റ് ഡോക്യുമെന്റ് ഫയൽ — പെർമനന്റും ഫയലും തെറ്റ്.\n• 🪤 PSC Trap: PDF ഒരു file ആയതിനാൽ F = File എന്നു തോന്നും.\n\n• (D) പെർമനന്റ് ഡോക്യുമെന്റ് ഫോർമാറ്റ് — പെർമനന്റ് തെറ്റ്; പോർട്ടബിൾ ആണ്.\n• 🪤 PSC Trap: PDF എളുപ്പം മാറ്റാനാവാത്തതിനാൽ permanent എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'PDF-ഉം PNG-ഉം രണ്ടും Portable' – കൂടെ കൊണ്ടുനടക്കാവുന്നത്.\n• PSC strategy: File format പേരുകളിലെ P മിക്കപ്പോഴും Portable ആണ്."
+  },
+  "114-2024-M-Q96": {
+    "topic": "Computer – Image Editors and Other Packages",
+    "correct": "✅ ശരിയുത്തരം: (D) .xcf\n• GIMP-ന്റെ സ്വന്തം default extension .xcf.\n• Layers ഉൾപ്പെടെ സൂക്ഷിക്കുന്നതിനാൽ പിന്നീടും edit ചെയ്യാം.\n• .png, .jpg പോലുള്ളവ കിട്ടാൻ export ചെയ്യണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: GIMP → .xcf | Photoshop → .psd\n• ⭐ PSC ആവർത്തനം: GIMP 82/2026 M, 79/2025 M, 026/2020 E എന്നിവയിലും.\n• Image extensions:\n1. .xcf – GIMP\n2. .psd – Photoshop\n3. .jpg, .png, .gif, .bmp – ചിത്രങ്ങൾ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) .tiff — പൊതുവായ picture format; GIMP-ന്റെ സ്വന്തമല്ല.\n• 🪤 PSC Trap: print-നു നല്ല format ആയതിനാൽ.\n\n• (B) .png — പൊതുവായ picture format; export ചെയ്താണു കിട്ടുന്നത്.\n• 🪤 PSC Trap: GIMP-ൽ നിന്നു കൂടുതൽ പേരും എടുക്കുന്ന format – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) .bmp — Bitmap; പഴയ Paint-ന്റെ പരിചിത format.\n• 🪤 PSC Trap: image editor എന്നാൽ Paint ഓർക്കുന്നവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'X എന്ന അപരിചിതൻ GIMP-ന്റെ സ്വന്തക്കാരൻ' – .xcf.\n• PSC strategy: പരിചിതമായ മൂന്നും പൊതു formats; വേറിട്ടു നിൽക്കുന്നത് .xcf."
+  },
+  "135-2023-M-Q96": {
+    "topic": "Computer – File Formats",
+    "correct": "✅ ശരിയുത്തരം: (A) Portable Network Graphics\n• PNG = Portable Network Graphics.\n• ഒരു picture file format ആണിത്.\n• Background സുതാര്യം (transparent) ആക്കാം; quality കുറയാതെ ചുരുക്കും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: PNG = Portable + Network + Graphics\n• ⭐ PSC ആവർത്തനം: PNG ഒരു image file ആണെന്ന് 029/2019 E-യിൽ.\n• പൂർണ്ണരൂപങ്ങൾ:\n1. PNG – Portable Network Graphics\n2. GIF – Graphics Interchange Format\n3. JPEG – Joint Photographic Experts Group\n4. PDF – Portable Document Format",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Public Network Graphics — P എന്നത് Public അല്ല.\n• 🪤 PSC Trap: public network എന്ന പരിചിത പ്രയോഗം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Progressive Network Graphics — P എന്നത് Progressive അല്ല.\n• 🪤 PSC Trap: ചിത്രം പതുക്കെ തെളിയുന്ന progressive image ഓർമ്മയുള്ളവർക്ക്.\n\n• (D) Personal Network Graphics — P എന്നത് Personal അല്ല.\n• 🪤 PSC Trap: PC-യിലെ P = Personal ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'PNG, PDF – രണ്ടു P-യും Portable.'\n• PSC strategy: Network Graphics നാലിലും ഒന്നുതന്നെ; ആദ്യ വാക്കു മാത്രം നോക്കിയാൽ മതി."
+  },
+  "81-2023-M-Q30": {
+    "topic": "Computer – File Menu",
+    "correct": "✅ ശരിയുത്തരം: (B) File\n• Save, Print, Close എന്നിവ File menu-വിൽ.\n• File മുഴുവനായി ബാധിക്കുന്ന ജോലികളെല്ലാം ഇവിടെയാണ്.\n• Office 2007-ൽ ഇതിനു പകരം Office Button.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: File മുഴുവനായി ചെയ്യുന്നത് = File menu\n• File menu-വും shortcuts-ഉം:\n1. New – Ctrl + N\n2. Open – Ctrl + O\n3. Save – Ctrl + S\n4. Print – Ctrl + P",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Insert — Picture, table തുടങ്ങിയവ ചേർക്കാൻ.\n• 🪤 PSC Trap: എപ്പോഴും ഉപയോഗിക്കുന്ന menu ആയതിനാൽ.\n\n• (C) Tools — Spelling പോലുള്ള സഹായ ഉപകരണങ്ങൾക്ക്.\n• 🪤 PSC Trap: Print ഒരു tool ആണെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Format — Font, paragraph എന്നിവയുടെ രൂപം മാറ്റാൻ.\n• 🪤 PSC Trap: print ചെയ്യുന്നതിനു മുമ്പു format ചെയ്യുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'File തുറക്കൽ, സൂക്ഷിക്കൽ, അച്ചടി, അടയ്ക്കൽ – എല്ലാം File-ൽ.'\n• PSC strategy: command-നു ശേഷം file എന്നു ചേർത്തു വായിക്കുക: save file, print file, close file."
+  },
+  "81-2023-M-Q50": {
+    "topic": "Computer – File Formats",
+    "correct": "✅ ശരിയുത്തരം: (D) Video File\n• .flv = Flash Video.\n• Internet-ൽ video കാണിക്കാൻ മുമ്പ് ധാരാളം ഉപയോഗിച്ചിരുന്ന format.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: .flv → V = Video\n• ⭐ PSC ആവർത്തനം: .avi video ആയതിനാൽ picture ആയി ചേർക്കാനാവില്ലെന്ന് 38/2023 M-ൽ.\n• Extension തരങ്ങൾ:\n1. Text – .txt\n2. Picture – .jpg, .png, .gif, .bmp\n3. Audio – .mp3, .wav\n4. Video – .flv, .mp4, .avi",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Text File — Text file-ന് .txt.\n• 🪤 PSC Trap: പരിചയമില്ലാത്ത extension കാണുമ്പോൾ ആദ്യ option എടുക്കും.\n\n• (B) Picture File — Picture-ന് .jpg, .png, .gif തുടങ്ങിയവ.\n• 🪤 PSC Trap: Flash എന്നാൽ camera flash എന്നു തോന്നാം.\n\n• (C) Music File — Music-ന് .mp3, .wav തുടങ്ങിയവ.\n• 🪤 PSC Trap: audio-യും video-യും media ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'fLV-യിലെ V = Video; aVi-യിലും V!'\n• PSC strategy: Extension-ൽ V കണ്ടാൽ ആദ്യം video നോക്കുക; പക്ഷേ .wav ശബ്ദമാണ്, അതു മാത്രം ശ്രദ്ധിക്കുക."
+  },
+  "4-2023-M-Q23": {
+    "topic": "Computer – File Formats",
+    "correct": "✅ ശരിയുത്തരം: (C) PPT\n• PPT, PowerPoint-ൽ ഉണ്ടാക്കുന്ന presentation file ആണ്.\n• PDF, TXT, CSV എന്നിവ ഒരു Office program-ന്റെ മാത്രം സ്വന്തമല്ലാത്ത പൊതു document/data formats.\n• അതിനാൽ കൂട്ടത്തിൽ ചേരാത്തത് PPT.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: PDF, TXT, CSV = പൊതു format | PPT = PowerPoint-ന്റേത്\n• ⭐ PSC ആവർത്തനം: csv-യിൽ വിലകൾ വേർതിരിക്കുന്ന ചിഹ്നം 041/2024 E-യിൽ ചോദിച്ചു.\n• Format-ഉം പൂർണ്ണരൂപവും:\n1. PDF – Portable Document Format\n2. TXT – Text file\n3. CSV – Comma Separated Values\n4. PPT – PowerPoint presentation",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) PDF — പല program-കളിലും തുറക്കാവുന്ന പൊതു document format.\n• 🪤 PSC Trap: എളുപ്പം edit ചെയ്യാനാവാത്തതിനാൽ വേറിട്ടതെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) TXT — വെറും text file; ഏത് editor-ലും തുറക്കാം.\n• 🪤 PSC Trap: ഏറ്റവും ലളിതമായതിനാൽ വേറിട്ടതെന്നു തോന്നും.\n\n• (D) CSV — Comma കൊണ്ടു വേർതിരിച്ച data; text ആയും തുറക്കാം.\n• 🪤 PSC Trap: Excel-ൽ തുറക്കുന്നതിനാൽ Excel-ന്റേതെന്നു കരുതും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'PPT കേട്ടാൽ ഒരേയൊരു മുഖം: PowerPoint.'\n• PSC strategy: Odd one out-ൽ മൂന്നെണ്ണത്തിനു പൊതുവായ ഗുണം ആദ്യം കണ്ടെത്തുക."
+  },
+  "4-2023-M-Q37": {
+    "topic": "Computer – Desktop Publishing",
+    "correct": "✅ ശരിയുത്തരം: (D) Desk Top Publishing\n• DTP = Desk Top Publishing.\n• Computer ഉപയോഗിച്ചു പുസ്തകം, നോട്ടീസ്, മാസിക എന്നിവയുടെ page രൂപകൽപ്പന ചെയ്യുന്നതാണിത്.\n• PageMaker, InDesign, Scribus എന്നിവ DTP software.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DTP = Publishing (Printing അല്ല)\n• DTP software:\n1. Adobe PageMaker\n2. Adobe InDesign\n3. Microsoft Publisher\n4. Scribus",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Desk Top Printing — P എന്നത് Printing അല്ല, Publishing.\n• 🪤 PSC Trap: DTP center-ൽ print എടുക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Desk Top Processing — P എന്നത് Processing അല്ല.\n• 🪤 PSC Trap: Word Processing-ൽ നിന്നുള്ള കുഴപ്പം.\n\n• (C) Design Type Printing — D, T, P മൂന്നും തെറ്റ്.\n• 🪤 PSC Trap: page design ചെയ്യുന്നതിനാൽ Design എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'മേശപ്പുറത്തൊരു പ്രസാധകൻ' – Desk Top Publishing.\n• PSC strategy: Printing അവസാന പടി മാത്രം; മുഴുവൻ ജോലിക്കും പേര് Publishing."
+  },
+  "115-2025-M-Q60": {
+    "topic": "Computer – Application Software Packages",
+    "correct": "✅ ശരിയുത്തരം: (C) (i)-(b), (ii)-(c), (iii)-(d), (iv)-(a)\n• ഓപ്പറേറ്റിംഗ് സിസ്റ്റം – ഉബുണ്ടു (i-b).\n• DBMS പാക്കേജ് – MySQL (ii-c).\n• ഇമേജ് എഡിറ്റർ – ജിംപ് (iii-d); പ്രസന്റേഷൻ സോഫ്റ്റ്‌വെയർ – ലിബർഓഫീസ് ഇംപ്രസ് (iv-a).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Ubuntu–OS | MySQL–DBMS | GIMP–Image | Impress–Slides\n• ⭐ PSC ആവർത്തനം: GIMP 82/2026 M, 114/2024 M, 79/2025 M എന്നിവയിലും.\n• തരവും ഉദാഹരണവും:\n1. OS – Ubuntu, Windows\n2. DBMS – MySQL, MS Access\n3. Image editor – GIMP, Photoshop\n4. Presentation – Impress, PowerPoint",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i)-(a), (ii)-(d), (iii)-(c), (iv)-(b) — നാലു ജോഡിയും തെറ്റ്.\n• 🪤 PSC Trap: പട്ടികയിലെ ആദ്യത്തേത് ആദ്യത്തേതിനോടു തന്നെ ചേർക്കുന്നവർക്ക്.\n\n• (B) (i)-(b), (ii)-(a), (iii)-(d), (iv)-(c) — ഉബുണ്ടുവും ജിംപും ശരി; ഇംപ്രസും MySQL-ഉം പരസ്പരം മാറി.\n• 🪤 PSC Trap: ആദ്യ ജോഡി ശരിയായതിനാൽ ബാക്കി നോക്കില്ല – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) (i)-(c), (ii)-(b), (iii)-(d), (iv)-(a) — ജിംപും ഇംപ്രസും ശരി; ഉബുണ്ടുവും MySQL-ഉം പരസ്പരം മാറി.\n• 🪤 PSC Trap: അവസാന രണ്ടു ജോഡികൾ ശരിയായതിനാൽ ഉറപ്പു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'MySQL-ലെ SQL = database-ന്റെ ഭാഷ; GIMP-ലെ I = Image.'\n• PSC strategy: ഉബുണ്ടു = OS (i-b) എന്നതുകൊണ്ട് A, D വെട്ടാം; MySQL = DBMS എന്നതുകൊണ്ട് B-യും പോകും."
   }
 }

@@ -5512,9 +5512,9 @@
     "paperId": "115-2025-M",
     "questionNumber": 60,
     "questionText": "ചുവടെ കൊടുത്തവ പൊരുത്തപ്പെടുത്തുക.\n(i) ഓപ്പറേറ്റിംഗ് സിസ്റ്റം\n(ii) DBMS പാക്കേജ്\n(iii) ഇമേജ് എഡിറ്റര്‍\n(iv) പ്രസന്റേഷന്‍ സോഫ്റ്റ്‌വെയര്‍\n(a) ലിബര്‍ഓഫീസ് ഇംപ്രസ്\n(b) ഉബുണ്ടു\n(c) MySQL\n(d) ജിംപ്",
-    "optionA": "(i)-(b), (ii)-(c), (iii)-(d), (iv)-(a)",
-    "optionB": "(i)-(d), (ii)-(a), (iii)-(c), (iv)-(b)",
-    "optionC": "(i)-(a), (ii)-(c), (iii)-(b), (iv)-(d)",
+    "optionA": "(i)-(a), (ii)-(d), (iii)-(c), (iv)-(b)",
+    "optionB": "(i)-(b), (ii)-(a), (iii)-(d), (iv)-(c)",
+    "optionC": "(i)-(b), (ii)-(c), (iii)-(d), (iv)-(a)",
     "optionD": "(i)-(c), (ii)-(b), (iii)-(d), (iv)-(a)",
     "correctAnswer": "C",
     "status": "active"
