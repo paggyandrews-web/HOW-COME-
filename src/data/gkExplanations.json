@@ -18541,5 +18541,313 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Microblogging = Twitter (X)\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 52/2023 M-ൽ; പ്രസ്താവനയായി 16/2023 M-ൽ.\n• സാമൂഹിക മാധ്യമങ്ങൾ:\n1. LinkedIn – professional network\n2. Twitter (ഇന്ന് X) – microblogging\n3. Instagram – photo, video\n4. YouTube – video\n5. WhatsApp, Telegram – messaging\n6. Diaspora – സ്വതന്ത്ര software",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) facebook.com — പൊതുവായ സാമൂഹിക ശൃംഖല.\n• 🪤 PSC Trap: ജനപ്രിയം എന്ന വാക്കു കണ്ടാൽ ആദ്യം ഓർക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) whatsapp — Messaging app; microblog അല്ല.\n• 🪤 PSC Trap: ചെറിയ സന്ദേശം അയയ്ക്കുന്നതിനാൽ.\n\n• (D) instagram.com — Photo, video പങ്കുവയ്ക്കാനുള്ളത്.\n• 🪤 PSC Trap: പ്രശസ്തമായ പേര്.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Micro = ചെറുത്, Tweet = ചെറുത്.'\n• PSC strategy: PSC ആവർത്തിച്ച ചോദ്യമാണിത്. \"മൈക്രോബ്ലോഗിങ്ങ്\" കണ്ടാൽ ഉടൻ Twitter."
+  },
+  "092-2026-M-Q62": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (D) <TAIL>\n• <TAIL> എന്നൊരു HTML tag ഇല്ല.\n• Web page-ന്റെ അടിസ്ഥാന ഘടന: <HTML>, <HEAD>, <BODY>.\n• <HTML> മറ്റു രണ്ടിനെയും ഉൾക്കൊള്ളുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: HTML → HEAD → BODY\n• ⭐ PSC ആവർത്തനം: ശരിയായ ക്രമം 26/2020 E-ൽ; <head>-ന്റെ ജോലി 140/2024 M-ൽ.\n• Page-ന്റെ ഘടന:\n1. <html> – page മുഴുവൻ ഉൾക്കൊള്ളുന്നു\n2. <head> – title, meta data, style\n3. <title> – page-ന്റെ ശീർഷകം\n4. <body> – user കാണുന്ന ഉള്ളടക്കം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) <HEAD> — Title, meta data എന്നിവ വയ്ക്കുന്ന ഭാഗം.\n• 🪤 PSC Trap: \"ഉൾപ്പെടാത്ത\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും.\n\n• (B) <BODY> — User കാണുന്ന ഉള്ളടക്കം വയ്ക്കുന്ന ഭാഗം.\n• 🪤 PSC Trap: Head, body, tail എന്നു മൃഗത്തിന്റെ ശരീരം പോലെ മൂന്നും ശരിയെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) <HTML> — Page മുഴുവൻ ഉൾക്കൊള്ളുന്ന tag.\n• 🪤 PSC Trap: ഭാഷയുടെ പേരു തന്നെ ആയതിനാൽ tag അല്ലെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Web page-നു തലയും ഉടലുമുണ്ട്, വാലില്ല!'\n• PSC strategy: ഉൾപ്പെടാത്തതു ചോദിച്ചാൽ ആദ്യം HTML, HEAD, BODY വെട്ടിക്കളയൂ. Guaranteed mark!"
+  },
+  "82-2026-M-Q84": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (A) Tim Berners Lee\n• HTML രൂപപ്പെടുത്തിയത് Tim Berners-Lee.\n• World Wide Web കണ്ടുപിടിച്ചതും ഇദ്ദേഹം തന്നെ.\n• HTML = Hypertext Markup Language.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: WWW + HTML = Tim Berners-Lee\n• ⭐ PSC ആവർത്തനം: HTML web page നിർമ്മിക്കാനുള്ള ഭാഷയെന്ന് 134/2024 M-ൽ.\n• ആളും സംഭാവനയും:\n1. Tim Berners-Lee – WWW, HTML\n2. Vint Cerf, Robert Kahn – Internet-ന്റെ പിതാക്കന്മാർ\n3. Richard Stallman – Free software പ്രസ്ഥാനം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Vinton Gray Cerf — Internet-ന്റെ പിതാക്കന്മാരിൽ ഒരാൾ.\n• 🪤 PSC Trap: Internet-ഉം web-ഉം ഒന്നെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Robert Kahn — Vint Cerf-നൊപ്പം TCP/IP വികസിപ്പിച്ചയാൾ.\n• 🪤 PSC Trap: Internet ചരിത്രത്തിലെ പ്രധാന പേര്.\n\n• (D) Richard Stallman — സ്വതന്ത്ര software പ്രസ്ഥാനം തുടങ്ങിയയാൾ.\n• 🪤 PSC Trap: Software രംഗത്തെ പ്രശസ്തൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Web നെയ്തയാൾ തന്നെ web-ന്റെ ഭാഷയും ഉണ്ടാക്കി.'\n• PSC strategy: Web-മായി ബന്ധമുള്ളത് (WWW, HTML, W3C) എല്ലാം Tim Berners-Lee."
+  },
+  "54-2026-M-Q45": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (A) A ഉം R ഉം ശരിയാണ്, കൂടാതെ R എന്നത് A യുടെ ശരിയായ വിശദീകരണമാണ്\n• A ശരി: HTML ഏതെങ്കിലും ഒരു operating system-നെ ആശ്രയിക്കുന്നില്ല.\n• R ശരി: Browser ഉള്ള ഏതു system-ലും HTML page കാണാം.\n• Browser മതി എന്നതുകൊണ്ടാണു platform സ്വതന്ത്രമാകുന്നത്; അതിനാൽ R ശരിയായ വിശദീകരണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Browser ഉണ്ടോ? HTML ഓടും\n• HTML പ്രത്യേകതകൾ:\n1. Platform independent\n2. Markup language; programming language അല്ല\n3. Tag-കൾ case-sensitive അല്ല\n4. Browser ആണു വായിച്ചു കാണിക്കുന്നത്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) A ഉം R ഉം ശരിയാണ്, പക്ഷേ R എന്നത് A യുടെ ശരിയായ വിശദീകരണമല്ല — R തന്നെയാണു കാരണം; അതിനാൽ വിശദീകരണമാണ്.\n• 🪤 PSC Trap: രണ്ടും ശരിയെന്നു കണ്ടിട്ടു ബന്ധം നോക്കാതെ പോയാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) A ശരിയാണ്, പക്ഷേ R തെറ്റാണ് — R-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: \"ഏത് സിസ്റ്റത്തിലും\" എന്ന വാക്കു സംശയിപ്പിക്കും.\n\n• (D) A തെറ്റാണ്, പക്ഷേ R ശരിയാണ് — A-യും ശരിയാണ്.\n• 🪤 PSC Trap: Platform സ്വതന്ത്രം എന്ന പ്രയോഗം അറിയാത്തവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Windows ആയാലും phone ആയാലും ഒരേ web page.'\n• PSC strategy: A-യ്ക്കു ശേഷം \"കാരണം\" എന്നു ചേർത്ത് R വായിക്കൂ. അർത്ഥം യോജിച്ചാൽ ഓപ്ഷൻ A."
+  },
+  "043-2026-M-Q45": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (C) <a href=“https:// www.mypage.com”>My Page </a>\n• Clickable link ഉണ്ടാക്കാൻ <a> tag-ഉം href attribute-ഉം വേണം.\n• രൂപം: <a href=\"വിലാസം\">കാണുന്ന വാക്ക്</a>.\n• href = hypertext reference.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: <a> + href = Link\n• ⭐ PSC ആവർത്തനം: <a> hyperlink-നുള്ളതെന്ന് 122/2025 M, 60/2023 E എന്നിവയിൽ; <link> CSS-നെന്ന് 177/2026/OL-ൽ.\n• Tag-ഉം attribute-ഉം:\n1. <a href> – link\n2. <img src> – ചിത്രം\n3. <link href> – CSS file\n4. <a target=\"_blank\"> – പുതിയ window",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) <a src=“https://www.mypage.com”>My Page</a> — src ചിത്രത്തിനുള്ള attribute; <a>-യ്ക്കു href വേണം.\n• 🪤 PSC Trap: <a> ശരിയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) <link href=“https:// www.mypage.com”>My Page </link> — <link> CSS പോലുള്ള file ചേർക്കാൻ; <head>-ൽ വയ്ക്കുന്നു.\n• 🪤 PSC Trap: Link എന്ന പേര്.\n\n• (D) <a>https:// www.mypage.com </a> — href ഇല്ലാത്തതിനാൽ click ചെയ്താൽ എങ്ങും പോകില്ല.\n• 🪤 PSC Trap: വിലാസം ഉള്ളിൽ കാണുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'a = anchor (നങ്കൂരം), href = എവിടേക്ക്.'\n• PSC strategy: രണ്ടു പരിശോധന: tag <a> ആണോ? href ഉണ്ടോ? രണ്ടും ഉള്ളതു C മാത്രം."
+  },
+  "115-2025-M-Q62": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (A) വെബ് ബ്രൗസർ\n• MS Edge Microsoft-ന്റെ web browser ആണ്.\n• Internet Explorer-നു പകരം വന്നതാണ്.\n• Web page തുറന്നു കാണാൻ ഉപയോഗിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Edge = Browser | Bing = Search engine\n• ⭐ PSC ആവർത്തനം: Edge browser ആയി 84/2022 M, 135/2023 M എന്നിവയിലെ ഓപ്ഷനുകളിലും.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ഹാർഡ്‌വെയർ — തൊടാവുന്ന ഉപകരണം; Edge software ആണ്.\n• 🪤 PSC Trap: Edge = അറ്റം എന്ന അർത്ഥം.\n\n• (C) സെർച് എൻജിൻ — Microsoft-ന്റെ search engine Bing ആണ്.\n• 🪤 PSC Trap: Edge തുറന്നാൽ Bing വരുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഓപ്പറേറ്റിങ് സിസ്റ്റം — Microsoft-ന്റെ operating system Windows ആണ്.\n• 🪤 PSC Trap: MS എന്നു കണ്ടാൽ Windows ഓർക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Explorer പോയി, Edge വന്നു.'\n• PSC strategy: Microsoft-ന്റെ മൂന്നും വേർതിരിക്കൂ: Windows – OS, Edge – browser, Bing – search engine."
+  },
+  "174-2025-M-Q62": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (C) വെബ് പേജുകൾ റിട്രീവ് ചെയ്‌ത്‌ പ്രദർശിപ്പിക്കുക\n• Browser web server-ൽ നിന്നു page എടുത്തു (retrieve) കാണിക്കുന്നു (display).\n• HTML വായിച്ചു page ആയി മാറ്റുന്നു.\n• ഉദാഹരണം: Chrome, Firefox.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Browser = എടുക്കുക + കാണിക്കുക\n• ⭐ PSC ആവർത്തനം: Browser-ന്റെ ജോലി 47/2024 E-ലും 111/2021 E-ലും.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഡാറ്റ സ്ഥിരമായി സംഭരിക്കുക — സ്ഥിരമായ സംഭരണം hard disk പോലുള്ളവയുടെ ജോലി.\n• 🪤 PSC Trap: Browser history, cookies സൂക്ഷിക്കുന്നതിനാൽ.\n\n• (B) ഇന്റർനെറ്റ് കണക്ഷൻ നൽകുക — Internet ബന്ധം നൽകുന്നത് ISP ആണ്.\n• 🪤 PSC Trap: Browser തുറന്നാലേ Internet കിട്ടൂ എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) വൈറസുകളിൽ നിന്ന് സംരക്ഷിക്കുക — അത് antivirus-ന്റെ ജോലി.\n• 🪤 PSC Trap: Browser സുരക്ഷാ മുന്നറിയിപ്പു നൽകാറുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Browser ഒരു TV' – channel ഉണ്ടാക്കില്ല, കാണിക്കും.\n• PSC strategy: \"പ്രധാന പ്രവർത്തനം\" എന്നു ചോദിച്ചാൽ web page എന്ന വാക്കുള്ള ഓപ്ഷൻ നോക്കൂ."
+  },
+  "149-2025-M-Q60": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (D) മോസില്ല ഫയർഫോക്സ്\n• Mozilla Firefox open source browser ആണ്.\n• അതിന്റെ source code ആർക്കും കാണാം, മാറ്റാം.\n• Mozilla ആണു വികസിപ്പിക്കുന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Firefox = Open source\n• ⭐ PSC ആവർത്തനം: Firefox web browser ആണെന്ന് 4/2020 E-ൽ.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഇന്റർനെറ്റ് എക്സ്പ്ലോറർ — Microsoft-ന്റെ proprietary browser.\n• 🪤 PSC Trap: പഴയ പ്രശസ്ത browser.\n\n• (B) നെറ്റ്സ്കേപ്പ് നാവിഗേറ്റർ — ആദ്യകാലത്തെ പ്രശസ്തമായ വാണിജ്യ browser.\n• 🪤 PSC Trap: Mozilla പദ്ധതി Netscape-ൽ നിന്നു തുടങ്ങിയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഓപ്പറ — Proprietary browser; സൗജന്യമാണെങ്കിലും open source അല്ല.\n• 🪤 PSC Trap: സൗജന്യം = open source എന്നു തെറ്റിദ്ധരിക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Fire-നെ പൂട്ടിവയ്ക്കാൻ പറ്റില്ല – Firefox open.'\n• PSC strategy: സൗജന്യവും open source-ഉം ഒന്നല്ല. Open source browser എന്നാൽ ആദ്യം Firefox."
+  },
+  "149-2025-M-Q62": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (C) <MARQUEE>\n• <MARQUEE> വാചകവും ചിത്രവും നീങ്ങുന്നതായി (scroll) കാണിക്കുന്നു.\n• direction attribute ഉപയോഗിച്ചു ദിശ മാറ്റാം.\n• ഇന്ന് ഇതു deprecated ആണ്; പകരം CSS animation ഉപയോഗിക്കാനാണു നിർദ്ദേശം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Marquee = ഓടുന്ന വാചകം\n• HTML tag-കൾ:\n1. <a> – hyperlink\n2. <img> – ചിത്രം\n3. <table> – പട്ടിക\n4. <select> – drop-down list\n5. <br> – പുതിയ വരി\n6. <iframe> – page-നുള്ളിൽ മറ്റൊരു page",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) <IMG> — ചിത്രം കാണിക്കുന്നു; പക്ഷേ നീക്കില്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ ചിത്രങ്ങൾ എന്ന വാക്കുള്ളതിനാൽ.\n\n• (B) <SCROLL> — ഇങ്ങനെയൊരു HTML tag ഇല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ സ്ക്രോളിംഗ് എന്ന വാക്ക് അതേപടി – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) <FONT> — അക്ഷരത്തിന്റെ വലുപ്പം, നിറം മാറ്റാനുള്ള പഴയ tag.\n• 🪤 PSC Trap: വാചകം എന്ന വാക്കു കണ്ടാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Marquee = TV-യുടെ താഴെ ഓടുന്ന വാർത്ത.'\n• PSC strategy: ചോദ്യത്തിലെ വാക്കു തന്നെ tag ആയി കണ്ടാൽ (SCROLL) സംശയിക്കൂ."
+  },
+  "132-2025-M-Q16": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (D) Microsoft Outlook Express\n• Microsoft Outlook Express e-mail software ആണ്.\n• E-mail വായിക്കാനും അയയ്ക്കാനും ഉപയോഗിച്ചിരുന്നു.\n• ബാക്കി മൂന്നും web browser.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Outlook = E-mail\n• ⭐ PSC ആവർത്തനം: Outlook browser അല്ലെന്ന് 135/2023 M-ലും.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Google Chrome — Google-ന്റെ browser.\n• 🪤 PSC Trap: \"not\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും.\n\n• (B) Mozilla Firefox — Mozilla-യുടെ browser.\n• 🪤 PSC Trap: പരിചിതമായ പേര്.\n\n• (C) Netscape Navigator — പഴയ browser.\n• 🪤 PSC Trap: ഇന്ന് ഉപയോഗത്തിലില്ലാത്തതിനാൽ browser അല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Outlook – post office, Browser – ജനാല.'\n• PSC strategy: Express-നെ Explorer എന്നു വായിക്കരുത്. Outlook കണ്ടാൽ e-mail."
+  },
+  "128-2025-M-Q63": {
+    "topic": "Computer – CSS and Web Design",
+    "correct": "✅ ശരിയുത്തരം: (A) Perl\n• Perl server side scripting-ന് ഉപയോഗിക്കുന്ന ഭാഷയാണ്.\n• Script server-ൽ പ്രവർത്തിച്ചു ഫലം browser-ലേക്ക് അയയ്ക്കുന്നു.\n• PHP, ASP, JSP എന്നിവയും server side.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: P for Server: Perl, PHP\n• ⭐ PSC ആവർത്തനം: PHP web page നിർമ്മിക്കുന്ന ഭാഷകളിൽ ഒന്നായി 6/2023/OL-ലെ ഓപ്ഷനിൽ.\n• Scripting തരങ്ങൾ:\n1. Client side – JavaScript; browser-ൽ പ്രവർത്തിക്കുന്നു\n2. Server side – Perl, PHP, ASP, JSP; server-ൽ പ്രവർത്തിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) C++ — പൊതുവായ programming language; scripting അല്ല.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ ഭാഷ.\n\n• (C) Java — Compile ചെയ്യുന്ന programming language; server-ൽ ഉപയോഗിക്കുമെങ്കിലും scripting language അല്ല.\n• 🪤 PSC Trap: Server-ൽ Java ഉപയോഗിക്കുന്നതിനാലും JavaScript-മായുള്ള സാമ്യത്താലും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) BASIC — തുടക്കക്കാർക്കുള്ള programming language.\n• 🪤 PSC Trap: പഴയ പരിചിത പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Perl മുത്ത് server-ന്റെ ഉള്ളിൽ ഒളിച്ചിരിക്കുന്നു.'\n• PSC strategy: \"സ്ക്രിപ്റ്റിങ്ങ്\" എന്ന വാക്ക് അടിവരയിടൂ; C++, Java, BASIC programming language-കൾ."
+  },
+  "125-2025-M-Q60": {
+    "topic": "Computer – CSS and Web Design",
+    "correct": "✅ ശരിയുത്തരം: (D) ഫയൽസില്ല (Filezilla)\n• FileZilla ഒരു FTP software ആണ്.\n• File-കൾ server-ലേക്കും തിരിച്ചും കൈമാറാനാണ് ഉപയോഗം.\n• Web page design ചെയ്യാനുള്ളതല്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: File-Zilla = File കൈമാറ്റം\n• ⭐ PSC ആവർത്തനം: Dreamweaver browser അല്ലെന്ന് 84/2022 M-ൽ; HTML editor-ന്റെ ഉപയോഗം 116/2024 M-ൽ.\n• Web design ഉപകരണങ്ങൾ:\n1. Bluefish – സ്വതന്ത്ര HTML editor\n2. Dreamweaver – Adobe-യുടെ web design software\n3. Bootstrap – CSS framework\n4. FileZilla – FTP client",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ബ്ലൂഫിഷ് (Bluefish) — Web page എഴുതാനുള്ള സ്വതന്ത്ര editor.\n• 🪤 PSC Trap: മീനിന്റെ പേരായതിനാൽ web software അല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ബൂട്ട്സ്ട്രാപ്പ് (Bootstrap) — Web page രൂപകൽപ്പനയ്ക്കുള്ള framework.\n• 🪤 PSC Trap: അപരിചിതമായ പേര്.\n\n• (C) അഡോബ് ഡ്രീം വീവർ (Adobe Dreamweaver) — പ്രശസ്തമായ web design software.\n• 🪤 PSC Trap: \"അല്ലാത്തത്\" വിട്ടുപോയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'File-Zilla file ചുമക്കുന്ന ഭീമൻ.'\n• PSC strategy: പേരിനുള്ളിലെ File എന്ന സൂചന മതി."
+  },
+  "122-2025-M-Q59": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (B) ഹൈപ്പർലിങ്കുകൾക്കുള്ള ഒരു ആങ്കർ\n• <a> = anchor; hyperlink ഉണ്ടാക്കാനുള്ള tag.\n• href attribute-ൽ പോകേണ്ട വിലാസം നൽകുന്നു.\n• Click ചെയ്താൽ മറ്റൊരു page തുറക്കും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: a = anchor = link\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 43/2026 M, 60/2023 E എന്നിവയിൽ.\n• HTML tag-കൾ:\n1. <a> – hyperlink\n2. <img> – ചിത്രം\n3. <table> – പട്ടിക\n4. <select> – drop-down list\n5. <br> – പുതിയ വരി\n6. <iframe> – page-നുള്ളിൽ മറ്റൊരു page",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഒരു ആനിമേഷൻ — Animation-നുള്ള tag അല്ല.\n• 🪤 PSC Trap: a-യിൽ തുടങ്ങുന്ന വാക്ക്.\n\n• (C) ഒരു ഓഡിയോ ഫയൽ — Audio-യ്ക്ക് <audio> tag ഉണ്ട്.\n• 🪤 PSC Trap: Audio എന്ന tag യഥാർത്ഥത്തിൽ ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഒരു അറ്റാച്ച്മെന്റ് — Attachment e-mail-ലെ വാക്കാണ്.\n• 🪤 PSC Trap: a-യിൽ തുടങ്ങുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Anchor = നങ്കൂരം' – page-കളെ തമ്മിൽ കെട്ടുന്നു.\n• PSC strategy: നാലു ഓപ്ഷനും A-യിൽ തുടങ്ങുന്നു; hyperlink എന്ന വാക്കാണു താക്കോൽ."
+  },
+  "119-2025-M-Q89": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (B) By using target attribute and setting its value as _blank\n• target=\"_blank\" നൽകിയാൽ link പുതിയ window / tab-ൽ തുറക്കും.\n• രൂപം: <a href=\"...\" target=\"_blank\">.\n• target നൽകിയില്ലെങ്കിൽ അതേ window-ൽ തുറക്കും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: _blank = പുതിയ ഒഴിഞ്ഞ window\n• ⭐ PSC ആവർത്തനം: <a href> രൂപം 43/2026 M-ൽ.\n• target വിലകൾ:\n1. _blank – പുതിയ window / tab\n2. _self – അതേ window\n3. _parent – മുകളിലെ frame\n4. _top – window മുഴുവൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) By using rel attribute and by giving it’s avalue as “external” — rel page-കൾ തമ്മിലുള്ള ബന്ധം പറയുന്നു; window തുറക്കില്ല.\n• 🪤 PSC Trap: External എന്നാൽ പുറത്തു തുറക്കുമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) By simply giving HREF without attribute — Attribute ഇല്ലെങ്കിൽ അതേ window-ൽ തുറക്കും.\n• 🪤 PSC Trap: ലളിതമായ ഉത്തരമെന്നു തോന്നും.\n\n• (D) By using rel attribute and by giving it’s avalue as “next” — rel=\"next\" അടുത്ത page എന്ന ബന്ധം കാണിക്കുന്നു.\n• 🪤 PSC Trap: Next page എന്ന അർത്ഥം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Blank paper എടുക്കുക = പുതിയ window.'\n• PSC strategy: \"new window\" കണ്ടാൽ target, _blank എന്നീ രണ്ടു വാക്കും ഓപ്ഷനിൽ തിരയൂ."
+  },
+  "119-2025-M-Q90": {
+    "topic": "Computer – JavaScript",
+    "correct": "✅ ശരിയുത്തരം: (A) using javascript code\n• JavaScript browser-ൽ (client side) പ്രവർത്തിക്കുന്നു.\n• User type ചെയ്യുമ്പോൾത്തന്നെ അക്കമാണോ എന്നു പരിശോധിച്ചു തടയാം.\n• Server-ലേക്ക് അയയ്ക്കുന്നതിനു മുൻപു പരിശോധന നടക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Browser side പരിശോധന = JavaScript\n• ⭐ PSC ആവർത്തനം: JavaScript web page-ന്റെ പ്രവർത്തനം നിയന്ത്രിക്കുന്നെന്ന് 42/2023 M-ൽ.\n• Scripting തരങ്ങൾ:\n1. Client side – JavaScript; browser-ൽ പ്രവർത്തിക്കുന്നു\n2. Server side – Perl, PHP, ASP, JSP; server-ൽ പ്രവർത്തിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) using HTML code — HTML പ്രധാനമായി ഘടനയ്ക്കാണ്; HTML5-ൽ ചില പരിശോധനകളുണ്ടെങ്കിലും PSC key JavaScript ആണ്.\n• 🪤 PSC Trap: Textbox ഉണ്ടാക്കുന്നതു HTML ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) using VB.NET code — VB.NET server side-ൽ ഉപയോഗിക്കുന്നു.\n• 🪤 PSC Trap: Programming language ആയതിനാൽ.\n\n• (D) all of the above — VB.NET browser-ൽ പ്രവർത്തിക്കാത്തതിനാൽ ഇതു തെറ്റ്.\n• 🪤 PSC Trap: എല്ലാം സാധ്യമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Gate-ൽ തന്നെ പരിശോധിക്കുന്ന കാവൽക്കാരൻ = JavaScript.'\n• PSC strategy: \"browser side\" എന്ന വാക്ക് അടിവരയിടൂ. Client side + പരിശോധന = JavaScript."
+  },
+  "79-2025-M-Q62": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (C) ഗൂഗിൾ\n• Google ഒരു search engine ആണ്; browser അല്ല.\n• Google-ന്റെ browser Chrome ആണ്.\n• DuckDuckGo-യ്ക്കു search engine-നൊപ്പം സ്വന്തം browser-ഉം ഉണ്ട്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Google ≠ Browser | Google Chrome = Browser\n• ⭐ PSC ആവർത്തനം: ഇതേ കെണി 16/2023 M-ൽ; Google-ഉം Safari-യും 63/2019 E-ൽ.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) മോസില്ല ഫയർഫോക്സ് — പ്രശസ്തമായ browser.\n• 🪤 PSC Trap: \"അല്ലാത്തത്\" വിട്ടുപോയാൽ.\n\n• (B) ഡക്ക് ഡക്ക് ഗോ — Search engine ആയി പ്രശസ്തം; ഇതേ പേരിൽ browser-ഉം ഉണ്ട്.\n• 🪤 PSC Trap: Search engine മാത്രമെന്നു കരുതിയാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഡോൾഫിൻ — Mobile phone-ലെ browser.\n• 🪤 PSC Trap: മൃഗത്തിന്റെ പേരായതിനാൽ browser അല്ലെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Chrome ഇല്ലാത്ത Google വെറും തിരച്ചിൽ.'\n• PSC strategy: രണ്ടെണ്ണം search engine എന്നു തോന്നിയാൽ browser ഒട്ടും ഇല്ലാത്ത പേര് തിരഞ്ഞെടുക്കൂ: Google."
+  },
+  "68-2025-M-Q60": {
+    "topic": "Computer – CSS and Web Design",
+    "correct": "✅ ശരിയുത്തരം: (A) സ്റ്റാറ്റിക് വെബ് പേജ്\n• Static web page-ന്റെ ഉള്ളടക്കം code മാറ്റുന്നതു വരെ മാറില്ല.\n• എല്ലാ user-ക്കും ഒരേ page കാണാം.\n• സാധാരണ HTML, CSS മാത്രം ഉപയോഗിച്ചു നിർമ്മിക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Static = മാറ്റമില്ല | Dynamic = മാറും\n• രണ്ടു തരം web page:\n1. Static – സ്ഥിരം; വേഗത്തിൽ തുറക്കും\n2. Dynamic – user, സമയം അനുസരിച്ചു മാറും; server side script ഉപയോഗിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ഡൈനാമിക് വെബ് പേജ് — ഉള്ളടക്കം അപ്പപ്പോൾ മാറുന്ന page.\n• 🪤 PSC Trap: ജോഡിയായി പഠിക്കുന്നതിനാൽ മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഓർഡിനറി വെബ് പേജ് — ഇങ്ങനെയൊരു തരം തിരിവില്ല.\n• 🪤 PSC Trap: സാധാരണ page എന്ന അർത്ഥം.\n\n• (D) ഇതൊന്നുമല്ല — ശരിയായ ഉത്തരം A-യിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Static = Statue (പ്രതിമ), Dynamic = Dance.'\n• PSC strategy: \"മാറാതെ\" കണ്ടാൽ Static. Guaranteed mark!"
+  },
+  "32-2025-M-Q59": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (C) ബ്രൗസിംഗ്  ചരിത്രം, കുക്കികൾ എന്നിവ സംഭരിക്കാതിരിക്കാൻ\n• Private browsing history, cookies എന്നിവ സൂക്ഷിക്കാതിരിക്കാൻ സഹായിക്കുന്നു.\n• Window അടയ്ക്കുമ്പോൾ ആ session-ന്റെ വിവരങ്ങൾ നീക്കുന്നു.\n• Chrome-ൽ ഇതിന് Incognito mode എന്നാണു പേര്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Private = History സൂക്ഷിക്കില്ല\n• Browser-കളിലെ പേരുകൾ:\n1. Chrome – Incognito\n2. Firefox – Private Window\n3. Edge – InPrivate",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ബ്രൗസിംഗ് സ്പീഡ് കൂട്ടാൻ — Speed കൂട്ടാനുള്ള സംവിധാനമല്ല.\n• 🪤 PSC Trap: Cookies ഇല്ലെങ്കിൽ വേഗം കൂടുമെന്നു തോന്നും.\n\n• (B) ബ്രൗസിംഗ് ചരിത്രം സൂക്ഷിക്കാൻ — നേരെ വിപരീതം.\n• 🪤 PSC Trap: ചരിത്രം എന്ന വാക്കു മാത്രം നോക്കിയാൽ.\n\n• (D) ബ്രൗസിംഗ് ഹിസ്റ്ററി ഡിലീറ്റ് ചെയ്യാൻ — പഴയ history മായ്ക്കുന്നില്ല; പുതിയതു സൂക്ഷിക്കാതിരിക്കുന്നു.\n• 🪤 PSC Trap: മായ്ക്കലും സൂക്ഷിക്കാതിരിക്കലും ഒന്നെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'മണലിൽ നടന്നാലും കാൽപ്പാടില്ല' – Incognito.\n• PSC strategy: C-യും D-യും വേർതിരിക്കൂ: സൂക്ഷിക്കാതിരിക്കുക ≠ ഉള്ളതു മായ്ക്കുക."
+  },
+  "32-2025-M-Q60": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (D) <img>\n• ചിത്രം കാണിക്കാൻ <img> tag ഉപയോഗിക്കുന്നു.\n• src attribute-ൽ ചിത്രത്തിന്റെ സ്ഥാനം നൽകുന്നു.\n• ഇത് empty tag ആണ്; closing tag വേണ്ട.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: <img src=\"photo.jpg\">\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 60/2025 E, 127/2022 E എന്നിവയിൽ; empty tag എന്ന് 149/2024 E-ൽ.\n• <img> attribute-കൾ:\n1. src – ചിത്രത്തിന്റെ സ്ഥാനം\n2. alt – ചിത്രം കാണാത്തപ്പോഴുള്ള വാചകം\n3. width – വീതി\n4. height – ഉയരം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) <picture> — പല വലുപ്പത്തിലുള്ള ചിത്രങ്ങളിൽ നിന്നു തിരഞ്ഞെടുക്കാൻ; ഉള്ളിൽ <img> തന്നെ വേണം.\n• 🪤 PSC Trap: HTML-ൽ യഥാർത്ഥത്തിൽ ഉള്ള tag ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) <image> — അംഗീകൃത HTML tag അല്ല; ശരിയായതു <img>.\n• 🪤 PSC Trap: മുഴുവൻ വാക്കായതിനാൽ ശരിയെന്നു തോന്നും.\n\n• (C) <pic> — ഇങ്ങനെയൊരു tag ഇല്ല.\n• 🪤 PSC Trap: Picture-ന്റെ ചുരുക്കം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'HTML-നു മടി' – image എന്നു മുഴുവൻ എഴുതില്ല, img മതി.\n• PSC strategy: HTML tag-കൾ ചുരുക്കമാണ്: img, a, br, p. മുഴുവൻ വാക്കു കണ്ടാൽ രണ്ടുവട്ടം നോക്കൂ."
+  },
+  "154-2024-M-Q59": {
+    "topic": "Computer – CSS and Web Design",
+    "correct": "✅ ശരിയുത്തരം: (A) സി. എസ്. എസ്.\n• CSS = Cascading Style Sheets.\n• Style ഒരിടത്ത് എഴുതിയാൽ പല page-ലും ഉപയോഗിക്കാം.\n• അതിനാൽ tag-ഉം attribute-ഉം ആവർത്തിക്കേണ്ട.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: HTML = അസ്ഥികൂടം | CSS = വസ്ത്രം | JavaScript = ചലനം\n• ⭐ PSC ആവർത്തനം: CSS-ന്റെ ജോലി 60/2025 E-ൽ; external CSS ചേർക്കുന്നത് 177/2026/OL-ൽ.\n• CSS മൂന്നു തരം:\n1. Inline – tag-നുള്ളിൽ style attribute\n2. Internal – <style> tag\n3. External – വേറെ .css file; <link> tag",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) പാരഗ്രാഫ് — <p> വാചകം ഖണ്ഡികയാക്കുന്ന tag.\n• 🪤 PSC Trap: HTML-ലെ പരിചിത വാക്ക്.\n\n• (C) യു. എം. എൽ. — Software രൂപകൽപ്പന ചിത്രമായി കാണിക്കാനുള്ള ഭാഷ.\n• 🪤 PSC Trap: ML-ൽ അവസാനിക്കുന്നതിനാൽ HTML പോലെ തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) എച്ച്. എം. എൽ. — Web design-ൽ ഇങ്ങനെയൊരു സംവിധാനമില്ല.\n• 🪤 PSC Trap: HTML-നോടുള്ള സാമ്യം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഒരു uniform തയ്ച്ചാൽ മുഴുവൻ class-നും' – CSS.\n• PSC strategy: \"ആവർത്തിച്ചുള്ള ഉപയോഗം ഒഴിവാക്കാൻ\" + web = CSS."
+  },
+  "146-2024-M-Q30": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (C) <meta name = “robots”>\n• <meta name=\"robots\"> search engine crawler-കൾക്കു നിർദ്ദേശം നൽകുന്നു.\n• ഉദാഹരണം: noindex – page search ഫലത്തിൽ കാണിക്കരുത്.\n• Crawler-നെ robot എന്നും വിളിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Crawler = Robot → name=\"robots\"\n• ⭐ PSC ആവർത്തനം: Meta data <head>-ൽ എന്ന് 140/2024 M-ൽ.\n• Meta tag-കൾ:\n1. description – page-ന്റെ ചുരുക്ക വിവരണം\n2. robots – crawler-നുള്ള നിർദ്ദേശം\n3. viewport – mobile screen-നു യോജിപ്പിക്കാൻ\n4. refresh – page വീണ്ടും തുറക്കാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) <meta name = “description”> — Page-ന്റെ ചുരുക്ക വിവരണം; crawler-നെ നിയന്ത്രിക്കില്ല.\n• 🪤 PSC Trap: Search ഫലത്തിൽ കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) <meta http-equiv = “refresh”> — നിശ്ചിത സമയം കഴിഞ്ഞു page പുതുക്കുന്നു.\n• 🪤 PSC Trap: http എന്നു കാണുന്നതിനാൽ.\n\n• (D) <meta name = “viewport”> — Mobile screen-ന്റെ വലുപ്പത്തിനു page യോജിപ്പിക്കുന്നു.\n• 🪤 PSC Trap: പരിചിതമായ meta tag.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Web-ൽ ഇഴയുന്ന robot-നോടുള്ള ഉത്തരവ്.'\n• PSC strategy: \"crawlers\" എന്ന വാക്കിനു പകരം robots എന്നു വായിക്കൂ; ഉത്തരം മുന്നിലുണ്ട്."
+  },
+  "140-2024-M-Q60": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (D) <head>\n• <head>-നുള്ളിൽ meta data, title, style എന്നിവ വയ്ക്കുന്നു.\n• ഇവ page-നെക്കുറിച്ചുള്ള വിവരങ്ങളാണ്.\n• User കാണുന്ന ഉള്ളടക്കം <body>-ൽ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Head = വിവരം | Body = കാഴ്ച\n• ⭐ PSC ആവർത്തനം: Page-ന്റെ അടിസ്ഥാന tag-കൾ 92/2026 M-ൽ; ക്രമം 26/2020 E-ൽ.\n• Page-ന്റെ ഘടന:\n1. <html> – page മുഴുവൻ ഉൾക്കൊള്ളുന്നു\n2. <head> – title, meta data, style\n3. <title> – page-ന്റെ ശീർഷകം\n4. <body> – user കാണുന്ന ഉള്ളടക്കം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) <body> — User കാണുന്ന വാചകവും ചിത്രവും ഇതിൽ.\n• 🪤 PSC Trap: ഏറ്റവും വലിയ ഭാഗമായതിനാൽ.\n\n• (B) <html> — Page മുഴുവൻ ഉൾക്കൊള്ളുന്നു; നേരിട്ടുള്ള സ്ഥാനം <head>.\n• 🪤 PSC Trap: എല്ലാം ഇതിനുള്ളിൽ ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) <title> — ശീർഷകം മാത്രം; ഇതും <head>-നുള്ളിൽ.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ ശീർഷകം എന്ന വാക്കുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ചിന്തകൾ തലയിൽ (head), കാഴ്ച ഉടലിൽ (body).'\n• PSC strategy: പുറത്തു കാണാത്ത വിവരങ്ങൾ എല്ലാം head-ൽ."
+  },
+  "134-2024-M-Q59": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (D) എച്ച്.ടി.എം.എൽ.\n• HTML web page നിർമ്മിക്കാനുള്ള ഭാഷയാണ്.\n• പൂർണ്ണരൂപം Hypertext Markup Language.\n• Tag-കൾ ഉപയോഗിച്ചാണ് എഴുതുന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: L = Language → HTML\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 100/2023/OL, 154/2017 E, 103/2021 E എന്നിവയിൽ.\n• Web page നിർമ്മാണം:\n1. HTML – ഘടന\n2. CSS – രൂപഭംഗി\n3. JavaScript – പ്രവർത്തനം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) എഫ്.ടി.പി. — File കൈമാറ്റ protocol.\n• 🪤 PSC Trap: Web-മായി ബന്ധമുള്ള ചുരുക്കപ്പേര്.\n\n• (B) എച്ച്.ടി.ടി.പി. — Web page എത്തിക്കാനുള്ള protocol.\n• 🪤 PSC Trap: HT രണ്ടിലും ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ജൂംലാ — Website നിർമ്മിക്കാനുള്ള software (CMS); ഭാഷയല്ല.\n• 🪤 PSC Trap: Web page നിർമ്മാണത്തിന് ഉപയോഗിക്കുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അവസാന അക്ഷരം നോക്കൂ: L – Language, P – Protocol.'\n• PSC strategy: \"കമ്പ്യൂട്ടർ ഭാഷ\" എന്നു കണ്ടാൽ L-ൽ അവസാനിക്കുന്നത്. Guaranteed mark!"
+  },
+  "128-2024-M-Q62": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (A) സഫാരി\n• Safari web browser ആണ്.\n• Apple വികസിപ്പിച്ചത്.\n• iPhone, Mac എന്നിവയിൽ ഉപയോഗിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Safari = Apple Browser\n• ⭐ PSC ആവർത്തനം: Safari browser എന്ന് 63/2019 E-ൽ; 112/2024 M-ലും ഇതേ cookie കെണി.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) കുക്കി — Browser സൂക്ഷിക്കുന്ന ചെറിയ text file.\n• 🪤 PSC Trap: Browser-മായി നേരിട്ടു ബന്ധമുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ടോക്കൺ — തിരിച്ചറിയലിനും മറ്റും ഉപയോഗിക്കുന്ന ഒരു അടയാളം; browser അല്ല.\n• 🪤 PSC Trap: Computer വാക്കായതിനാൽ.\n\n• (D) മൈക്രോ — വളരെ ചെറുത് എന്ന അർത്ഥമുള്ള വാക്ക്.\n• 🪤 PSC Trap: Microsoft ഓർമ്മ വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Apple തോട്ടത്തിൽ ഒരു Safari.'\n• PSC strategy: Cookie browser-ന്റെ ഉള്ളിലുള്ളതാണ്, browser അല്ല."
+  },
+  "122-2024-M-Q63": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (B) ഗൂഗിൾ ക്രോം\n• ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ ഉപയോഗിക്കുന്ന browser Google Chrome ആണ്.\n• StatCounter-ന്റെ 2026-ലെ കണക്കിൽ ഏകദേശം 89%.\n• Android phone-കളിൽ സാധാരണ മുൻകൂട്ടി ലഭിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ഇന്ത്യ → Chrome ഒന്നാമത്\n• ⭐ PSC ആവർത്തനം: Chrome web browser ആണെന്ന് 106/2022 M-ൽ.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഓപ്പറ — Browser തന്നെ; ഉപയോഗം Chrome-നേക്കാൾ വളരെ കുറവ്.\n• 🪤 PSC Trap: പഴയ mobile phone-കളിൽ പ്രചാരമുണ്ടായിരുന്നതിനാൽ.\n\n• (C) ഫയർഫോക്സ് — Browser തന്നെ; ഉപയോഗം വളരെ കുറവ്.\n• 🪤 PSC Trap: പ്രശസ്തമായ open source browser – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഗൂഗിൾ മീറ്റ് — Video conference സേവനം; browser അല്ല.\n• 🪤 PSC Trap: Google എന്ന പേരുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഇന്ത്യയുടെ phone-ൽ Chrome-ന്റെ തിളക്കം.'\n• PSC strategy: ആദ്യം browser അല്ലാത്തത് (Google Meet) വെട്ടിക്കളയൂ; പിന്നെ ജനപ്രീതി നോക്കൂ."
+  },
+  "116-2024-M-Q46": {
+    "topic": "Computer – CSS and Web Design",
+    "correct": "✅ ശരിയുത്തരം: (C) Creating and editing web pages\n• HTML editor web page നിർമ്മിക്കാനും തിരുത്താനുമാണ്.\n• ഉദാഹരണം: Dreamweaver, Bluefish.\n• Notepad പോലുള്ള text editor-ലും HTML എഴുതാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: HTML editor = Web page എഴുതുന്ന പേന\n• ⭐ PSC ആവർത്തനം: Dreamweaver, Bluefish എന്നിവ 125/2025 M-ൽ.\n• ജോലിയും software-ഉം:\n1. Web page – Dreamweaver, Bluefish\n2. Photo – Photoshop, GIMP\n3. E-mail – Outlook\n4. Database – MS Access",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Writing email — അത് e-mail software-ന്റെ ജോലി.\n• 🪤 PSC Trap: എഴുതുക എന്ന പ്രവൃത്തി.\n\n• (B) Editing photos — അത് image editor-ന്റെ ജോലി.\n• 🪤 PSC Trap: Editor എന്ന വാക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Designing databases — അത് database software-ന്റെ ജോലി.\n• 🪤 PSC Trap: Design എന്ന വാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'HTML എവിടെ, web page അവിടെ.'\n• PSC strategy: ചോദ്യത്തിലെ HTML = web page. ആ വാക്കുള്ള ഓപ്ഷൻ C മാത്രം."
+  },
+  "116-2024-M-Q47": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (D) <select>\n• Drop-down list ഉണ്ടാക്കാൻ <select> tag.\n• ഓരോ ഇനവും <option> tag-ൽ എഴുതുന്നു.\n• Form-കളിൽ ജില്ല, സംസ്ഥാനം തിരഞ്ഞെടുക്കാൻ ഉപയോഗിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: <select> + <option> = Drop-down\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 75/2021 E-ൽ.\n• Form tag-കൾ:\n1. <form> – form മുഴുവൻ\n2. <input> – text box, checkbox, radio button\n3. <select> – drop-down list\n4. <textarea> – പല വരിയുള്ള എഴുത്ത്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) <menu> — Command-കളുടെ പട്ടികയ്ക്കുള്ള tag; drop-down അല്ല.\n• 🪤 PSC Trap: Drop-down menu എന്നു പറയാറുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) <dropdown> — ഇങ്ങനെയൊരു HTML tag ഇല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ വാക്ക് അതേപടി.\n\n• (C) <list> — ഇങ്ങനെയൊരു tag ഇല്ല; list-ന് <ul>, <ol>, <li>.\n• 🪤 PSC Trap: List എന്ന വാക്കു ചോദ്യത്തിലുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Drop-down-ൽ നിന്നു നമ്മൾ select ചെയ്യുന്നു.'\n• PSC strategy: ചോദ്യത്തിലെ വാക്കുകൾ (dropdown, list) tag ആയി കണ്ടാൽ കെണി. ചെയ്യുന്ന പ്രവൃത്തി ഓർക്കൂ: select."
+  },
+  "116-2024-M-Q48": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (A) <table>\n• cellpadding <table> tag-ന്റെ attribute ആണ്.\n• Cell-ന്റെ അതിരും ഉള്ളടക്കവും തമ്മിലുള്ള അകലം നിശ്ചയിക്കുന്നു.\n• ഇന്ന് ഇതിനു പകരം CSS padding ഉപയോഗിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Cell ഉള്ളത് Table-ൽ → <table>\n• ⭐ PSC ആവർത്തനം: Table-ന്റെ caption 61/2022 M-ൽ.\n• Table attribute-കൾ:\n1. cellpadding – cell-നുള്ളിലെ അകലം\n2. cellspacing – cell-കൾ തമ്മിലുള്ള അകലം\n3. border – അതിര്\n4. colspan, rowspan – cell-കൾ ചേർക്കാൻ (<td>)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) <caption> — Table-ന്റെ തലക്കെട്ട്.\n• 🪤 PSC Trap: Table-മായി ബന്ധമുള്ള tag – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) <input> — Form-ലെ വിവരം നൽകാനുള്ള tag.\n• 🪤 PSC Trap: Cell-ൽ വിവരം നൽകുന്നതു പോലെ തോന്നും.\n\n• (D) <style> — CSS എഴുതാനുള്ള tag.\n• 🪤 PSC Trap: Padding CSS-ലെ വാക്കായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Padding = തലയണയിലെ പഞ്ഞി' – അകത്തെ അകലം; spacing = പുറത്തെ അകലം.\n• PSC strategy: cell എന്ന വാക്കു കണ്ടാൽ table. Padding അകത്ത്, spacing ഇടയിൽ."
+  },
+  "116-2024-M-Q49": {
+    "topic": "Computer – JavaScript",
+    "correct": "✅ ശരിയുത്തരം: (C) var product_name;\n• JavaScript-ൽ variable ഉണ്ടാക്കാൻ var ഉപയോഗിക്കുന്നു.\n• ഉദാഹരണം: var product_name;.\n• പുതിയ രീതിയിൽ let, const എന്നിവയും ഉണ്ട്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: var name; = Variable\n• ⭐ PSC ആവർത്തനം: Constant-നു const എന്ന് 6/2023/OL-ൽ.\n• JavaScript അടിസ്ഥാനങ്ങൾ:\n1. Variable – var name;\n2. Function – function name() { }\n3. എഴുതിക്കാണിക്കാൻ – document.write()\n4. മാറ്റാൻ പറ്റാത്ത വില – const",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) declare product_name; — declare JavaScript keyword അല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ declare എന്ന വാക്കുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) variable product_name; — മുഴുവൻ വാക്കല്ല; var ആണു keyword.\n• 🪤 PSC Trap: Variable എന്ന വാക്കു ചോദ്യത്തിലുള്ളതിനാൽ.\n\n• (D) char product_name; — char C, C++, Java എന്നിവയിലെ data type.\n• 🪤 PSC Trap: മറ്റു ഭാഷ പഠിച്ചവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'variable-ന്റെ ആദ്യ മൂന്നക്ഷരം var.'\n• PSC strategy: JavaScript-ൽ data type എഴുതേണ്ട; var മതി."
+  },
+  "116-2024-M-Q50": {
+    "topic": "Computer – JavaScript",
+    "correct": "✅ ശരിയുത്തരം: (B) function name ( ) {  }\n• JavaScript-ൽ function keyword ഉപയോഗിക്കുന്നു.\n• രൂപം: function name() { }.\n• ആവശ്യമുള്ളപ്പോൾ name() എന്നെഴുതി വിളിക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: function name() { }\n• ⭐ PSC ആവർത്തനം: Parameter കൈമാറ്റം 61/2022 M-ൽ.\n• JavaScript അടിസ്ഥാനങ്ങൾ:\n1. Variable – var name;\n2. Function – function name() { }\n3. എഴുതിക്കാണിക്കാൻ – document.write()\n4. മാറ്റാൻ പറ്റാത്ത വില – const",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) void name( ){  } — C, C++, Java രീതി.\n• 🪤 PSC Trap: പല ഭാഷയിലും ഇതേ രീതിയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) def name( ) {   } — Python രീതി.\n• 🪤 PSC Trap: define എന്നതിന്റെ ചുരുക്കം.\n\n• (D) var =  name( ) { } — തെറ്റായ എഴുത്ത്; JavaScript-ൽ ഇങ്ങനെ പറ്റില്ല.\n• 🪤 PSC Trap: var JavaScript വാക്കായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'JavaScript മടിക്കാതെ function എന്നു മുഴുവൻ എഴുതും.'\n• PSC strategy: ഭാഷ തിരിച്ചറിയൂ: void – C/Java, def – Python, function – JavaScript."
+  },
+  "112-2024-M-Q61": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (D) കുക്കി\n• Cookie browser അല്ല; ചെറിയ text file ആണ്.\n• Website-കൾ user-ന്റെ വിവരങ്ങൾ ഓർക്കാൻ ഉപയോഗിക്കുന്നു.\n• Safari, Opera, Firefox എന്നിവ browser.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Cookie = Browser-ലെ ഓർമ്മക്കുറിപ്പ്\n• ⭐ PSC ആവർത്തനം: Cookie കെണി 128/2024 M-ലും.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) സഫാരി — Apple-ന്റെ browser.\n• 🪤 PSC Trap: യാത്ര എന്ന അർത്ഥമുള്ളതിനാൽ.\n\n• (B) ഒപേര — Browser.\n• 🪤 PSC Trap: സംഗീതനാടകം എന്ന അർത്ഥമുള്ളതിനാൽ browser അല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഫയർ ഫോക്സ് — Mozilla-യുടെ browser.\n• 🪤 PSC Trap: \"അല്ലാത്തത്\" വിട്ടുപോയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Cookie തിന്നാനുള്ളതാണ്, തുറക്കാനുള്ളതല്ല.'\n• PSC strategy: Browser പട്ടിക പഠിക്കൂ: Chrome, Firefox, Safari, Opera, Edge. അതിലില്ലാത്തത് ഉത്തരം."
+  },
+  "135-2023-M-Q84": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (C) Outlook\n• Outlook e-mail software ആണ്.\n• Microsoft-ന്റേത്; calendar സൗകര്യവും ഉണ്ട്.\n• Edge, Opera, Safari എന്നിവ browser.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Outlook = E-mail | Edge = Browser\n• ⭐ PSC ആവർത്തനം: Outlook Express 132/2025 M-ൽ.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Edge — Microsoft-ന്റെ browser.\n• 🪤 PSC Trap: Outlook പോലെ Microsoft-ന്റേതായതിനാൽ മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Opera — Browser.\n• 🪤 PSC Trap: അധികം ഉപയോഗിക്കാത്ത പേര്.\n\n• (D) Safari — Apple-ന്റെ browser.\n• 🪤 PSC Trap: \"not\" വിട്ടുപോയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Look out for mail' – Outlook.\n• PSC strategy: Microsoft-ന്റെ രണ്ടു പേരു വന്നാൽ mail-നുള്ളത് Outlook."
+  },
+  "42-2023-M-Q47": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (A) <br>\n• <br> empty element ആണ്; ഉള്ളിൽ ഉള്ളടക്കമില്ല.\n• Closing tag വേണ്ട.\n• പുതിയ വരി തുടങ്ങാൻ ഉപയോഗിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Empty tag: <br>, <hr>, <img>\n• ⭐ PSC ആവർത്തനം: <br> empty tag എന്ന് 6/2023/OL-ൽ; <img> എന്ന് 149/2024 E-ൽ.\n• രണ്ടു തരം tag:\n1. Container tag – തുറക്കും, അടയ്ക്കും: <p>...</p>, <a>...</a>\n2. Empty tag – അടയ്ക്കേണ്ട: <br>, <hr>, <img>, <input>",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) <P> — ഖണ്ഡികയുടെ വാചകം ഉള്ളിൽ വരും.\n• 🪤 PSC Trap: Closing tag ഇല്ലാതെയും എഴുതാറുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) <a> — Link-ന്റെ വാചകം ഉള്ളിൽ വരും.\n• 🪤 PSC Trap: ഒറ്റ അക്ഷരമായതിനാൽ.\n\n• (D) None of these — ശരിയായ ഉത്തരം A-യിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'br = break' – വരി മുറിക്കും, ഉള്ളിൽ ഒന്നുമില്ല.\n• PSC strategy: \"no content\" = empty tag. br, hr, img മൂന്നും ഒരുമിച്ചു പഠിക്കൂ."
+  },
+  "42-2023-M-Q48": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (B) iframe\n• <iframe> ഒരു web page-നുള്ളിൽ മറ്റൊരു page കാണിക്കുന്നു.\n• iframe = inline frame.\n• YouTube video, map എന്നിവ page-ൽ ചേർക്കാൻ ഉപയോഗിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: i = inside → iframe\n• HTML tag-കൾ:\n1. <a> – hyperlink\n2. <img> – ചിത്രം\n3. <table> – പട്ടിക\n4. <select> – drop-down list\n5. <br> – പുതിയ വരി\n6. <iframe> – page-നുള്ളിൽ മറ്റൊരു page",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) frame — Browser window-നെ ഭാഗങ്ങളാക്കാനുള്ള പഴയ രീതി.\n• 🪤 PSC Trap: iframe-നോടുള്ള സാമ്യം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) page — ഇങ്ങനെയൊരു HTML tag ഇല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ വാക്ക്.\n\n• (D) new tab — Browser-ലെ പുതിയ tab; page-നുള്ളിലല്ല.\n• 🪤 PSC Trap: മറ്റൊരു page തുറക്കുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'i-frame = in-frame' – ചിത്രത്തിനുള്ളിലെ ചിത്രം.\n• PSC strategy: \"within a web page\" കണ്ടാൽ i ഉള്ള frame തിരഞ്ഞെടുക്കൂ."
+  },
+  "42-2023-M-Q49": {
+    "topic": "Computer – JavaScript",
+    "correct": "✅ ശരിയുത്തരം: (D) JAVASCRIPT\n• JavaScript web page-ന്റെ പ്രവർത്തനം (behaviour) നിയന്ത്രിക്കുന്നു.\n• Button click ചെയ്യുമ്പോൾ മാറ്റം വരുത്തുന്നത് ഉദാഹരണം.\n• Browser-ൽ പ്രവർത്തിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: HTML = അസ്ഥികൂടം | CSS = വസ്ത്രം | JavaScript = ചലനം\n• ⭐ PSC ആവർത്തനം: CSS-ന്റെ ജോലി 60/2025 E-ൽ; browser side പരിശോധന 119/2025 M-ൽ.\n• മൂന്നു കൂട്ടുകാർ:\n1. HTML – ഘടന\n2. CSS – രൂപഭംഗി\n3. JavaScript – പ്രവർത്തനം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) HTML — Page-ന്റെ ഘടന ഉണ്ടാക്കുന്നു.\n• 🪤 PSC Trap: Web page എന്ന വാക്കു കണ്ടാൽ.\n\n• (B) CSS — Page-ന്റെ രൂപഭംഗി നൽകുന്നു.\n• 🪤 PSC Trap: Hover പോലുള്ള മാറ്റങ്ങൾ CSS-ലും ഉള്ളതിനാൽ.\n\n• (C) PHP — Server side scripting language.\n• 🪤 PSC Trap: Program ചെയ്യാനുള്ള ഭാഷയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'HTML നിൽക്കും, CSS ഒരുങ്ങും, JavaScript നൃത്തം ചെയ്യും.'\n• PSC strategy: structure – HTML, style – CSS, behaviour – JavaScript. ഒറ്റ വാക്കിൽ ഉത്തരം."
+  },
+  "42-2023-M-Q50": {
+    "topic": "Computer – JavaScript",
+    "correct": "✅ ശരിയുത്തരം: (D) None of these\n• മൂന്നും JavaScript loop-കളാണ്; അതിനാൽ None of these.\n• for, while, for-in എന്നിവ ആവർത്തനത്തിന്.\n• do...while-ഉം JavaScript-ൽ ഉണ്ട്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: for | while | do...while | for...in\n• ⭐ PSC ആവർത്തനം: do...while 60/2025 M-ൽ.\n• JavaScript loop-കൾ:\n1. for – എണ്ണം അറിയുമ്പോൾ\n2. while – condition ആദ്യം നോക്കുന്നു\n3. do...while – ഒരു തവണയെങ്കിലും നടക്കും\n4. for...in – object-ന്റെ property-കളിലൂടെ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) for loop — JavaScript-ൽ ഉണ്ട്.\n• 🪤 PSC Trap: \"not\" വിട്ടുപോയാൽ.\n\n• (B) while loop — JavaScript-ൽ ഉണ്ട്.\n• 🪤 PSC Trap: പരിചിതമായ loop.\n\n• (C) for-in loop — Object-ന്റെ property-കളിലൂടെ പോകാനുള്ള loop.\n• 🪤 PSC Trap: C ഭാഷയിൽ ഇല്ലാത്തതിനാൽ loop അല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Loop എല്ലാം വീട്ടിലുണ്ട്' – None of these.\n• PSC strategy: മൂന്നും ശരിയായ loop എന്ന് ഉറപ്പിച്ചാൽ ബാക്കി D."
+  },
+  "40-2023-M-Q99": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (C) Not Case - sensitive\n• HTML tag-കൾ case-sensitive അല്ല.\n• <BODY>, <body>, <Body> മൂന്നും ഒരുപോലെ.\n• ചെറിയ അക്ഷരത്തിൽ എഴുതുന്നതു നല്ല ശീലമാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: <BR> = <br>\n• ഓർക്കാൻ:\n1. HTML tag – case-sensitive അല്ല\n2. JavaScript – case-sensitive ആണ്\n3. XML – case-sensitive ആണ്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Case - sensitive — HTML-ൽ വലിയ, ചെറിയ അക്ഷരം വ്യത്യാസമില്ല.\n• 🪤 PSC Trap: JavaScript, XML എന്നിവ case-sensitive ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) In Upper case — വലിയ അക്ഷരം നിർബന്ധമില്ല.\n• 🪤 PSC Trap: PSC ചോദ്യങ്ങളിൽ <HTML> എന്നു വലുതായി കാണുന്നതിനാൽ.\n\n• (D) In Lower case — ചെറിയ അക്ഷരം നിർബന്ധമില്ല.\n• 🪤 PSC Trap: ഇന്നു ചെറിയ അക്ഷരം പതിവായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'HTML-നു വലിപ്പച്ചെറുപ്പമില്ല.'\n• PSC strategy: B-യും D-യും ഒരുപോലെ ശരിയായി തോന്നിയാൽ രണ്ടും തെറ്റ്; ഉത്തരം C."
+  },
+  "40-2023-M-Q100": {
+    "topic": "Computer – JavaScript",
+    "correct": "✅ ശരിയുത്തരം: (A) Prototypes, class, object's extensible flag\n• ഓരോ JavaScript object-നും prototype, class, extensible flag എന്നീ മൂന്ന് attribute.\n• Prototype: property-കൾ പാരമ്പര്യമായി ലഭിക്കുന്ന object.\n• Extensible flag: പുതിയ property ചേർക്കാമോ എന്നു പറയുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: P–Prototype | C–Class | E–Extensible flag\n• മൂന്ന് attribute-കൾ:\n1. Prototype – പാരമ്പര്യം എവിടെ നിന്ന്\n2. Class – object-ന്റെ തരം\n3. Extensible flag – പുതിയ property അനുവദിക്കുമോ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Prototype, class, object's parameters — Parameters function-നുള്ളതാണ്; object attribute അല്ല.\n• 🪤 PSC Trap: ആദ്യ രണ്ടും ശരിയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Class, parameters, object's extensible flag — Parameters തെറ്റ്; prototype വിട്ടുപോയി.\n• 🪤 PSC Trap: Class, flag എന്നിവ ശരിയായതിനാൽ.\n\n• (D) Native object, Classes and Interfaces and object's extensible flag — Native object, interface എന്നിവ ഈ മൂന്നിൽ വരില്ല.\n• 🪤 PSC Trap: നീണ്ട സാങ്കേതിക വാക്കുകൾ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'PCE' – Prototype, Class, Extensible.\n• PSC strategy: parameters എന്ന വാക്കുള്ള ഓപ്ഷനുകൾ ആദ്യം വെട്ടിക്കളയൂ."
+  },
+  "16-2023-M-Q19": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (D) Google\n• Google search engine ആണ്; browser അല്ല.\n• Google-ന്റെ browser Google Chrome.\n• Opera, Safari, Firefox എന്നിവ browser.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Google = തിരയാൻ | Chrome = തുറക്കാൻ\n• ⭐ PSC ആവർത്തനം: ഇതേ കെണി 79/2025 M-ൽ; Yahoo 12/2020/OL, 83/2018 E എന്നിവയിൽ.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Opera — Browser.\n• 🪤 PSC Trap: അധികം ഉപയോഗിക്കാത്ത പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Safari — Apple-ന്റെ browser.\n• 🪤 PSC Trap: Android ഉപയോഗിക്കുന്നവർക്ക് അപരിചിതം.\n\n• (C) Mozilla Firefox — Mozilla-യുടെ browser.\n• 🪤 PSC Trap: \"not\" വിട്ടുപോയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Google ചോദിക്കാൻ, Chrome കാണാൻ.'\n• PSC strategy: Google എന്നു മാത്രം കണ്ടാൽ search engine; Google Chrome എന്നു കണ്ടാൽ browser."
+  },
+  "133-2022-M-Q20": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (B) F11\n• F11 അമർത്തിയാൽ മിക്ക browser-കളും full screen ആകും.\n• വീണ്ടും F11 അമർത്തിയാൽ പഴയതുപോലെ.\n• Windows computer-ലാണ് ഈ രീതി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: F11 = Full screen\n• Browser-ലെ function key-കൾ:\n1. F1 – Help\n2. F5 – Refresh\n3. F11 – Full screen\n4. F12 – Developer tools",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) F12 — Developer tools തുറക്കുന്നു.\n• 🪤 PSC Trap: F11-ന്റെ തൊട്ടടുത്ത key – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) F5 — Page refresh ചെയ്യുന്നു.\n• 🪤 PSC Trap: Browser-ൽ ഏറ്റവും കൂടുതൽ ഉപയോഗിക്കുന്ന key; PowerPoint-ൽ slide show.\n\n• (D) F1 — Help തുറക്കുന്നു.\n• 🪤 PSC Trap: ആദ്യത്തെ function key.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '11 = രണ്ടു നീണ്ട തൂണുകൾ' – screen മുഴുവൻ നിവർന്നു നിൽക്കും.\n• PSC strategy: Browser-ൽ full screen F11; PowerPoint-ൽ F5. രണ്ടും മാറിപ്പോകരുത്."
+  },
+  "106-2022-M-Q89": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (D) All the above\n• Chrome, Opera, Safari മൂന്നും web browser.\n• Chrome – Google; Safari – Apple.\n• അതിനാൽ All the above.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: മൂന്നും Browser → All the above\n• ⭐ PSC ആവർത്തനം: Opera, Safari 135/2023 M-ലെ ഓപ്ഷനുകളിലും.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Chrome — Browser തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: പരിചിത പേരു കണ്ട ഉടൻ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Opera — Browser തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്ത പേര്.\n\n• (C) Safari — Browser തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: Apple ഉപയോഗിക്കുന്നവർ ഉടൻ അടയാളപ്പെടുത്തും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'COS' – Chrome, Opera, Safari.\n• PSC strategy: അവസാന ഓപ്ഷൻ All the above ആണെങ്കിൽ നാലും വായിക്കാതെ അടയാളപ്പെടുത്തരുത്."
+  },
+  "106-2022-M-Q100": {
+    "topic": "Computer – JavaScript",
+    "correct": "✅ ശരിയുത്തരം: (C) document.write(“Hello World”)\n• JavaScript-ൽ page-ൽ എഴുതിക്കാണിക്കാൻ document.write().\n• document എന്നാൽ web page.\n• ഉദാഹരണം: document.write(\"Hello World\").",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: JavaScript → document.write()\n• ഓരോ ഭാഷയിലെയും output:\n1. JavaScript – document.write()\n2. Java – System.out.println()\n3. C – printf()\n4. C++ – cout\n5. Python – print()",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) System.out.println(“Hello World”) — Java-യിലെ രീതി.\n• 🪤 PSC Trap: Java-യും JavaScript-ഉം ഒന്നെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) printf(“Hello World”) — C ഭാഷയിലെ രീതി.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ output command.\n\n• (D) response.write(“Hello World”) — ASP-യിലെ server side രീതി.\n• 🪤 PSC Trap: write എന്ന വാക്കു പൊതുവായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'JavaScript document-ൽ (page-ൽ) എഴുതുന്നു.'\n• PSC strategy: Java ≠ JavaScript. System കണ്ടാൽ Java, document കണ്ടാൽ JavaScript."
+  },
+  "84-2022-M-Q36": {
+    "topic": "Computer – Web Browsers",
+    "correct": "✅ ശരിയുത്തരം: (D) ഡ്രീം വീവർ\n• Dreamweaver web design software ആണ്; browser അല്ല.\n• Adobe-യുടേത്.\n• Opera, Edge, Safari എന്നിവ browser.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Dreamweaver = Web page നെയ്യാൻ\n• ⭐ PSC ആവർത്തനം: Dreamweaver web design software ആയി 125/2025 M-ൽ.\n• വിഭാഗം തിരിക്കാം:\n1. Web browser – Chrome, Firefox, Safari, Opera, Edge\n2. പഴയ browser – Netscape Navigator, Internet Explorer\n3. Search engine – Google, Bing, Yahoo\n4. E-mail software – Outlook, Outlook Express",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഓപ്പറ — Browser.\n• 🪤 PSC Trap: അധികം ഉപയോഗിക്കാത്ത പേര്.\n\n• (B) മൈക്രോസോഫ്റ്റ് എഡ്ജ് — Microsoft-ന്റെ browser.\n• 🪤 PSC Trap: Internet Explorer മാത്രം അറിയുന്നവർക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ആപ്പിൾ സഫാരി — Apple-ന്റെ browser.\n• 🪤 PSC Trap: \"അല്ലാത്തത്\" വിട്ടുപോയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Weaver = നെയ്ത്തുകാരൻ' – web നെയ്യുന്നു, കാണുന്നില്ല.\n• PSC strategy: Web നിർമ്മിക്കുന്നത് Dreamweaver; കാണിക്കുന്നതു browser."
+  },
+  "61-2022-M-Q99": {
+    "topic": "Computer – HTML",
+    "correct": "✅ ശരിയുത്തരം: (A) Caption\n• Table-നു ശീർഷകം നൽകാൻ <caption> tag.\n• <table> tag-നു തൊട്ടുപിന്നാലെ എഴുതുന്നു.\n• സാധാരണ table-ന്റെ മുകളിൽ കാണിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Table-ന്റെ title = <caption>\n• ⭐ PSC ആവർത്തനം: <caption> 116/2024 M-ലെ ഓപ്ഷനിലും.\n• Table tag-കൾ:\n1. <table> – പട്ടിക\n2. <caption> – ശീർഷകം\n3. <tr> – row\n4. <th> – തലക്കെട്ടുള്ള cell\n5. <td> – സാധാരണ cell",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Header — Page-ന്റെയോ ഭാഗത്തിന്റെയോ മുകൾഭാഗം; table-ന്റെ title അല്ല.\n• 🪤 PSC Trap: Header എന്നാൽ തലക്കെട്ടെന്നു തോന്നും.\n\n• (C) Title — Web page-ന്റെ ശീർഷകം; browser tab-ൽ കാണുന്നു.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ title എന്ന വാക്കുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) None of these — ശരിയായ ഉത്തരം A-യിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Photo-യ്ക്കു caption, table-നും caption.'\n• PSC strategy: Page-ന്റെ title = <title>; table-ന്റെ title = <caption>."
+  },
+  "61-2022-M-Q100": {
+    "topic": "Computer – JavaScript",
+    "correct": "✅ ശരിയുത്തരം: (A) value\n• JavaScript parameter-കൾ value ആയി കൈമാറുന്നു.\n• Function-നു ലഭിക്കുന്നതു വിലയുടെ പകർപ്പാണ്.\n• അതിനാൽ ഉള്ളിൽ വില മാറ്റിയാലും പുറത്തെ variable മാറില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Pass by value = പകർപ്പ്\n• ⭐ PSC ആവർത്തനം: Function രൂപം 116/2024 M-ൽ.\n• രണ്ടു രീതികൾ:\n1. Pass by value – വിലയുടെ പകർപ്പ്\n2. Pass by reference – variable-ന്റെ സ്ഥാനം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) name — പേരു കൈമാറുന്ന രീതി JavaScript-ൽ ഇല്ല.\n• 🪤 PSC Trap: Parameter-നു പേരുള്ളതിനാൽ.\n\n• (C) reference — Object കൈമാറുമ്പോഴും reference-ന്റെ വിലയാണു പകർത്തുന്നത്.\n• 🪤 PSC Trap: Object-ന്റെ ഉള്ളിലെ മാറ്റം പുറത്തു കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) all of these — Value മാത്രമാണു ശരി.\n• 🪤 PSC Trap: എല്ലാ രീതിയും സാധ്യമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Xerox നൽകും, original നൽകില്ല.'\n• PSC strategy: JavaScript + parameters = value."
   }
 }
