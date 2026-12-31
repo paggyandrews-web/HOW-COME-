@@ -17869,5 +17869,159 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: വരിവരിയായി = Interpreter | മുഴുവനായി = Compiler\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 71/2024 E-ൽ; Perl interpreted ഭാഷയെന്ന് 63/2019 E-ൽ.\n• Translator തരങ്ങൾ:\n1. Compiler – program മുഴുവൻ ഒന്നിച്ചു machine code ആക്കുന്നു\n2. Interpreter – ഓരോ വരിയായി പരിഭാഷപ്പെടുത്തി പ്രവർത്തിപ്പിക്കുന്നു\n3. Assembler – assembly language machine code ആക്കുന്നു",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) കംപൈലർ — Program മുഴുവൻ ഒന്നിച്ചാണു മാറ്റുന്നത്.\n• 🪤 PSC Trap: ഇതും high level-നെ machine code ആക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) അസ്സെംബ്ലർ — Assembly language ആണു മാറ്റുന്നത്; high level അല്ല.\n• 🪤 PSC Trap: Translator കുടുംബത്തിലെ പേര്.\n\n• (D) ഡീഫ്രാഗ്മെൻഡെർ — Disk-ലെ ചിതറിയ file ഭാഗങ്ങൾ അടുക്കുന്ന utility software.\n• 🪤 PSC Trap: നീണ്ട സാങ്കേതിക പേര്.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Interpreter = തത്സമയ പരിഭാഷകൻ' – ഓരോ വാചകവും അപ്പോൾ തന്നെ.\n• PSC strategy: \"line by line\", \"വരിവരിയായി\" എന്നു കണ്ടാൽ interpreter. Guaranteed mark!"
+  },
+  "094-2026-M-Q60": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (C) MAN\n• MAN = Metropolitan Area Network.\n• ഒരു നഗരത്തിനുള്ളിലെ പല LAN-കളെ ബന്ധിപ്പിക്കുന്നു.\n• LAN-നേക്കാൾ വലുത്, WAN-നേക്കാൾ ചെറുത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: നഗരം = Metro = MAN\n• ⭐ PSC ആവർത്തനം: നഗര മേഖല = MAN എന്ന് 3/2026 M-ൽ; cable TV = MAN എന്ന് 97/2024 M, 136/2021 M എന്നിവയിൽ.\n• വലുപ്പക്രമം:\n1. PAN – ഒരാളുടെ ചുറ്റും; Bluetooth\n2. LAN – മുറി, കെട്ടിടം, campus\n3. MAN – ഒരു നഗരം; cable TV\n4. WAN – രാജ്യങ്ങൾ, ലോകം; Internet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) LAN — ഒരു കെട്ടിടത്തിനോ campus-നോ ഉള്ളിൽ മാത്രം.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ LAN എന്ന വാക്ക് ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) WAN — രാജ്യങ്ങളോളം വ്യാപിക്കുന്ന network.\n• 🪤 PSC Trap: പല LAN ചേർന്നാൽ WAN എന്നു തോന്നും.\n\n• (D) PAN — ഒരാളുടെ ചുറ്റുമുള്ള ഉപകരണങ്ങൾ മാത്രം.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Metro train നഗരത്തിൽ, Metro network-ഉം നഗരത്തിൽ.'\n• PSC strategy: \"നഗരം\", \"city\" എന്നു കണ്ടാൽ MAN. Guaranteed mark!"
+  },
+  "093-2026-M-Q62": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (D) LAN\n• LAN = Local Area Network.\n• ഒരേ കെട്ടിടത്തിലെ computer-കളെ ബന്ധിപ്പിക്കുന്നു.\n• Printer, file എന്നിവ പങ്കിടാൻ ഏറ്റവും യോജിച്ചത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ഒരേ കെട്ടിടം = LAN\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 135/2021 M, 102/2025 M, 135/2026/OL എന്നിവയിൽ.\n• വലുപ്പക്രമം:\n1. PAN – ഒരാളുടെ ചുറ്റും; Bluetooth\n2. LAN – മുറി, കെട്ടിടം, campus\n3. MAN – ഒരു നഗരം; cable TV\n4. WAN – രാജ്യങ്ങൾ, ലോകം; Internet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) WAN — രാജ്യങ്ങളോളം വ്യാപിക്കുന്ന network.\n• 🪤 PSC Trap: Office-ൽ Internet ഉള്ളതിനാൽ.\n\n• (B) MAN — ഒരു നഗരം മുഴുവൻ വ്യാപിക്കുന്ന network.\n• 🪤 PSC Trap: LAN-നോട് അടുത്ത വലുപ്പം.\n\n• (C) PAN — ഒരാളുടെ ചുറ്റുമുള്ള ഉപകരണങ്ങൾ; Bluetooth.\n• 🪤 PSC Trap: Personal Computer എന്നതിലെ Personal ഓർമ്മ വരും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Local = നാട്ടിലെ, നമ്മുടെ കെട്ടിടത്തിലെ.'\n• PSC strategy: കെട്ടിടം, office, lab, campus – നാലു സൂചനയും LAN."
+  },
+  "88-2026-M-Q60": {
+    "topic": "Computer – Network Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) നോഡ്\n• Network-ലെ ഓരോ ഉപകരണവും ഒരു node ആണ്.\n• Computer, printer, router എന്നിവയെല്ലാം node-കളാണ്.\n• ഓരോ node-നും തിരിച്ചറിയാൻ ഒരു വിലാസമുണ്ട്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Node = Network-ലെ ഏത് ഉപകരണവും\n• ⭐ PSC ആവർത്തനം: Network-ലെ computer IP address കൊണ്ടു തിരിച്ചറിയുന്നെന്ന് 33/2018/OL-ൽ.\n• Network പദങ്ങൾ:\n1. Node – network-ലെ ഓരോ ഉപകരണവും\n2. Bridge – ഒരേ തരം network ഭാഗങ്ങളെ ചേർക്കുന്നു\n3. Router – network-കൾക്കിടയിൽ data-യ്ക്കു വഴി കാണിക്കുന്നു\n4. Gateway – വ്യത്യസ്ത protocol ഉള്ള network-കളെ ചേർക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഗേറ്റ് വേ — വ്യത്യസ്ത protocol ഉള്ള network-കളെ ചേർക്കുന്ന ഉപകരണം.\n• 🪤 PSC Trap: പരിചിതമായ network പേര്.\n\n• (B) ബ്രിഡ്ജ് — ഒരേ തരം network ഭാഗങ്ങളെ ചേർക്കുന്ന ഉപകരണം.\n• 🪤 PSC Trap: ബന്ധിപ്പിക്കുക എന്ന അർത്ഥം.\n\n• (D) റൗട്ടർ — Data-യ്ക്കു വഴി കാണിക്കുന്ന ഉപകരണം; ഇതും ഒരു node മാത്രം.\n• 🪤 PSC Trap: വീട്ടിൽ കാണുന്ന network ഉപകരണമായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വലയിലെ ഓരോ കെട്ടും (knot) ഒരു node.'\n• PSC strategy: ബാക്കി മൂന്നും പ്രത്യേക ഉപകരണങ്ങൾ. \"ഓരോ ഉപകരണത്തെയും\" എന്ന പൊതുവാക്കിനു node മാത്രം."
+  },
+  "49-2026-M-Q63": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (B) പാൻ\n• PAN = Personal Area Network.\n• Bluetooth ബന്ധം ഇതിന്റെ മികച്ച ഉദാഹരണം.\n• ഏതാനും മീറ്റർ ദൂരം മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Bluetooth = PAN\n• ⭐ PSC ആവർത്തനം: Bluetooth headphone = PAN എന്ന് 177/2026/OL-ൽ; Bluetooth ചെറിയ ദൂരത്തിനെന്ന് 130/2023/OL-ൽ.\n• വലുപ്പക്രമം:\n1. PAN – ഒരാളുടെ ചുറ്റും; Bluetooth\n2. LAN – മുറി, കെട്ടിടം, campus\n3. MAN – ഒരു നഗരം; cable TV\n4. WAN – രാജ്യങ്ങൾ, ലോകം; Internet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ലാൻ — ഒരു കെട്ടിടത്തിലെ computer-കളുടെ network.\n• 🪤 PSC Trap: അടുത്തുള്ള ഉപകരണങ്ങൾ എന്നു കണ്ടാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) വാൻ — രാജ്യങ്ങളോളം വ്യാപിക്കുന്ന network.\n• 🪤 PSC Trap: Mobile phone എന്നു കേട്ടാൽ വലിയ network ഓർമ്മ വരും.\n\n• (D) മാൻ — ഒരു നഗരത്തിലെ network.\n• 🪤 PSC Trap: ലാൻ, പാൻ, വാൻ, മാൻ – ഒരേ താളം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Pocket-ലെ ഉപകരണങ്ങൾ = PAN' – P for Pocket.\n• PSC strategy: Bluetooth കണ്ടാൽ കണ്ണടച്ചു PAN. Guaranteed mark!"
+  },
+  "003-2026-M-Q63": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (B) X-LAN, Y-MAN, Z-WAN\n• X – കെട്ടിടം / campus = LAN.\n• Y – നഗര മേഖല = MAN.\n• Z – രാജ്യങ്ങളിലുടനീളം = WAN.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: കെട്ടിടം–LAN | നഗരം–MAN | രാജ്യങ്ങൾ–WAN\n• ⭐ PSC ആവർത്തനം: നഗരം = MAN എന്ന് 94/2026 M-ൽ; കെട്ടിടം = LAN എന്ന് 93/2026 M-ൽ.\n• വലുപ്പക്രമം:\n1. PAN – ഒരാളുടെ ചുറ്റും; Bluetooth\n2. LAN – മുറി, കെട്ടിടം, campus\n3. MAN – ഒരു നഗരം; cable TV\n4. WAN – രാജ്യങ്ങൾ, ലോകം; Internet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) X-WAN, Y-LAN, Z-MAN — കെട്ടിടത്തിനു WAN വേണ്ട; മൂന്നും തെറ്റി.\n• 🪤 PSC Trap: X, Y, Z ക്രമം നോക്കാതെ വായിച്ചാൽ.\n\n• (C) X-MAN, Y-WAN, Z-LAN — കെട്ടിടം MAN അല്ല; മൂന്നും തെറ്റി.\n• 🪤 PSC Trap: Campus വലുതെന്നു തോന്നും.\n\n• (D) X-LAN, Y-WAN, Z-MAN — X ശരി; പക്ഷേ Y-യും Z-യും മാറിപ്പോയി.\n• 🪤 PSC Trap: X-LAN കണ്ട ഉടൻ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'L-M-W: Little, Middle, World.'\n• PSC strategy: X-LAN ഉറപ്പിച്ചാൽ B-യും D-യും ബാക്കി. Z = രാജ്യങ്ങൾ = WAN നോക്കിയാൽ B."
+  },
+  "128-2025-M-Q60": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (C) iii\n• ചോദ്യം ശരിയല്ലാത്തതാണ്; iii മാത്രം തെറ്റ്.\n• School campus-ലെ network LAN ആണ്, MAN അല്ല.\n• Modem, repeater എന്നിവയെക്കുറിച്ചുള്ള i, ii ശരിയാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Campus = LAN | നഗരം = MAN\n• ⭐ PSC ആവർത്തനം: Campus LAN-ന്റെ നിർവചനത്തിൽ വരുന്നെന്ന് 102/2025 M-ൽ; school lab = LAN എന്ന് 135/2026/OL-ൽ.\n• ഓർക്കേണ്ടവ:\n1. Modem – digital ↔ analog മാറ്റുന്നു\n2. Repeater – ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു\n3. LAN – കെട്ടിടം, campus\n4. MAN – നഗരം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) i, ii — രണ്ടും ശരിയായ പ്രസ്താവനകളാണ്.\n• 🪤 PSC Trap: \"ശരിയല്ലാത്തത്\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) i, ii, iii — i, ii ശരിയായതിനാൽ മൂന്നും തെറ്റല്ല.\n• 🪤 PSC Trap: iii ഉൾപ്പെട്ടതിനാൽ.\n\n• (D) ii — Repeater signal പുനർനിർമ്മിക്കുന്നു; ശരിയായ പ്രസ്താവന.\n• 🪤 PSC Trap: Repeater, amplifier എന്നിവ മാറിപ്പോകും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'School-ൽ Local, City-യിൽ Metro.'\n• PSC strategy: \"ശരിയല്ലാത്തത്\" എന്ന വാക്കിനു വട്ടമിടൂ. തെറ്റായ ഒന്നു കണ്ടെത്തിയാൽ മതി."
+  },
+  "102-2025-M-Q61": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (B) ഭൂമിശാസ്ത്രപരമായ ഒരു ചെറിയ പ്രദേശത്തിനുള്ളിൽ (ഉദാ. കെട്ടിടം അല്ലെങ്കിൽ കാമ്പസ്) കമ്പ്യൂട്ടറുകളെ തമ്മിൽ ബന്ധിപ്പിക്കുന്ന പ്രക്രിയ\n• LAN ചെറിയ പ്രദേശത്തെ computer-കളെ ബന്ധിപ്പിക്കുന്നു.\n• കെട്ടിടം, office, campus എന്നിവ ഉദാഹരണം.\n• LAN = Local Area Network.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: L = Local = ചെറിയ പ്രദേശം\n• ⭐ PSC ആവർത്തനം: LAN-ന്റെ നിർവചനം 108/2024 M, 13/2017/OL എന്നിവയിലും.\n• വലുപ്പക്രമം:\n1. PAN – ഒരാളുടെ ചുറ്റും; Bluetooth\n2. LAN – മുറി, കെട്ടിടം, campus\n3. MAN – ഒരു നഗരം; cable TV\n4. WAN – രാജ്യങ്ങൾ, ലോകം; Internet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ലോകമെമ്പാടുമുള്ള കമ്പ്യൂട്ടറുകളെ ബന്ധിപ്പിക്കുന്ന പ്രക്രിയ — ഇതു WAN-ന്റെ വിവരണമാണ്; Internet.\n• 🪤 PSC Trap: Computer-കളെ ബന്ധിപ്പിക്കുന്നതെല്ലാം LAN എന്നു തോന്നും.\n\n• (C) വ്യത്യസ്ത രാജ്യങ്ങളിലെ കമ്പ്യൂട്ടറുകളെ ബന്ധിപ്പിക്കുന്ന പ്രക്രിയ — ഇതും WAN ആണ്.\n• 🪤 PSC Trap: A-യോടു സാമ്യമുള്ള വാചകം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഉപഗ്രഹ ലിങ്കുകൾ വഴി മാത്രം കമ്പ്യൂട്ടറുകളെ ബന്ധിപ്പിക്കുന്നത് — LAN-നു cable-ഉം Wi-Fi-യുമാണു സാധാരണ; ഉപഗ്രഹം വേണ്ട.\n• 🪤 PSC Trap: ആധുനികമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Local bus അടുത്തേക്കു മാത്രം' – LAN-ഉം.\n• PSC strategy: \"മാത്രം\" എന്ന കടുത്ത വാക്കുള്ള D സംശയിക്കൂ. \"ചെറിയ പ്രദേശം\" ആണു LAN-ന്റെ താക്കോൽ."
+  },
+  "97-2025-M-Q59": {
+    "topic": "Computer – Network Protocols",
+    "correct": "✅ ശരിയുത്തരം: (C) ഡൈനാമിക്  ഹോസ്റ്റ് കോൺഫിഗറേഷൻ പ്രോട്ടോകോൾ\n• DHCP = Dynamic Host Configuration Protocol.\n• Network-ൽ ചേരുന്ന computer-നു തനിയെ IP വിലാസം നൽകുന്നു.\n• ഓരോന്നിലും കൈകൊണ്ടു വിലാസം നൽകേണ്ടതില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DHCP = Automatic IP\n• ⭐ PSC ആവർത്തനം: Computer തിരിച്ചറിയുന്നത് IP address കൊണ്ടാണെന്ന് 33/2018/OL-ൽ.\n• Protocol-കളും ജോലിയും:\n1. IP – വിലാസം നൽകി data എത്തിക്കുന്നു\n2. DHCP – IP വിലാസം തനിയെ നൽകുന്നു\n3. FTP – file കൈമാറുന്നു\n4. SNMP – network ഉപകരണങ്ങൾ നിരീക്ഷിക്കുന്നു\n5. HTTP – web page എത്തിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഇന്റർനെറ്റ്  പ്രോട്ടോക്കോൾ — വിലാസം ഉപയോഗിച്ചു data എത്തിക്കുന്നു; വിലാസം വിതരണം ചെയ്യുന്നില്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ \"ഐ.പി.\" ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഫയൽ ട്രാൻസ്ഫർ പ്രോട്ടോക്കോൾ — File കൈമാറാനുള്ള protocol.\n• 🪤 PSC Trap: പരിചിതമായ പേര്.\n\n• (D) സിമ്പിൾ നെറ്റ്‌വർക്ക് മാനേജ്മെന്റ് പ്രോട്ടോകോൾ — Network ഉപകരണങ്ങൾ നിരീക്ഷിക്കാനുള്ള protocol.\n• 🪤 PSC Trap: Management എന്ന വാക്ക് വിലാസം നൽകുന്നതെന്നു തോന്നിക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Hotel receptionist' – വരുന്നവർക്കു room നമ്പർ നൽകും; അതാണു DHCP.\n• PSC strategy: \"സ്വയം\", \"automatic\" എന്ന സൂചന = Dynamic. ഓപ്ഷനിൽ Dynamic തിരയൂ."
+  },
+  "056-2025-M-Q45": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (A) (i) ഉം, (ii) ഉം മാത്രം\n• (i) ശരി: WAN കൂടുതൽ പ്രദേശം ഉൾക്കൊള്ളുന്നു.\n• (ii) ശരി: LAN-നു സാധാരണ WAN-നേക്കാൾ വേഗതയുണ്ട്.\n• (iii), (iv) തെറ്റ്: WAN-നു ചെലവു കൂടുതൽ; LAN = Local Area Network.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: LAN – ചെറുത്, വേഗം, ചെലവു കുറവ് | WAN – വലുത്, വേഗം കുറവ്, ചെലവു കൂടുതൽ\n• ⭐ PSC ആവർത്തനം: WAN വലിയ പ്രദേശത്തെന്ന് 47/2024 E-ൽ; LAN-ന്റെ നിർവചനം 102/2025 M-ൽ.\n• LAN-ഉം WAN-ഉം:\n1. പ്രദേശം – LAN ചെറുത്, WAN വലുത്\n2. വേഗം – LAN കൂടുതൽ, WAN കുറവ്\n3. ചെലവ് – LAN കുറവ്, WAN കൂടുതൽ\n4. പൂർണ്ണരൂപം – Local / Wide Area Network",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) (ii) ഉം, (iii) ഉം മാത്രം — (ii) ശരി, പക്ഷേ (iii) തെറ്റ്.\n• 🪤 PSC Trap: ചെലവിന്റെ കാര്യം സംശയമുണ്ടാക്കും.\n\n• (C) (iii) ഉം\n(iv) ഉം മാത്രം — രണ്ടും തെറ്റായ പ്രസ്താവനകൾ.\n• 🪤 PSC Trap: L = Large എന്ന തെറ്റിദ്ധാരണ.\n\n• (D) (i) ഉം (iv) ഉം മാത്രം — (i) ശരി, പക്ഷേ (iv) തെറ്റ്; L = Local.\n• 🪤 PSC Trap: (i) ശരിയെന്ന ഉറപ്പിൽ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അടുത്തുള്ള കട: വേഗം, ചെലവു കുറവ്' – LAN.\n• PSC strategy: (iv) പൂർണ്ണരൂപം തെറ്റെന്ന് ഉടൻ അറിയാം; C, D പോയി. പിന്നെ (iii) മാത്രം നോക്കൂ."
+  },
+  "25-2025-M-Q32": {
+    "topic": "Computer – Network Basics",
+    "correct": "✅ ശരിയുത്തരം: (D) മുകളിൽ പറഞ്ഞ എല്ലാം\n• മൂന്നു കാരണങ്ങളും data ലഭിക്കാതിരിക്കാൻ ഇടയാക്കാം.\n• തെറ്റായ IP ആണെങ്കിൽ മറുപടി ശരിയായ സ്ഥലത്ത് എത്തില്ല.\n• Firewall വരുന്ന data തടയാം; കേടായ cable-ൽ സ്വീകരിക്കുന്ന കമ്പി മാത്രം തകരാറിലാകാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: അയയ്ക്കാം, കിട്ടില്ല → IP + Firewall + Cable പരിശോധിക്കുക\n• ⭐ PSC ആവർത്തനം: Connection പ്രശ്നം കണ്ടെത്താൻ PING എന്ന് 29/2019 E-ൽ; ping 4/2023 M-ലും.\n• പരിശോധിക്കേണ്ട ക്രമം:\n1. Cable ശരിയാണോ\n2. IP ക്രമീകരണം ശരിയാണോ\n3. Firewall തടയുന്നുണ്ടോ\n4. ping ഉപയോഗിച്ചു പരിശോധിക്കുക",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) തെറ്റായ IP കോൺഫിഗറേഷൻ — സാധ്യതയുള്ള കാരണം; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ആദ്യം കാണുന്ന ശരിയായ ഓപ്ഷൻ.\n\n• (B) ഇൻകമിംഗ് ട്രാഫിക് തടയുന്ന ഫയർവാൾ — സാധ്യതയുള്ള കാരണം; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: \"ഇൻകമിംഗ്\" എന്ന വാക്ക് ചോദ്യത്തിനു കൃത്യമായി യോജിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) പിഴവുള്ള നെറ്റ്‌വർക്ക് കേബിൾ — സാധ്യതയുള്ള കാരണം; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: Cable കേടായാൽ അയയ്ക്കാനും പറ്റില്ലെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കത്ത് അയച്ചു, മറുപടി വന്നില്ല' – വിലാസം, കാവൽക്കാരൻ, വഴി: മൂന്നും നോക്കണം.\n• PSC strategy: \"സാധ്യതയുള്ളത്\" എന്നു ചോദിച്ചാൽ രണ്ടെണ്ണം ശരിയെന്നു കണ്ടാലുടൻ \"എല്ലാം\" പരിഗണിക്കൂ."
+  },
+  "146-2024-M-Q29": {
+    "topic": "Computer – Network Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Physical Layer and Data Link Layer\n• WAN പ്രധാനമായി OSI-യിലെ Physical, Data Link layer-കൾ ഉപയോഗിക്കുന്നു.\n• OSI model-ന്റെ ഏറ്റവും താഴത്തെ രണ്ടു layer-കളാണിവ.\n• PPP, Frame Relay എന്നിവ WAN സാങ്കേതികവിദ്യകളാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: WAN = Layer 1 + Layer 2\n• ⭐ PSC ആവർത്തനം: OSI layer-നെക്കുറിച്ച് 152/2024 E-ൽ (encryption – Presentation Layer).\n• OSI layer-കൾ (താഴെ നിന്ന്):\n1. Physical\n2. Data Link\n3. Network\n4. Transport\n5. Session\n6. Presentation\n7. Application",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Application Layer and Presentation Layer — User-നോട് അടുത്ത, മുകളിലെ layer-കൾ.\n• 🪤 PSC Trap: Internet ഉപയോഗം application എന്നു തോന്നും.\n\n• (C) Network Layer and Transport Layer — IP, TCP എന്നിവ പ്രവർത്തിക്കുന്ന layer-കൾ.\n• 🪤 PSC Trap: Network Layer എന്ന പേരിൽ network ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Data Link Layer and Session Layer — Data Link ശരി; Session തെറ്റ്.\n• 🪤 PSC Trap: പകുതി ശരി.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Please Do Not Throw Sausage Pizza Away' – P, D, N, T, S, P, A.\n• PSC strategy: WAN ദൂരെയുള്ളവയെ കമ്പിയും link-ഉം കൊണ്ടു ചേർക്കുന്നു: Physical + Data Link."
+  },
+  "133-2024-M-Q63": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (D) വാൻ (WAN)\n• WAN ആണ് ഏറ്റവും വലിയ network തരം.\n• രാജ്യങ്ങളും ഭൂഖണ്ഡങ്ങളും ഉൾക്കൊള്ളുന്നു.\n• Internet ഏറ്റവും വലിയ WAN ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: P < L < M < W (ചെറുത് → വലുത്)\n• ⭐ PSC ആവർത്തനം: Internet ഒരു WAN ആണെന്ന് 130/2023/OL-ലും 141/2021 M-ലും.\n• വലുപ്പക്രമം:\n1. PAN – ഒരാളുടെ ചുറ്റും; Bluetooth\n2. LAN – മുറി, കെട്ടിടം, campus\n3. MAN – ഒരു നഗരം; cable TV\n4. WAN – രാജ്യങ്ങൾ, ലോകം; Internet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ലാൻ (LAN) — ഒരു കെട്ടിടത്തിൽ ഒതുങ്ങുന്നു.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ പേര്; L = Large എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) മാൻ (MAN) — ഒരു നഗരത്തിൽ ഒതുങ്ങുന്നു.\n• 🪤 PSC Trap: Metropolitan എന്ന വലിയ വാക്ക്.\n\n• (C) പാൻ (PAN) — ഏറ്റവും ചെറിയ network.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'W for World' – ഏറ്റവും വലുത് WAN.\n• PSC strategy: \"ഏറ്റവും വലുത്\" = WAN; \"ഏറ്റവും ചെറുത്\" = PAN. രണ്ടും ഒരുമിച്ചു പഠിക്കൂ."
+  },
+  "108-2024-M-Q26": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (C) Local Area Network\n• പരിമിതമായ ദൂരത്തിലുള്ള computer-കളുടെ കൂട്ടമാണു Local Area Network.\n• നേരിട്ടോ അല്ലാതെയോ ബന്ധിപ്പിക്കാം.\n• കെട്ടിടം, office, lab എന്നിവ ഉദാഹരണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: limited distance = LAN\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 13/2017/OL-ൽ; മലയാളത്തിൽ 102/2025 M-ൽ.\n• വലുപ്പക്രമം:\n1. PAN – ഒരാളുടെ ചുറ്റും; Bluetooth\n2. LAN – മുറി, കെട്ടിടം, campus\n3. MAN – ഒരു നഗരം; cable TV\n4. WAN – രാജ്യങ്ങൾ, ലോകം; Internet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Internet — ലോകം മുഴുവൻ വ്യാപിച്ച network-കളുടെ network.\n• 🪤 PSC Trap: Computer-കളുടെ കൂട്ടം എന്നു കേട്ടാൽ ഓർമ്മ വരും.\n\n• (B) Intranet — ഒരു സ്ഥാപനത്തിന്റെ സ്വകാര്യ network; ദൂരമല്ല അതിന്റെ അടിസ്ഥാനം.\n• 🪤 PSC Trap: Office-നുള്ളിലെ network എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Wide Area Network — വലിയ പ്രദേശം ഉൾക്കൊള്ളുന്നു.\n• 🪤 PSC Trap: Area Network എന്ന അവസാനം ഒന്നു തന്നെ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Limited = Local' – രണ്ടും L.\n• PSC strategy: ദൂരം പറഞ്ഞാൽ PAN / LAN / MAN / WAN; ഉപയോഗിക്കുന്നവരെ പറഞ്ഞാൽ Internet / Intranet."
+  },
+  "97-2024-M-Q60": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (C) MAN\n• Cable TV network MAN-ന് ഉദാഹരണമാണ്.\n• ഒരു നഗരത്തിലെ വീടുകളിലേക്കു cable എത്തിക്കുന്നു.\n• MAN = Metropolitan Area Network.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Cable TV = MAN\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 136/2021 M-ൽ; നഗരം = MAN എന്ന് 94/2026 M, 3/2026 M എന്നിവയിൽ.\n• ഉദാഹരണങ്ങൾ:\n1. PAN – ഒരാളുടെ ചുറ്റും; Bluetooth\n2. LAN – മുറി, കെട്ടിടം, campus\n3. MAN – ഒരു നഗരം; cable TV\n4. WAN – രാജ്യങ്ങൾ, ലോകം; Internet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) LAN — ഒരു കെട്ടിടത്തിൽ മാത്രം.\n• 🪤 PSC Trap: വീട്ടിലെ TV ഓർത്താൽ.\n\n• (B) WAN — രാജ്യങ്ങളോളം വ്യാപിക്കുന്നു.\n• 🪤 PSC Trap: Channel-കൾ രാജ്യം മുഴുവൻ കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) PAN — ഒരാളുടെ ചുറ്റും മാത്രം.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'നാട്ടിലെ cable operator നഗരം മുഴുവൻ വലിക്കും' – MAN.\n• PSC strategy: Channel അല്ല, cable-ന്റെ വ്യാപ്തിയാണു നോക്കേണ്ടത്. Cable TV = MAN."
+  },
+  "138-2023-M-Q61": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (D) WAN\n• Railway reservation system WAN-ന് ഉദാഹരണമാണ്.\n• രാജ്യം മുഴുവനുള്ള station-കളെ ബന്ധിപ്പിക്കുന്നു.\n• എവിടെ നിന്നും ticket ബുക്ക് ചെയ്യാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: രാജ്യവ്യാപകം = WAN\n• ⭐ PSC ആവർത്തനം: WAN വലിയ പ്രദേശത്തെന്ന് 47/2024 E-ൽ; Internet = WAN എന്ന് 130/2023/OL-ൽ.\n• WAN ഉദാഹരണങ്ങൾ:\n1. Internet\n2. Railway reservation\n3. Bank-കളുടെ ATM network",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) PAN — ഒരാളുടെ ചുറ്റും മാത്രം.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.\n\n• (B) MAN — ഒരു നഗരത്തിൽ ഒതുങ്ങുന്നു.\n• 🪤 PSC Trap: Metro train ഓർമ്മ വരും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) LAN — ഒരു കെട്ടിടത്തിൽ ഒതുങ്ങുന്നു.\n• 🪤 PSC Trap: ഒരു counter-ലെ computer-കൾ മാത്രം ഓർത്താൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കാസർകോട്ടു നിന്നു ഡൽഹിക്കു ticket' – അത്ര വലുത് WAN മാത്രം.\n• PSC strategy: Railway, bank ATM, Internet – മൂന്നും WAN. Cable TV മാത്രം MAN."
+  },
+  "36-2023-M-Q63": {
+    "topic": "Computer – Network Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) റേഡിയോ തരംഗം\n• Bluetooth radio തരംഗങ്ങൾ ഉപയോഗിക്കുന്നു.\n• 2.4 GHz band-ലാണു പ്രവർത്തനം.\n• ചെറിയ ദൂരത്തേക്കുള്ള wireless ബന്ധമാണിത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Bluetooth = Radio wave + 2.4 GHz + ചെറിയ ദൂരം\n• ⭐ PSC ആവർത്തനം: Bluetooth ചെറിയ ദൂരത്തിനെന്ന് 130/2023/OL-ൽ; PAN-ന് ഉദാഹരണമെന്ന് 49/2026 M-ൽ.\n• Wireless മാർഗങ്ങൾ:\n1. Bluetooth – radio തരംഗം\n2. Wi-Fi – radio തരംഗം\n3. TV remote – infrared\n4. ഉപഗ്രഹ ആശയവിനിമയം – microwave",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) മൈക്രോ തരംഗം — ഉപഗ്രഹ ആശയവിനിമയം പോലുള്ളവയ്ക്കു പ്രശസ്തം; PSC ഉത്തരം radio തരംഗം.\n• 🪤 PSC Trap: 2.4 GHz microwave oven-ലും ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഇൻഫ്രാറെഡ് തരംഗം — TV remote-ൽ ഉപയോഗിക്കുന്നു; തടസ്സം വന്നാൽ പ്രവർത്തിക്കില്ല.\n• 🪤 PSC Trap: പഴയ phone-കളിൽ infrared ഉണ്ടായിരുന്നതിനാൽ.\n\n• (D) വൈ-ഫൈ — Wi-Fi ഒരു തരംഗമല്ല, ഒരു wireless സാങ്കേതികവിദ്യയാണ്.\n• 🪤 PSC Trap: Bluetooth-നൊപ്പം കേൾക്കുന്ന പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Bluetooth speaker-ൽ radio കേൾക്കാം' – Radio wave.\n• PSC strategy: Bluetooth pocket-ൽ ഇരുന്നാലും പ്രവർത്തിക്കും; infrared പറ്റില്ല. ഇത് ഓർത്താൽ B പോകും."
+  },
+  "4-2023-M-Q45": {
+    "topic": "Computer – Network Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) To test a device on network\n• ping network-ലെ ഒരു ഉപകരണം പ്രതികരിക്കുന്നുണ്ടോ എന്നു പരിശോധിക്കുന്നു.\n• ഒരു ചെറിയ സന്ദേശം അയച്ചു മറുപടി കാത്തിരിക്കുന്നു.\n• മറുപടി വരാൻ എടുത്ത സമയവും കാണിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ping = \"അവിടെ ഉണ്ടോ?\"\n• ⭐ PSC ആവർത്തനം: PING connection പ്രശ്നം കണ്ടെത്താനെന്ന് 29/2019 E-ൽ.\n• Network command-കൾ:\n1. ping – ഉപകരണം പ്രതികരിക്കുന്നുണ്ടോ\n2. ipconfig – സ്വന്തം IP വിവരം (Windows)\n3. tracert – data പോകുന്ന വഴി (Windows)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) To test a hard disk fault — Hard disk പരിശോധിക്കാൻ മറ്റു utility-കളാണ് ഉപയോഗിക്കുന്നത്.\n• 🪤 PSC Trap: test എന്ന വാക്കുള്ളതിനാൽ.\n\n• (B) To test a bug in application — Program-ലെ bug കണ്ടെത്തുന്നതു debugging.\n• 🪤 PSC Trap: Test, bug എന്നിവ ഒരുമിച്ചു കേൾക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) None of the above — ശരിയായ ഉത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Ping-Pong' – പന്ത് അയയ്ക്കും, തിരികെ വരും.\n• PSC strategy: ping = network. മൂന്നു ഓപ്ഷനിലും test ഉണ്ട്; network എന്ന വാക്കാണു മാർക്ക്."
+  },
+  "84-2022-M-Q39": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (B) ലോക്കൽ ഏരിയാ നെറ്റ്വർക്ക് (LAN)\n• ഒരു മുറിക്കുള്ളിലെ computer-കളുടെ network LAN ആണ്.\n• LAN = Local Area Network.\n• Computer lab ഇതിനു നല്ല ഉദാഹരണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: മുറി / കെട്ടിടം = LAN\n• ⭐ PSC ആവർത്തനം: School lab = LAN എന്ന് 135/2026/OL-ൽ; കെട്ടിടം = LAN എന്ന് 135/2021 M-ൽ.\n• വലുപ്പക്രമം:\n1. PAN – ഒരാളുടെ ചുറ്റും; Bluetooth\n2. LAN – മുറി, കെട്ടിടം, campus\n3. MAN – ഒരു നഗരം; cable TV\n4. WAN – രാജ്യങ്ങൾ, ലോകം; Internet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) മെട്രോപൊളിറ്റൻ ഏരിയാ നെറ്റ്വർക്ക് (MAN) — ഒരു നഗരം ഉൾക്കൊള്ളുന്നു.\n• 🪤 PSC Trap: ആദ്യം കാണുന്ന നീണ്ട പേര്.\n\n• (C) വൈഡ് ഏരിയാ നെറ്റ്വർക്ക് (WAN) — രാജ്യങ്ങളോളം വ്യാപിക്കുന്നു.\n• 🪤 PSC Trap: ഏറ്റവും പ്രശസ്തമായ network തരം.\n\n• (D) ഇവയൊന്നുമല്ല — ശരിയായ ഉത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: ഒരു മുറി ചെറുതായതിനാൽ PAN തിരയും; അതു കാണാഞ്ഞാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഒരു മുറി, ഒരു LAN.'\n• PSC strategy: ഒരു മുറിയിലെ computer-കൾ = LAN; ഒരാളുടെ ഉപകരണങ്ങൾ = PAN. ഈ വ്യത്യാസം ഓർത്തിരുന്നാൽ മാർക്ക് ഉറപ്പ്."
+  },
+  "80-2022-M-Q38": {
+    "topic": "Computer – Network Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) ബാൻഡ് വിഡ്ത്\n• Bandwidth = നിശ്ചിത സമയത്തു കൈമാറാവുന്ന പരമാവധി data.\n• bps (bits per second) എന്ന unit-ൽ അളക്കുന്നു.\n• Bandwidth കൂടിയാൽ കൂടുതൽ data കടന്നുപോകും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Bandwidth = Data / Second (പരമാവധി)\n• ⭐ PSC ആവർത്തനം: 5G-യുടെ data വേഗം Gbps-ൽ 41/2024 E-ൽ.\n• Unit-കൾ:\n1. bps – bits per second\n2. Kbps – ആയിരം bps\n3. Mbps – പത്തു ലക്ഷം bps\n4. Gbps – നൂറു കോടി bps",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഫ്രീക്വൻസി — ഒരു second-ലെ തരംഗങ്ങളുടെ എണ്ണം; unit Hertz.\n• 🪤 PSC Trap: Signal-മായി ബന്ധമുള്ള വാക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഡാറ്റ കമ്മ്യൂണിക്കേഷൻ — Data കൈമാറുന്ന പ്രക്രിയ; അളവല്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ കൈമാറ്റം എന്ന വാക്ക്.\n\n• (D) ഡാറ്റ ടൈപ്പ് — Integer, String പോലുള്ള data-യുടെ തരം.\n• 🪤 PSC Trap: Data എന്ന വാക്കുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Road-ന്റെ വീതി (width) കൂടിയാൽ കൂടുതൽ വണ്ടി' – Bandwidth.\n• PSC strategy: \"പരമാവധി അളവ്\" + \"നിശ്ചിത സമയം\" = Bandwidth. Guaranteed mark!"
+  },
+  "136-2021-M-Q44": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (B) മെട്രോ പൊളിറ്റൻ ഏരിയ നെറ്റ്വർക്ക്\n• Cable TV ശൃംഖല MAN-ന് ഉദാഹരണമാണ്.\n• ഒരു നഗരപ്രദേശം മുഴുവൻ cable വഴി ബന്ധിപ്പിക്കുന്നു.\n• LAN-നേക്കാൾ വലുത്, WAN-നേക്കാൾ ചെറുത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Cable TV = Metropolitan Area Network\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 97/2024 M-ൽ; നഗരം = MAN എന്ന് 94/2026 M-ൽ.\n• ഉദാഹരണങ്ങൾ:\n1. PAN – ഒരാളുടെ ചുറ്റും; Bluetooth\n2. LAN – മുറി, കെട്ടിടം, campus\n3. MAN – ഒരു നഗരം; cable TV\n4. WAN – രാജ്യങ്ങൾ, ലോകം; Internet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ലോക്കൽ ഏരിയ നെറ്റ്വർക്ക് — ഒരു കെട്ടിടത്തിൽ മാത്രം.\n• 🪤 PSC Trap: \"Local cable\" എന്ന നാട്ടുപ്രയോഗം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) വൈഡ് ഏരിയ നെറ്റ്വർക്ക് — രാജ്യങ്ങളോളം വ്യാപിക്കുന്നു.\n• 🪤 PSC Trap: Channel-കൾ രാജ്യം മുഴുവൻ കാണുന്നതിനാൽ.\n\n• (D) പീർ ടു പീർ നെറ്റ്വർക്ക് — Server ഇല്ലാതെ computer-കൾ നേരിട്ടു പങ്കിടുന്ന രീതി; വലുപ്പത്തിന്റെ തരമല്ല.\n• 🪤 PSC Trap: പുതുമയുള്ള പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'City Cable, City = Metro.'\n• PSC strategy: രണ്ടു തവണ വന്ന ചോദ്യം. Cable TV–MAN ജോഡി ഓർത്താൽ ഒരിക്കലും miss ആകില്ല."
+  },
+  "135-2021-M-Q32": {
+    "topic": "Computer – Types of Networks",
+    "correct": "✅ ശരിയുത്തരം: (B) LAN\n• കെട്ടിടത്തിന്റെയോ office-ന്റെയോ ഉള്ളിലെ network LAN ആണ്.\n• LAN = Local Area Network.\n• Cable വഴിയോ Wi-Fi വഴിയോ ബന്ധിപ്പിക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: കെട്ടിടം / Office = LAN\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 93/2026 M, 102/2025 M, 84/2022 M എന്നിവയിൽ.\n• വലുപ്പക്രമം:\n1. PAN – ഒരാളുടെ ചുറ്റും; Bluetooth\n2. LAN – മുറി, കെട്ടിടം, campus\n3. MAN – ഒരു നഗരം; cable TV\n4. WAN – രാജ്യങ്ങൾ, ലോകം; Internet",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) PAN — ഒരാളുടെ ചുറ്റുമുള്ള ഉപകരണങ്ങൾ മാത്രം.\n• 🪤 PSC Trap: ചെറിയ network എന്നു കണ്ടാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) WAN — രാജ്യങ്ങളോളം വ്യാപിക്കുന്നു.\n• 🪤 PSC Trap: പ്രശസ്തമായ പേര്.\n\n• (D) MAN — ഒരു നഗരം ഉൾക്കൊള്ളുന്നു.\n• 🪤 PSC Trap: പല office-കൾ നഗരത്തിലുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Office-ലെ LAN' – L for ഒരേ Location.\n• PSC strategy: PSC ഏറ്റവും കൂടുതൽ ചോദിക്കുന്ന network തരം LAN ആണ്. കെട്ടിടം, office കണ്ടാൽ LAN."
+  },
+  "110-2021-M-Q60": {
+    "topic": "Computer – Network Basics",
+    "correct": "✅ ശരിയുത്തരം: (C) 12\n• MAC address-ൽ 12 hexadecimal അക്കങ്ങളുണ്ട്.\n• ആകെ 48 bits; ഓരോ അക്കത്തിനും 4 bits.\n• ഉദാഹരണം: 00:1A:2B:3C:4D:5E.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: 12 അക്കം × 4 bits = 48 bits\n• ⭐ PSC ആവർത്തനം: IP address കൊണ്ടു computer തിരിച്ചറിയുന്നെന്ന് 33/2018/OL-ൽ.\n• വിലാസങ്ങളും വലുപ്പവും:\n1. MAC address – 48 bits\n2. IPv4 address – 32 bits\n3. IPv6 address – 128 bits",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 8 — 32 bits മാത്രം; അത് IPv4-ന്റെ വലുപ്പം.\n• 🪤 PSC Trap: 8 bits = 1 byte എന്ന ഓർമ്മ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) 10 — 40 bits; MAC address-നു യോജിക്കില്ല.\n• 🪤 PSC Trap: Mobile നമ്പറിലെ 10 അക്കം.\n\n• (D) 14 — 56 bits; MAC address-നു യോജിക്കില്ല.\n• 🪤 PSC Trap: 12-നോട് അടുത്ത സംഖ്യ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഒരു ഡസൻ MAC' – 12 അക്കം.\n• PSC strategy: രണ്ടു വീതമുള്ള ആറു ജോഡി: 6 × 2 = 12. ഉദാഹരണം ഒന്ന് എഴുതി നോക്കിയാൽ മതി."
   }
 }
