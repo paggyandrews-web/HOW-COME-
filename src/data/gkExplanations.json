@@ -17400,5 +17400,166 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Windows = Proprietary | Linux = Free\n• ⭐ PSC ആവർത്തനം: GIMP free and open source ആണെന്ന് 77/2021 E-ൽ; അവിടെ FOSS അല്ലാത്തത് MS Office.\n• Free-യും Proprietary-യും:\n1. Free / Open source – Linux, Firefox, GIMP, MySQL, Apache\n2. Proprietary – Windows, MS Office, Photoshop",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) MySQL — Free software ആയി ലഭിക്കുന്ന database management system.\n• 🪤 PSC Trap: Oracle കമ്പനിയുടെ കീഴിലായതിനാൽ proprietary എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) GIMP — Free software ആയ image editor.\n• 🪤 PSC Trap: Photoshop-ഉമായി മാറിപ്പോകും.\n\n• (D) Apache — Free software ആയ web server.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്ത പേര്.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Window-യ്ക്കു വില കൊടുക്കണം, Linux-നു വേണ്ട.'\n• PSC strategy: Microsoft-ന്റെ Windows, MS Office എന്നിവ കണ്ടാൽ proprietary. \"അല്ലാത്തത്\" എന്ന വാക്കു മറക്കരുത്."
+  },
+  "82-2026-M-Q81": {
+    "topic": "Computer – Operating System Functions",
+    "correct": "✅ ശരിയുത്തരം: (C) All of the above statements (I, II and III)\n• I ശരി: Computer പ്രവർത്തിക്കുമ്പോഴെല്ലാം operating system RAM-ൽ ഉണ്ടാകണം.\n• II ശരി: CPU, memory, file, device എന്നീ വിഭവങ്ങൾ നിയന്ത്രിക്കുന്നു.\n• III ശരി: Unix ഒരു operating system ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: OS = RAM-ൽ ഇരുന്നു computer ഭരിക്കുന്നയാൾ\n• ⭐ PSC ആവർത്തനം: OS എല്ലാ വിഭവങ്ങളും നിയന്ത്രിക്കുന്നെന്ന് 132/2025 M-ൽ; shutdown വരെ memory-ൽ വസിക്കുന്നെന്ന് 135/2024 M-ൽ.\n• Operating system-ന്റെ ജോലികൾ:\n1. Process management – program-കളുടെ ക്രമം നിശ്ചയിക്കൽ\n2. Memory management – RAM പങ്കിട്ടു നൽകൽ\n3. File management – file-കൾ സൂക്ഷിക്കൽ, കണ്ടെത്തൽ\n4. Device management – input / output ഉപകരണങ്ങൾ നിയന്ത്രിക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Only I and II — I, II ശരി; പക്ഷേ III-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: Unix പരിചയമില്ലാത്തവർ III ഒഴിവാക്കും.\n\n• (B) Only II and III — II, III ശരി; പക്ഷേ I-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: OS hard disk-ൽ ആണല്ലോ എന്നു കരുതി I തെറ്റെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Only I and III — I, III ശരി; പക്ഷേ II-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: \"all other resources\" എന്ന കടുത്ത പ്രയോഗം സംശയമുണ്ടാക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Hard disk OS-ന്റെ വീട്, RAM അതിന്റെ office' – ജോലിസമയത്ത് office-ൽ തന്നെ.\n• PSC strategy: OS സൂക്ഷിക്കുന്നതു hard disk-ൽ, പ്രവർത്തിക്കുന്നതു RAM-ൽ. ഈ വ്യത്യാസം ഓർത്തിരുന്നാൽ I ഉറപ്പ്."
+  },
+  "069-2026-M-Q62": {
+    "topic": "Computer – Operating System Functions",
+    "correct": "✅ ശരിയുത്തരം: (C) ഓപ്പറേറ്റിംഗ് സിസ്റ്റം\n• User-നും hardware-നും ഇടയിലെ interface ആണ് operating system.\n• User-ന്റെ നിർദ്ദേശങ്ങൾ hardware-ൽ എത്തിക്കുന്നു.\n• ഉദാഹരണം: Windows, Linux, Mac OS.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: User ↔ Operating System ↔ Hardware\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 23/2025/OL-ലും 116/2024 M-ലും.\n• ഓരോ software-ഉം ജോലിയും:\n1. Operating system – user-നും hardware-നും ഇടയിലെ പാലം\n2. Spreadsheet – കണക്കും പട്ടികയും\n3. Presentation – slide show\n4. Image editor – ചിത്രം തിരുത്തൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) സ്പ്രെഡ്ഷീറ്റ് സോഫ്റ്റ്‌വെയർ — കണക്കും പട്ടികയും തയ്യാറാക്കാനുള്ള application software.\n• 🪤 PSC Trap: പരിചിതമായ പേര്.\n\n• (B) പ്രസന്റേഷൻ സോഫ്റ്റ്‌വെയർ — Slide show തയ്യാറാക്കാനുള്ള application software.\n• 🪤 PSC Trap: Screen-ൽ കാണിക്കുന്നതിനാൽ interface എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഇമേജ് എഡിറ്റിംഗ് സോഫ്റ്റ്‌വെയർ — ചിത്രങ്ങൾ തിരുത്താനുള്ള application software; ഉദാഹരണം GIMP.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'OS ഒരു പരിഭാഷകൻ' – user പറയുന്നതു hardware-നു മനസ്സിലാക്കിക്കൊടുക്കും.\n• PSC strategy: മൂന്നു ഓപ്ഷനും application software; ഒന്നു മാത്രം system software. ഒറ്റപ്പെട്ടതാണ് ഉത്തരം."
+  },
+  "132-2025-M-Q13": {
+    "topic": "Computer – Operating System Functions",
+    "correct": "✅ ശരിയുത്തരം: (D) All of the above (i, ii and iii)\n• i ശരി: Computer-ന്റെ എല്ലാ വിഭവങ്ങളും OS നിയന്ത്രിക്കുന്നു.\n• ii ശരി: User-ന് interface നൽകുന്നു.\n• iii ശരി: പല program-കൾ ഉള്ളപ്പോൾ ക്രമം നിശ്ചയിക്കുന്നത് OS ആണ്; ഇതാണു scheduling.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: OS = Resource manager + Interface + Scheduler\n• ⭐ PSC ആവർത്തനം: Resource നിയന്ത്രണം 82/2026 M-ൽ; process scheduling 48/2026 E, 61/2022 M എന്നിവയിൽ.\n• Operating system-ന്റെ ജോലികൾ:\n1. Process management – program-കളുടെ ക്രമം നിശ്ചയിക്കൽ\n2. Memory management – RAM പങ്കിട്ടു നൽകൽ\n3. File management – file-കൾ സൂക്ഷിക്കൽ, കണ്ടെത്തൽ\n4. Device management – input / output ഉപകരണങ്ങൾ നിയന്ത്രിക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Only ii — ii ശരി; പക്ഷേ i, iii എന്നിവയും ശരിയാണ്.\n• 🪤 PSC Trap: Interface എന്ന ഒറ്റ നിർവ്വചനം മാത്രം പഠിച്ചവർക്ക്.\n\n• (B) Only i and ii — i, ii ശരി; പക്ഷേ iii-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: ക്രമം user നിശ്ചയിക്കുന്നെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Only ii and iii — ii, iii ശരി; പക്ഷേ i-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: \"all\" എന്ന വാക്ക് i-യെ സംശയിപ്പിക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'OS ഒരു traffic police' – ആരാദ്യം പോകണമെന്നു തീരുമാനിക്കും.\n• PSC strategy: മൂന്നു പ്രസ്താവനയും OS-ന്റെ അടിസ്ഥാന ജോലികളാണ്. തെറ്റായ ഒരെണ്ണം ചൂണ്ടിക്കാണിക്കാൻ കഴിയുന്നില്ലെങ്കിൽ All of the above."
+  },
+  "132-2025-M-Q15": {
+    "topic": "Computer – Windows Basics",
+    "correct": "✅ ശരിയുത്തരം: (B) Windows 95\n• Start Menu ആദ്യമായി വന്നതു Windows 95-ൽ.\n• Windows 95 പുറത്തിറങ്ങിയത് 1995-ൽ.\n• Program-കൾ തുറക്കാനുള്ള പ്രധാന വഴിയാണു Start Menu.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: 95 = Start Menu-വിന്റെ Start\n• ⭐ PSC ആവർത്തനം: Start button-നെക്കുറിച്ച് 27/2019 E-ൽ; taskbar-ലെ start button 18/2017/OL-ൽ.\n• Windows പതിപ്പുകളുടെ ക്രമം:\n1. Windows 95\n2. Windows 98\n3. Windows XP\n4. Windows 7\n5. Windows 8\n6. Windows 10",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Windows 8 — Start Menu-വിനു പകരം Start screen കൊണ്ടുവന്ന പതിപ്പ്.\n• 🪤 PSC Trap: Start screen ചർച്ചയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Windows 7 — Start Menu ഇതിനു മുൻപേ ഉണ്ടായിരുന്നു.\n• 🪤 PSC Trap: ഏറെ ഉപയോഗിച്ച പതിപ്പ്.\n\n• (D) Windows XP — 2001-ൽ വന്നു; Start Menu പുതുക്കിയ രൂപത്തിൽ മാത്രം.\n• 🪤 PSC Trap: പച്ച Start button പലരുടെയും ഓർമ്മയിലുണ്ട്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '95-ൽ Start ചെയ്തു' – Start Menu.\n• PSC strategy: \"ആദ്യമായി\" എന്നു ചോദിച്ചാൽ ഓപ്ഷനുകളിലെ ഏറ്റവും പഴയ പതിപ്പ് ആദ്യം പരിശോധിക്കൂ."
+  },
+  "072-2025-M-Q42": {
+    "topic": "Computer – Operating System Examples",
+    "correct": "✅ ശരിയുത്തരം: (B) ലിനക്സ്\n• Linux ഒരു open source operating system ആണ്.\n• Source code ആർക്കും കാണാം, മാറ്റാം, പങ്കിടാം.\n• Linux kernel തയ്യാറാക്കിയത് Linus Torvalds.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Linux = Open source | Windows, iOS = Proprietary\n• ⭐ PSC ആവർത്തനം: Linux free and open source ആണെന്ന് 100/2025 E-ൽ; Android proprietary അല്ലെന്ന് 77/2021 E-ൽ.\n• Operating system-ഉം ഉടമസ്ഥതയും:\n1. Microsoft – Windows, MS DOS\n2. Apple – Mac OS, iOS\n3. Google – Android\n4. Open source – Linux (Ubuntu, Fedora, BOSS)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഐഒഎസ് — Apple-ന്റെ proprietary mobile operating system.\n• 🪤 PSC Trap: Mobile-ൽ സൗജന്യമായി കിട്ടുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) MS ഡോസ് — Microsoft-ന്റെ command അടിസ്ഥാനമാക്കിയ പഴയ operating system.\n• 🪤 PSC Trap: പഴയതായതിനാൽ free എന്നു തോന്നും.\n\n• (D) വിൻഡോസ് — Microsoft-ന്റെ proprietary operating system.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Linux-ലെ L = Liberty' – സ്വാതന്ത്ര്യമുള്ള OS.\n• PSC strategy: Apple, Microsoft എന്നീ പേരുകൾ വന്നാൽ proprietary. Linux ബാക്കി – Guaranteed mark!"
+  },
+  "140-2024-M-Q63": {
+    "topic": "Computer – Operating System Examples",
+    "correct": "✅ ശരിയുത്തരം: (B) മാക്\n• ഇവയെല്ലാം Mac OS X-ന്റെ ആദ്യകാല പതിപ്പുകളാണ്.\n• Mac നിർമ്മിച്ചത് Apple.\n• ആദ്യ പതിപ്പുകൾക്കു വലിയ പൂച്ചവർഗ്ഗ മൃഗങ്ങളുടെ പേരാണു നൽകിയത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: പുലിവർഗ്ഗം = Mac | മധുരപലഹാരം = Android\n• ⭐ PSC ആവർത്തനം: Mac OS Apple-ന്റേതെന്ന് 108/2024 M-ൽ; Android പതിപ്പുകൾ 63/2019 E-ൽ; Ubuntu പേരുകൾ 47/2023 E-ൽ.\n• Mac OS X പതിപ്പുകൾ:\n1. 10.0 – Cheetah\n2. 10.1 – Puma\n3. 10.2 – Jaguar\n4. 10.3 – Panther",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) വിൻഡോസ് — പതിപ്പുകൾക്കു 95, 98, XP, 7, 10 തുടങ്ങിയ പേരുകൾ.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ operating system.\n\n• (C) ലിനക്സ് — പതിപ്പുകൾ distribution അനുസരിച്ചു മാറും; Ubuntu-വിൽ Focal Fossa പോലുള്ള പേരുകൾ.\n• 🪤 PSC Trap: Ubuntu-വിനും മൃഗങ്ങളുടെ പേരുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ആൻഡ്രോയിഡ് — ആദ്യകാല പതിപ്പുകൾക്കു മധുരപലഹാരങ്ങളുടെ പേര്; Kitkat, Oreo, Donut.\n• 🪤 PSC Trap: പേരിട്ട പതിപ്പുകൾ എന്നു കേട്ടാൽ Android ഓർമ്മ വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Mac കാട്ടിലെ പുലികൾ' – Cheetah, Puma, Jaguar, Panther.\n• PSC strategy: പേരുകളുടെ കൂട്ടം നോക്കൂ: പുലിവർഗ്ഗം Mac, പലഹാരം Android, രണ്ടു വാക്കുള്ള മൃഗപ്പേര് Ubuntu."
+  },
+  "135-2024-M-Q59": {
+    "topic": "Computer – Operating System Functions",
+    "correct": "✅ ശരിയുത്തരം: (B) i ഉം ii ഉം മാത്രം\n• i ശരി: Hard disk-ൽ നിന്നു load ചെയ്യുന്ന ആദ്യത്തെ പ്രധാന program ആണ് OS.\n• ii ശരി: Shut down വരെ memory-ൽ തുടരുന്നു.\n• iii തെറ്റ്: നിർദ്ദിഷ്ട ജോലിക്കുള്ളത് application software ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: OS = ആദ്യം വരും, അവസാനം പോകും\n• ⭐ PSC ആവർത്തനം: OS RAM-ൽ വസിക്കണമെന്ന് 82/2026 M-ൽ; നിർദ്ദിഷ്ട ജോലിക്കുള്ളത് application software എന്ന് 109/2024 M-ൽ.\n• OS-ഉം Application-ഉം:\n1. OS – computer മുഴുവൻ നിയന്ത്രിക്കുന്നു\n2. Application – ഒരു നിശ്ചിത ജോലി ചെയ്യുന്നു\n3. OS – shutdown വരെ memory-ൽ\n4. Application – അടയ്ക്കുമ്പോൾ memory വിടുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) i മാത്രം — i ശരി; പക്ഷേ ii-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: ആദ്യ പ്രസ്താവന ശരിയെന്നു കണ്ടു നിർത്തും.\n\n• (C) ii ഉം iii ഉം മാത്രം — ii ശരി, പക്ഷേ iii application software-ന്റെ നിർവ്വചനമാണ്.\n• 🪤 PSC Trap: iii കേൾക്കാൻ ശരിയെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ii മാത്രം — ii ശരി; പക്ഷേ i-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: ROM-ലെ program ആദ്യം പ്രവർത്തിക്കുന്നതിനാൽ i സംശയിക്കും; ചോദ്യം hard disk-നെക്കുറിച്ചാണ്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'OS ഒരു കടയുടമ' – ആദ്യം വന്നു തുറക്കും, അവസാനം പൂട്ടി പോകും.\n• PSC strategy: \"നിർദ്ദിഷ്ട ജോലി\" എന്നു കണ്ടാൽ application software. iii പോയാൽ C പോയി."
+  },
+  "117-2024-M-Q60": {
+    "topic": "Computer – Operating System Examples",
+    "correct": "✅ ശരിയുത്തരം: (B) മായ OS\n• Maya OS – ഇന്ത്യൻ പ്രതിരോധ മന്ത്രാലയത്തിനു വേണ്ടിയുള്ള operating system.\n• Ubuntu അടിസ്ഥാനമാക്കിയാണു നിർമ്മിച്ചത്.\n• DRDO, C-DAC, NIC എന്നിവ ചേർന്നു വികസിപ്പിച്ചു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: പ്രതിരോധം = Maya OS | പൊതു ഉപയോഗം = BOSS\n• ⭐ PSC ആവർത്തനം: C-DAC-ന്റെ BOSS 100/2021 M-ലും 100/2025 E-ലും.\n• ഇന്ത്യയിൽ വികസിപ്പിച്ച operating system-കൾ:\n1. Maya OS – പ്രതിരോധ മന്ത്രാലയം\n2. BOSS – Bharat Operating System Solutions; C-DAC",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) അഗ്നി OS — അഗ്നി ഇന്ത്യയുടെ missile പരമ്പരയുടെ പേരാണ്.\n• 🪤 PSC Trap: പ്രതിരോധവുമായി ബന്ധമുള്ള പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) C-DAC OS — C-DAC ഒരു സ്ഥാപനമാണ്; ഈ OS വികസിപ്പിക്കാൻ പങ്കാളിയായി.\n• 🪤 PSC Trap: വികസിപ്പിച്ചവരുടെ പേരു തന്നെ ഓപ്ഷനായി.\n\n• (D) ഡിഫന്റ് OS — ഉത്തരമായ OS-ന്റെ പേര് ഇതല്ല.\n• 🪤 PSC Trap: Defence എന്ന വാക്കിനോടുള്ള സാമ്യം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'മായ കാട്ടി hacker-മാരെ പറ്റിക്കും' – Maya OS.\n• PSC strategy: പ്രതിരോധ മന്ത്രാലയം എന്നു കണ്ടാൽ Maya; C-DAC, open source എന്നു കണ്ടാൽ BOSS."
+  },
+  "116-2024-M-Q15": {
+    "topic": "Computer – Operating System Functions",
+    "correct": "✅ ശരിയുത്തരം: (B) Execution of arithmetic operation\n• Arithmetic operation ചെയ്യുന്നത് CPU-വിലെ ALU ആണ്.\n• ALU = Arithmetic Logic Unit; അതു hardware ആണ്.\n• ബാക്കി മൂന്നും operating system-ന്റെ ജോലികളാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: കണക്ക് = ALU | നിയന്ത്രണം = OS\n• ⭐ PSC ആവർത്തനം: OS-ന്റെ ജോലി അല്ലാത്തതു ചോദിച്ചവ: 38/2023 M, 6/2023/OL, 140/2023/OL.\n• Operating system-ന്റെ ജോലികൾ:\n1. Process management – program-കളുടെ ക്രമം നിശ്ചയിക്കൽ\n2. Memory management – RAM പങ്കിട്ടു നൽകൽ\n3. File management – file-കൾ സൂക്ഷിക്കൽ, കണ്ടെത്തൽ\n4. Device management – input / output ഉപകരണങ്ങൾ നിയന്ത്രിക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Manages storage devices — Hard disk പോലുള്ള storage ഉപകരണങ്ങൾ നിയന്ത്രിക്കുന്നത് OS ആണ്.\n• 🪤 PSC Trap: Storage hardware ആയതിനാൽ.\n\n• (C) Process input / output requests — Keyboard, printer എന്നിവയുടെ അപേക്ഷകൾ കൈകാര്യം ചെയ്യുന്നത് OS ആണ്.\n• 🪤 PSC Trap: Input / output hardware-ന്റെ ജോലിയെന്നു തോന്നും.\n\n• (D) Error detecting aids — പിശകുകൾ കണ്ടെത്തി അറിയിക്കാൻ OS സഹായിക്കുന്നു.\n• 🪤 PSC Trap: Error കണ്ടെത്തുന്നതു compiler മാത്രമെന്നു കരുതും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'OS മാനേജർ, ALU കണക്കപ്പിള്ള.'\n• PSC strategy: Arithmetic എന്ന വാക്കു കണ്ടാൽ ALU. \"not\" ഉള്ള ചോദ്യത്തിൽ അതു തന്നെ ഉത്തരം."
+  },
+  "114-2024-M-Q82": {
+    "topic": "Computer – Linux Commands",
+    "correct": "✅ ശരിയുത്തരം: (C) pwd\n• pwd = Print Working Directory.\n• ഇപ്പോൾ നിൽക്കുന്ന directory-യുടെ മുഴുവൻ path കാണിക്കുന്നു.\n• Linux-ലെ അടിസ്ഥാന command ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: P–Print | W–Working | D–Directory\n• ⭐ PSC ആവർത്തനം: Linux command chmod 135/2023 M-ൽ; who -b 182/2026/OL-ൽ.\n• Linux command-കൾ:\n1. pwd – ഇപ്പോഴത്തെ directory കാണിക്കുന്നു\n2. cd – directory മാറുന്നു\n3. ls – file-കളുടെ പട്ടിക\n4. mkdir – പുതിയ directory\n5. chmod – file permission മാറ്റുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) cd — Change Directory; മറ്റൊരു directory-യിലേക്കു മാറാൻ.\n• 🪤 PSC Trap: Directory-യുമായി ബന്ധമുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) home — User-ന്റെ സ്വന്തം directory-യുടെ പേര്; ഇതിനുള്ള command അല്ല.\n• 🪤 PSC Trap: ഇപ്പോഴുള്ള സ്ഥലം എന്നു തോന്നും.\n\n• (D) dir — Directory-യിലെ file-കളുടെ പട്ടിക കാണിക്കുന്നു; Windows / DOS-ൽ പരിചിതം.\n• 🪤 PSC Trap: Directory എന്നതിന്റെ ചുരുക്കം പോലെ തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Password അല്ല, Print Working Directory!'\n• PSC strategy: \"display\" = Print, \"current working directory\" = WD. ചോദ്യത്തിൽ തന്നെ ഉത്തരത്തിന്റെ അക്ഷരങ്ങളുണ്ട്."
+  },
+  "108-2024-M-Q15": {
+    "topic": "Computer – Operating System Examples",
+    "correct": "✅ ശരിയുത്തരം: (C) Mac OS\n• Mac OS വികസിപ്പിച്ചത് Apple.\n• Apple-ന്റെ Macintosh computer-കളിൽ ഉപയോഗിക്കുന്നു.\n• Apple-ന്റെ phone-ലെ operating system iOS ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Apple = Mac OS (computer) + iOS (phone)\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 52/2024 M-ൽ; Mac പതിപ്പുകൾ 140/2024 M-ൽ.\n• Operating system-ഉം ഉടമസ്ഥതയും:\n1. Microsoft – Windows, MS DOS\n2. Apple – Mac OS, iOS\n3. Google – Android\n4. Open source – Linux (Ubuntu, Fedora, BOSS)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Linux — Open source operating system; Apple-ന്റേതല്ല.\n• 🪤 PSC Trap: Mac പോലെ Unix ശൈലിയിലുള്ളതിനാൽ.\n\n• (B) Window — Microsoft-ന്റെ operating system.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) DOS — Disk Operating System; Microsoft-ന്റെ MS DOS പ്രശസ്തം.\n• 🪤 PSC Trap: പേരിൽ OS ഉള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Apple കഴിക്കാൻ Mac വരും' – Apple–Mac.\n• PSC strategy: കമ്പനിയും OS-ഉം ജോഡിയായി പഠിക്കൂ: Microsoft–Windows, Apple–Mac OS, Google–Android."
+  },
+  "52-2024-M-Q59": {
+    "topic": "Computer – Operating System Examples",
+    "correct": "✅ ശരിയുത്തരം: (C) MacOSX\n• MacOSX Apple computer-കളുടെ operating system ആണ്.\n• X എന്നതു റോമൻ സംഖ്യ 10 ആണ്.\n• ഇപ്പോൾ macOS എന്ന പേരിൽ അറിയപ്പെടുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Apple computer = Mac OS X\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 108/2024 M-ൽ; Mac പതിപ്പുകളുടെ പേരുകൾ 140/2024 M-ൽ.\n• Operating system-ഉം ഉടമസ്ഥതയും:\n1. Microsoft – Windows, MS DOS\n2. Apple – Mac OS, iOS\n3. Google – Android\n4. Open source – Linux (Ubuntu, Fedora, BOSS)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) UNIX — AT&T Bell Labs-ൽ പിറന്ന operating system.\n• 🪤 PSC Trap: Mac OS X Unix ശൈലിയിലുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) BSD — Berkeley-യിൽ വികസിപ്പിച്ച Unix പതിപ്പ്.\n• 🪤 PSC Trap: അപരിചിതമായ ചുരുക്കപ്പേര്.\n\n• (D) UBUNTU — Linux അടിസ്ഥാനമാക്കിയ open source operating system.\n• 🪤 PSC Trap: ഏറെ ഉപയോഗിക്കുന്ന പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Mac-Apple' – McIntosh ഒരുതരം apple-ന്റെ പേരു കൂടിയാണ്.\n• PSC strategy: ഓപ്ഷനിൽ Mac എന്ന വാക്കു തിരയൂ; Apple എന്ന ചോദ്യത്തിന് അതു മതി."
+  },
+  "228-2023-M-Q61": {
+    "topic": "Computer – File Systems",
+    "correct": "✅ ശരിയുത്തരം: (A) (1)-(ii), (2)-(iii), (3)-(i)\n• GNU/Linux – Ext4.\n• Microsoft Windows – NTFS.\n• ബാക്കി വരുന്ന HPFS ആണു key-യിൽ Mac OS X-നു നൽകിയത്; Mac-ന്റെ സ്വന്തം file system HFS+ ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Linux = Ext4 | Windows = NTFS | Mac = HFS+\n• ⭐ PSC ആവർത്തനം: NTFS 4/2023 M-ൽ; Btrfs എന്ന file system 160/2023 E-ൽ.\n• Operating system-ഉം file system-ഉം:\n1. Windows – FAT, NTFS\n2. Linux – Ext2, Ext3, Ext4\n3. Mac – HFS, HFS+, APFS",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) (1)-(i), (2)-(iii), (3)-(ii) — Ext4 Linux-ന്റേതാണ്, Mac-ന്റേതല്ല.\n• 🪤 PSC Trap: (2)-(iii) ശരിയായതിനാൽ.\n\n• (C) (1)-(ii), (2)-(iii), (3)-(ii) — ആദ്യ രണ്ടും ശരി; പക്ഷേ Ext4 രണ്ടു തവണ വന്നു.\n• 🪤 PSC Trap: ആദ്യ രണ്ടു ജോഡി കണ്ട് അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) (1)-(iii), (2)-(ii), (3)-(i) — NTFS Windows-ന്റേതും Ext4 Linux-ന്റേതുമാണ്; ഇവിടെ മാറിപ്പോയി.\n• 🪤 PSC Trap: (3)-(i) ശരിയായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'NT = Windows NT, Ext = Linux-ന്റെ Extended.'\n• PSC strategy: (1)-(ii) ഉറപ്പിച്ചാൽ A-യും C-യും ബാക്കി. ഒരേ file system രണ്ടു തവണ വരുന്ന C ഒഴിവാക്കാം."
+  },
+  "148-2023-M-Q14": {
+    "topic": "Computer – Windows Basics",
+    "correct": "✅ ശരിയുത്തരം: (D) Task Bar\n• Minimise ചെയ്ത window taskbar-ൽ കാണാം.\n• Program അടയുന്നില്ല; പിന്നണിയിൽ തുടരുന്നു.\n• Taskbar-ലെ icon click ചെയ്താൽ window തിരികെ വരും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Minimise = Taskbar-ലേക്ക്\n• ⭐ PSC ആവർത്തനം: Taskbar screen-ന്റെ താഴെയാണെന്ന് 81/2023 M-ലും 18/2017/OL-ലും.\n• Window-യിലെ button-കൾ:\n1. Minimise – taskbar-ലേക്കു താഴ്ത്തുന്നു\n2. Maximise – screen നിറയെ വലുതാക്കുന്നു\n3. Close – program അടയ്ക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) My Computer — Drive-കളും folder-കളും കാണാനുള്ള സ്ഥലം.\n• 🪤 PSC Trap: Desktop-ലെ ഏറ്റവും പരിചിതമായ icon.\n\n• (B) My Documents — User-ന്റെ file-കൾ സൂക്ഷിക്കുന്ന folder.\n• 🪤 PSC Trap: സൂക്ഷിക്കുന്ന സ്ഥലം എന്നു തോന്നും.\n\n• (C) Recent Documents — ഈയിടെ തുറന്ന file-കളുടെ പട്ടിക.\n• 🪤 PSC Trap: ഇപ്പോൾ ഉപയോഗിച്ച program ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Task തീർന്നില്ല, bar-ൽ കാത്തിരിക്കുന്നു' – Taskbar.\n• PSC strategy: ബാക്കി മൂന്നും file-കൾ കാണിക്കുന്ന സ്ഥലങ്ങൾ. പ്രവർത്തിക്കുന്ന program കാണിക്കുന്നതു taskbar മാത്രം."
+  },
+  "135-2023-M-Q83": {
+    "topic": "Computer – Linux Commands",
+    "correct": "✅ ശരിയുത്തരം: (A) Change file mode\n• chmod = change mode.\n• File-ന്റെയോ directory-യുടെയോ permission മാറ്റുന്നു.\n• ആർക്കു വായിക്കാം, എഴുതാം, പ്രവർത്തിപ്പിക്കാം എന്നു നിശ്ചയിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ch = change | mod = mode (file permission)\n• ⭐ PSC ആവർത്തനം: Linux command pwd 114/2024 M-ൽ; who -b 182/2026/OL-ൽ.\n• Permission-ഉം സംഖ്യയും:\n1. r – read = 4\n2. w – write = 2\n3. x – execute = 1\n4. rwx = 4 + 2 + 1 = 7",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Change screen mode — Screen-ന്റെ ക്രമീകരണവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: Mode എന്നാൽ display mode എന്നു തോന്നും.\n\n• (C) Change internet mode — Internet ക്രമീകരണവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.\n\n• (D) Change terminal mode — Terminal-ന്റെ ക്രമീകരണം മാറ്റുന്നില്ല.\n• 🪤 PSC Trap: Command terminal-ൽ type ചെയ്യുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ch-mod = CHange MODe' – file-ന്റെ പൂട്ടും താക്കോലും.\n• PSC strategy: നാലു ഓപ്ഷനിലും Change ... mode ഉണ്ട്; file എന്ന ഒറ്റ വാക്കാണു മാർക്ക് തീരുമാനിക്കുന്നത്."
+  },
+  "81-2023-M-Q17": {
+    "topic": "Computer – Windows Basics",
+    "correct": "✅ ശരിയുത്തരം: (A) Taskbar\n• Screen-ന്റെ താഴെയുള്ള നീണ്ട bar ആണു taskbar.\n• Start button, തുറന്ന program-കൾ, സമയം എന്നിവ ഇതിൽ കാണാം.\n• Minimise ചെയ്ത window-കളും ഇവിടെയാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Task = താഴെ | Title = മുകളിൽ\n• ⭐ PSC ആവർത്തനം: Taskbar 18/2017/OL-ൽ; minimise ചെയ്ത program 148/2023 M-ൽ.\n• Bar-കളും സ്ഥാനവും:\n1. Taskbar – screen-ന്റെ ഏറ്റവും താഴെ\n2. Title bar – window-യുടെ ഏറ്റവും മുകളിൽ; പേരു കാണിക്കുന്നു\n3. Menu bar – File, Edit, View തുടങ്ങിയ menu-കൾ\n4. Toolbar – പതിവ് command-കളുടെ icon-കൾ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Menu bar — File, Edit, View തുടങ്ങിയ menu-കളുള്ള bar; window-യുടെ മുകൾ ഭാഗത്ത്.\n• 🪤 PSC Trap: Start menu താഴെയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Toolbar — Save, Print പോലുള്ള command-കളുടെ icon-കളുള്ള bar.\n• 🪤 PSC Trap: Icon-കൾ taskbar-ലും ഉള്ളതിനാൽ.\n\n• (D) Title bar — Window-യുടെ ഏറ്റവും മുകളിൽ പേരു കാണിക്കുന്ന bar.\n• 🪤 PSC Trap: T-യിൽ തുടങ്ങുന്ന സമാന പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Title തലയിൽ, Task താഴെ.'\n• PSC strategy: \"computer screen\" എന്നു പറഞ്ഞാൽ taskbar; \"window\" എന്നു പറഞ്ഞാൽ title, menu, tool bar-കൾ നോക്കൂ."
+  },
+  "42-2023-M-Q17": {
+    "topic": "Computer – Booting",
+    "correct": "✅ ശരിയുത്തരം: (B) Boot loader\n• Boot loader operating system-നെ RAM-ലേക്കു load ചെയ്യുന്നു.\n• Computer തുടങ്ങുന്ന ഈ പ്രക്രിയയാണു booting.\n• Linux-ലെ GRUB ഒരു boot loader ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Boot loader = OS-നെ RAM-ൽ എത്തിക്കുന്നയാൾ\n• ⭐ PSC ആവർത്തനം: ROM-ലെ program bootstrap loader ആണെന്ന് 32/2019/OL-ൽ.\n• Booting-ന്റെ ക്രമം:\n1. Power on\n2. ROM-ലെ BIOS / bootstrap program പ്രവർത്തിക്കുന്നു\n3. Boot loader തുടങ്ങുന്നു\n4. Operating system RAM-ൽ എത്തുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Compile and Go loader — Source program compile ചെയ്ത ഉടൻ പ്രവർത്തിപ്പിക്കുന്ന loader രീതി; OS-നുള്ളതല്ല.\n• 🪤 PSC Trap: Loader എന്ന വാക്കുള്ളതിനാൽ.\n\n• (C) Bootstrap loader — ROM-ലെ ചെറിയ തുടക്ക program; boot loader-നു വഴിയൊരുക്കുന്നു.\n• 🪤 PSC Trap: Boot, loader എന്നീ രണ്ടു വാക്കും ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Bootstrap — Computer തുടങ്ങാനുള്ള ആദ്യ നിർദ്ദേശങ്ങൾ; ഇതു മാത്രം OS-നെ load ചെയ്യുന്നില്ല.\n• 🪤 PSC Trap: Booting-ന്റെ പൂർണ്ണ പേരെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Bootstrap വിളിച്ചുണർത്തും, Boot loader OS-നെ കൊണ്ടുവരും.'\n• PSC strategy: \"OS-നെ memory-യിലേക്കു load ചെയ്യുന്നത്\" = Boot loader; \"ROM-ലെ program\" = Bootstrap loader. ചോദ്യത്തിലെ സൂചന നോക്കൂ."
+  },
+  "38-2023-M-Q14": {
+    "topic": "Computer – Operating System Functions",
+    "correct": "✅ ശരിയുത്തരം: (D) Database Management\n• Database management operating system-ന്റെ ജോലിയല്ല.\n• അതു ചെയ്യുന്നത് DBMS software ആണ്; ഉദാഹരണം MySQL, MS Access.\n• File, process, memory എന്നിവ OS നിയന്ത്രിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: File ≠ Database | File = OS, Database = DBMS\n• ⭐ PSC ആവർത്തനം: OS-ന്റെ നാലു ജോലികൾ 16/2023 M-ൽ; ജോലി അല്ലാത്തത് 116/2024 M-ലും 6/2023/OL-ലും.\n• Operating system-ന്റെ ജോലികൾ:\n1. Process management – program-കളുടെ ക്രമം നിശ്ചയിക്കൽ\n2. Memory management – RAM പങ്കിട്ടു നൽകൽ\n3. File management – file-കൾ സൂക്ഷിക്കൽ, കണ്ടെത്തൽ\n4. Device management – input / output ഉപകരണങ്ങൾ നിയന്ത്രിക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) File Management — File-കൾ സൂക്ഷിക്കുന്നതും കണ്ടെത്തുന്നതും OS-ന്റെ ജോലി.\n• 🪤 PSC Trap: File-ഉം database-ഉം ഒന്നെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Process Management — Program-കളുടെ പ്രവർത്തനക്രമം നിശ്ചയിക്കുന്നത് OS.\n• 🪤 PSC Trap: സാങ്കേതിക വാക്കായതിനാൽ സംശയിക്കും.\n\n• (C) Memory Management — RAM പങ്കിട്ടു നൽകുന്നത് OS.\n• 🪤 PSC Trap: Memory hardware ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'PMFD' – Process, Memory, File, Device. D എന്നാൽ Device, Database അല്ല!\n• PSC strategy: Management എന്ന വാക്ക് എല്ലാത്തിലുമുണ്ട്; മുന്നിലെ വാക്കു മാത്രം നോക്കൂ. Database കണ്ടാൽ DBMS."
+  },
+  "16-2023-M-Q13": {
+    "topic": "Computer – Operating System Functions",
+    "correct": "✅ ശരിയുത്തരം: (D) All the above (i), (ii), (iii) and (iv)\n• Process, memory, device, file – നാലും OS-ന്റെ ജോലികളാണ്.\n• Computer-ന്റെ വിഭവങ്ങൾ മുഴുവൻ OS നിയന്ത്രിക്കുന്നു.\n• അതിനാൽ OS-നെ resource manager എന്നു വിളിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: P–M–D–F = Process, Memory, Device, File\n• ⭐ PSC ആവർത്തനം: OS-ന്റെ ജോലികൾ 38/2023 M, 132/2025 M എന്നിവയിലും.\n• Operating system-ന്റെ ജോലികൾ:\n1. Process management – program-കളുടെ ക്രമം നിശ്ചയിക്കൽ\n2. Memory management – RAM പങ്കിട്ടു നൽകൽ\n3. File management – file-കൾ സൂക്ഷിക്കൽ, കണ്ടെത്തൽ\n4. Device management – input / output ഉപകരണങ്ങൾ നിയന്ത്രിക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i), (ii), (iii) only — മൂന്നും ശരി; പക്ഷേ file management വിട്ടുപോയി.\n• 🪤 PSC Trap: File user-ന്റെ കാര്യമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) (i), (iii), (iv) only — മൂന്നും ശരി; പക്ഷേ memory management വിട്ടുപോയി.\n• 🪤 PSC Trap: Memory hardware ആയതിനാൽ.\n\n• (C) (i) and (ii) only — രണ്ടും ശരി; പക്ഷേ device, file എന്നിവ വിട്ടുപോയി.\n• 🪤 PSC Trap: ഏറ്റവും പ്രശസ്തമായ രണ്ടു ജോലികൾ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'PMDF' – 'Please Manage Devices & Files'.\n• PSC strategy: നാലു ജോലിയും കാണാതെ പഠിച്ചാൽ \"function ഏത്\", \"function അല്ലാത്തത് ഏത്\" എന്നീ രണ്ടു ചോദ്യത്തിനും ഉത്തരമായി."
+  },
+  "4-2023-M-Q25": {
+    "topic": "Computer – File Systems",
+    "correct": "✅ ശരിയുത്തരം: (D) NTFS\n• NTFS = New Technology File System.\n• File permission, encryption എന്നീ സുരക്ഷാ സൗകര്യങ്ങളുണ്ട്.\n• Windows-ൽ ഉപയോഗിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: NTFS = Windows + Security\n• ⭐ PSC ആവർത്തനം: Windows–NTFS ജോഡി 228/2023 M-ൽ; ext4, Btrfs എന്നിവ 160/2023 E-ൽ.\n• Operating system-ഉം file system-ഉം:\n1. Windows – FAT, NTFS\n2. Linux – Ext2, Ext3, Ext4\n3. Mac – HFS, HFS+, APFS",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) FAT — File Allocation Table; പഴയ Windows / DOS file system, file permission ഇല്ല.\n• 🪤 PSC Trap: Windows-ൽ തന്നെ ഉപയോഗിച്ചിരുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) HFS — Apple Mac-ന്റെ file system.\n• 🪤 PSC Trap: NTFS-നോടു സാമ്യമുള്ള ചുരുക്കപ്പേര്.\n\n• (C) EXT — Linux-ന്റെ file system.\n• 🪤 PSC Trap: Linux സുരക്ഷിതമെന്ന പൊതുധാരണ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'NTFS – No Trespassing File System' – അനുവാദമില്ലാതെ കടക്കരുത്!\n• PSC strategy: PC + security എന്നു കണ്ടാൽ NTFS. FAT പഴയത്, സുരക്ഷ കുറവ്."
+  },
+  "84-2022-M-Q40": {
+    "topic": "Computer – Operating System Functions",
+    "correct": "✅ ശരിയുത്തരം: (C) ഓപ്പറേറ്റിംഗ് സിസ്റ്റം\n• Computer-ന്റെ ഭാഗങ്ങളെ ഏകോപിപ്പിക്കുന്നത് operating system ആണ്.\n• ഇത് ഒരു system software ആണ്.\n• ഉദാഹരണം: Windows, Linux, Unix.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ഏകോപനം + നിയന്ത്രണം = Operating System\n• ⭐ PSC ആവർത്തനം: OS എല്ലാ വിഭവങ്ങളും നിയന്ത്രിക്കുന്നെന്ന് 82/2026 M-ലും 132/2025 M-ലും.\n• Operating system-ന്റെ ജോലികൾ:\n1. Process management – program-കളുടെ ക്രമം നിശ്ചയിക്കൽ\n2. Memory management – RAM പങ്കിട്ടു നൽകൽ\n3. File management – file-കൾ സൂക്ഷിക്കൽ, കണ്ടെത്തൽ\n4. Device management – input / output ഉപകരണങ്ങൾ നിയന്ത്രിക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ലാംഗ്വേജ് പ്രോസസ്സർ — Program-കൾ machine code-ലേക്കു മാറ്റുന്ന system software; Compiler, Interpreter, Assembler.\n• 🪤 PSC Trap: ഇതും system software ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) പ്രോഗ്രാമിംഗ് ലാംഗ്വേജ് — Program എഴുതാനുള്ള ഭാഷ; C, Java, Python.\n• 🪤 PSC Trap: Program എന്ന വാക്കുള്ളതിനാൽ.\n\n• (D) കസ്റ്റമൈസ്ഡ് സോഫ്റ്റ്വെയർ — ഒരു സ്ഥാപനത്തിന്റെ ആവശ്യത്തിനു പ്രത്യേകം തയ്യാറാക്കിയ application software.\n• 🪤 PSC Trap: പുതുമയുള്ള പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'OS ഒരു orchestra conductor' – എല്ലാ ഉപകരണവും ഒന്നിച്ചു പാടിക്കും.\n• PSC strategy: \"ഏകോപിപ്പിക്കുക, നിയന്ത്രിക്കുക\" = Operating system; \"പരിഭാഷപ്പെടുത്തുക\" = Language processor."
+  },
+  "61-2022-M-Q84": {
+    "topic": "Computer – Operating System Functions",
+    "correct": "✅ ശരിയുത്തരം: (B) Process scheduling\n• Process scheduling operating system-ന്റെ പ്രധാന ജോലിയാണ്.\n• ഏതു process-നു CPU എപ്പോൾ നൽകണമെന്നു നിശ്ചയിക്കുന്നു.\n• ഇതുകൊണ്ടാണു multitasking സാധ്യമാകുന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Scheduling = CPU-വിന്റെ ഊഴം നിശ്ചയിക്കൽ\n• ⭐ PSC ആവർത്തനം: Multitasking process scheduling വഴിയെന്ന് 48/2026 E-ൽ; First Come First Served 96/2021 E-ൽ.\n• System program-ഉം ജോലിയും:\n1. Operating system – process scheduling\n2. Compiler – source code object code ആക്കുന്നു\n3. Loader – program memory-യിലേക്കു കൊണ്ടുവരുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Translating source code to object code — ഇതു compiler-ന്റെ ജോലിയാണ്.\n• 🪤 PSC Trap: System software-ന്റെ ജോലിയായതിനാൽ.\n\n• (C) Loading a program for execution — ഇതു നേരിട്ടു ചെയ്യുന്നതു loader എന്ന system program ആണ്; അതിനാൽ key-യിൽ ഇല്ല.\n• 🪤 PSC Trap: OS-ന്റെ സഹായത്തോടെ നടക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) All of these — A compiler-ന്റെ ജോലിയായതിനാൽ എല്ലാം ശരിയാകില്ല.\n• 🪤 PSC Trap: എല്ലാം പരിചിതമായി തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'OS token നൽകുന്നയാൾ' – ഓരോ process-നും ഊഴം.\n• PSC strategy: Translating എന്നു കണ്ടാൽ compiler; അതോടെ A-യും D-യും പോകും. ബാക്കിയുള്ളതിൽ OS-ന്റെ തനതു ജോലി scheduling."
+  },
+  "100-2021-M-Q63": {
+    "topic": "Computer – Operating System Examples",
+    "correct": "✅ ശരിയുത്തരം: (B) BOSS\n• BOSS = Bharat Operating System Solutions.\n• C-DAC വികസിപ്പിച്ച GNU/Linux പതിപ്പാണ്.\n• Debian അടിസ്ഥാനമാക്കിയുള്ളതാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: C-DAC + Linux = BOSS\n• ⭐ PSC ആവർത്തനം: BOSS ഇന്ത്യൻ Linux ആണെന്ന് 100/2025 E-ൽ; Maya OS 117/2024 M-ൽ.\n• Linux പതിപ്പുകൾ:\n1. BOSS – C-DAC, ഇന്ത്യ\n2. Ubuntu – Canonical\n3. Fedora – Red Hat പിന്തുണയ്ക്കുന്നു\n4. Edubuntu – വിദ്യാഭ്യാസ ആവശ്യത്തിനുള്ള Ubuntu",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഉബണ്ടു — Canonical കമ്പനിയുടെ Linux പതിപ്പ്.\n• 🪤 PSC Trap: ഏറ്റവും പ്രശസ്തമായ Linux – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) എഡ്യൂബണ്ടു — വിദ്യാഭ്യാസ ആവശ്യത്തിനുള്ള Ubuntu പതിപ്പ്.\n• 🪤 PSC Trap: School-കളിലെ free software പ്രചാരം ഓർമ്മ വരും.\n\n• (D) ഫെഡോറ — Red Hat പിന്തുണയ്ക്കുന്ന Linux പതിപ്പ്.\n• 🪤 PSC Trap: ഇതും GNU/Linux ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഇന്ത്യയുടെ BOSS' – B for Bharat.\n• PSC strategy: ഇന്ത്യ, C-DAC എന്നീ സൂചന കണ്ടാൽ BOSS. പൂർണ്ണരൂപവും പഠിക്കൂ; Guaranteed mark!"
   }
 }
