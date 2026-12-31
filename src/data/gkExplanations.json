@@ -18478,5 +18478,68 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Resource-ന്റെ Address = URL\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 114/2024 M, 81/2023 M, 148/2023 M എന്നിവയിൽ.\n• വിലാസങ്ങൾ:\n1. URL – web page-ന്റെ വിലാസം\n2. IP address – computer-ന്റെ വിലാസം\n3. Domain name – website-ന്റെ പേര്",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) SQL — Database-ൽ നിന്നു വിവരം എടുക്കാനുള്ള ഭാഷ.\n• 🪤 PSC Trap: URL-നോടു സാമ്യമുള്ള മൂന്നക്ഷരം.\n\n• (C) FTP — File കൈമാറ്റ protocol.\n• 🪤 PSC Trap: Internet-മായി ബന്ധമുള്ളതിനാൽ.\n\n• (D) HTML — Web page എഴുതുന്ന ഭാഷ.\n• 🪤 PSC Trap: Web page-മായി നേരിട്ടു ബന്ധമുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'U R Located' – URL നിങ്ങളെ സ്ഥലത്തെത്തിക്കും.\n• PSC strategy: ചോദ്യത്തിൽ resource, address കണ്ടാൽ URL-ലെ R-ഉം L-ഉം ഓർക്കൂ."
+  },
+  "97-2025-M-Q61": {
+    "topic": "Computer – Social Media",
+    "correct": "✅ ശരിയുത്തരം: (A) ഡയാസ്പൊറ\n• Diaspora സ്വതന്ത്ര software (free software) അടിസ്ഥാനമാക്കിയ സാമൂഹിക മാധ്യമമാണ്.\n• 2010-ൽ ആരംഭിച്ചു.\n• Pod എന്നു വിളിക്കുന്ന പല server-കളിലായി പ്രവർത്തിക്കുന്നു; ഒരൊറ്റ കമ്പനിയുടെ നിയന്ത്രണത്തിലല്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: സ്വതന്ത്രം = Diaspora\n• സാമൂഹിക മാധ്യമങ്ങൾ:\n1. LinkedIn – professional network\n2. Twitter (ഇന്ന് X) – microblogging\n3. Instagram – photo, video\n4. YouTube – video\n5. WhatsApp, Telegram – messaging\n6. Diaspora – സ്വതന്ത്ര software",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ഫേസ്ബുക്ക് — Meta കമ്പനിയുടെ സാമൂഹിക മാധ്യമം; സ്വതന്ത്ര software അല്ല.\n• 🪤 PSC Trap: സാമൂഹിക മാധ്യമം എന്നു കേട്ടാൽ ആദ്യം ഓർക്കുന്ന പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) റ്റ്വിറ്റർ — Microblogging site; ഇന്നത്തെ പേര് X.\n• 🪤 PSC Trap: അഭിപ്രായ സ്വാതന്ത്ര്യവുമായി ബന്ധിപ്പിച്ചു ചിന്തിക്കും.\n\n• (D) വാട്ട്സ്ആപ്പ് — Meta-യുടെ messaging app.\n• 🪤 PSC Trap: വിവരവിനിമയം എന്ന വാക്കു കണ്ടാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Diaspora = പല നാട്ടിൽ ചിതറിയ ജനത' – പല server-കളിൽ ചിതറിയ network.\n• PSC strategy: \"സ്വതന്ത്ര\" എന്ന വാക്കാണു താക്കോൽ. മൂന്നു പേരും വൻകിട കമ്പനികളുടേത്; അപരിചിതമായതാണ് ഉത്തരം."
+  },
+  "065-2025-M-Q36": {
+    "topic": "Computer – Social Media",
+    "correct": "✅ ശരിയുത്തരം: (D) ഓൺലൈനിൽ ആശയവിനിമയം നടത്തുമ്പോൾ മാന്യവും ധാർമ്മികവുമായ പെരുമാറ്റത്തിനുള്ള മാർഗ്ഗനിർദ്ദേശങ്ങളുടെ ഒരു കൂട്ടം\n• Netiquette = Network + Etiquette.\n• Online ആശയവിനിമയത്തിലെ മര്യാദകളാണിത്.\n• ഉദാഹരണം: മോശം ഭാഷ ഒഴിവാക്കുക, മറ്റുള്ളവരുടെ സ്വകാര്യത മാനിക്കുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Net + Etiquette (മര്യാദ) = Netiquette\n• നല്ല netiquette ശീലങ്ങൾ:\n1. മാന്യമായ ഭാഷ ഉപയോഗിക്കുക\n2. ഉറപ്പില്ലാത്ത വാർത്ത പങ്കുവയ്ക്കാതിരിക്കുക\n3. അനുവാദമില്ലാതെ മറ്റൊരാളുടെ ചിത്രം ഇടാതിരിക്കുക\n4. മുഴുവൻ capital letters ഒഴിവാക്കുക; അത് ഒച്ചവയ്ക്കുന്നതുപോലെ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഒരു പുതിയ കമ്പ്യൂട്ടർ വൈറസ് — Virus ദോഷകരമായ program ആണ്; netiquette പെരുമാറ്റ രീതിയാണ്.\n• 🪤 PSC Trap: പുതിയ വാക്കായതിനാൽ virus-ന്റെ പേരെന്നു തോന്നും.\n\n• (B) ഒരു തരം ഇന്റർനെറ്റ് ഹാർഡ്‌വെയർ — Hardware തൊടാവുന്ന ഉപകരണമാണ്.\n• 🪤 PSC Trap: Net എന്നു തുടങ്ങുന്നതിനാൽ.\n\n• (C) കാലഹരണപ്പെട്ട ആശയവിനിമയ പ്രോട്ടോക്കോൾ — Protocol computer-കൾ തമ്മിലുള്ള സാങ്കേതിക നിയമമാണ്; netiquette മനുഷ്യർ തമ്മിലുള്ളത്.\n• 🪤 PSC Trap: ആശയവിനിമയ നിയമം എന്ന സാമ്യം – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Net-ലും വേണം Etiquette.'\n• PSC strategy: അപരിചിത വാക്കു രണ്ടായി മുറിക്കൂ: Net + etiquette. അർത്ഥം അതിൽത്തന്നെയുണ്ട്."
+  },
+  "25-2025-M-Q31": {
+    "topic": "Computer – Social Media",
+    "correct": "✅ ശരിയുത്തരം: (A) ലിങ്ക്ഡിൻ\n• LinkedIn ജോലി, തൊഴിൽ ബന്ധങ്ങൾ എന്നിവയ്ക്കുള്ള platform ആണ്.\n• 2003-ൽ ആരംഭിച്ചു.\n• ഇന്ന് Microsoft-ന്റെ ഉടമസ്ഥതയിൽ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Professional = LinkedIn\n• ⭐ PSC ആവർത്തനം: LinkedIn ഒരു social media app ആയി 81/2023 M-ലെ ഓപ്ഷനുകളിലും.\n• സാമൂഹിക മാധ്യമങ്ങൾ:\n1. LinkedIn – professional network\n2. Twitter (ഇന്ന് X) – microblogging\n3. Instagram – photo, video\n4. YouTube – video\n5. WhatsApp, Telegram – messaging\n6. Diaspora – സ്വതന്ത്ര software",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ഇൻസ്റ്റാഗ്രാം — Photo, video പങ്കുവയ്ക്കാനുള്ളത്.\n• 🪤 PSC Trap: ഏറ്റവും പ്രചാരമുള്ളതും business-നും ഉപയോഗിക്കുന്നതും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) സ്നാപ്ചാറ്റ് — ചിത്രവും ചെറിയ സന്ദേശവും അയയ്ക്കാനുള്ളത്.\n• 🪤 PSC Trap: പരിചിതമായ app.\n\n• (D) ടിക്ടോക്ക് — ചെറിയ video-കൾക്കുള്ളത്.\n• 🪤 PSC Trap: പ്രശസ്തമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'LinkedIn = ജോലിയിലേക്കുള്ള Link.'\n• PSC strategy: \"പ്രൊഫഷണൽ\", \"ജോലി\" എന്നീ വാക്കുകൾ കണ്ടാൽ LinkedIn. Guaranteed mark!"
+  },
+  "173-2024-M-Q61": {
+    "topic": "Computer – Social Media",
+    "correct": "✅ ശരിയുത്തരം: (A) മെറ്റാ\n• Facebook കമ്പനിയുടെ പുതിയ പേര് Meta.\n• 2021 ഒക്ടോബർ 28-നാണു പേരുമാറ്റം പ്രഖ്യാപിച്ചത്.\n• Facebook എന്ന app-ന്റെ പേരു മാറിയിട്ടില്ല; മാറിയതു മാതൃകമ്പനിയുടെ പേരാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Facebook (കമ്പനി) → Meta | Twitter → X\n• ⭐ PSC ആവർത്തനം: Meta കമ്പനിയെക്കുറിച്ച് 94/2024 M-ൽ.\n• Meta-യുടെ സേവനങ്ങൾ:\n1. Facebook\n2. Instagram\n3. WhatsApp\n4. Messenger",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ബൈദു — ചൈനയിലെ search engine കമ്പനി.\n• 🪤 PSC Trap: വലിയ Internet കമ്പനിയായതിനാൽ.\n\n• (C) സ്നാപ്പ് — Snapchat-ന്റെ കമ്പനി.\n• 🪤 PSC Trap: ഇതും പേരു മാറ്റിയ social media കമ്പനിയായതിനാൽ.\n\n• (D) ട്വിറ്റർ — വേറൊരു സാമൂഹിക മാധ്യമം; അതിന്റെ പുതിയ പേര് X.\n• 🪤 PSC Trap: പേരുമാറ്റ വാർത്ത ഓർമ്മ വരും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Meta = Metaverse-ന്റെ ആദ്യഭാഗം.'\n• PSC strategy: രണ്ടു പേരുമാറ്റവും ഒരുമിച്ചു പഠിക്കൂ: Facebook കമ്പനി – Meta (2021), Twitter – X (2023)."
+  },
+  "94-2024-M-Q62": {
+    "topic": "Computer – Social Media",
+    "correct": "✅ ശരിയുത്തരം: (B) ടെലിഗ്രാം\n• Telegram Meta-യുടേതല്ല.\n• Pavel Durov, Nikolai Durov എന്നിവർ 2013-ൽ സ്ഥാപിച്ചു.\n• Facebook, Instagram, WhatsApp എന്നിവ Meta-യുടേത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Meta = Facebook + Instagram + WhatsApp\n• ⭐ PSC ആവർത്തനം: Facebook കമ്പനി Meta ആയെന്ന് 173/2024 M-ൽ.\n• സ്ഥാപകർ:\n1. Facebook – Mark Zuckerberg (2004)\n2. WhatsApp – Brian Acton, Jan Koum\n3. Telegram – Pavel Durov, Nikolai Durov (2013)\n4. Reddit – Alexis Ohanian സഹസ്ഥാപകൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഇൻസ്റ്റഗ്രാം — Meta-യുടെ photo, video platform.\n• 🪤 PSC Trap: പേരിന്റെ അവസാനം gram ഉള്ളതിനാൽ Telegram-മായി മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഫെയ്സ് ബുക്ക് — Meta-യുടെ ആദ്യ platform.\n• 🪤 PSC Trap: \"ബന്ധമില്ലാത്ത\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും.\n\n• (D) വാട്സാപ്പ് — Meta-യുടെ messaging app.\n• 🪤 PSC Trap: Telegram പോലെ messaging app ആയതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'F-I-W' – Facebook, Instagram, WhatsApp: Meta കുടുംബം. T അതിലില്ല.\n• PSC strategy: WhatsApp-ന്റെ എതിരാളി Telegram. എതിരാളി ഒരേ കമ്പനിയിൽ വരില്ല എന്നോർത്താൽ മതി."
+  },
+  "81-2023-M-Q19": {
+    "topic": "Computer – Social Media",
+    "correct": "✅ ശരിയുത്തരം: (B) Myntra\n• Myntra online shopping app ആണ്.\n• വസ്ത്രം, fashion സാധനങ്ങൾ വിൽക്കുന്നു.\n• ബാക്കി മൂന്നും social media.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Myntra = Shopping\n• ⭐ PSC ആവർത്തനം: LinkedIn 25/2025 M-ൽ; Twitter 52/2023 M-ൽ.\n• വിഭാഗം തിരിക്കാം:\n1. Social media – Facebook, Instagram, Twitter, LinkedIn\n2. Shopping – Myntra, Amazon, Flipkart",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Instagram — Photo, video പങ്കുവയ്ക്കുന്ന social media.\n• 🪤 PSC Trap: Instagram വഴി സാധനങ്ങൾ വിൽക്കാറുള്ളതിനാൽ.\n\n• (C) Twitter — Microblogging social media; ഇന്ന് X.\n• 🪤 PSC Trap: \"not\" വിട്ടുപോയാൽ.\n\n• (D) Linkedin — Professional network.\n• 🪤 PSC Trap: ജോലിക്കുള്ളതായതിനാൽ social media അല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Myntra-യിൽ കൂട്ടുകാരില്ല, കുപ്പായമുണ്ട്.'\n• PSC strategy: \"not\" അടിവരയിടൂ. വാങ്ങാനുള്ള app ആണോ, സംസാരിക്കാനുള്ളതാണോ എന്നു ചോദിക്കൂ."
+  },
+  "52-2023-M-Q32": {
+    "topic": "Computer – Social Media",
+    "correct": "✅ ശരിയുത്തരം: (D) ട്വിറ്റർ\n• Twitter പ്രശസ്തമായ microblogging site ആണ്.\n• ചെറിയ കുറിപ്പുകൾ (tweet) പങ്കുവയ്ക്കുന്നു.\n• 2006-ൽ ആരംഭിച്ചു; 2023 ജൂലൈയിൽ X എന്നു പേരു മാറ്റി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Micro (ചെറിയ) + Blog = Twitter (X)\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 136/2021 M, 16/2023 M എന്നിവയിൽ.\n• സാമൂഹിക മാധ്യമങ്ങൾ:\n1. LinkedIn – professional network\n2. Twitter (ഇന്ന് X) – microblogging\n3. Instagram – photo, video\n4. YouTube – video\n5. WhatsApp, Telegram – messaging\n6. Diaspora – സ്വതന്ത്ര software",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഫേസ് ബുക്ക് — പൊതുവായ സാമൂഹിക ശൃംഖല.\n• 🪤 PSC Trap: ഏറ്റവും പ്രശസ്തമായ site – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഫ്ലിക്കർ — Photo പങ്കുവയ്ക്കാനുള്ള site.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്തതിനാൽ പ്രത്യേക ഉത്തരമെന്നു തോന്നും.\n\n• (C) യൂട്യൂബ് — Video പങ്കുവയ്ക്കാനുള്ള site.\n• 🪤 PSC Trap: പരിചിതമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Tweet = കിളിയുടെ ചെറിയ ചിലപ്പ്' – ചെറിയ blog.\n• PSC strategy: Microblogging കണ്ടാൽ Twitter; പുതിയ ചോദ്യങ്ങളിൽ X എന്ന പേരും വരാം."
+  },
+  "16-2023-M-Q18": {
+    "topic": "Computer – Social Media",
+    "correct": "✅ ശരിയുത്തരം: (C) Both (i) and (ii)\n• (i) ശരി: Forum-ൽ ഒരു വിഷയത്തിലെ ചർച്ചയെ thread എന്നു വിളിക്കുന്നു.\n• (ii) ശരി: Twitter microblogging site ആണ്.\n• അതിനാൽ രണ്ടും ശരി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Forum → Thread | Twitter → Microblog\n• ⭐ PSC ആവർത്തനം: Twitter microblogging site എന്ന് 52/2023 M, 136/2021 M എന്നിവയിലും.\n• ഓർക്കേണ്ട വാക്കുകൾ:\n1. Thread – ഒരു വിഷയത്തിലെ ചർച്ച\n2. Tweet – Twitter-ലെ ചെറിയ കുറിപ്പ്\n3. Blog – online കുറിപ്പുകൾ\n4. Hashtag (#) – വിഷയം അടയാളപ്പെടുത്താൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i) only — (ii)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: Twitter-ൽ ചിത്രവും video-യും ഇല്ലെന്നു കരുതിയാൽ.\n\n• (B) (ii) only — (i)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: Thread എന്നതു processor-ന്റെ വാക്കായി മാത്രം അറിയുന്നവർക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) None of the above statements — രണ്ടും ശരിയായതിനാൽ നേരെ വിപരീതം.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Thread = നൂല്' – ഒരു വിഷയത്തിൽ മറുപടികൾ നൂലിൽ കോർത്തതുപോലെ.\n• PSC strategy: ഓരോ പ്രസ്താവനയും വേറെ വേറെ ശരിയോ തെറ്റോ എന്ന് അടയാളപ്പെടുത്തിയിട്ടു മാത്രം ഓപ്ഷൻ നോക്കൂ."
+  },
+  "136-2021-M-Q45": {
+    "topic": "Computer – Social Media",
+    "correct": "✅ ശരിയുത്തരം: (B) twitter.com\n• twitter.com ജനപ്രിയ microblogging site ആണ്.\n• ചെറിയ കുറിപ്പുകളാണു പ്രത്യേകത.\n• 2023 മുതൽ X എന്നാണു പേര്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Microblogging = Twitter (X)\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 52/2023 M-ൽ; പ്രസ്താവനയായി 16/2023 M-ൽ.\n• സാമൂഹിക മാധ്യമങ്ങൾ:\n1. LinkedIn – professional network\n2. Twitter (ഇന്ന് X) – microblogging\n3. Instagram – photo, video\n4. YouTube – video\n5. WhatsApp, Telegram – messaging\n6. Diaspora – സ്വതന്ത്ര software",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) facebook.com — പൊതുവായ സാമൂഹിക ശൃംഖല.\n• 🪤 PSC Trap: ജനപ്രിയം എന്ന വാക്കു കണ്ടാൽ ആദ്യം ഓർക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) whatsapp — Messaging app; microblog അല്ല.\n• 🪤 PSC Trap: ചെറിയ സന്ദേശം അയയ്ക്കുന്നതിനാൽ.\n\n• (D) instagram.com — Photo, video പങ്കുവയ്ക്കാനുള്ളത്.\n• 🪤 PSC Trap: പ്രശസ്തമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Micro = ചെറുത്, Tweet = ചെറുത്.'\n• PSC strategy: PSC ആവർത്തിച്ച ചോദ്യമാണിത്. \"മൈക്രോബ്ലോഗിങ്ങ്\" കണ്ടാൽ ഉടൻ Twitter."
   }
 }
