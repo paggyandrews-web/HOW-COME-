@@ -15,6 +15,7 @@ SOURCES = ("notifications", "answerkey_omrexams", "answerkey_onlineexams", "rank
 OLD_DAYS = 15         # an entry uploaded longer ago than this is recorded, not posted (site clean-ups, moved files)
 ICONS = {"New Notification": "📢", "Final Answer Key": "✅", "Provisional Answer Key": "📝", "Ranked List": "🏆",
          "Short List": "📋", "Probability List": "📋", "Addendum/Erratum": "✏️"}
+FOOTER = '\n\n📲 <b>HOW COME?</b> - Kerala PSC\n<a href="https://t.me/howcomepsc">t.me/howcomepsc</a>'   # under every post
 MEDIUMS = {"M": "Malayalam", "T": "Tamil", "K": "Kannada"}
 
 
@@ -172,6 +173,10 @@ def gazette_posts(page):
 
 
 def message(item, get=fetch):
+    return body_text(item, get) + FOOTER
+
+
+def body_text(item, get):
     kind = item["kind"]
     out = [f"{ICONS.get(kind, '🔔')} <b>{esc(kind.upper())}</b>", "", f"<b>{esc(item['title'][:600])}</b>"]
     if kind == "New Notification":
