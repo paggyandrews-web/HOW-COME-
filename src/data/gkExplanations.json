@@ -19997,5 +19997,180 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: 16 കൊണ്ടു ഹരിക്കൂ: ഹരണഫലം, ശിഷ്ടം\n• ⭐ PSC ആവർത്തനം: Hex മാറ്റം 120/2022 E, 102/2024 M എന്നിവയിൽ.\n• Hex അക്ഷരങ്ങൾ:\n1. A = 10\n2. B = 11\n3. C = 12\n4. D = 13\n5. E = 14\n6. F = 15",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 6F — 6×16 + 15 = 111.\n• 🪤 PSC Trap: അക്കവും അക്ഷരവും ചേർന്ന രൂപം.\n\n• (B) 6E — 6×16 + 14 = 110.\n• 🪤 PSC Trap: അവസാന E ശരിയായതിനാൽ.\n\n• (C) AF — 10×16 + 15 = 175.\n• 🪤 PSC Trap: ഒന്നിന്റെ മാത്രം വ്യത്യാസം – ഏറ്റവും ശക്തമായ കെണി!",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '160 = A0; 14 കൂടി = AE.'\n• PSC strategy: 174 ഇരട്ടസംഖ്യ; F-ൽ അവസാനിക്കുന്നത് ഒറ്റസംഖ്യ. A, C ഉടൻ വെട്ടാം."
+  },
+  "094-2026-M-Q62": {
+    "topic": "Computer – Digital Payments",
+    "correct": "✅ ശരിയുത്തരം: (C) NPCI\n• UPI വികസിപ്പിച്ചതും പ്രവർത്തിപ്പിക്കുന്നതും NPCI.\n• NPCI = National Payments Corporation of India.\n• UPI തുടങ്ങിയത് 2016-ൽ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: UPI = NPCI\n• NPCI-യുടെ സേവനങ്ങൾ:\n1. UPI – ഉടനടി പണമിടപാട്\n2. RuPay – card ശൃംഖല\n3. IMPS – ഉടനടി bank കൈമാറ്റം\n4. NETC FASTag – toll അടയ്ക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) RBI — ഇന്ത്യയുടെ കേന്ദ്ര bank; പണമിടപാടു സംവിധാനങ്ങളെ നിയന്ത്രിക്കുന്നു.\n• 🪤 PSC Trap: പണം എന്നാൽ RBI എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) SEBI — ഓഹരി വിപണിയുടെ നിയന്ത്രണ ഏജൻസി.\n• 🪤 PSC Trap: സാമ്പത്തിക സ്ഥാപനമായതിനാൽ.\n\n• (D) TRAI — Telecom മേഖലയുടെ നിയന്ത്രണ ഏജൻസി.\n• 🪤 PSC Trap: UPI mobile-ൽ ഉപയോഗിക്കുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'P for Payments' – UPI-യിലും NPCI-യിലും P ഉണ്ട്.\n• PSC strategy: നിയന്ത്രിക്കുന്നത് RBI, പ്രവർത്തിപ്പിക്കുന്നത് NPCI. ചോദ്യത്തിലെ ക്രിയ ശ്രദ്ധിക്കൂ."
+  },
+  "88-2026-M-Q59": {
+    "topic": "Computer – Artificial Intelligence",
+    "correct": "✅ ശരിയുത്തരം: (D) ജാവ\n• ChatGPT, Gemini, Claude മൂന്നും AI chatbot-കൾ.\n• Java ഒരു programming ഭാഷ; അതിനാൽ ഒറ്റയാൻ.\n• Java 1995-ൽ Sun Microsystems പുറത്തിറക്കി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: മൂന്ന് AI + ഒരു ഭാഷ\n• ⭐ PSC ആവർത്തനം: ChatGPT 96/2025 M, 69/2026 M എന്നിവയിൽ.\n• AI സംവിധാനവും കമ്പനിയും:\n1. ChatGPT – OpenAI\n2. Gemini – Google\n3. Copilot – Microsoft\n4. Claude – Anthropic\n5. watsonx – IBM",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ചാറ്റ് GPT — OpenAI-യുടെ chatbot.\n• 🪤 PSC Trap: ഏറ്റവും പ്രശസ്തമായതിനാൽ വേറിട്ടതെന്നു തോന്നും.\n\n• (B) ജെമിനൈ — Google-ന്റെ chatbot.\n• 🪤 PSC Trap: Gemini രാശിയുടെ പേരുമായതിനാൽ.\n\n• (C) ക്ലോഡ് — Anthropic-ന്റെ chatbot.\n• 🪤 PSC Trap: മനുഷ്യന്റെ പേരുപോലെ തോന്നുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'മൂന്നു പേർ സംസാരിക്കും, Java എഴുതപ്പെടും.'\n• PSC strategy: അപരിചിതമായ പേര് ഉടൻ ഒറ്റയാനാക്കരുത്; ഉറപ്പുള്ള വ്യത്യാസം (Java = ഭാഷ) തേടൂ."
+  },
+  "88-2026-M-Q63": {
+    "topic": "Computer – Artificial Intelligence",
+    "correct": "✅ ശരിയുത്തരം: (A) പ്രോംപ്റ്റ്\n• AI tool-നു നൽകുന്ന നിർദ്ദേശമോ ചോദ്യമോ ആണ് prompt.\n• Prompt വ്യക്തമാകുമ്പോൾ ഉത്തരവും മെച്ചപ്പെടും.\n• നല്ല prompt തയ്യാറാക്കുന്ന രീതിയാണ് prompt engineering.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: AI-യോടു പറയുന്നത് = Prompt\n• AI വാക്കുകൾ:\n1. Prompt – നൽകുന്ന നിർദ്ദേശം\n2. LLM – Large Language Model\n3. Generative AI – പുതിയ ഉള്ളടക്കം സൃഷ്ടിക്കുന്ന AI\n4. Chatbot – സംഭാഷണ രീതിയിലുള്ള program",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ടെക്സ്റ്റ് — എഴുത്തു രൂപത്തിലുള്ള ഏതു data-യ്ക്കും പറയുന്ന പൊതുപേര്.\n• 🪤 PSC Trap: Prompt എഴുതുന്നതു text ആയതിനാൽ.\n\n• (C) കീ — Keyboard-ലെ button, അല്ലെങ്കിൽ encryption-ലെ രഹസ്യ code.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.\n\n• (D) സെർച്ച് സ്ട്രിംഗ് — Search engine-ൽ തിരയാൻ നൽകുന്ന വാക്കുകൾ.\n• 🪤 PSC Trap: ചോദ്യം type ചെയ്യുന്നത് രണ്ടിടത്തും ഒന്നുപോലെ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Google-നു search, AI-ക്കു prompt.'\n• PSC strategy: AI + നിർദ്ദേശം കണ്ടാൽ prompt. Guaranteed mark!"
+  },
+  "069-2026-M-Q63": {
+    "topic": "Computer – Artificial Intelligence",
+    "correct": "✅ ശരിയുത്തരം: (C) ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ്, മെഷീൻ ലേണിംഗ്\n• ChatGPT പോലുള്ള LLM-കളുടെ അടിസ്ഥാനം Artificial Intelligence, Machine Learning.\n• വലിയ അളവിലുള്ള എഴുത്തിൽ നിന്നു ഭാഷയുടെ രീതി പഠിക്കുന്നു.\n• പഠിച്ചതു വച്ചു പുതിയ ഉള്ളടക്കം സൃഷ്ടിക്കുന്നതിനാൽ Generative AI.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: LLM = AI + ML\n• ⭐ PSC ആവർത്തനം: ChatGPT 96/2025 M-ൽ; ML, AI-യുടെ ഭാഗമെന്ന് 72/2023/OL-ൽ.\n• വലുതിൽ നിന്നു ചെറുതിലേക്ക്:\n1. Artificial Intelligence\n2. Machine Learning\n3. Deep Learning\n4. Large Language Model",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) റിലേഷണൽ ഡാറ്റാബേസുകൾ — പട്ടികകളായി data സൂക്ഷിക്കുന്ന സംവിധാനം.\n• 🪤 PSC Trap: AI-ക്കു ധാരാളം data വേണമെന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ബ്ലോക്ക്‌ചെയിൻ — വിവരങ്ങൾ block-കളുടെ ശൃംഖലയായി സൂക്ഷിക്കുന്ന സാങ്കേതികവിദ്യ.\n• 🪤 PSC Trap: ഇതും പുതിയ സാങ്കേതികവിദ്യയായതിനാൽ.\n\n• (D) കമ്പ്യൂട്ടർ ഗ്രാഫിക്സ് — ചിത്രങ്ങൾ സൃഷ്ടിക്കാനും കാണിക്കാനുമുള്ള മേഖല.\n• 🪤 PSC Trap: AI ചിത്രവും ഉണ്ടാക്കുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'LLM-ലെ L പഠിക്കുന്നു (Learning), AI ചിന്തിക്കുന്നു.'\n• PSC strategy: ചോദ്യത്തിൽത്തന്നെ \"generative AI\" എന്നുണ്ട്; അതേ വാക്കുള്ള ഓപ്ഷൻ നോക്കൂ."
+  },
+  "56-2026-M-Q95": {
+    "topic": "Computer – Digital Payments",
+    "correct": "✅ ശരിയുത്തരം: (C) റേഡിയോ ഫ്രീക്വൻസി ഐഡന്റിഫിക്കേഷൻ (RFID)\n• FASTag പ്രവർത്തിക്കുന്നത് RFID ഉപയോഗിച്ച്.\n• RFID = Radio Frequency Identification.\n• വാഹനത്തിന്റെ windscreen-ലെ tag toll plaza-യിലെ reader വായിക്കുന്നു; പണം സ്വയം കുറയും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: FASTag = RFID\n• Wireless സാങ്കേതികവിദ്യകൾ:\n1. RFID – FASTag\n2. Bluetooth – ചെറിയ ദൂരത്തെ ഉപകരണ ബന്ധം\n3. Wi-Fi – wireless internet\n4. Infrared – TV remote",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ബ്ലൂടൂത്ത് — അടുത്തുള്ള ഉപകരണങ്ങൾ തമ്മിലുള്ള ബന്ധം; headphone, mouse.\n• 🪤 PSC Trap: ഇതും wireless ആയതിനാൽ.\n\n• (B) വൈഫൈ (Wi-Fi) — Wireless local network.\n• 🪤 PSC Trap: Toll plaza-യിൽ internet വേണമെന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഇൻഫ്രാറെഡ് (Infrared) — നേർക്കുനേർ വേണ്ട ചെറിയ ദൂര സംവിധാനം; TV remote.\n• 🪤 PSC Trap: വായിക്കുന്ന ഉപകരണം scanner എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Road-ൽ RFID' – R for Road.\n• PSC strategy: Tag എന്ന വാക്കു കണ്ടാൽ RFID; Identification ആണ് tag-ന്റെ ജോലി."
+  },
+  "125-2025-M-Q62": {
+    "topic": "Computer – KITE and IT in Kerala",
+    "correct": "✅ ശരിയുത്തരം: (C) KITE\n• കേരളത്തിലെ സ്കൂൾ അധ്യാപകർക്കു AI പരിശീലനം നൽകിയതു KITE.\n• KITE = Kerala Infrastructure and Technology for Education.\n• 2024 മേയിൽ തുടങ്ങിയ പരിപാടി; ലക്ഷ്യം 80,000 അധ്യാപകർ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: സ്കൂൾ + Technology = KITE\n• ⭐ PSC ആവർത്തനം: KITE-ന്റെ മറ്റൊരു പദ്ധതി 54/2025 M-ൽ.\n• KITE പദ്ധതികൾ:\n1. Little KITEs – വിദ്യാർത്ഥികളുടെ IT ക്ലബ്ബ്\n2. E-Cube – ഇംഗ്ലീഷ് language lab\n3. KOOL – അധ്യാപകരുടെ online പരിശീലനം\n4. Samagra – digital പഠനവിഭവ portal",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) CDIT — Centre for Development of Imaging Technology; ഇതും കേരള സർക്കാരിന്റേത്.\n• 🪤 PSC Trap: കേരളത്തിലെ മറ്റൊരു സാങ്കേതിക സ്ഥാപനം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) NIC — National Informatics Centre; കേന്ദ്ര സർക്കാരിന്റെ IT സ്ഥാപനം.\n• 🪤 PSC Trap: സർക്കാർ website-കളിൽ കാണുന്ന പേര്.\n\n• (D) KELTRON — കേരളത്തിലെ പൊതുമേഖലാ electronics സ്ഥാപനം.\n• 🪤 PSC Trap: പരിചിതമായ കേരള പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അധ്യാപകർ KITE പറത്തി AI ആകാശത്തേക്ക്.'\n• PSC strategy: വിദ്യാഭ്യാസ വകുപ്പ് + IT എന്നു കണ്ടാൽ KITE."
+  },
+  "123-2025-M-Q95": {
+    "topic": "Computer – New Technologies",
+    "correct": "✅ ശരിയുത്തരം: (B) DSS സെമി-സ്ട്രക്ചേർഡ് തീരുമാനമെടുക്കലിൽ മാനേജർമാരെ സഹായിക്കുന്നു, അതേസമയം വിദഗ്ദ്ധ സിസ്റ്റങ്ങൾ ഡൊമെയ്ൻ വിദഗ്ദ്ധ ന്യായവാദത്തെ അനുകരിക്കുന്നു\n• DSS semi-structured തീരുമാനങ്ങളിൽ manager-മാരെ സഹായിക്കുന്നു.\n• അന്തിമ തീരുമാനം മനുഷ്യന്റേത്.\n• Expert System ഒരു മേഖലയിലെ വിദഗ്ദ്ധന്റെ ന്യായവാദം അനുകരിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DSS സഹായിക്കും | Expert System അനുകരിക്കും\n• ⭐ PSC ആവർത്തനം: DSS-ഉം Expert System-ഉം 156/2024 E-ൽ.\n• Information System-കൾ:\n1. TPS – ദൈനംദിന ഇടപാടുകൾ\n2. MIS – manager-മാർക്കു പതിവു report\n3. DSS – തീരുമാനത്തിനു സഹായം\n4. Expert System – വിദഗ്ദ്ധന്റെ അറിവ്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) മനുഷ്യന്റെ ഇടപെടൽ ഇല്ലാതെ DSS എല്ലായ്പ്പോഴും അന്തിമ പരിഹാരം നിർമ്മിക്കുന്നു — അന്തിമ തീരുമാനം മനുഷ്യനാണ് എടുക്കുന്നത്.\n• 🪤 PSC Trap: Decision എന്ന വാക്കു പേരിലുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) DSS നിയമാധിഷ്ഠിതമാണ് എന്നാൽ എക്സ്പെർട്ട് സിസ്റ്റങ്ങൾ പൂർണ്ണമായും സ്റ്റാറ്റിസ്റ്റിക്കലാണ് — നിയമങ്ങൾ (rules) ഉപയോഗിക്കുന്നത് പ്രധാനമായും Expert System.\n• 🪤 PSC Trap: രണ്ടിന്റെയും സ്വഭാവം മറിച്ചിട്ടത്.\n\n• (D) DSS ഗുണപരമായ ഡാറ്റ മാത്രമേ സംഭരിക്കുന്നുള്ളൂ, എക്സ്പെർട്ട് സിസ്റ്റങ്ങൾ ക്വാണ്ടിറ്റേറ്റീവ് ഡാറ്റ മാത്രമേ സംഭരിക്കുന്നുള്ളൂ — ഇങ്ങനെയൊരു data വിഭജനമില്ല.\n• 🪤 PSC Trap: വലിയ വാക്കുകൾ കണ്ടു ശരിയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'S for Support' – DSS താങ്ങു മാത്രം, തീരുമാനം നിങ്ങളുടേത്.\n• PSC strategy: \"എല്ലായ്പ്പോഴും\", \"മാത്രം\", \"പൂർണ്ണമായും\" ഉള്ള പ്രസ്താവനകൾ ആദ്യം സംശയിക്കൂ."
+  },
+  "109-2025-M-Q66": {
+    "topic": "Computer – Mobile Technology",
+    "correct": "✅ ശരിയുത്തരം: (C) 15 അക്കങ്ങൾ\n• IMSI നമ്പറിൽ 15 അക്കങ്ങൾ.\n• IMSI = International Mobile Subscriber Identity.\n• ഘടന: രാജ്യ code (MCC) + network code (MNC) + വരിക്കാരന്റെ നമ്പർ (MSIN).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: IMSI = 15 = MCC + MNC + MSIN\n• ⭐ PSC ആവർത്തനം: ബന്ധപ്പെട്ട IMEI 158/2023 E-ൽ; SIM 111/2021 E-ൽ.\n• Mobile ചുരുക്കെഴുത്തുകൾ:\n1. IMSI – SIM / വരിക്കാരന്റെ തിരിച്ചറിയൽ\n2. IMEI – mobile ഉപകരണത്തിന്റെ തിരിച്ചറിയൽ\n3. SIM – Subscriber Identity Module\n4. GPS – Global Positioning System",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 10 അക്കങ്ങൾ — ഇന്ത്യയിലെ mobile നമ്പറിലെ അക്കങ്ങൾ.\n• 🪤 PSC Trap: ദിവസവും ഉപയോഗിക്കുന്ന നമ്പർ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) 12 അക്കങ്ങൾ — IMSI-യുടെ നീളമല്ല.\n• 🪤 PSC Trap: 91 ചേർത്ത mobile നമ്പർ 12 അക്കം.\n\n• (D) 18 അക്കങ്ങൾ — IMSI പരമാവധി 15 അക്കമാണ്.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'IMSI-യും IMEI-യും ഇരട്ടകൾ – രണ്ടിനും 15.'\n• PSC strategy: S = Subscriber (ആൾ), E = Equipment (ഫോൺ). എണ്ണം രണ്ടിലും 15."
+  },
+  "109-2025-M-Q67": {
+    "topic": "Computer – Mobile Technology",
+    "correct": "✅ ശരിയുത്തരം: (A) ഗ്ലോബൽ പൊസിഷനിംഗ് സിസ്റ്റം\n• GPS = Global Positioning System.\n• ഉപഗ്രഹങ്ങളുടെ സഹായത്തോടെ സ്ഥാനം കണ്ടെത്തുന്നു.\n• അമേരിക്കയുടെ സംവിധാനം; ഇന്ത്യയുടേത് NavIC.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: G-P-S = Global Positioning System\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 112/2024 M-ൽ.\n• Navigation സംവിധാനങ്ങൾ:\n1. GPS – അമേരിക്ക\n2. GLONASS – റഷ്യ\n3. Galileo – യൂറോപ്യൻ യൂണിയൻ\n4. BeiDou – ചൈന\n5. NavIC – ഇന്ത്യ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ജനറൽ പാക്കറ്റ് സ്വിച്ചിംഗ് — GPS-ന്റെ പൂർണ്ണരൂപമല്ല; GPRS-നോടു സാമ്യം.\n• 🪤 PSC Trap: GPRS = General Packet Radio Service എന്ന ഓർമ്മ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഗ്ലോബൽ പ്രോട്ടോക്കോൾ സർവീസ് — P = Positioning; Protocol അല്ല.\n• 🪤 PSC Trap: Internet-ൽ protocol പരിചിത വാക്ക്.\n\n• (D) ജിയോ-പോയിന്റിംഗ് സാറ്റലൈറ്റ് — GPS-ന്റെ പൂർണ്ണരൂപമല്ല.\n• 🪤 PSC Trap: ഉപഗ്രഹവുമായി ബന്ധമുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Global ആയി Position പറയുന്ന System.'\n• PSC strategy: സ്ഥാനം = Position. ആ വാക്കുള്ള ഓപ്ഷൻ ഒന്നു മാത്രം."
+  },
+  "096-2025-M-Q7": {
+    "topic": "Computer – Artificial Intelligence",
+    "correct": "✅ ശരിയുത്തരം: (B) ചാറ്റ് ജനറേറ്റീവ് പ്രി-ട്രെയിൻഡ് ട്രാൻസ്ഫോർമർ\n• ChatGPT = Chat Generative Pre-trained Transformer.\n• വികസിപ്പിച്ചത് OpenAI; പുറത്തിറക്കിയത് 2022 നവംബറിൽ.\n• Transformer ഒരു neural network ഘടനയാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: G-P-T = Generative + Pre-trained + Transformer\n• ⭐ PSC ആവർത്തനം: ChatGPT 69/2026 M, 149/2024 E എന്നിവയിൽ.\n• GPT-യുടെ അർത്ഥം:\n1. Generative – പുതിയ ഉള്ളടക്കം സൃഷ്ടിക്കുന്നു\n2. Pre-trained – മുൻകൂട്ടി പരിശീലിപ്പിച്ചത്\n3. Transformer – ഉപയോഗിക്കുന്ന AI ഘടന",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ചാറ്റ് ജനറേറ്റീവ് പർപ്പസ് ടെക്നോളജി — P = Pre-trained, T = Transformer.\n• 🪤 PSC Trap: അർത്ഥമുള്ള വാക്കുകളായി തോന്നും.\n\n• (C) ചാറ്റ് ജനറേറ്റീവ് പ്രോഗ്രാം ട്രാൻസ്ഫോർമർ — P = Pre-trained; Program അല്ല.\n• 🪤 PSC Trap: Generative, Transformer രണ്ടും ശരിയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ചാറ്റ് ജനറേറ്റീവ് പ്രോഗ്രം ടെസ്റ്റർ — P-യും T-യും തെറ്റ്.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'മുൻകൂട്ടി പഠിച്ചു വന്ന മിടുക്കൻ' – Pre-trained.\n• PSC strategy: P-യിലാണു കെണി. Pre-trained ഉറപ്പിച്ചാൽ ഒരിക്കലും miss ആകില്ല."
+  },
+  "79-2025-M-Q63": {
+    "topic": "Computer – New Technologies",
+    "correct": "✅ ശരിയുത്തരം: (D) ഇന്റർനെറ്റ് ഓഫ് തിങ്സ്\n• Smart home ഉപകരണങ്ങളെ ബന്ധിപ്പിക്കുന്ന സാങ്കേതികവിദ്യ Internet of Things (IoT).\n• Sensor-ഉം internet-ഉം ഉള്ള സാധനങ്ങൾ പരസ്പരം data കൈമാറുന്നു.\n• ഉദാ: mobile വഴി light, AC, camera നിയന്ത്രിക്കൽ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: സാധനങ്ങൾ + Internet = IoT\n• ⭐ PSC ആവർത്തനം: IoT-യുടെ പൂർണ്ണരൂപം 133/2024 M-ൽ.\n• IoT ഉപയോഗങ്ങൾ:\n1. Smart home\n2. Smart watch\n3. Smart agriculture\n4. Smart city",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) മൊബൈൽ ഓപ്പറേറ്റിംഗ് സിസ്റ്റം — Mobile ഫോൺ പ്രവർത്തിപ്പിക്കുന്ന software; Android, iOS.\n• 🪤 PSC Trap: Mobile എന്ന വാക്കു ചോദ്യത്തിലുള്ളതിനാൽ.\n\n• (B) സ്മാർട്ട്ഫോൺ — ഉപകരണമാണ്, സാങ്കേതികവിദ്യയല്ല.\n• 🪤 PSC Trap: നിയന്ത്രിക്കാൻ ഫോൺ ഉപയോഗിക്കുന്നതിനാൽ.\n\n• (C) ഇന്റർനെറ്റ് ഓഫ് സ്മാർട്ട് ഹോംസ് — ഇങ്ങനെയൊരു അംഗീകൃത പേരില്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിലെ smart home അതേപടി ചേർത്തത് – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Things = സാധനങ്ങൾ' – fan മുതൽ fridge വരെ.\n• PSC strategy: ചോദ്യത്തിലെ വാക്ക് ആവർത്തിക്കുന്ന ഓപ്ഷനിൽ വീഴരുത്; യഥാർത്ഥ പേര് ഓർക്കൂ."
+  },
+  "68-2025-M-Q63": {
+    "topic": "Computer – KITE and IT in Kerala",
+    "correct": "✅ ശരിയുത്തരം: (C) ടെക്നോപാർക്ക് തിരുവനന്തപുരം\n• ഇന്ത്യയിലെ ആദ്യ IT park – Technopark, തിരുവനന്തപുരം.\n• സ്ഥാപിതം: 1990.\n• കഴക്കൂട്ടത്തിനടുത്താണു പ്രധാന campus.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ആദ്യ IT Park = Technopark = 1990\n• കേരളത്തിലെ IT park-കൾ:\n1. Technopark – തിരുവനന്തപുരം\n2. Infopark – കൊച്ചി\n3. Cyberpark – കോഴിക്കോട്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഇൻഫോടെക് പാർക്ക് മുംബൈ — ആദ്യ IT park ഇതല്ല.\n• 🪤 PSC Trap: മുംബൈ സാമ്പത്തിക തലസ്ഥാനമായതിനാൽ.\n\n• (B) ഇൻഫോപാർക്ക് കൊച്ചി — 2004-ൽ സ്ഥാപിച്ചു.\n• 🪤 PSC Trap: ഇതും കേരളത്തിലെ പ്രശസ്ത IT park.\n\n• (D) ഇലക്ട്രോണിക് സിറ്റി പാർക്ക് ബംഗളൂരു — Bengaluru-യിലെ പ്രശസ്ത electronics, IT വ്യവസായമേഖല.\n• 🪤 PSC Trap: ഇന്ത്യയുടെ IT തലസ്ഥാനം Bengaluru ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'T for Trivandrum, T for Technopark – Top first.'\n• PSC strategy: IT എന്നാൽ Bengaluru എന്നു ചാടരുത്; \"ആദ്യത്തെ\" IT park കേരളത്തിന്റെ അഭിമാനം."
+  },
+  "54-2025-M-Q62": {
+    "topic": "Computer – KITE and IT in Kerala",
+    "correct": "✅ ശരിയുത്തരം: (D) ഇക്യൂബ്\n• KITE-ന്റെ ഇംഗ്ലീഷ് language lab ആണ് E-Cube.\n• കേൾക്കൽ, സംസാരിക്കൽ, വായന, എഴുത്ത് എന്നിവ പരിശീലിക്കാം.\n• E3 = Enjoy, Enhance, Enrich.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: E × 3 = E-Cube = English\n• ⭐ PSC ആവർത്തനം: KITE-ന്റെ AI പരിശീലനം 125/2025 M-ൽ.\n• KITE പദ്ധതികൾ:\n1. Little KITEs – വിദ്യാർത്ഥികളുടെ IT ക്ലബ്ബ്\n2. E-Cube – ഇംഗ്ലീഷ് language lab\n3. KOOL – അധ്യാപകരുടെ online പരിശീലനം\n4. Samagra – digital പഠനവിഭവ portal",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ലിറ്റിൽ കൈറ്റ്സ് — വിദ്യാർത്ഥികളുടെ IT ക്ലബ്ബ്.\n• 🪤 PSC Trap: KITE എന്ന പേര് ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) സമന്വയ — വിദ്യാഭ്യാസ വകുപ്പിലെ നിയമന അംഗീകാരത്തിനുള്ള online സംവിധാനം.\n• 🪤 PSC Trap: വിദ്യാഭ്യാസ വകുപ്പിന്റെ പേരായതിനാൽ.\n\n• (C) കൂൾ — KITE-ന്റെ online പരിശീലന platform.\n• 🪤 PSC Trap: ഇതും പഠനവുമായി ബന്ധപ്പെട്ടത്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'E for English, E for E-Cube.'\n• PSC strategy: ഭാഷാ lab = E-Cube, ക്ലബ്ബ് = Little KITEs, അധ്യാപക പരിശീലനം = KOOL."
+  },
+  "154-2024-M-Q60": {
+    "topic": "Computer – New Technologies",
+    "correct": "✅ ശരിയുത്തരം: (C) ഗ്രിഡ്\n• പലയിടത്തുള്ള computer വിഭവങ്ങൾ ഒരു പൊതുലക്ഷ്യത്തിനായി ഒന്നിക്കുന്നതാണ് grid.\n• ഈ രീതിയെ grid computing എന്നു പറയുന്നു.\n• വലിയ ജോലി പല computer-കൾക്കായി വീതിച്ചു ചെയ്യുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: പല സ്ഥലം + ഒരു ലക്ഷ്യം = Grid\n• Computing രീതികൾ:\n1. Grid computing – ചിതറിക്കിടക്കുന്ന വിഭവങ്ങൾ ഒരു ലക്ഷ്യത്തിന്\n2. Cloud computing – internet വഴി ആവശ്യാനുസരണം സേവനം\n3. Green computing – പരിസ്ഥിതി സൗഹൃദ computing",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഹാർഡ്ഡിസ്ക് — Data സ്ഥിരമായി സൂക്ഷിക്കുന്ന ഉപകരണം.\n• 🪤 PSC Trap: ശേഖരം എന്ന വാക്കു സംഭരണത്തെ ഓർമ്മിപ്പിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) മെമ്മറി — Data സൂക്ഷിക്കുന്ന ഭാഗം.\n• 🪤 PSC Trap: വിഭവം എന്ന അർത്ഥത്തിൽ.\n\n• (D) പെൻഡ്രൈവ് — കൊണ്ടുനടക്കാവുന്ന സംഭരണ ഉപകരണം.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വൈദ്യുതി grid പോലെ computer grid' – എല്ലാവരും ചേർന്ന ശൃംഖല.\n• PSC strategy: മൂന്ന് ഓപ്ഷനും സംഭരണ ഉപകരണങ്ങൾ; വേറിട്ടുനിൽക്കുന്നത് grid."
+  },
+  "154-2024-M-Q62": {
+    "topic": "Computer – Artificial Intelligence",
+    "correct": "✅ ശരിയുത്തരം: (C) ബ്ലിങ്ക് എക്സ്\n• PSC ഉത്തരം BlinkX.\n• BlinkX 2024 ജൂണിൽ Gen AI lab തുടങ്ങി; JM Financial-ന്റെ digital ഓഹരി ഇടപാടു സ്ഥാപനം.\n• ശ്രദ്ധിക്കൂ: \"ഇന്ത്യയിലെ ആദ്യത്തേത്\" എന്നത് ഓഹരി ഇടപാടു മേഖലയിലെ Gen AI lab എന്ന അർത്ഥത്തിൽ കമ്പനി പറഞ്ഞത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: BlinkX = Gen AI Lab = 2024\n• ഓർക്കേണ്ടത്:\n1. സ്ഥാപനം – BlinkX (JM Financial)\n2. മേഖല – ഓഹരി ഇടപാട്\n3. തുടക്കം – 2024 ജൂൺ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) വിറ്റാ ലാബ് — PSC-യുടെ ഉത്തരം ഇതല്ല.\n• 🪤 PSC Trap: Lab എന്ന വാക്കു പേരിൽത്തന്നെ ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഐ. എ. ഐ. — PSC-യുടെ ഉത്തരം ഇതല്ല.\n• 🪤 PSC Trap: AI എന്ന അക്ഷരങ്ങൾ ഉള്ളതിനാൽ.\n\n• (D) ഇ. എ. ഐ. — PSC-യുടെ ഉത്തരം ഇതല്ല.\n• 🪤 PSC Trap: B-യോടു സാമ്യമുള്ള ചുരുക്കെഴുത്ത്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കണ്ണു ചിമ്മുന്ന (blink) വേഗത്തിൽ AI lab.'\n• PSC strategy: \"ആദ്യത്തേത്\" ചോദ്യങ്ങൾ ആ വർഷത്തെ വാർത്തയിൽ നിന്നാണു വരാറുള്ളത്; പേരും വർഷവും ഒരുമിച്ച് ഓർക്കൂ."
+  },
+  "135-2024-M-Q63": {
+    "topic": "Computer – Artificial Intelligence",
+    "correct": "✅ ശരിയുത്തരം: (C) iBM\n• watsonx തുടങ്ങിയത് IBM.\n• പ്രഖ്യാപിച്ചത് 2023 മേയിൽ.\n• Business സ്ഥാപനങ്ങൾക്കുള്ള AI, data platform.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Watson = IBM → watsonx = IBM\n• AI സംവിധാനവും കമ്പനിയും:\n1. ChatGPT – OpenAI\n2. Gemini – Google\n3. Copilot – Microsoft\n4. Claude – Anthropic\n5. watsonx – IBM",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Google — Google-ന്റെ AI – Gemini.\n• 🪤 PSC Trap: AI-യിൽ മുൻനിര കമ്പനിയായതിനാൽ.\n\n• (B) Microsoft — Microsoft-ന്റെ AI – Copilot.\n• 🪤 PSC Trap: Business software-ൽ പ്രശസ്തമായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Amazon — Amazon-ന്റെ voice assistant – Alexa.\n• 🪤 PSC Trap: വലിയ technology കമ്പനിയായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'IBM-ന്റെ ആദ്യകാല മേധാവി Thomas J. Watson' – പേര് അവിടെ നിന്ന്.\n• PSC strategy: Watson എന്നു കണ്ടാൽ IBM. കമ്പനി – AI ജോഡികൾ ഒരുമിച്ചു പഠിക്കൂ."
+  },
+  "133-2024-M-Q61": {
+    "topic": "Computer – New Technologies",
+    "correct": "✅ ശരിയുത്തരം: (C) ഇന്റർനെറ്റ് ഓഫ് തിങ്ങ്സ്\n• IoT = Internet of Things.\n• Internet-ൽ ബന്ധിപ്പിച്ച സാധനങ്ങൾ data കൈമാറുന്ന സംവിധാനം.\n• ഉദാ: smart watch, smart bulb.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: I = Internet, T = Things\n• ⭐ PSC ആവർത്തനം: IoT-യുടെ ഉപയോഗം 79/2025 M-ൽ.\n• IoT-യുടെ ഘടകങ്ങൾ:\n1. Sensor – വിവരം ശേഖരിക്കുന്നു\n2. Network – വിവരം അയയ്ക്കുന്നു\n3. Data വിശകലനം\n4. ഉപയോക്താവിന്റെ app",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഇൻഫർമേഷൻ ഓഫ് തിങ്ങ്സ് — I = Internet; Information അല്ല.\n• 🪤 PSC Trap: Things ശരിയായതിനാൽ.\n\n• (B) ഇൻഫർമേഷൻ ഓഫ് ടെക്നോളജി — രണ്ടു വാക്കും തെറ്റ്.\n• 🪤 PSC Trap: Information Technology എന്ന പരിചിത പേര്.\n\n• (D) ഇന്റർനെറ്റ് ഓഫ് ടെക്നോളജി — T = Things; Technology അല്ല.\n• 🪤 PSC Trap: Internet ശരി, Technology സ്വാഭാവികമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Things – ജീവനില്ലാത്ത സാധനങ്ങൾക്കും internet.'\n• PSC strategy: I-യും T-യും വേറെ വേറെ ഉറപ്പിക്കൂ: Internet, Things."
+  },
+  "128-2024-M-Q63": {
+    "topic": "Computer – Artificial Intelligence",
+    "correct": "✅ ശരിയുത്തരം: (B) ജമിനി\n• Google-ന്റെ AI സംവിധാനം Gemini.\n• മുമ്പ് chatbot-ന്റെ പേര് Bard; 2024 ഫെബ്രുവരിയിൽ Gemini ആയി.\n• എഴുത്ത്, ചിത്രം തുടങ്ങി പലതരം data കൈകാര്യം ചെയ്യും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Google = Gemini (പഴയ Bard)\n• ⭐ PSC ആവർത്തനം: ഇതേ മാതൃക, Microsoft-നെക്കുറിച്ച്, 112/2024 M-ൽ.\n• AI സംവിധാനവും കമ്പനിയും:\n1. ChatGPT – OpenAI\n2. Gemini – Google\n3. Copilot – Microsoft\n4. Claude – Anthropic\n5. watsonx – IBM",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ചാറ്റ് ജി പി റ്റി — OpenAI-യുടേത്.\n• 🪤 PSC Trap: ഏറ്റവും പ്രശസ്തമായ AI ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) മെറ്റാ എ ഐ — Facebook-ന്റെ മാതൃകമ്പനിയായ Meta-യുടേത്.\n• 🪤 PSC Trap: WhatsApp-ൽ കാണുന്ന AI.\n\n• (D) കോപൈലറ്റ് — Microsoft-ന്റേത്.\n• 🪤 PSC Trap: Google-ന്റെ എതിരാളിയുടെ ഉൽപന്നം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'G for Google, G for Gemini.'\n• PSC strategy: ആദ്യാക്ഷരം ചേർത്തു പഠിക്കൂ: Google – Gemini, Meta – Meta AI."
+  },
+  "112-2024-M-Q60": {
+    "topic": "Computer – Mobile Technology",
+    "correct": "✅ ശരിയുത്തരം: (D) ഗ്ലോബൽ പൊസിഷനിംഗ് സിസ്റ്റം\n• GPS = Global Positioning System.\n• ഉപഗ്രഹങ്ങൾ വഴി സ്ഥാനം കണ്ടെത്തുന്ന സംവിധാനം.\n• Map, taxi app, കപ്പൽ, വിമാനം എന്നിവയിൽ ഉപയോഗം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Global + Positioning + System\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 109/2025 M-ൽ.\n• Navigation സംവിധാനങ്ങൾ:\n1. GPS – അമേരിക്ക\n2. GLONASS – റഷ്യ\n3. Galileo – യൂറോപ്യൻ യൂണിയൻ\n4. BeiDou – ചൈന\n5. NavIC – ഇന്ത്യ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഗൂഗിൾ പൊസിഷനിംഗ് സിസ്റ്റം — G = Global; Google അല്ല.\n• 🪤 PSC Trap: Google Maps-ൽ GPS ഉപയോഗിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഗ്ലോബൽ പെർമനന്റ് സിസ്റ്റം — P = Positioning; Permanent അല്ല.\n• 🪤 PSC Trap: Global ശരിയായതിനാൽ.\n\n• (C) ഗൂഗിൾ പെർമനന്റ് സിസ്റ്റം — G-യും P-യും തെറ്റ്.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Google ഉപയോഗിക്കും, പക്ഷേ G Global-ന്റേത്.'\n• PSC strategy: രണ്ടു തീരുമാനം: Global / Google, Positioning / Permanent."
+  },
+  "112-2024-M-Q62": {
+    "topic": "Computer – Artificial Intelligence",
+    "correct": "✅ ശരിയുത്തരം: (B) കോപൈലറ്റ്\n• Microsoft-ന്റെ AI സംവിധാനം Copilot.\n• മുമ്പ് Bing Chat; 2023 നവംബറിൽ Copilot എന്ന പേരായി.\n• Windows, Word, Excel എന്നിവയോടു ചേർന്നു പ്രവർത്തിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Microsoft = Copilot (പഴയ Bing Chat)\n• ⭐ PSC ആവർത്തനം: ഇതേ മാതൃക, Google-നെക്കുറിച്ച്, 128/2024 M-ൽ; Microsoft-ന്റെ Cortana 160/2023 E-ൽ.\n• AI സംവിധാനവും കമ്പനിയും:\n1. ChatGPT – OpenAI\n2. Gemini – Google\n3. Copilot – Microsoft\n4. Claude – Anthropic\n5. watsonx – IBM",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ചാറ്റ് ജി പി റ്റി — OpenAI-യുടേത്.\n• 🪤 PSC Trap: OpenAI-യിൽ Microsoft നിക്ഷേപം നടത്തിയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) മൈക്രോ എ ഐ — Microsoft-ന്റെ AI-യുടെ പേരല്ല.\n• 🪤 PSC Trap: Microsoft-ലെ Micro അതേപടി ചേർത്തത്.\n\n• (D) ജമിനി — Google-ന്റേത്.\n• 🪤 PSC Trap: എതിരാളിയുടെ ഉൽപന്നം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Microsoft വിമാനം പറത്തുമ്പോൾ കൂടെ Copilot.'\n• PSC strategy: കമ്പനിയുടെ പേരിന്റെ കഷണം ചേർത്തുണ്ടാക്കിയ ഓപ്ഷൻ (Micro AI) മിക്കപ്പോഴും കെണിയാണ്."
+  },
+  "109-2024-M-Q63": {
+    "topic": "Computer – New Technologies",
+    "correct": "✅ ശരിയുത്തരം: (C) ഓഗ്മെന്റഡ് റിയാലിറ്റി\n• യഥാർത്ഥ ലോകത്തിനു മുകളിൽ virtual വസ്തുക്കൾ ചേർക്കുന്നത് Augmented Reality (AR).\n• Augment = കൂട്ടിച്ചേർക്കുക.\n• ഉദാ: Pokémon GO, മുറിയിൽ furniture വച്ചുനോക്കുന്ന app.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: AR = യഥാർത്ഥം + Virtual | VR = Virtual മാത്രം\n• ഓർക്കേണ്ട സാങ്കേതികവിദ്യകൾ:\n1. AI – മനുഷ്യബുദ്ധി പോലെ പ്രവർത്തിക്കുന്ന സംവിധാനം\n2. Machine Learning – data-യിൽ നിന്നു സ്വയം പഠിക്കൽ\n3. Augmented Reality – യഥാർത്ഥ ലോകം + virtual വസ്തു\n4. Virtual Reality – പൂർണ്ണമായും virtual ലോകം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ് — മനുഷ്യബുദ്ധി പോലെ പ്രവർത്തിക്കുന്ന സംവിധാനം.\n• 🪤 PSC Trap: പൊതുവായ പുതിയ സാങ്കേതികവിദ്യ.\n\n• (B) മെഷീൻ ലേണിംഗ് — Data-യിൽ നിന്നു സ്വയം പഠിക്കുന്ന AI ശാഖ.\n• 🪤 PSC Trap: AI-യുടെ കൂട്ടാളി.\n\n• (D) വെർച്വൽ റിയാലിറ്റി — ഉപയോക്താവ് പൂർണ്ണമായും virtual ലോകത്ത്.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ virtual എന്ന വാക്കുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'A for Add' – AR ചേർക്കുന്നു, VR മാറ്റിവയ്ക്കുന്നു.\n• PSC strategy: \"യഥാർത്ഥ ലോകത്ത്\" എന്നു കണ്ടാൽ AR; headset വച്ചു വേറെ ലോകം എങ്കിൽ VR."
+  },
+  "40-2023-M-Q18": {
+    "topic": "Computer – New Technologies",
+    "correct": "✅ ശരിയുത്തരം: (D) അൽഗോ ട്രേഡിങ്\n• മുൻകൂട്ടി നിശ്ചയിച്ച നിബന്ധനകൾ വച്ച് program സ്വയം ഓഹരി വാങ്ങി വിൽക്കുന്നത് algo trading.\n• Algo = Algorithm – ഘട്ടംഘട്ടമായ നിർദ്ദേശങ്ങൾ.\n• വേഗം കൂടുതൽ; ഓരോ ഇടപാടിലും മനുഷ്യൻ ഇടപെടേണ്ട.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Program + Trading = Algo Trading\n• Trading രീതികൾ:\n1. Algo trading – program സ്വയം ചെയ്യുന്നു\n2. Scalping – ചെറിയ ലാഭത്തിനു വേഗത്തിലുള്ള ഇടപാടുകൾ\n3. Day trading – ഒരേ ദിവസം വാങ്ങി വിൽക്കൽ\n4. Spot trading – നിലവിലെ വിലയിൽ ഉടൻ ഇടപാട്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) സ്കാൾപിങ് — ചെറിയ വില വ്യത്യാസത്തിൽ വേഗത്തിൽ പല ഇടപാടുകൾ.\n• 🪤 PSC Trap: വേഗം എന്ന സാമ്യം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഡേ ട്രേഡിങ് — അതേ ദിവസം വാങ്ങി വിൽക്കുന്ന രീതി.\n• 🪤 PSC Trap: ഏറെ കേട്ട പേര്.\n\n• (C) സ്പോട്ട്  ട്രേഡിങ് — നിലവിലെ വിലയിൽ ഉടൻ നടത്തുന്ന ഇടപാട്.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Algorithm ആണു trader' – Algo.\n• PSC strategy: Computer program, നിർദ്ദേശങ്ങൾ എന്നീ വാക്കുകൾ കണ്ടാൽ algorithm ഓർക്കൂ."
+  },
+  "40-2023-M-Q83": {
+    "topic": "Computer – Barcode, QR Code and Biometric",
+    "correct": "✅ ശരിയുത്തരം: (C) Reed - Solomon Error Correction\n• QR code-ൽ ഉപയോഗിക്കുന്നത് Reed-Solomon Error Correction.\n• Code-ന്റെ ഒരു ഭാഗം കീറിയാലും അഴുക്കായാലും വായിക്കാൻ ഇതു സഹായിക്കുന്നു.\n• QR = Quick Response; 1994-ൽ ജപ്പാനിലെ Denso Wave വികസിപ്പിച്ചു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: QR = Quick Response + Reed-Solomon\n• QR-ന്റെ error correction നിലകൾ:\n1. L – ഏകദേശം 7%\n2. M – ഏകദേശം 15%\n3. Q – ഏകദേശം 25%\n4. H – ഏകദേശം 30%",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Parity check — ഒരു അധിക bit ചേർത്തു തെറ്റു കണ്ടെത്തുന്ന ലളിത രീതി.\n• 🪤 PSC Trap: തെറ്റു പരിശോധന എന്ന പൊതു ആശയം.\n\n• (B) Hamming code — ഒരു bit-ലെ തെറ്റു തിരുത്താവുന്ന രീതി.\n• 🪤 PSC Trap: Error correction-ൽ പ്രശസ്തമായതിനാൽ.\n\n• (D) Forward Error Correction — തെറ്റു തിരുത്തലിന്റെ പൊതുവിഭാഗം; Reed-Solomon അതിലെ ഒരിനം.\n• 🪤 PSC Trap: പേരിൽ error correction ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'QR-ലെ R = Reed-Solomon' എന്ന് ഓർത്തോളൂ.\n• PSC strategy: പൊതുവിഭാഗവും കൃത്യമായ പേരും ഒരുമിച്ചു വന്നാൽ കൃത്യമായ പേര് എടുക്കൂ."
+  },
+  "26-2022-M-Q54": {
+    "topic": "Computer – Mobile Technology",
+    "correct": "✅ ശരിയുത്തരം: (B) കൊച്ചി\n• കേരളത്തിൽ ആദ്യം 4G വന്ന നഗരം കൊച്ചി.\n• 2015 ഓഗസ്റ്റിൽ Airtel ആണു തുടങ്ങിയത്.\n• ഇന്ത്യയിൽ ആദ്യം 4G വന്നത് 2012-ൽ കൊൽക്കത്തയിൽ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: 4G: ഇന്ത്യ – കൊൽക്കത്ത | കേരളം – കൊച്ചി\n• ⭐ PSC ആവർത്തനം: 4G-യുമായി ബന്ധപ്പെട്ട LTE 12/2020/OL-ൽ.\n• Mobile തലമുറകൾ:\n1. 1G – analog ശബ്ദം\n2. 2G – digital ശബ്ദം, SMS\n3. 3G – mobile internet\n4. 4G – LTE, അതിവേഗ data\n5. 5G – അതിലും വേഗം, കുറഞ്ഞ താമസം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) തിരുവനന്തപുരം — ആദ്യ നഗരം ഇതല്ല.\n• 🪤 PSC Trap: തലസ്ഥാനവും Technopark-ഉം ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) പാലക്കാട് — ആദ്യ നഗരം ഇതല്ല.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.\n\n• (D) കോഴിക്കോട് — കൊച്ചിക്കു ശേഷമാണ് ഇവിടെ എത്തിയത്.\n• 🪤 PSC Trap: മറ്റൊരു പ്രധാന നഗരമായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'K-K: Kolkata ഇന്ത്യയിൽ, Kochi കേരളത്തിൽ.'\n• PSC strategy: കേരളത്തിലെ \"ആദ്യ\" telecom ചോദ്യങ്ങളിൽ തലസ്ഥാനത്തിലേക്കു ചാടരുത്; കൊച്ചിയും പരിഗണിക്കൂ."
+  },
+  "110-2021-M-Q58": {
+    "topic": "Computer – KITE and IT in Kerala",
+    "correct": "✅ ശരിയുത്തരം: (B) ജി. സ്യൂട്ട്\n• പൊതുവിദ്യാഭ്യാസ വകുപ്പ് ഒരുക്കിയ Learning Management System – G Suite.\n• നടപ്പാക്കിയതു KITE; 2021-ൽ.\n• അധ്യാപകർക്കും കുട്ടികൾക്കും നേരിട്ടു സംവദിക്കാം; പുറത്തുള്ളവർക്കു class-ൽ കടക്കാനാവില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: നേരിട്ടു സംവാദം = G Suite | TV class = First Bell\n• COVID കാലത്തെ online പഠനം:\n1. First Bell – KITE VICTERS വഴിയുള്ള class\n2. First Bell 2.0 – 2021 ജൂണിൽ തുടക്കം\n3. G Suite – നേരിട്ടുള്ള online class",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ആർ. സ്യൂട്ട് — വകുപ്പിന്റെ LMS ഇതല്ല.\n• 🪤 PSC Trap: Suite എന്ന വാക്ക് ഒന്നായതിനാൽ.\n\n• (C) ഫസ്റ്റ് ബെൽ. 1 — KITE VICTERS channel വഴിയുള്ള class; നേരിട്ടു സംവാദമില്ല.\n• 🪤 PSC Trap: അക്കാലത്തെ ഏറ്റവും പ്രശസ്ത പേര്.\n\n• (D) ഫസ്റ്റ് ബെൽ. 2 — അതിന്റെ 2021-ലെ രണ്ടാം ഘട്ടം.\n• 🪤 PSC Trap: G Suite തുടങ്ങിയ അതേ വർഷമായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'First Bell അടിച്ചു, G Suite-ൽ കയറി സംസാരിച്ചു.'\n• PSC strategy: \"നേരിട്ടു സംവദിക്കാൻ\" എന്നതാണു താക്കോൽ; First Bell ഒരുവശത്തേക്കുള്ള class."
   }
 }
