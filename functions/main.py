@@ -710,11 +710,12 @@ def mock_messages(m):
     for p in m["polls"]:
         body = {"question": p["question"], "options": [{"text": o} for o in p["options"]], "type": "quiz",
                 "correct_option_ids": [p["correct"]], "explanation": p["explanation"], "is_anonymous": True,
-                "disable_notification": True}   # only the opening and closing messages ring the phone
+                "disable_notification": True}   # only the opening message rings the phone
         if p.get("description"):
             body["description"] = p["description"]
         msgs.append(("sendPoll", body))
-    msgs.append(("sendMessage", {"text": m["closing"], "link_preview_options": {"is_disabled": True}}))
+    msgs.append(("sendMessage", {"text": m["closing"], "link_preview_options": {"is_disabled": True},
+                                 "disable_notification": True}))
     return msgs
 
 
