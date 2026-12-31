@@ -18184,5 +18184,299 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Protocol conversion = Gateway\n• ⭐ PSC ആവർത്തനം: വ്യത്യസ്ത protocol ഉള്ള network 34/2023 M, 23/2025/OL, 27/2019 E എന്നിവയിൽ.\n• ഉപകരണങ്ങളും ജോലിയും:\n1. Hub – എല്ലാവർക്കും അയയ്ക്കുന്നു\n2. Switch – ലക്ഷ്യസ്ഥാനത്തേക്കു മാത്രം; MAC address\n3. Router – network-കൾക്കിടയിൽ മികച്ച വഴി; IP address\n4. Gateway – വ്യത്യസ്ത protocol ഉള്ള network-കൾ\n5. Repeater – ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു\n6. Modem – digital ↔ analog",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) റിപ്പീറ്റർ — Signal പുനർനിർമ്മിക്കുന്നു; protocol അറിയില്ല.\n• 🪤 PSC Trap: ആദ്യം കാണുന്ന ഓപ്ഷൻ.\n\n• (B) ബ്രിഡ്ജ് — ഒരേ തരം network ഭാഗങ്ങളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: രണ്ടു വശത്തെ ചേർക്കുന്നതിനാൽ.\n\n• (C) റൗട്ടർ — വഴി കണ്ടെത്തുന്നു; protocol പരിവർത്തനം gateway-യുടെ ജോലി.\n• 🪤 PSC Trap: വ്യത്യസ്ത network-കളെ ചേർക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വിമാനത്താവളത്തിലെ currency മാറ്റുന്ന counter' – Gateway.\n• PSC strategy: \"പരിവർത്തനം\" രണ്ടു തരം: signal പരിവർത്തനം = Modem, protocol പരിവർത്തനം = Gateway."
+  },
+  "092-2026-M-Q61": {
+    "topic": "Computer – Search Engines and Browsers",
+    "correct": "✅ ശരിയുത്തരം: (D) സെർച്ച് എൻജിൻ\n• Google, Bing എന്നിവ search engine-കളാണ്.\n• Internet-ൽ വിവരങ്ങൾ തിരഞ്ഞു കണ്ടെത്താൻ സഹായിക്കുന്നു.\n• Keyword നൽകിയാൽ ബന്ധപ്പെട്ട web page-കൾ കാണിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: തിരയാൻ = Search engine | തുറക്കാൻ = Browser\n• ⭐ PSC ആവർത്തനം: Bing ഒരു search engine ആണെന്ന് 82/2026 M, 16/2023 M എന്നിവയിൽ; Google 80/2022 M-ൽ.\n• ഉദാഹരണങ്ങൾ:\n1. Search engine – Google, Bing, Yahoo, Ask, DuckDuckGo\n2. Web browser – Chrome, Firefox, Safari, Opera, Edge",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) വെബ് ബ്രൗസർ — Web page തുറന്നു കാണാനുള്ള software; Chrome, Firefox.\n• 🪤 PSC Trap: Google Chrome എന്ന പേരിൽ Google ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഫിഷിങ് — വ്യാജ സന്ദേശം വഴി രഹസ്യവിവരം തട്ടുന്ന cyber കുറ്റകൃത്യം.\n• 🪤 PSC Trap: Internet-മായി ബന്ധമുള്ള വാക്ക്.\n\n• (C) സോർട്ടിങ് — Data-യെ ക്രമത്തിൽ അടുക്കുന്ന പ്രക്രിയ.\n• 🪤 PSC Trap: വിവരങ്ങൾ അടുക്കുന്നതു തിരയലെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Browser വണ്ടി, Search engine വഴി ചോദിക്കുന്ന ആൾ.'\n• PSC strategy: \"കണ്ടെത്താൻ\" എന്ന വാക്കു കണ്ടാൽ search engine. Guaranteed mark!"
+  },
+  "091-2026-M-Q52": {
+    "topic": "Computer – Search Engines and Browsers",
+    "correct": "✅ ശരിയുത്തരം: (B) വെബ് പേജുകൾ ആക്സസ് ചെയ്യുന്നതിനാണ് ബ്രൗസർ ഉപയോഗിക്കുന്നത്, അതേസമയം വെബിൽ വിവരങ്ങൾ കണ്ടെത്താൻ സെർച്ച് എഞ്ചിൻ സഹായിക്കുന്നു.\n• Browser web page തുറക്കാൻ ഉപയോഗിക്കുന്നു.\n• Search engine വിവരം കണ്ടെത്താൻ സഹായിക്കുന്നു.\n• Browser-നുള്ളിലാണു നാം search engine തുറക്കുന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Browser = തുറക്കാൻ | Search engine = തിരയാൻ\n• ⭐ PSC ആവർത്തനം: Google, Bing search engine ആണെന്ന് 92/2026 M-ൽ; Chrome browser ആണെന്ന് 29/2023/OL-ൽ.\n• ഉദാഹരണങ്ങൾ:\n1. Search engine – Google, Bing, Yahoo, Ask, DuckDuckGo\n2. Web browser – Chrome, Firefox, Safari, Opera, Edge",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഒരു ബ്രൗസർ ചിത്രങ്ങൾ മാത്രമേ തിരയുകയുള്ളൂ, അതേസമയം ഒരു സെർച്ച് എഞ്ചിൻ വെബ് പേജുകൾ പ്രദർശിപ്പിക്കുന്നു. — Browser ചിത്രം മാത്രം തിരയുന്ന ഉപകരണമല്ല; വിവരണം തെറ്റ്.\n• 🪤 PSC Trap: രണ്ടിന്റെയും ജോലി മാറ്റിവച്ചതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഒരു ബ്രൗസർ വെബ്സൈറ്റുകൾ സ്ഥിരമായി സംഭരിക്കുന്നു, അതേസമയം ഒരു സെർച്ച് എഞ്ചിൻ വെബ്സൈറ്റുകൾ സൃഷ്ടിക്കുന്നു. — Website സൂക്ഷിക്കുന്നതു web server ആണ്; search engine website ഉണ്ടാക്കുന്നില്ല.\n• 🪤 PSC Trap: Browser history ഓർമ്മ വരും.\n\n• (D) ബ്രൗസറും സെർച്ച് എഞ്ചിനും കൃത്യമായി ഒന്നുതന്നെയാണ് ചെയ്യുന്നത്. — രണ്ടും വ്യത്യസ്തമാണ്.\n• 🪤 PSC Trap: ഒരേ സ്ഥലത്തു type ചെയ്യുന്നതിനാൽ ഒന്നെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Library കെട്ടിടം Browser, പുസ്തകം കണ്ടുപിടിച്ചുതരുന്നയാൾ Search engine.'\n• PSC strategy: \"മാത്രമേ\", \"സ്ഥിരമായി\", \"കൃത്യമായി ഒന്നുതന്നെ\" എന്നീ കടുത്ത വാക്കുകളുള്ള ഓപ്ഷൻ സംശയിക്കൂ."
+  },
+  "82-2026-M-Q83": {
+    "topic": "Computer – Internet Services",
+    "correct": "✅ ശരിയുത്തരം: (D) All pairs are correct\n• Chrome ഒരു web browser ആണ്.\n• Bing Microsoft-ന്റെ search engine ആണ്.\n• SMTP e-mail അയയ്ക്കാനുള്ള protocol ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Chrome–Browser | Bing–Search engine | SMTP–Protocol\n• ⭐ PSC ആവർത്തനം: Chrome 29/2023/OL-ൽ; Bing 31/2023 E-ൽ; SMTP 81/2023 M-ൽ.\n• Protocol-കൾ:\n1. HTTP – web page എത്തിക്കുന്നു\n2. HTTPS – സുരക്ഷിതമായ HTTP\n3. SMTP – e-mail അയയ്ക്കുന്നു\n4. POP / IMAP – e-mail സ്വീകരിക്കുന്നു\n5. FTP – file കൈമാറുന്നു\n6. VoIP – Internet വഴി ശബ്ദം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Only Pair I and II are correct — III-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: SMTP-യുടെ അർത്ഥം അറിയാത്തവർക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Only Pair I and III are correct — II-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: Bing browser എന്നു തെറ്റിദ്ധരിക്കാം.\n\n• (C) Only Pair II and III are correct — I-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: Chrome search engine എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'P അവസാനം വന്നാൽ Protocol' – SMTP, HTTP, FTP.\n• PSC strategy: ചുരുക്കപ്പേരിന്റെ അവസാനം P കണ്ടാൽ മിക്കപ്പോഴും protocol. ഇതോടെ III ഉറപ്പ്."
+  },
+  "49-2026-M-Q62": {
+    "topic": "Computer – World Wide Web",
+    "correct": "✅ ശരിയുത്തരം: (C) ടിം ബർണോഴ്സ് ലീ\n• WWW കണ്ടുപിടിച്ചത് ടിം ബർണേഴ്സ് ലീ (Tim Berners-Lee).\n• 1989-ൽ CERN-ൽ ജോലി ചെയ്യുമ്പോഴാണ് ഈ ആശയം അവതരിപ്പിച്ചത്.\n• W3C (World Wide Web Consortium) സ്ഥാപിച്ചതും ഇദ്ദേഹം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: WWW = Tim Berners-Lee, 1989, CERN\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 5/2022/OL, 79/2017/OL എന്നിവയിൽ; വർഷം 138/2025 E-ൽ.\n• ആളും സംഭാവനയും:\n1. Tim Berners-Lee – World Wide Web\n2. Vint Cerf, Bob Kahn – Internet-ന്റെ പിതാക്കന്മാർ\n3. Ray Tomlinson – E-mail\n4. Larry Page, Sergey Brin – Google",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ലാറി പേജ് — Google സ്ഥാപകരിൽ ഒരാൾ.\n• 🪤 PSC Trap: Web-മായി ബന്ധമുള്ള പ്രശസ്തൻ.\n\n• (B) വിന്റ് സർഫ് — Internet-ന്റെ പിതാക്കന്മാരിൽ ഒരാൾ.\n• 🪤 PSC Trap: Internet-ഉം WWW-ഉം ഒന്നെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) സ്റ്റീവ് ജോബ്സ് — Apple സ്ഥാപകരിൽ ഒരാൾ.\n• 🪤 PSC Trap: Computer ലോകത്തെ പ്രശസ്ത പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Tim-ന്റെ T = Three W' – WWW.\n• PSC strategy: Internet ചോദിച്ചാൽ Vint Cerf; WWW ചോദിച്ചാൽ Tim Berners-Lee. ഈ വ്യത്യാസം ഓർത്തിരുന്നാൽ miss ആകില്ല."
+  },
+  "176-2025-M-Q66": {
+    "topic": "Computer – IP Address",
+    "correct": "✅ ശരിയുത്തരം: (D) സ്ഥിരമായി നിലനിൽക്കുന്നതും സ്വമേധയാ കോൺഫിഗർ ചെയ്തതുമായ ഒരു IP\n• Static IP സ്ഥിരമായി നിലനിൽക്കുന്നു.\n• സാധാരണ കൈകൊണ്ടു ക്രമീകരിക്കുന്നു.\n• Server പോലുള്ളവയ്ക്ക് ഇതു യോജിച്ചതാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Static = മാറ്റമില്ല | Dynamic = മാറും\n• ⭐ PSC ആവർത്തനം: DHCP തനിയെ IP നൽകുന്നെന്ന് 182/2026/OL-ൽ; IPv4 32 bit ആണെന്ന് 37/2023 E-ൽ.\n• IP address വിവരങ്ങൾ:\n1. Static IP – സ്ഥിരം; സ്വയം ക്രമീകരിക്കുന്നു\n2. Dynamic IP – മാറിക്കൊണ്ടിരിക്കും; DHCP നൽകുന്നു\n3. IPv4 – 32 bits\n4. IPv6 – 128 bits\n5. 127.x.x.x – loopback; സ്വന്തം computer പരിശോധിക്കാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഉപകരണം ഇന്റർനെറ്റിലേക്ക് കണക്റ്റുചെയ്യുമ്പോഴെല്ലാം മാറുന്ന ഒരു IP — ഇതു dynamic IP-യുടെ വിവരണമാണ്.\n• 🪤 PSC Trap: നേരെ വിപരീതം ആദ്യ ഓപ്ഷനായി – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഒരു റൂട്ടർ താൽക്കാലികമായി നിയോഗിക്കുന്ന ഒരു IP — താൽക്കാലികമായതു dynamic IP ആണ്.\n• 🪤 PSC Trap: Router വിലാസം നൽകാറുള്ളതിനാൽ.\n\n• (C) 127.x.x.x ലൂപ്പ്ബാക്ക് ശ്രേണിയിൽ ഉൾപ്പെടുന്ന ഒരു IP — ഇതു loopback വിലാസം; സ്വന്തം computer പരിശോധിക്കാൻ.\n• 🪤 PSC Trap: സംഖ്യ കണ്ടാൽ കൃത്യമായ ഉത്തരമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Static statue പോലെ' – അനങ്ങില്ല.\n• PSC strategy: \"സ്ഥിരം\" = Static, \"മാറുന്ന / താൽക്കാലികം\" = Dynamic. A, B രണ്ടും ഒരേ അർത്ഥമായതിനാൽ രണ്ടും തെറ്റ്."
+  },
+  "173-2025-M-Q12": {
+    "topic": "Computer – E-mail",
+    "correct": "✅ ശരിയുത്തരം: (A) Domain Name\n• @-നു ശേഷമുള്ള ഭാഗം domain name ആണ്.\n• ഉദാഹരണം: ravi@gmail.com – gmail.com.\n• E-mail സേവനം നൽകുന്ന server-നെ ഇതു സൂചിപ്പിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: username @ domain name\n• ⭐ PSC ആവർത്തനം: E-mail വിലാസത്തിൽ പാടില്ലാത്തത് 148/2023 M-ൽ; domain name 38/2023 M-ൽ.\n• E-mail വിലാസത്തിന്റെ ഭാഗങ്ങൾ:\n1. username – @-നു മുൻപ്\n2. @ – at sign\n3. domain name – @-നു ശേഷം; gmail.com",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) File Name — File-ന്റെ പേര്; e-mail വിലാസവുമായി ബന്ധമില്ല.\n• 🪤 PSC Trap: Name എന്ന വാക്ക് എല്ലാത്തിലുമുണ്ട്.\n\n• (C) User Name — @-നു മുൻപുള്ള ഭാഗം.\n• 🪤 PSC Trap: \"after\" എന്നതു \"before\" എന്നു വായിച്ചാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Page Name — E-mail വിലാസത്തിൽ ഇങ്ങനെയൊരു ഭാഗമില്ല.\n• 🪤 PSC Trap: Web page ഓർമ്മ വരും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ആദ്യം ആൾ (User), പിന്നെ വീട് (Domain).'\n• PSC strategy: @ എന്നാൽ \"at\": ravi AT gmail. എവിടെ എന്നതാണു domain."
+  },
+  "173-2025-M-Q13": {
+    "topic": "Computer – Search Engines and Browsers",
+    "correct": "✅ ശരിയുത്തരം: (C) Web Crawlers\n• Web crawler web page-കൾ സന്ദർശിച്ചു keyword-കൾ കണ്ടെത്തുന്നു.\n• ഇവയെ spider, bot എന്നും വിളിക്കുന്നു.\n• Search engine-ന്റെ index തയ്യാറാക്കാൻ സഹായിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Crawl = ഇഴയുക → Web-ൽ ഇഴഞ്ഞു വിവരം ശേഖരിക്കുക\n• ⭐ PSC ആവർത്തനം: Crawler-കൾ 26/2017/OL-ൽ.\n• Search engine-ന്റെ പ്രവർത്തനം:\n1. Crawling – page-കൾ സന്ദർശിക്കുന്നു\n2. Indexing – വിവരം അടുക്കിവെക്കുന്നു\n3. Ranking – ഫലം ക്രമത്തിൽ കാണിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) DNS — Domain Name System; domain name-നെ IP address ആക്കുന്നു.\n• 🪤 PSC Trap: Web page കണ്ടെത്താൻ സഹായിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ISP — Internet Service Provider; Internet ബന്ധം നൽകുന്ന സ്ഥാപനം.\n• 🪤 PSC Trap: പരിചിതമായ ചുരുക്കപ്പേര്.\n\n• (D) Internet Protocol — Data എത്തിക്കാനുള്ള നിയമം; program അല്ല.\n• 🪤 PSC Trap: Internet എന്ന വാക്കുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Web = ചിലന്തിവല, Crawler = ഇഴയുന്ന ചിലന്തി.'\n• PSC strategy: \"programs used by search engines\" എന്നു കണ്ടാൽ crawler, spider, bot – ഏതു പേരും ശരി."
+  },
+  "173-2025-M-Q15": {
+    "topic": "Computer – Internet Protocols",
+    "correct": "✅ ശരിയുത്തരം: (A) HTTP\n• Browser web page എടുക്കാൻ HTTP ഉപയോഗിക്കുന്നു.\n• HTTP = Hypertext Transfer Protocol.\n• സുരക്ഷിത രൂപം HTTPS.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Web page = HTTP\n• ⭐ PSC ആവർത്തനം: HTTP 106/2022 M, 72/2023/OL എന്നിവയിൽ; പൂർണ്ണരൂപം 27/2019 E-ൽ.\n• Protocol-കൾ:\n1. HTTP – web page എത്തിക്കുന്നു\n2. HTTPS – സുരക്ഷിതമായ HTTP\n3. SMTP – e-mail അയയ്ക്കുന്നു\n4. POP / IMAP – e-mail സ്വീകരിക്കുന്നു\n5. FTP – file കൈമാറുന്നു\n6. VoIP – Internet വഴി ശബ്ദം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) FTP — File കൈമാറാനുള്ള protocol.\n• 🪤 PSC Trap: Web page-ഉം ഒരു file ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) IMAP — E-mail സ്വീകരിച്ചു വായിക്കാനുള്ള protocol.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്ത പേര്.\n\n• (D) SMTP — E-mail അയയ്ക്കാനുള്ള protocol.\n• 🪤 PSC Trap: പ്രശസ്തമായ protocol.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Address bar-ൽ ആദ്യം കാണുന്നതു തന്നെ' – http.\n• PSC strategy: Browser + web page = HTTP; mail = SMTP / IMAP; file = FTP."
+  },
+  "119-2025-M-Q88": {
+    "topic": "Computer – Internet Protocols",
+    "correct": "✅ ശരിയുത്തരം: (A) Application Layer\n• HTTP Application Layer-ൽ പ്രവർത്തിക്കുന്നു.\n• User ഉപയോഗിക്കുന്ന സേവനങ്ങളോട് അടുത്ത layer ആണിത്.\n• SMTP, FTP എന്നിവയും ഇതേ layer-ൽ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: HTTP, FTP, SMTP = Application Layer\n• ⭐ PSC ആവർത്തനം: HTTP web page എടുക്കാനെന്ന് 173/2025 M-ലും 106/2022 M-ലും.\n• Layer-ഉം protocol-ഉം:\n1. Application – HTTP, FTP, SMTP\n2. Transport – TCP, UDP\n3. Network – IP",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Transport layer — TCP, UDP എന്നിവയുടെ layer.\n• 🪤 PSC Trap: HTTP-യിലെ T = Transfer, Transport എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Session Layer — ആശയവിനിമയ session നിയന്ത്രിക്കുന്ന layer.\n• 🪤 PSC Trap: Browser session ഓർമ്മ വരും.\n\n• (D) Network layer — IP പ്രവർത്തിക്കുന്ന layer.\n• 🪤 PSC Trap: Network എന്ന പൊതുവാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Browser ഒരു Application, അതിന്റെ HTTP-യും Application Layer.'\n• PSC strategy: User നേരിട്ടു ഉപയോഗിക്കുന്ന സേവനത്തിന്റെ protocol എല്ലാം Application Layer."
+  },
+  "072-2025-M-Q44": {
+    "topic": "Computer – World Wide Web",
+    "correct": "✅ ശരിയുത്തരം: (A) ഹൈപ്പർടെക്സ്റ്റ് അടിസ്ഥാനമാക്കിയുള്ള ഡോക്യുമെന്റുകൾ കൈകാര്യം ചെയ്യൽ\n• WWW hypertext document-കളുടെ വലിയ ശേഖരമാണ്.\n• Hyperlink വഴി ഒരു page-ൽ നിന്നു മറ്റൊന്നിലേക്കു പോകാം.\n• കണ്ടുപിടിച്ചത് Tim Berners-Lee.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: WWW = Hypertext + Hyperlink\n• ⭐ PSC ആവർത്തനം: WWW-യുടെ protocol HTTP എന്ന് 106/2022 M-ൽ; കണ്ടുപിടിച്ചയാൾ 49/2026 M-ൽ.\n• Internet-ഉം WWW-ഉം:\n1. Internet – computer-കളുടെ ആഗോള network\n2. WWW – ആ network-ലെ web page സേവനം\n3. HTTP – WWW-യുടെ protocol\n4. HTML – web page എഴുതുന്ന ഭാഷ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ഐപി അഡ്രസ്സ് കൈകാര്യം ചെയ്യൽ — IP address DHCP, ICANN എന്നിവയുമായി ബന്ധപ്പെട്ടത്.\n• 🪤 PSC Trap: Internet-ന്റെ കാര്യം WWW-യുടേതെന്നു തോന്നും.\n\n• (C) സുരക്ഷിതമായ ഫയൽ കൈമാറ്റം — File കൈമാറ്റം FTP പോലുള്ളവയുടെ ജോലി.\n• 🪤 PSC Trap: Download ചെയ്യാറുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഓൺലൈൻ ഗെയ്മിങ്ങ് — WWW-യുടെ പ്രധാന ലക്ഷ്യമല്ല.\n• 🪤 PSC Trap: പരിചിതമായ Internet ഉപയോഗം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Web = വല; കെട്ടുകൾ hyperlink.'\n• PSC strategy: WWW, HTTP, HTML – മൂന്നിലും hypertext ആണു കാതൽ. ആ വാക്കു തിരയൂ."
+  },
+  "056-2025-M-Q43": {
+    "topic": "Computer – Internet Services",
+    "correct": "✅ ശരിയുത്തരം: (B) (i) ഉം, (ii) ഉം, (iii) ഉം മാത്രം\n• Microsoft Teams, Google Meet, Zoom എന്നിവ video conference platform-കളാണ്.\n• Google Cloud cloud computing സേവനമാണ്.\n• അതിനാൽ (i), (ii), (iii).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Teams, Meet, Zoom = Video | Cloud = Storage, Server\n• Online സേവനങ്ങൾ:\n1. Video conference – Teams, Meet, Zoom\n2. Cloud – Google Cloud, Microsoft Azure\n3. E-mail – Gmail, Outlook",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i) ഉം, (iii) ഉം, (iv) ഉം മാത്രം — (iv) video conference platform അല്ല; (ii) വിട്ടുപോയി.\n• 🪤 PSC Trap: (i), (iii) ശരിയായതിനാൽ.\n\n• (C) (ii) ഉം (iii) ഉം\n(iv) ഉം മാത്രം — (iv) തെറ്റാണ്; (i) വിട്ടുപോയി.\n• 🪤 PSC Trap: Google-ന്റെ രണ്ടു പേരും ഒരുമിച്ചു കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) (i) ഉം\n(ii) ഉം\n(iv) ഉം മാത്രം — (iv) തെറ്റാണ്; (iii) വിട്ടുപോയി.\n• 🪤 PSC Trap: Zoom-നെ camera zoom എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Cloud-ൽ മഴ, Meet-ൽ മുഖം.'\n• PSC strategy: (iv) തെറ്റെന്നു കണ്ടാൽ A, C, D ഒറ്റയടിക്കു പോകും. ബാക്കി B."
+  },
+  "140-2024-M-Q59": {
+    "topic": "Computer – E-mail",
+    "correct": "✅ ശരിയുത്തരം: (C) ii and iii\n• i തെറ്റ്: Draft എന്നാൽ എഴുതിവച്ചതും അയയ്ക്കാത്തതുമായ e-mail.\n• ii ശരി: Bcc = Blind Carbon Copy.\n• iii ശരി: ഒരു e-mail-ൽ പല attachment ചേർക്കാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Draft = അയച്ചിട്ടില്ല\n• ⭐ PSC ആവർത്തനം: CC = Carbon Copy എന്ന് 16/2023 M-ൽ; Bcc ഒരു field ആണെന്ന് 81/2023 M-ൽ.\n• E-mail field-കൾ:\n1. To – പ്രധാന സ്വീകർത്താവ്\n2. Cc – Carbon Copy; എല്ലാവർക്കും കാണാം\n3. Bcc – Blind Carbon Copy; മറ്റുള്ളവർക്കു കാണില്ല\n4. Subject – വിഷയം\n5. Attachment – ഒപ്പം അയയ്ക്കുന്ന file",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) i — Draft അയയ്ക്കാത്ത e-mail ആണ്; അയച്ചതല്ല.\n• 🪤 PSC Trap: Deliver ചെയ്യാത്തത് എന്ന വാക്കു ശരിയെന്നു തോന്നിക്കും.\n\n• (B) i and ii — ii ശരി, പക്ഷേ i തെറ്റ്.\n• 🪤 PSC Trap: i ശ്രദ്ധിക്കാതെ വായിച്ചാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഇതൊന്നുമല്ല — ii, iii ശരിയായതിനാൽ ഇതു തെറ്റ്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Draft = കരട്' – എഴുതിവച്ചു, post ചെയ്തില്ല.\n• PSC strategy: i-ൽ \"അയച്ചതും\" എന്ന വാക്കാണു തെറ്റ്. അതോടെ A-യും B-യും പോകും."
+  },
+  "117-2024-M-Q63": {
+    "topic": "Computer – E-mail",
+    "correct": "✅ ശരിയുത്തരം: (C) ഇ-മെയിൽ വഴി വൈറസ് വ്യാപനം നടക്കുകയില്ല.\n• ചോദ്യം ശരിയല്ലാത്ത പ്രസ്താവനയാണ്.\n• E-mail വഴി virus പടരാം; പ്രത്യേകിച്ച് attachment, link എന്നിവയിലൂടെ.\n• പരിചയമില്ലാത്ത attachment തുറക്കരുത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: അറിയാത്ത Attachment = അപകടം\n• ⭐ PSC ആവർത്തനം: E-mail attachment-നെക്കുറിച്ച് 140/2024 M-ൽ.\n• E-mail-ന്റെ ഗുണങ്ങൾ:\n1. വേഗത്തിൽ എത്തുന്നു\n2. ഒരേസമയം പലർക്ക് അയയ്ക്കാം\n3. ചിത്രം, audio, video ചേർക്കാം\n4. Paper വേണ്ട",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഇ-മെയിൽ മുഖാന്തിരം ചിത്രങ്ങൾ, ഓഡിയോ, വീഡിയോ മുതലായവ അയയ്ക്കാവുന്നതാണ്. — ശരിയായ പ്രസ്താവന; attachment ആയി അയയ്ക്കാം.\n• 🪤 PSC Trap: \"ശരിയല്ലാത്ത\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) പേപ്പർ ഉപയോഗിക്കാത്തത് കാരണം ഇ-മെയിൽ പരിസ്ഥിതി സൗഹാർദ്ദമാണ്. — ശരിയായ പ്രസ്താവന; paper ലാഭിക്കുന്നു.\n• 🪤 PSC Trap: Computer-നു വൈദ്യുതി വേണമല്ലോ എന്നു സംശയിക്കും.\n\n• (D) ഇ-മെയിൽ മുഖാന്തിരം ഒന്നിൽ കൂടുതൽ ആളുകൾക്ക് ഒരേ സമയം മെസ്സേജ് അയയ്ക്കാവുന്നതാണ്. — ശരിയായ പ്രസ്താവന; To, Cc, Bcc ഉപയോഗിക്കാം.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കത്തിലൂടെ രോഗം വരില്ല, E-mail-ലൂടെ virus വരും!'\n• PSC strategy: മൂന്നു ഗുണങ്ങൾക്കിടയിൽ ഒരു സുരക്ഷാ വാദം. \"നടക്കുകയില്ല\" എന്ന ഉറപ്പുള്ള വാക്കു സംശയിക്കൂ."
+  },
+  "116-2024-M-Q45": {
+    "topic": "Computer – URL and Web Address",
+    "correct": "✅ ശരിയുത്തരം: (D) Scheme\n• URL-ലെ protocol കാണിക്കുന്ന ഭാഗം scheme ആണ്.\n• ഉദാഹരണം: https://www.example.com – https.\n• :// ചിഹ്നത്തിനു മുൻപാണു സ്ഥാനം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Scheme :// Host / Path ? Query\n• ⭐ PSC ആവർത്തനം: URL-ലെ protocol 120/2022 E-ൽ; hostname 140/2023/OL-ൽ; URL ഘടകങ്ങൾ 42/2023 M-ൽ.\n• URL-ന്റെ ഭാഗങ്ങൾ:\n1. Scheme (protocol) – https\n2. Host – www.example.com\n3. Path – /page.html\n4. Query – ?lang=ML",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Path — Server-നുള്ളിലെ page-ന്റെ സ്ഥാനം.\n• 🪤 PSC Trap: വഴി എന്ന അർത്ഥം.\n\n• (B) Query — ? ചിഹ്നത്തിനു ശേഷം നൽകുന്ന അധിക വിവരം.\n• 🪤 PSC Trap: അധികം ശ്രദ്ധിക്കാത്ത ഭാഗം.\n\n• (C) Host — Server-ന്റെ പേര്; www.example.com.\n• 🪤 PSC Trap: URL-ലെ ഏറ്റവും പ്രധാന ഭാഗമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'S-H-P-Q' – Scheme, Host, Path, Query: ഇതേ ക്രമം.\n• PSC strategy: Protocol എപ്പോഴും URL-ന്റെ ഏറ്റവും തുടക്കത്തിൽ. തുടക്കം = Scheme."
+  },
+  "114-2024-M-Q85": {
+    "topic": "Computer – URL and Web Address",
+    "correct": "✅ ശരിയുത്തരം: (D) URL\n• ഓരോ web page-നും സ്വന്തം വിലാസമുണ്ട്; അതാണ് URL.\n• URL = Uniform Resource Locator.\n• Browser-ന്റെ address bar-ൽ കാണാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: URL = Web page-ന്റെ വിലാസം\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 81/2023 M, 148/2023 M, 110/2021 M എന്നിവയിൽ.\n• വിലാസങ്ങൾ:\n1. URL – web page-ന്റെ വിലാസം\n2. IP address – computer-ന്റെ വിലാസം\n3. Domain name – website-ന്റെ പേര്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) HTTP — Web page എത്തിക്കാനുള്ള protocol.\n• 🪤 PSC Trap: URL-ന്റെ തുടക്കത്തിൽ http കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) DNS — Domain name-നെ IP address ആക്കുന്ന സംവിധാനം.\n• 🪤 PSC Trap: വിലാസവുമായി ബന്ധമുള്ളതിനാൽ.\n\n• (C) HTML — Web page എഴുതുന്ന ഭാഷ.\n• 🪤 PSC Trap: Web page എന്ന വാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വീടിനു house number, page-നു URL.'\n• PSC strategy: \"unique address of web page\" = URL. PSC ഏറ്റവും കൂടുതൽ ആവർത്തിച്ച ചോദ്യങ്ങളിൽ ഒന്ന്!"
+  },
+  "108-2024-M-Q14": {
+    "topic": "Computer – URL and Web Address",
+    "correct": "✅ ശരിയുത്തരം: (A) Uniform Resource Locator\n• URL = Uniform Resource Locator.\n• Web page-ന്റെ വിലാസമാണിത്.\n• Resource എവിടെയെന്നു കാണിക്കുന്നതിനാൽ Locator.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: U–Uniform | R–Resource | L–Locator\n• ⭐ PSC ആവർത്തനം: പൂർണ്ണരൂപം 61/2022 M, 4/2023 M, 27/2019 E എന്നിവയിലും.\n• വിലാസങ്ങൾ:\n1. URL – web page-ന്റെ വിലാസം\n2. IP address – computer-ന്റെ വിലാസം\n3. Domain name – website-ന്റെ പേര്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Uniform Resource Link — L എന്നത് Link അല്ല.\n• 🪤 PSC Trap: URL-നെ link എന്നു വിളിക്കാറുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Uniform Registered Link — R = Resource, L = Locator; രണ്ടും തെറ്റ്.\n• 🪤 PSC Trap: രജിസ്റ്റർ ചെയ്ത വിലാസം എന്നു തോന്നും.\n\n• (D) None of these — ശരിയായ പൂർണ്ണരൂപം A-യിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Uniform ഇട്ട Resource-നെ Locate ചെയ്യാം.'\n• PSC strategy: മൂന്നു വാക്കും ഉറപ്പിക്കൂ: Uniform – Resource – Locator. ഓപ്ഷനുകൾ ഒരു വാക്കു മാത്രം മാറ്റും."
+  },
+  "108-2024-M-Q18": {
+    "topic": "Computer – IP Address",
+    "correct": "✅ ശരിയുത്തരം: (A) IP address\n• Internet-ലെ ഓരോ computer-നെയും IP address തിരിച്ചറിയിക്കുന്നു.\n• നാലു ഭാഗങ്ങൾ: ഉദാഹരണം 192.168.1.1.\n• ഓരോ ഭാഗവും 0 മുതൽ 255 വരെ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: നാലു ഭാഗം = IPv4 address\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 29/2019 E-ൽ; IPv4 32 bit ആണെന്ന് 182/2026/OL-ൽ.\n• IP address വിവരങ്ങൾ:\n1. Static IP – സ്ഥിരം; സ്വയം ക്രമീകരിക്കുന്നു\n2. Dynamic IP – മാറിക്കൊണ്ടിരിക്കും; DHCP നൽകുന്നു\n3. IPv4 – 32 bits\n4. IPv6 – 128 bits\n5. 127.x.x.x – loopback; സ്വന്തം computer പരിശോധിക്കാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Host name — Computer-നു നൽകുന്ന പേര്; സംഖ്യയുടെ നാലു ഭാഗമല്ല.\n• 🪤 PSC Trap: Computer തിരിച്ചറിയാൻ ഉപയോഗിക്കുന്നതിനാൽ.\n\n• (C) Domain name — Website-ന്റെ പേര്; ഉദാഹരണം example.com.\n• 🪤 PSC Trap: Dot ഉപയോഗിച്ചു വേർതിരിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) None of the above — ശരിയായ ഉത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'നാലു മുറിയുള്ള വീട്' – 192 . 168 . 1 . 1.\n• PSC strategy: \"four-part\" എന്ന സൂചന കണ്ടാൽ IP address. 4 ഭാഗം × 8 bits = 32 bits."
+  },
+  "108-2024-M-Q21": {
+    "topic": "Computer – Internet Services",
+    "correct": "✅ ശരിയുത്തരം: (C) Web portals\n• Web portal ഒരിടത്തു പല സേവനങ്ങൾ നൽകുന്ന website ആണ്.\n• News, e-mail, search എന്നിവ ഒരുമിച്ചു ലഭിക്കും.\n• ഉദാഹരണം: Yahoo, Rediff.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Portal = പല സേവനം, ഒരു വാതിൽ\n• ⭐ PSC ആവർത്തനം: Rediff search engine അല്ലെന്ന് 38/2023 M-ൽ.\n• വ്യത്യാസം ഓർക്കാം:\n1. Web portal – പല സേവനമുള്ള website\n2. Web browser – page തുറക്കാനുള്ള software\n3. Web server – page സൂക്ഷിക്കുന്ന computer",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Web browsers — Web page കാണാനുള്ള software; website അല്ല.\n• 🪤 PSC Trap: ദിവസവും ഉപയോഗിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Web servers — Web page-കൾ സൂക്ഷിക്കുന്ന computer.\n• 🪤 PSC Trap: സേവനം നൽകുന്നതു server എന്നു തോന്നും.\n\n• (D) None of these — ശരിയായ ഉത്തരം ഓപ്ഷനിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Portal = കവാടം' – shopping mall പോലെ ഒരു വാതിൽ, പല കട.\n• PSC strategy: \"special kind of website\" എന്ന സൂചന നോക്കൂ; browser-ഉം server-ഉം website അല്ല."
+  },
+  "108-2024-M-Q22": {
+    "topic": "Computer – Search Engines and Browsers",
+    "correct": "✅ ശരിയുത്തരം: (D) All of these\n• Yippy, DuckDuckGo, Bing എന്നിവ മൂന്നും search engine ആണ്.\n• Yippy പല search engine-കളുടെ ഫലം ചേർക്കുന്ന metasearch engine ആയിരുന്നു.\n• Bing Microsoft-ന്റേത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: മൂന്നും Search engine → All of these\n• ⭐ PSC ആവർത്തനം: DuckDuckGo 34/2023 M-ൽ; Bing 16/2023 M-ലും 31/2023 E-ലും.\n• ഉദാഹരണങ്ങൾ:\n1. Search engine – Google, Bing, Yahoo, Ask, DuckDuckGo\n2. Web browser – Chrome, Firefox, Safari, Opera, Edge",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Yippy — Search engine തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: അപരിചിതമായ പേര്.\n\n• (B) DuckDuckGo — Search engine തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: പേരു game പോലെ തോന്നും.\n\n• (C) Bing — Search engine തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ഉറപ്പുള്ള പേരു കണ്ട ഉടൻ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'താറാവും (Duck) Bing-ഉം Yippy-യും ഒരു കുളത്തിൽ.'\n• PSC strategy: രണ്ടെണ്ണം ശരിയെന്ന് ഉറപ്പായാൽ All of these. മൂന്നാമത്തെ പേര് അറിയണമെന്നില്ല."
+  },
+  "52-2024-M-Q60": {
+    "topic": "Computer – Search Engines and Browsers",
+    "correct": "✅ ശരിയുത്തരം: (D) Safari\n• Safari ഒരു web browser ആണ്; search engine അല്ല.\n• Apple വികസിപ്പിച്ചത്.\n• Yahoo, Bing, Ask എന്നിവ search engine ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Safari = Apple-ന്റെ Browser\n• ⭐ PSC ആവർത്തനം: Search engine അല്ലാത്തതു ചോദിച്ചവ: 138/2023 M, 38/2023 M, 103/2023/OL.\n• ഉദാഹരണങ്ങൾ:\n1. Search engine – Google, Bing, Yahoo, Ask, DuckDuckGo\n2. Web browser – Chrome, Firefox, Safari, Opera, Edge",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Yahoo — Search engine-ഉം web portal-ഉം.\n• 🪤 PSC Trap: Portal ആയതിനാൽ സംശയിക്കും.\n\n• (B) Bing — Microsoft-ന്റെ search engine.\n• 🪤 PSC Trap: \"അല്ലാത്തത്\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും.\n\n• (C) Ask — Search engine; Ask.com.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്തതിനാൽ search engine അല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Safari = കാട്ടിലൂടെ യാത്ര (browse).'\n• PSC strategy: Browser പട്ടിക പഠിക്കൂ: Chrome, Firefox, Safari, Opera, Edge. ഇവയിലൊന്നു കണ്ടാൽ search engine അല്ല."
+  },
+  "148-2023-M-Q41": {
+    "topic": "Computer – E-mail",
+    "correct": "✅ ശരിയുത്തരം: (C) Space ( )\n• E-mail വിലാസത്തിൽ space പാടില്ല.\n• @, period, underscore എന്നിവ ഉപയോഗിക്കാം.\n• ഉദാഹരണം: anu_k.r@gmail.com.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: E-mail വിലാസം = ഇടമില്ലാത്ത ഒറ്റ വാക്ക്\n• ⭐ PSC ആവർത്തനം: @-നു ശേഷമുള്ള ഭാഗം domain name എന്ന് 173/2025 M-ൽ.\n• E-mail വിലാസത്തിന്റെ ഭാഗങ്ങൾ:\n1. username – @-നു മുൻപ്\n2. @ – at sign\n3. domain name – @-നു ശേഷം; gmail.com",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) At sign (@) — എല്ലാ e-mail വിലാസത്തിലും വേണം.\n• 🪤 PSC Trap: \"cannot\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും.\n\n• (B) Period (.) — ഉപയോഗിക്കാം; gmail.com-ൽ തന്നെയുണ്ട്.\n• 🪤 PSC Trap: ചെറിയ ചിഹ്നമായതിനാൽ.\n\n• (D) Underscore (_) — ഉപയോഗിക്കാം; anu_k.\n• 🪤 PSC Trap: Space-നു പകരം ഉപയോഗിക്കുന്നതിനാൽ സംശയിക്കും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'E-mail വിലാസത്തിൽ ശ്വാസം വിടാൻ ഇടമില്ല' – No space.\n• PSC strategy: സ്വന്തം e-mail വിലാസം ഓർത്തു നോക്കൂ. ഉത്തരം അവിടെയുണ്ട്."
+  },
+  "148-2023-M-Q42": {
+    "topic": "Computer – URL and Web Address",
+    "correct": "✅ ശരിയുത്തരം: (B) The address of a page on the World Wide Web\n• URL ഒരു web page-ന്റെ വിലാസമാണ്.\n• പൂർണ്ണരൂപം Uniform Resource Locator.\n• World Wide Web-ൽ page കണ്ടെത്താൻ ഉപയോഗിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: URL = WWW-യിലെ വിലാസം\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 114/2024 M, 81/2023 M, 110/2021 M എന്നിവയിൽ.\n• വിലാസങ്ങൾ:\n1. URL – web page-ന്റെ വിലാസം\n2. IP address – computer-ന്റെ വിലാസം\n3. Domain name – website-ന്റെ പേര്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Some Software — URL ഒരു software അല്ല.\n• 🪤 PSC Trap: Browser-ൽ കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Unlimited Recourses for Learning — U, R, L അക്ഷരങ്ങൾ വച്ച് ഉണ്ടാക്കിയ വ്യാജ പൂർണ്ണരൂപം.\n• 🪤 PSC Trap: ആദ്യാക്ഷരങ്ങൾ യോജിക്കുന്നതിനാൽ.\n\n• (D) A hardware piece — URL hardware അല്ല.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'URL = യു.ആർ. ലൊക്കേഷൻ' – എവിടെയാണെന്നു പറയും.\n• PSC strategy: അക്ഷരം യോജിച്ചാൽ മാത്രം പോരാ, അർത്ഥവും നോക്കൂ. Address എന്ന വാക്കാണു താക്കോൽ."
+  },
+  "138-2023-M-Q59": {
+    "topic": "Computer – Search Engines and Browsers",
+    "correct": "✅ ശരിയുത്തരം: (B) Gmail\n• Gmail ഒരു e-mail സേവനമാണ്; search engine അല്ല.\n• Google ആണു Gmail നൽകുന്നത്.\n• Yahoo, Google, Bing എന്നിവ search engine ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Gmail = Google-ന്റെ E-mail\n• ⭐ PSC ആവർത്തനം: Search engine അല്ലാത്തതു ചോദിച്ചവ: 52/2024 M, 38/2023 M, 50/2025 E.\n• Google-ന്റെ സേവനങ്ങൾ:\n1. Google Search – search engine\n2. Gmail – e-mail\n3. Chrome – browser\n4. Google Meet – video conference",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Yahoo — Search engine-ഉം portal-ഉം.\n• 🪤 PSC Trap: Yahoo Mail ഉള്ളതിനാൽ e-mail എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Google — ഏറ്റവും പ്രശസ്തമായ search engine.\n• 🪤 PSC Trap: \"അല്ലാത്തത്\" വിട്ടുപോയാൽ.\n\n• (D) Bing — Microsoft-ന്റെ search engine.\n• 🪤 PSC Trap: കുറച്ചു കേട്ട പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'G-MAIL – പേരിൽ തന്നെ Mail.'\n• PSC strategy: പേരിനുള്ളിലെ സൂചന വായിക്കൂ: mail കണ്ടാൽ e-mail സേവനം."
+  },
+  "81-2023-M-Q29": {
+    "topic": "Computer – Internet Protocols",
+    "correct": "✅ ശരിയുത്തരം: (C) SMTP\n• E-mail അയയ്ക്കാൻ SMTP ഉപയോഗിക്കുന്നു.\n• SMTP = Simple Mail Transfer Protocol.\n• സ്വീകരിക്കാൻ POP, IMAP.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: M for Mail → SMTP\n• ⭐ PSC ആവർത്തനം: SMTP 120/2022 E, 32/2019/OL, 27/2019 E എന്നിവയിൽ.\n• Protocol-കൾ:\n1. HTTP – web page എത്തിക്കുന്നു\n2. HTTPS – സുരക്ഷിതമായ HTTP\n3. SMTP – e-mail അയയ്ക്കുന്നു\n4. POP / IMAP – e-mail സ്വീകരിക്കുന്നു\n5. FTP – file കൈമാറുന്നു\n6. VoIP – Internet വഴി ശബ്ദം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) FTP — File കൈമാറാനുള്ളത്.\n• 🪤 PSC Trap: Attachment ഒരു file ആയതിനാൽ.\n\n• (B) HTTP — Web page എത്തിക്കാനുള്ളത്.\n• 🪤 PSC Trap: Gmail browser-ൽ തുറക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) TCP/IP — Internet-ന്റെ അടിസ്ഥാന protocol കൂട്ടം; mail-നു പ്രത്യേകമല്ല.\n• 🪤 PSC Trap: എല്ലാത്തിനും അടിസ്ഥാനമായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'SMTP = Send Mail To People.'\n• PSC strategy: ചുരുക്കപ്പേരിൽ M കണ്ടാൽ mail: SMTP, IMAP. Guaranteed mark!"
+  },
+  "81-2023-M-Q43": {
+    "topic": "Computer – URL and Web Address",
+    "correct": "✅ ശരിയുത്തരം: (B) Uniform Resource Locator\n• ഓരോ web page-ന്റെയും വിലാസം Uniform Resource Locator (URL).\n• U എന്നത് Uniform; Unique അല്ല.\n• Browser-ന്റെ address bar-ൽ കാണാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: U–Uniform | R–Resource | L–Locator\n• ⭐ PSC ആവർത്തനം: പൂർണ്ണരൂപം 108/2024 M, 61/2022 M, 4/2023 M എന്നിവയിലും.\n• വിലാസങ്ങൾ:\n1. URL – web page-ന്റെ വിലാസം\n2. IP address – computer-ന്റെ വിലാസം\n3. Domain name – website-ന്റെ പേര്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Unique Resource Locator — R, L ശരി; U = Uniform.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ \"Unique Address\" എന്നുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Unique Address Locator — രണ്ടു വാക്കു തെറ്റ്.\n• 🪤 PSC Trap: Address എന്ന വാക്ക് ചോദ്യത്തിലുണ്ട്.\n\n• (D) Uniform Address Locator — R = Resource; Address അല്ല.\n• 🪤 PSC Trap: Uniform ശരിയായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'School Uniform പോലെ എല്ലാ URL-നും ഒരേ രീതി.'\n• PSC strategy: ചോദ്യത്തിലെ വാക്കുകൾ (Unique, Address) ഓപ്ഷനിൽ ആവർത്തിക്കുന്നതു കെണിയാണ്."
+  },
+  "81-2023-M-Q46": {
+    "topic": "Computer – E-mail",
+    "correct": "✅ ശരിയുത്തരം: (B) Ccc\n• Ccc എന്നൊരു e-mail field ഇല്ല.\n• Cc = Carbon Copy; Bcc = Blind Carbon Copy.\n• Subject-ൽ വിഷയം എഴുതുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Cc ✓ | Bcc ✓ | Ccc ✗\n• ⭐ PSC ആവർത്തനം: CC-യുടെ പൂർണ്ണരൂപം 16/2023 M-ൽ; Bcc 140/2024 M-ൽ.\n• E-mail field-കൾ:\n1. To – പ്രധാന സ്വീകർത്താവ്\n2. Cc – Carbon Copy; എല്ലാവർക്കും കാണാം\n3. Bcc – Blind Carbon Copy; മറ്റുള്ളവർക്കു കാണില്ല\n4. Subject – വിഷയം\n5. Attachment – ഒപ്പം അയയ്ക്കുന്ന file",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Cc — ശരിയായ field.\n• 🪤 PSC Trap: Ccc-യുമായി ഒരക്ഷരത്തിന്റെ വ്യത്യാസം.\n\n• (C) Bcc — ശരിയായ field; മറ്റുള്ളവർക്കു കാണാത്ത പകർപ്പ്.\n• 🪤 PSC Trap: മൂന്നക്ഷരമുള്ളതിനാൽ Ccc-യുമായി മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Subject — ശരിയായ field.\n• 🪤 PSC Trap: \"not\" വിട്ടുപോയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'B-യുള്ള cc ഉണ്ട്, C-യുള്ള cc ഇല്ല.'\n• PSC strategy: Gmail തുറന്ന് To-യുടെ അടുത്തു നോക്കൂ: Cc, Bcc മാത്രം. കണ്ടു പഠിച്ചാൽ മറക്കില്ല."
+  },
+  "42-2023-M-Q45": {
+    "topic": "Computer – URL and Web Address",
+    "correct": "✅ ശരിയുത്തരം: (D) None of these\n• മൂന്നും URL-ന്റെ ഘടകങ്ങളാണ്; അതിനാൽ None of these.\n• Protocol identifier-ഉം scheme-ഉം ഒരേ ഭാഗത്തിന്റെ പേരുകൾ; http, https.\n• Resource name: host-ഉം page-ന്റെ സ്ഥാനവും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: URL = Protocol identifier + Resource name\n• ⭐ PSC ആവർത്തനം: Protocol കാണിക്കുന്ന ഭാഗം scheme എന്ന് 116/2024 M-ൽ; URL-ലെ protocol 120/2022 E-ൽ.\n• URL-ന്റെ ഭാഗങ്ങൾ:\n1. Scheme (protocol) – https\n2. Host – www.example.com\n3. Path – /page.html\n4. Query – ?lang=ML",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Protocol identifier — URL-ന്റെ ആദ്യ ഭാഗം; https.\n• 🪤 PSC Trap: \"not\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും.\n\n• (B) Resource name — :// ചിഹ്നത്തിനു ശേഷമുള്ള ഭാഗം.\n• 🪤 PSC Trap: പൊതുവായ വാക്ക്.\n\n• (C) Scheme — Protocol-നെ കുറിക്കുന്ന ഔദ്യോഗിക പേര്.\n• 🪤 PSC Trap: അപരിചിതമായതിനാൽ ഘടകമല്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Scheme-ഉം Protocol identifier-ഉം ഇരട്ടപ്പേര്.'\n• PSC strategy: A-യും C-യും ഒന്നു തന്നെ ആയതിനാൽ ഒന്നു മാത്രം ഉത്തരമാകില്ല. ഇത്തരം ജോഡി കണ്ടാൽ None of these പരിഗണിക്കൂ."
+  },
+  "42-2023-M-Q46": {
+    "topic": "Computer – E-mail",
+    "correct": "✅ ശരിയുത്തരം: (D) Email\n• Email client e-mail വായിക്കാനും എഴുതാനും അയയ്ക്കാനുമുള്ള application ആണ്.\n• ഉദാഹരണം: Microsoft Outlook, Mozilla Thunderbird.\n• Computer-ലോ phone-ലോ install ചെയ്യാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Email client = E-mail application\n• ⭐ PSC ആവർത്തനം: E-mail അയയ്ക്കാനുള്ള protocol 81/2023 M-ലും 120/2022 E-ലും.\n• E-mail ഉപയോഗിക്കുന്ന രണ്ടു വഴി:\n1. Email client – Outlook, Thunderbird\n2. Webmail – browser-ൽ gmail.com",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) SMTP — E-mail അയയ്ക്കാനുള്ള protocol; application അല്ല.\n• 🪤 PSC Trap: Mail-മായി നേരിട്ടു ബന്ധമുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) IP — Data എത്തിക്കാനുള്ള protocol.\n• 🪤 PSC Trap: പരിചിതമായ ചുരുക്കപ്പേര്.\n\n• (C) FTP — File കൈമാറ്റ protocol; FTP client file-കൾക്കുള്ളത്.\n• 🪤 PSC Trap: FTP client എന്ന പ്രയോഗം നിലവിലുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Client = ഉപഭോക്താവ്' – mail ഉപയോഗിക്കുന്നയാളുടെ ഉപകരണം.\n• PSC strategy: മൂന്നു ഓപ്ഷനും protocol. \"application\" എന്നു കണ്ടാൽ Email."
+  },
+  "40-2023-M-Q98": {
+    "topic": "Computer – World Wide Web",
+    "correct": "✅ ശരിയുത്തരം: (C) Static, Dynamic, Active\n• WWW document-കൾ മൂന്നു തരം: Static, Dynamic, Active.\n• Document-ന്റെ ഉള്ളടക്കം എപ്പോൾ നിശ്ചയിക്കുന്നു എന്നതാണ് അടിസ്ഥാനം.\n• Static മാറില്ല; dynamic ഓരോ അപേക്ഷയ്ക്കും തയ്യാറാക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: S–Static | D–Dynamic | A–Active\n• Web document തരങ്ങൾ:\n1. Static – server-ലെ സ്ഥിരമായ page\n2. Dynamic – അപേക്ഷ വരുമ്പോൾ server തയ്യാറാക്കുന്നു\n3. Active – user-ന്റെ browser-ൽ പ്രവർത്തിക്കുന്ന code",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Static, Domain, Architecture — Domain, Architecture എന്നിവ document തരങ്ങളല്ല.\n• 🪤 PSC Trap: ആദ്യാക്ഷരങ്ങൾ S-D-A തന്നെ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Static, Double, Active — Double എന്നൊരു തരമില്ല; Dynamic ആണ്.\n• 🪤 PSC Trap: രണ്ടു വാക്കു ശരിയായതിനാൽ.\n\n• (D) Stateless, Dynamic, Archive — Stateless, Archive എന്നിവ document തരങ്ങളല്ല.\n• 🪤 PSC Trap: HTTP stateless ആണെന്ന ഓർമ്മ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'SDA – Sadya: ഉണ്ടാക്കിവച്ചത്, അപ്പോൾ ഉണ്ടാക്കുന്നത്, മുന്നിൽ വച്ച് ഉണ്ടാക്കുന്നത്.'\n• PSC strategy: Static-ന്റെ വിപരീതം Dynamic. ഈ ജോഡി ഉള്ള ഓപ്ഷൻ C മാത്രം."
+  },
+  "38-2023-M-Q16": {
+    "topic": "Computer – URL and Web Address",
+    "correct": "✅ ശരിയുത്തരം: (A) Domain Name\n• Domain name website-നെ തിരിച്ചറിയിക്കുന്ന പേരാണ്.\n• ഉദാഹരണം: example.com.\n• DNS ഇതിനെ IP address ആക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Website = Domain name | Web page = URL\n• ⭐ PSC ആവർത്തനം: URL web page-ന്റെ വിലാസമെന്ന് 114/2024 M-ൽ; ICANN 71/2024 E-ൽ.\n• Domain extension-കൾ:\n1. .com – commercial\n2. .org – organization\n3. .edu – education\n4. .gov – government\n5. .in – India",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) DSL — Digital Subscriber Line; Internet ബന്ധത്തിന്റെ തരം.\n• 🪤 PSC Trap: D-യിൽ തുടങ്ങുന്ന ചുരുക്കപ്പേര്.\n\n• (C) URL — ഒരു page-ന്റെ മുഴുവൻ വിലാസം; website-ന്റെ പേരല്ല.\n• 🪤 PSC Trap: വിലാസം എന്ന നിലയിൽ ഏറ്റവും പരിചിതം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ADSL — DSL-ന്റെ ഒരു തരം.\n• 🪤 PSC Trap: B-യോടു സാമ്യം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Domain വീട്ടുപേര്, URL മുഴുവൻ വിലാസം.'\n• PSC strategy: \"name\" + \"website\" = Domain name; \"address\" + \"web page\" = URL. വാക്കുകൾ കൃത്യമായി നോക്കൂ."
+  },
+  "38-2023-M-Q18": {
+    "topic": "Computer – Internet Services",
+    "correct": "✅ ശരിയുത്തരം: (B) Uploading\n• Client-ൽ നിന്നു server-ലേക്കു വിവരം അയയ്ക്കുന്നതു uploading.\n• ഉദാഹരണം: photo social media-യിൽ ഇടുന്നത്.\n• തിരിച്ചു വരുന്നതു downloading.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Up = Server-ലേക്ക് | Down = നമ്മിലേക്ക്\n• ⭐ PSC ആവർത്തനം: WWW client-server മാതൃകയിലാണെന്ന് 27/2019 E-ൽ.\n• ഓർക്കാൻ:\n1. Upload – client → server\n2. Download – server → client\n3. Client – സേവനം ചോദിക്കുന്നത്\n4. Server – സേവനം നൽകുന്നത്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Downloading — Server-ൽ നിന്നു client-ലേക്കു വാങ്ങുന്നത്.\n• 🪤 PSC Trap: ദിശ മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Printing — വിവരം paper-ൽ പകർത്തുന്നത്.\n• 🪤 PSC Trap: Computer-ലെ പൊതുവായ പ്രവർത്തനം.\n\n• (D) Managing — നിയന്ത്രിക്കൽ; കൈമാറ്റമല്ല.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Server മുകളിലെ മേഘം' – മുകളിലേക്ക് Up, താഴേക്ക് Down.\n• PSC strategy: \"from client to server\" എന്ന ദിശ അടിവരയിടൂ. ദിശ മാത്രമാണു ചോദ്യം."
+  },
+  "38-2023-M-Q33": {
+    "topic": "Computer – Search Engines and Browsers",
+    "correct": "✅ ശരിയുത്തരം: (D) Rediff\n• Rediff പ്രധാനമായി ഒരു ഇന്ത്യൻ web portal ആണ്.\n• News, e-mail തുടങ്ങിയ സേവനങ്ങൾ നൽകുന്നു.\n• Google, Bing, Yahoo എന്നിവ search engine ആയി അറിയപ്പെടുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Rediff = Web portal\n• ⭐ PSC ആവർത്തനം: Web portal എന്താണെന്ന് 108/2024 M-ൽ; search engine അല്ലാത്തത് 52/2024 M-ലും 138/2023 M-ലും.\n• ഉദാഹരണങ്ങൾ:\n1. Search engine – Google, Bing, Yahoo, Ask, DuckDuckGo\n2. Web browser – Chrome, Firefox, Safari, Opera, Edge",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Google — ഏറ്റവും പ്രശസ്തമായ search engine.\n• 🪤 PSC Trap: \"not\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും.\n\n• (B) Bing — Microsoft-ന്റെ search engine.\n• 🪤 PSC Trap: കുറച്ചു കേട്ട പേര്.\n\n• (C) Yahoo — Search engine-ഉം portal-ഉം; PSC search engine ആയി കണക്കാക്കുന്നു.\n• 🪤 PSC Trap: Yahoo-യും portal ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Rediffmail' – mail-ഉം news-ഉം.\n• PSC strategy: Yahoo-യും Rediff-ഉം ഒരുമിച്ചു വന്നാൽ search engine എന്ന സ്ഥാനം Yahoo-യ്ക്ക്."
+  },
+  "34-2023-M-Q61": {
+    "topic": "Computer – Search Engines and Browsers",
+    "correct": "✅ ശരിയുത്തരം: (D) ഒരു സെർച്ച് എൻജിൻ ആണ്\n• DuckDuckGo ഒരു search engine ആണ്.\n• User-ന്റെ സ്വകാര്യതയ്ക്കു പ്രാധാന്യം നൽകുന്നു.\n• Google-നു പകരം ഉപയോഗിക്കാവുന്ന ഒന്ന്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: DuckDuckGo = Search engine + Privacy\n• ⭐ PSC ആവർത്തനം: DuckDuckGo 108/2024 M-ലും 26/2020 E-ലും.\n• ഉദാഹരണങ്ങൾ:\n1. Search engine – Google, Bing, Yahoo, Ask, DuckDuckGo\n2. Web browser – Chrome, Firefox, Safari, Opera, Edge",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) പ്രോഗ്രാമിങ് ലാംഗ്വേജ് ആണ് — Go എന്ന programming language വേറെയാണ്.\n• 🪤 PSC Trap: പേരിന്റെ അവസാനം Go ഉള്ളതിനാൽ.\n\n• (B) ഒരു ബ്രൌസർ ആണ് — പ്രധാനമായി search engine ആയാണ് അറിയപ്പെടുന്നത്.\n• 🪤 PSC Trap: ഇതേ പേരിൽ browser app-ഉം ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഓൺലൈൻ ഗെയിം ആണ് — Game അല്ല.\n• 🪤 PSC Trap: താറാവിന്റെ രസകരമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'താറാവ് മുങ്ങിത്തപ്പും' – search ചെയ്യും.\n• PSC strategy: വിചിത്രമായ പേരുള്ള search engine-കൾ PSC-ക്ക് ഇഷ്ടം: DuckDuckGo, Yippy, Yandex, Baidu."
+  },
+  "16-2023-M-Q16": {
+    "topic": "Computer – E-mail",
+    "correct": "✅ ശരിയുത്തരം: (A) Carbon Copy\n• CC = Carbon Copy.\n• പ്രധാന സ്വീകർത്താവിനൊപ്പം മറ്റൊരാൾക്കു പകർപ്പ് അയയ്ക്കുന്നു.\n• Carbon paper വച്ചു പകർപ്പെടുത്തിരുന്ന രീതിയിൽ നിന്നാണു പേര്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: CC = Carbon Copy | BCC = Blind Carbon Copy\n• ⭐ PSC ആവർത്തനം: BCC 140/2024 M-ൽ; e-mail field-കൾ 81/2023 M-ൽ.\n• E-mail field-കൾ:\n1. To – പ്രധാന സ്വീകർത്താവ്\n2. Cc – Carbon Copy; എല്ലാവർക്കും കാണാം\n3. Bcc – Blind Carbon Copy; മറ്റുള്ളവർക്കു കാണില്ല\n4. Subject – വിഷയം\n5. Attachment – ഒപ്പം അയയ്ക്കുന്ന file",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Cut copy — Cut, copy എന്നിവ editing command-കൾ.\n• 🪤 PSC Trap: Word-ലെ പരിചിത വാക്കുകൾ.\n\n• (C) Content Copy — ആദ്യത്തെ C = Carbon; Content അല്ല.\n• 🪤 PSC Trap: ഉള്ളടക്കത്തിന്റെ പകർപ്പ് എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) None of these — ശരിയായ പൂർണ്ണരൂപം A-യിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പഴയ typewriter-ലെ കറുത്ത Carbon paper ഓർക്കൂ.'\n• PSC strategy: CC-യും BCC-യും ഒരുമിച്ചു പഠിക്കൂ; B = Blind = കാണില്ല."
+  },
+  "16-2023-M-Q20": {
+    "topic": "Computer – Search Engines and Browsers",
+    "correct": "✅ ശരിയുത്തരം: (B) Bing\n• Bing ഒരു search engine ആണ്.\n• Microsoft-ന്റേതാണ്.\n• AVG, Norton, McAfee എന്നിവ antivirus software ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Bing = Microsoft-ന്റെ Search engine\n• ⭐ PSC ആവർത്തനം: Bing 31/2023 E-ൽ; 82/2026 M-ലും 92/2026 M-ലും.\n• വിഭാഗം തിരിക്കാം:\n1. Search engine – Google, Bing, Yahoo\n2. Antivirus – AVG, Norton, McAfee\n3. Browser – Chrome, Firefox",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) AVG — Antivirus software.\n• 🪤 PSC Trap: ചുരുക്കപ്പേരായതിനാൽ website എന്നു തോന്നും.\n\n• (C) NORTON — Antivirus software.\n• 🪤 PSC Trap: പ്രശസ്തമായ പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) McAfee — Antivirus software.\n• 🪤 PSC Trap: Computer-നൊപ്പം വരുന്ന പരിചിത പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Bing! കിട്ടിപ്പോയി' – തിരഞ്ഞതു കിട്ടിയ ശബ്ദം.\n• PSC strategy: മൂന്നെണ്ണം ഒരേ കൂട്ടം (antivirus); ഒറ്റപ്പെട്ടതാണ് ഉത്തരം."
+  },
+  "4-2023-M-Q35": {
+    "topic": "Computer – URL and Web Address",
+    "correct": "✅ ശരിയുത്തരം: (B) Uniform Resource Locator\n• URL = Uniform Resource Locator.\n• Web page-ന്റെ വിലാസമാണ്.\n• ഉദാഹരണം: https://www.example.com/page.html.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: U–Uniform | R–Resource | L–Locator\n• ⭐ PSC ആവർത്തനം: പൂർണ്ണരൂപം 108/2024 M, 61/2022 M, 76/2023 E എന്നിവയിലും.\n• വിലാസങ്ങൾ:\n1. URL – web page-ന്റെ വിലാസം\n2. IP address – computer-ന്റെ വിലാസം\n3. Domain name – website-ന്റെ പേര്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) United Resource Locator — U = United അല്ല.\n• 🪤 PSC Trap: United എന്ന പരിചിത വാക്ക്.\n\n• (C) Universal Resource Locator — ഇന്നത്തെ ഔദ്യോഗിക രൂപം Uniform ആണ്.\n• 🪤 PSC Trap: പല പുസ്തകങ്ങളിലും Universal എന്നു കാണുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Unicode Resource Locator — Unicode അക്ഷരങ്ങൾക്കുള്ള code ആണ്.\n• 🪤 PSC Trap: Computer വാക്കായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'URL-നു Uniform നിർബന്ധം.'\n• PSC strategy: Uniform-ഉം Universal-ഉം ഒരുമിച്ചു വന്നാൽ Uniform അടയാളപ്പെടുത്തൂ."
+  },
+  "4-2023-M-Q44": {
+    "topic": "Computer – Internet Protocols",
+    "correct": "✅ ശരിയുത്തരം: (C) VoIP\n• VoIP = Voice over Internet Protocol.\n• Internet വഴി ശബ്ദം കൈമാറുന്നു.\n• WhatsApp call, Zoom എന്നിവ ഈ ആശയം ഉപയോഗിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Vo–Voice | o–over | IP–Internet Protocol\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 29/2019 E-ൽ.\n• Protocol-കൾ:\n1. HTTP – web page എത്തിക്കുന്നു\n2. HTTPS – സുരക്ഷിതമായ HTTP\n3. SMTP – e-mail അയയ്ക്കുന്നു\n4. POP / IMAP – e-mail സ്വീകരിക്കുന്നു\n5. FTP – file കൈമാറുന്നു\n6. VoIP – Internet വഴി ശബ്ദം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) SMTP — E-mail അയയ്ക്കാനുള്ളത്.\n• 🪤 PSC Trap: സന്ദേശം അയയ്ക്കുന്നതിനാൽ.\n\n• (B) FTP — File കൈമാറാനുള്ളത്.\n• 🪤 PSC Trap: Data അയയ്ക്കുക എന്ന അർത്ഥം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) PoP — E-mail സ്വീകരിക്കാനുള്ളത്.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Vo = Voice' – ശബ്ദം Internet-ൽ.\n• PSC strategy: \"telephone\", \"voice\" എന്നീ വാക്കുകൾ കണ്ടാൽ V-യിൽ തുടങ്ങുന്ന VoIP. Guaranteed mark!"
+  },
+  "106-2022-M-Q84": {
+    "topic": "Computer – Internet Protocols",
+    "correct": "✅ ശരിയുത്തരം: (B) GET\n• URL-ൽ ?lang=ML&page=2 എന്നു കാണുന്നതു GET method-ന്റെ ലക്ഷണം.\n• GET വിവരങ്ങൾ URL-ൽ തന്നെ ചേർക്കുന്നു.\n• POST വിവരങ്ങൾ URL-ൽ കാണിക്കില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: URL-ൽ ? കണ്ടാൽ GET\n• ⭐ PSC ആവർത്തനം: HTTP web page എടുക്കാനെന്ന് 173/2025 M-ൽ; URL-ലെ query ഭാഗം ഓപ്ഷനായി 116/2024 M-ൽ.\n• HTTP method-കൾ:\n1. GET – വിവരം എടുക്കുന്നു; URL-ൽ കാണാം\n2. POST – വിവരം അയയ്ക്കുന്നു; URL-ൽ കാണില്ല\n3. PUT – server-ലെ വിവരം പുതുക്കുന്നു\n4. DELETE – നീക്കം ചെയ്യുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) POST — വിവരങ്ങൾ request body-യിൽ അയയ്ക്കുന്നു.\n• 🪤 PSC Trap: GET-ന്റെ ജോഡിയായി പഠിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) PUT — Server-ലെ വിവരം പുതുക്കാനുള്ളത്.\n• 🪤 PSC Trap: അധികം ഉപയോഗിക്കാത്ത പേര്.\n\n• (D) HEADER — HTTP method-ന്റെ പേരു HEAD ആണ്; HEADER അല്ല.\n• 🪤 PSC Trap: HTTP header എന്ന പ്രയോഗം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'GET തുറന്ന postcard, POST അടച്ച കവർ.'\n• PSC strategy: ? , & , = എന്നീ ചിഹ്നങ്ങൾ URL-ൽ കണ്ടാൽ GET. Password പോലുള്ളവ POST വഴി."
+  },
+  "106-2022-M-Q88": {
+    "topic": "Computer – Internet Protocols",
+    "correct": "✅ ശരിയുത്തരം: (D) HTTP\n• WWW ഉപയോഗിക്കുന്ന protocol HTTP ആണ്.\n• HTTP = Hypertext Transfer Protocol.\n• Browser-ഉം web server-ഉം തമ്മിലുള്ള ആശയവിനിമയത്തിന്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: WWW → HTTP\n• ⭐ PSC ആവർത്തനം: HTTP 173/2025 M, 72/2023/OL എന്നിവയിൽ; Application Layer-ൽ എന്ന് 119/2025 M-ൽ.\n• Protocol-കൾ:\n1. HTTP – web page എത്തിക്കുന്നു\n2. HTTPS – സുരക്ഷിതമായ HTTP\n3. SMTP – e-mail അയയ്ക്കുന്നു\n4. POP / IMAP – e-mail സ്വീകരിക്കുന്നു\n5. FTP – file കൈമാറുന്നു\n6. VoIP – Internet വഴി ശബ്ദം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) FTP — File കൈമാറാനുള്ളത്.\n• 🪤 PSC Trap: Internet protocol ആയതിനാൽ.\n\n• (B) HTML — Web page എഴുതുന്ന ഭാഷ; protocol അല്ല.\n• 🪤 PSC Trap: HT രണ്ടിലും ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) SMTP — E-mail അയയ്ക്കാനുള്ളത്.\n• 🪤 PSC Trap: പ്രശസ്തമായ protocol.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'HTM-L = Language, HTT-P = Protocol' – അവസാന അക്ഷരം നോക്കൂ.\n• PSC strategy: Protocol ചോദിച്ചാൽ P-യിൽ അവസാനിക്കണം. HTML ഉടൻ ഒഴിവാക്കാം."
+  },
+  "80-2022-M-Q39": {
+    "topic": "Computer – Search Engines and Browsers",
+    "correct": "✅ ശരിയുത്തരം: (A) ഗൂഗിൾ\n• Google ഒരു search engine ആണ്.\n• Larry Page, Sergey Brin എന്നിവർ സ്ഥാപിച്ചു.\n• ബാക്കി മൂന്നും web browser ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Google = Search engine | Chrome = Google-ന്റെ Browser\n• ⭐ PSC ആവർത്തനം: Google സ്ഥാപകർ 38/2024 E-ൽ; browser-നിടയിൽ search engine 115/2024 E-ലും 130/2023/OL-ലും.\n• ഉദാഹരണങ്ങൾ:\n1. Search engine – Google, Bing, Yahoo, Ask, DuckDuckGo\n2. Web browser – Chrome, Firefox, Safari, Opera, Edge",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ഫയർഫോക്സ് — Mozilla-യുടെ browser.\n• 🪤 PSC Trap: വിവരം തിരയാൻ ഉപയോഗിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഒപേറ — Browser.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്ത പേര്.\n\n• (D) ഇന്റർനെറ്റ് എക്സ്പ്ലോറർ — Microsoft-ന്റെ പഴയ browser.\n• 🪤 PSC Trap: Explore = തിരയുക എന്ന അർത്ഥം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Google ചെയ്യൂ' = തിരയൂ.\n• PSC strategy: മൂന്നെണ്ണം browser, ഒന്നു search engine. ഒറ്റപ്പെട്ടതു കണ്ടെത്തിയാൽ മതി."
+  },
+  "61-2022-M-Q98": {
+    "topic": "Computer – URL and Web Address",
+    "correct": "✅ ശരിയുത്തരം: (C) Uniform Resource Locator\n• URL = Uniform Resource Locator.\n• Internet-ലെ resource എവിടെയെന്നു പറയുന്നു.\n• Web page-ന്റെ വിലാസം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: U–Uniform | R–Resource | L–Locator\n• ⭐ PSC ആവർത്തനം: പൂർണ്ണരൂപം 108/2024 M, 4/2023 M, 81/2023 M എന്നിവയിലും.\n• വിലാസങ്ങൾ:\n1. URL – web page-ന്റെ വിലാസം\n2. IP address – computer-ന്റെ വിലാസം\n3. Domain name – website-ന്റെ പേര്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Uniform Request Locator — R = Request അല്ല.\n• 🪤 PSC Trap: Browser request അയയ്ക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Uniform Reference Locator — R = Reference അല്ല.\n• 🪤 PSC Trap: Hyperlink reference ഓർമ്മ വരും.\n\n• (D) Uniform Resume Locator — R = Resume അല്ല.\n• 🪤 PSC Trap: R-ൽ തുടങ്ങുന്ന വാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'R = Resource' – page, ചിത്രം, video എല്ലാം resource.\n• PSC strategy: നടുവിലെ വാക്കു മാത്രമാണു മാറുന്നത്. Resource ഉറപ്പിച്ചാൽ മാർക്ക് ഉറപ്പ്."
+  },
+  "110-2021-M-Q59": {
+    "topic": "Computer – URL and Web Address",
+    "correct": "✅ ശരിയുത്തരം: (A) URL\n• Internet resource-ന്റെ വിലാസമാണ് URL.\n• Uniform Resource Locator എന്നു പൂർണ്ണരൂപം.\n• പേരിൽ തന്നെ Resource ഉണ്ട്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Resource-ന്റെ Address = URL\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 114/2024 M, 81/2023 M, 148/2023 M എന്നിവയിൽ.\n• വിലാസങ്ങൾ:\n1. URL – web page-ന്റെ വിലാസം\n2. IP address – computer-ന്റെ വിലാസം\n3. Domain name – website-ന്റെ പേര്",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) SQL — Database-ൽ നിന്നു വിവരം എടുക്കാനുള്ള ഭാഷ.\n• 🪤 PSC Trap: URL-നോടു സാമ്യമുള്ള മൂന്നക്ഷരം.\n\n• (C) FTP — File കൈമാറ്റ protocol.\n• 🪤 PSC Trap: Internet-മായി ബന്ധമുള്ളതിനാൽ.\n\n• (D) HTML — Web page എഴുതുന്ന ഭാഷ.\n• 🪤 PSC Trap: Web page-മായി നേരിട്ടു ബന്ധമുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'U R Located' – URL നിങ്ങളെ സ്ഥലത്തെത്തിക്കും.\n• PSC strategy: ചോദ്യത്തിൽ resource, address കണ്ടാൽ URL-ലെ R-ഉം L-ഉം ഓർക്കൂ."
   }
 }
