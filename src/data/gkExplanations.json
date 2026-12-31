@@ -18912,5 +18912,320 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Techgentsia → Vconsol → ആലപ്പുഴ\n• ⭐ PSC ആവർത്തനം: Digital India 65/2025 M-ൽ.\n• ഓർക്കാൻ:\n1. കമ്പനി – Techgentsia\n2. ഉൽപ്പന്നം – Vconsol\n3. സ്ഥലം – ആലപ്പുഴ\n4. സമ്മാനം – ഒരു കോടി രൂപ",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ടെക് മഹീന്ദ്ര — വലിയ ഇന്ത്യൻ IT കമ്പനി; ഈ മത്സരത്തിലെ വിജയിയല്ല.\n• 🪤 PSC Trap: Tech എന്നു തുടങ്ങുന്ന പ്രശസ്ത പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഐബി എസ് — കേരളത്തിൽ പ്രവർത്തിക്കുന്ന IT കമ്പനി; വിജയിയല്ല.\n• 🪤 PSC Trap: കേരള ബന്ധം ഉള്ളതിനാൽ.\n\n• (D) സൂം — വിദേശ video conference കമ്പനി.\n• 🪤 PSC Trap: Video conference എന്നാൽ Zoom എന്ന ശീലം.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ആലപ്പുഴയുടെ Tech ബുദ്ധി = Techgentsia.'\n• PSC strategy: ഇന്ത്യൻ പകരക്കാരനെ കണ്ടെത്താനുള്ള മത്സരമായതിനാൽ Zoom ആദ്യം വെട്ടിക്കളയൂ."
+  },
+  "092-2026-M-Q63": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (B) ഹാക്കിങ്\n• Computer-ലേക്കോ network-ലേക്കോ അനുമതിയില്ലാതെ കടക്കുന്നതാണ് hacking.\n• ഇതു ചെയ്യുന്നയാൾ hacker.\n• അനുമതിയോടെ സുരക്ഷ പരിശോധിക്കുന്നത് ethical hacking.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: കടന്നുകയറ്റം = Hacking\n• ⭐ PSC ആവർത്തനം: Hacking cyber കുറ്റകൃത്യമാണെന്ന് 108/2021 E, 76/2023 E എന്നിവയിൽ.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഫിഷിങ് — വ്യാജ സന്ദേശം വഴി രഹസ്യവിവരം ചോർത്തൽ.\n• 🪤 PSC Trap: ഏറ്റവും പ്രശസ്തമായ cyber കുറ്റകൃത്യം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഫയർവാൾ — Network-നെ സംരക്ഷിക്കുന്ന സംവിധാനം; കുറ്റകൃത്യമല്ല.\n• 🪤 PSC Trap: Network സുരക്ഷയുമായി ബന്ധമുള്ളതിനാൽ.\n\n• (D) ബ്രിഡ്ജിങ് — Network ഭാഗങ്ങളെ ബന്ധിപ്പിക്കൽ.\n• 🪤 PSC Trap: Network എന്ന വാക്കുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Hack = വാതിൽ പൊളിക്കൽ, Phish = താക്കോൽ ചോദിച്ചു വാങ്ങൽ.'\n• PSC strategy: \"കടന്നുകയറ്റം\" = Hacking; \"തെറ്റിദ്ധരിപ്പിക്കൽ\" = Phishing."
+  },
+  "091-2026-M-Q53": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (A) ഫിഷിംഗ്\n• വിശ്വസനീയമെന്നു തോന്നുന്ന e-mail വഴി bank വിവരം തട്ടുന്നത് phishing.\n• Link തുറക്കുന്നതു വ്യാജ page-ലേക്കാണ്.\n• Bank ഒരിക്കലും e-mail വഴി password ചോദിക്കില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: വ്യാജ ചൂണ്ട + രഹസ്യവിവരം = Phishing\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 177/2026/OL, 48/2026 E, 84/2022 M എന്നിവയിൽ.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ഡാറ്റ കംപ്രഷൻ — File-ന്റെ വലുപ്പം കുറയ്ക്കൽ; കുറ്റകൃത്യമല്ല.\n• 🪤 PSC Trap: സാങ്കേതിക വാക്കായതിനാൽ.\n\n• (C) സോഫ്റ്റ്വെയർ പൈറസി — Software അനധികൃതമായി പകർത്തലും ഉപയോഗിക്കലും.\n• 🪤 PSC Trap: ഇതും മോഷണമായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഡിനയൽ ഓഫ് സർവീസ് ആക്രമണം — Server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ.\n• 🪤 PSC Trap: ആക്രമണം എന്ന വാക്കുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Fishing-ൽ ഇര മീൻ, Phishing-ൽ ഇര മനുഷ്യൻ.'\n• PSC strategy: നീണ്ട ചോദ്യത്തിൽ മൂന്നു സൂചന മതി: വ്യാജ e-mail, link, bank വിവരം."
+  },
+  "88-2026-M-Q62": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (C) റാൻസംവെയർ\n• Ransom = മോചനദ്രവ്യം.\n• Ransomware file-കൾ പൂട്ടി (encrypt) പണം ആവശ്യപ്പെടുന്നു.\n• WannaCry ഇതിനു പ്രശസ്ത ഉദാഹരണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Ransom + ware = Ransomware\n• ⭐ PSC ആവർത്തനം: Ransomware 38/2026/OL, 173/2024 M എന്നിവയിൽ; WannaCry 4/2019 E, 21/2018/OL എന്നിവയിൽ.\n• Malware തരങ്ങൾ:\n1. Virus – file-കളിൽ പറ്റിപ്പിടിച്ചു പെരുകുന്നു\n2. Worm – സ്വയം network-ലൂടെ പടരുന്നു\n3. Trojan horse – നല്ല program ആയി വേഷംമാറുന്നു\n4. Spyware – രഹസ്യമായി വിവരം ചോർത്തുന്നു\n5. Ransomware – file പൂട്ടി പണം ചോദിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഫിഷിങ്ങ് — വ്യാജ സന്ദേശം വഴി വിവരം തട്ടൽ.\n• 🪤 PSC Trap: പണം നഷ്ടപ്പെടുന്ന പ്രശസ്ത തട്ടിപ്പ് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഐഡന്റിറ്റി തെഫ്റ്റ് — മറ്റൊരാളുടെ തിരിച്ചറിയൽ വിവരം മോഷ്ടിച്ച് ഉപയോഗിക്കൽ.\n• 🪤 PSC Trap: Data മോഷണം എന്നു തോന്നും.\n\n• (D) സ്പൂഫിങ്ങ് — മറ്റൊരാളായി വേഷംമാറൽ.\n• 🪤 PSC Trap: Cyber attack-കളിലെ പരിചിത പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'File-നെ തട്ടിക്കൊണ്ടുപോയി മോചനദ്രവ്യം ചോദിക്കുന്നു.'\n• PSC strategy: മോചനദ്രവ്യം കണ്ടാൽ ransom. Guaranteed mark!"
+  },
+  "85-2026-M-Q61": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (A) 1 – b, 2 – d, 3 – a, 4 – c\n• Phishing – വ്യാജ e-mail / website (b).\n• Spoofing – വിശ്വസനീയ വ്യക്തിയായി വേഷംമാറൽ (d).\n• Sniffing – packet പിടിച്ചെടുക്കൽ (a); shoulder surfing – നേരിട്ടു നോക്കൽ (c).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Phish–വ്യാജ mail | Spoof–വേഷം | Sniff–Packet | Shoulder–നോട്ടം\n• ⭐ PSC ആവർത്തനം: Spoofing 12/2020/OL-ൽ; phishing 91/2026 M-ൽ.\n• നാലു ആക്രമണങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website\n2. Spoofing – വ്യാജ വ്യക്തിത്വം\n3. Sniffing – network packet\n4. Shoulder surfing – തോളിനു മുകളിലൂടെ നോക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) 1 – d, 2 – b, 3 – c, 4 – a — Phishing-ഉം spoofing-ഉം പരസ്പരം മാറ്റി; sniffing, shoulder surfing എന്നിവയും തെറ്റ്.\n• 🪤 PSC Trap: Phishing-ലും വേഷംമാറൽ ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) 1 – a, 2 – c, 3 – d, 4 – b — നാലും തെറ്റായ ജോഡികൾ.\n• 🪤 PSC Trap: അക്ഷരക്രമം യോജിക്കുന്നതുപോലെ തോന്നും.\n\n• (D) 1 – c, 2 – a, 3 – b, 4 – d — നാലും തെറ്റായ ജോഡികൾ.\n• 🪤 PSC Trap: ധൃതിയിൽ വായിച്ചാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'മൂക്കു sniff ചെയ്യും, കണ്ണു shoulder-ലൂടെ നോക്കും.'\n• PSC strategy: ഉറപ്പുള്ളത് ആദ്യം: shoulder surfing = c (നേരിട്ടു നോക്കൽ). 4–c ഉള്ള ഓപ്ഷൻ A മാത്രം."
+  },
+  "82-2026-M-Q85": {
+    "topic": "Computer – Cyber Security",
+    "correct": "✅ ശരിയുത്തരം: (B) Secure Sockets Layer\n• SSL = Secure Sockets Layer.\n• Browser-ഉം server-ഉം തമ്മിലുള്ള data encrypt ചെയ്യുന്നു.\n• ഇന്ന് ഇതിന്റെ പിൻഗാമിയായ TLS ആണ് ഉപയോഗിക്കുന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: S–Secure | S–Sockets | L–Layer\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 135/2023 M-ൽ.\n• ചുരുക്കപ്പേരുകൾ:\n1. SSL – Secure Sockets Layer\n2. HTTPS – സുരക്ഷിതമായ HTTP\n3. DoS – Denial of Service\n4. CERT-In – Computer Emergency Response Team – India",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Secure Server Layer — രണ്ടാമത്തെ S = Sockets; Server അല്ല.\n• 🪤 PSC Trap: Server സുരക്ഷയെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Server Sockets Layer — ആദ്യത്തെ S = Secure.\n• 🪤 PSC Trap: Sockets Layer ശരിയായതിനാൽ.\n\n• (D) Server Secure Layer — വാക്കുകളുടെ ക്രമവും അർത്ഥവും തെറ്റ്.\n• 🪤 PSC Trap: പരിചിത വാക്കുകൾ മാത്രമായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Socket-ൽ plug സുരക്ഷിതമായി.'\n• PSC strategy: Secure ആദ്യം, Sockets പിന്നെ. Server എന്നു കണ്ടാൽ വെട്ടിക്കളയൂ."
+  },
+  "54-2026-M-Q41": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (A) ഇന്റർനെറ്റ് വഴി ഭീഷണിപ്പെടുത്തുന്നതോ ഉപ്രദവിക്കുന്നതോ ആയ സന്ദേശങ്ങൾ അയയ്ക്കൽ\n• Internet വഴി ഒരാളെ പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തുന്നതാണു cyber stalking.\n• ആവർത്തിച്ചുള്ള ഉപദ്രവ സന്ദേശങ്ങൾ ഇതിൽപ്പെടും.\n• Cybercrime helpline: 1930.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Stalk = പിന്തുടരുക\n• ⭐ PSC ആവർത്തനം: Cyber stalking 115/2025 M-ൽ; helpline 71/2024 E-ൽ.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) വെബ്സൈറ്റുകൾ രൂപകൽപ്പന ചെയ്യൽ — ഇതു web designing; കുറ്റകൃത്യമല്ല.\n• 🪤 PSC Trap: Cyber എന്ന വാക്കിനെ web ആയി കണ്ടാൽ.\n\n• (C) വൈറസുകളിൽ നിന്ന് കമ്പ്യൂട്ടറിനെ സംരക്ഷിക്കൽ — ഇത് antivirus-ന്റെ ജോലി.\n• 🪤 PSC Trap: Cyber സുരക്ഷയെന്നു തെറ്റിദ്ധരിച്ചാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഫയർവാളുകൾ സ്ഥാപിക്കൽ — ഇതു network സുരക്ഷാ നടപടി.\n• 🪤 PSC Trap: സാങ്കേതിക വാക്കായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Stalker നിഴൽ പോലെ പിന്നാലെ.'\n• PSC strategy: നാലിൽ കുറ്റകൃത്യം ഒന്നു മാത്രം; ബാക്കി മൂന്നും നല്ല പ്രവൃത്തികൾ."
+  },
+  "043-2026-M-Q42": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (D) i-b, ii-d, iii-a, iv-c\n• Malware – virus (b).\n• Spamming – e-mail (d).\n• Cyber നിയമം – cyber കുറ്റകൃത്യം (a); phishing – data മോഷണം (c).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Malware–Virus | Spam–E-mail | Law–Crime | Phishing–മോഷണം\n• ⭐ PSC ആവർത്തനം: Malware 108/2024 M-ൽ; spam 16/2018/OL-ൽ.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) i-b, ii-a, iii-d, iv-c — ii, iii ജോഡികൾ തെറ്റ്.\n• 🪤 PSC Trap: i–b, iv–c ശരിയായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) i-a, ii-b, iii-c, iv-d — നാലും തെറ്റായ ജോഡികൾ.\n• 🪤 PSC Trap: a, b, c, d ക്രമത്തിലായതിനാൽ.\n\n• (C) i-c, ii-d, iii-a, iv-b — i, iv ജോഡികൾ തെറ്റ്.\n• 🪤 PSC Trap: ii–d, iii–a ശരിയായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Spam പെട്ടി e-mail-ൽ, നിയമം കുറ്റത്തിനു മേൽ.'\n• PSC strategy: i–b, ii–d രണ്ടും ഉറപ്പിച്ചാൽ D മാത്രം ബാക്കി."
+  },
+  "115-2025-M-Q63": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (D) സൈബർ സ്റ്റാക്കിങ്\n• വിവരങ്ങൾ ശേഖരിച്ചു പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തുന്നതു cyber stalking.\n• Social media ആണു പ്രധാന മാർഗം.\n• സ്വകാര്യവിവരങ്ങൾ പൊതുവായി പങ്കുവയ്ക്കുന്നത് ഒഴിവാക്കുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: പിന്തുടരൽ + ഭീഷണി = Cyber stalking\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 54/2026 M-ൽ.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) വൈറസ് — Computer-നെ ബാധിക്കുന്ന program.\n• 🪤 PSC Trap: Cyber പ്രശ്നമെന്നാൽ virus എന്നു തോന്നും.\n\n• (B) ക്രിപ്റ്റോ ഹാക്കിങ് — Cryptocurrency-യുമായി ബന്ധപ്പെട്ട hacking.\n• 🪤 PSC Trap: പുതിയ വാക്കായതിനാൽ.\n\n• (C) ഫിഷിങ് — വ്യാജ സന്ദേശം വഴി രഹസ്യവിവരം തട്ടൽ; ഭീഷണിയല്ല.\n• 🪤 PSC Trap: വിവരം ശേഖരിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Stalking = വിവരം കൂട്ടി വിരട്ടൽ.'\n• PSC strategy: ഭീഷണി എന്ന വാക്കുണ്ടെങ്കിൽ stalking / bullying; തട്ടിപ്പെങ്കിൽ phishing."
+  },
+  "003-2026-M-Q64": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (A) I ഉം II ഉം മാത്രം\n• I ശരി: Digital മാർഗത്തിലൂടെ ഉപദ്രവിക്കുന്നതു cyber bullying.\n• II ശരി: IT Act 2000 electronic രേഖയ്ക്കും digital signature-നും നിയമസാധുത നൽകുന്നു.\n• III തെറ്റ്: പല cyber കുറ്റകൃത്യങ്ങൾക്കും വലിയ സാങ്കേതിക അറിവു വേണ്ട.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Bullying ✓ | IT Act 2000 ✓ | \"എല്ലാ\" ✗\n• ⭐ PSC ആവർത്തനം: Online harassment 56/2025 M-ൽ.\n• IT Act 2000:\n1. പ്രാബല്യം – 2000 ഒക്ടോബർ 17\n2. Electronic രേഖകൾക്കു നിയമസാധുത\n3. Digital signature-നു നിയമസാധുത\n4. Cyber കുറ്റകൃത്യങ്ങൾക്കു ശിക്ഷ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) II ഉം III ഉം മാത്രം — III തെറ്റാണ്; I വിട്ടുപോയി.\n• 🪤 PSC Trap: II ഉറപ്പായതിനാൽ.\n\n• (C) I ഉം III ഉം മാത്രം — III തെറ്റാണ്; II വിട്ടുപോയി.\n• 🪤 PSC Trap: I ഉറപ്പായതിനാൽ.\n\n• (D) I, II ഉം III ഉം — III തെറ്റായതിനാൽ എല്ലാം ശരിയല്ല.\n• 🪤 PSC Trap: Cyber കുറ്റവാളികൾ എല്ലാം വിദഗ്ധരെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ചീത്ത message അയയ്ക്കാൻ engineering ബിരുദം വേണ്ട.'\n• PSC strategy: \"എല്ലാ\" എന്ന വാക്കാണു III-നെ തെറ്റാക്കുന്നത്."
+  },
+  "176-2025-M-Q64": {
+    "topic": "Computer – Digital Forensics",
+    "correct": "✅ ശരിയുത്തരം: (C) ഇന്റർനെറ്റ് പ്രോട്ടോക്കോൾ ഡീട്ടെയിൽ റിപ്പോർട്ട്\n• IPDR = Internet Protocol Detail Record.\n• ഉപയോക്താവിന്റെ Internet ഉപയോഗ വിവരങ്ങളുടെ രേഖയാണിത്.\n• മലയാളം ഓപ്ഷനിൽ \"റിപ്പോർട്ട്\" എന്നാണെങ്കിലും ശരിയായ വാക്ക് Record ആണ്; ഏറ്റവും യോജിച്ചത് C.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: IP – Internet Protocol | D – Detail | R – Record\n• ⭐ PSC ആവർത്തനം: IPDR ഉപയോഗം 127/2024 E-ൽ.\n• അന്വേഷണത്തിലെ രേഖകൾ:\n1. IPDR – Internet ഉപയോഗ രേഖ\n2. CDR – Call Detail Record; phone വിളികളുടെ രേഖ\n3. IMEI – phone-ന്റെ 15 അക്ക നമ്പർ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഇന്റർനെറ്റ് പ്രോട്ടോക്കോൾ ഡാറ്റ റെക്കോർഡ് — D = Detail; Data അല്ല.\n• 🪤 PSC Trap: Record എന്ന ശരിയായ വാക്കുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഇന്റർനെറ്റ് പ്രൈവസി ഡീട്ടെയിൽ റിപ്പോർട്ട് — P = Protocol; Privacy അല്ല.\n• 🪤 PSC Trap: സ്വകാര്യവിവരം എന്നു തോന്നും.\n\n• (D) ഇന്റർണൽ പ്രോട്ടോക്കോൾ ഡാറ്റ റിപ്പോർട്ട് — I = Internet; Internal അല്ല.\n• 🪤 PSC Trap: ആദ്യവാക്കു ശ്രദ്ധിക്കാതെ വായിച്ചാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'CDR phone-നു, IPDR Internet-നു' – രണ്ടിലും DR = Detail Record.\n• PSC strategy: CDR അറിയാമെങ്കിൽ IPDR എളുപ്പം: Call-നു പകരം Internet Protocol."
+  },
+  "176-2025-M-Q65": {
+    "topic": "Computer – Digital Forensics",
+    "correct": "✅ ശരിയുത്തരം: (C) പ്രവർത്തിക്കുന്ന ഒരു സിസ്റ്റത്തിൽ നിന്ന് അത് നഷ്ടപ്പെടുന്നതിന് മുമ്പ് അസ്ഥിരമായ ഡാറ്റ ശേഖരിക്കാൻ\n• Live forensics പ്രവർത്തിക്കുന്ന system-ൽ നടത്തുന്നു.\n• RAM-ലെ അസ്ഥിരമായ (volatile) data ശേഖരിക്കുന്നു.\n• System off ആയാൽ ഈ data നഷ്ടപ്പെടും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Live = System ഓൺ + Volatile data\n• ⭐ PSC ആവർത്തനം: Live forensics നടപടികൾ 127/2024 E-ൽ.\n• Digital forensics ശാഖകൾ:\n1. Disk forensics – storage പരിശോധന\n2. Network forensics – network വിവരങ്ങൾ\n3. Live forensics – പ്രവർത്തിക്കുന്ന system\n4. Printer forensics – അച്ചടിച്ച printer കണ്ടെത്തൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഒരു സംശയിക്കപ്പെടുന്ന വ്യക്തിയുടെ പരിസരത്ത് നിന്ന് എല്ലാ കമ്പ്യൂട്ടർ ഹാർഡ്‌വെയറുകളും ഭൗതികമായി പിടിച്ചെടുക്കാൻ — ഇതു തെളിവു പിടിച്ചെടുക്കൽ; live forensics അല്ല.\n• 🪤 PSC Trap: Police നടപടിയായി പരിചിതം.\n\n• (B) സിസ്റ്റം ഷട്ട്ഡൗൺ ചെയ്തതിനുശേഷം ഡിജിറ്റൽ തെളിവുകൾ പരിശോധിക്കാൻ — Shut down ചെയ്താൽ RAM-ലെ data പോകും; നേരെ വിപരീതം.\n• 🪤 PSC Trap: തെളിവു പരിശോധന എന്ന വാക്കുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) സ്റ്റോറേജ് ഡ്രൈവുകളിൽ നിന്നുള്ള ചരിത്രപരമായ ഉപയോക്തൃ പെരുമാറ്റം വിശകലനം ചെയ്യാൻ — ഇതു storage drive-ലെ സ്ഥിരമായ data പരിശോധന.\n• 🪤 PSC Trap: വിശകലനം എന്ന വാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Live match കഴിഞ്ഞാൽ പോയി' – data-യും അങ്ങനെ.\n• PSC strategy: \"തത്സമയ\" = പ്രവർത്തിക്കുന്ന system. ആ വാക്കുള്ള ഓപ്ഷൻ C മാത്രം."
+  },
+  "176-2025-M-Q67": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (A) ഡിനയൽ ഓഫ് സർവീസ്\n• DoS = Denial of Service.\n• Server-ലേക്കു താങ്ങാനാവാത്തത്ര അപേക്ഷകൾ അയയ്ക്കുന്നു.\n• യഥാർത്ഥ ഉപയോക്താക്കൾക്കു സേവനം കിട്ടാതാകുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Denial = നിഷേധം → സേവന നിഷേധം\n• ⭐ PSC ആവർത്തനം: പൂർണ്ണരൂപം 67/2017/OL-ൽ; ആശയം 52/2023 M, 10/2020/OL എന്നിവയിൽ.\n• ഓർക്കാൻ:\n1. DoS – Denial of Service; ഒരു ഉറവിടം\n2. DDoS – Distributed Denial of Service; പല ഉറവിടം\n3. DOS – Disk Operating System; operating system",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ഡിസ്ക് ഓപ്പറേറ്റിംഗ് സിസ്റ്റം — DOS എന്ന operating system-ന്റെ പൂർണ്ണരൂപം.\n• 🪤 PSC Trap: അക്ഷരങ്ങൾ ഒന്നുതന്നെ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഡ്യൂപ്ലിക്കേഷൻ ഓഫ് സർവീസ് — Duplication എന്ന പ്രയോഗമില്ല.\n• 🪤 PSC Trap: D-യിൽ തുടങ്ങുന്ന വാക്ക്.\n\n• (D) മുകളിൽ പറഞ്ഞവ ഒന്നുമല്ല — ശരിയായ ഉത്തരം A-യിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കടയുടെ മുന്നിൽ വ്യാജ ആൾക്കൂട്ടം; യഥാർത്ഥ customer പുറത്ത്.'\n• PSC strategy: ചോദ്യത്തിൽ \"ആക്രമണം\" ഉണ്ടെങ്കിൽ Denial of Service; OS എങ്കിൽ Disk Operating System."
+  },
+  "176-2025-M-Q69": {
+    "topic": "Computer – Cyber Security",
+    "correct": "✅ ശരിയുത്തരം: (A) കമ്പ്യൂട്ടർ സെക്യൂരിറ്റി ഇൻസിഡന്റ് റെസ്പോൺസ് ടീം\n• CSIRT = Computer Security Incident Response Team.\n• Cyber സുരക്ഷാ സംഭവങ്ങളോടു പ്രതികരിക്കുന്ന സംഘം.\n• ഇന്ത്യയിലെ ദേശീയ ഏജൻസി CERT-In.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: C–Computer | S–Security | I–Incident | R–Response | T–Team\n• ⭐ PSC ആവർത്തനം: CERT-In 118/2022 E, 154/2017 E എന്നിവയിൽ.\n• ചുരുക്കപ്പേരുകൾ:\n1. SSL – Secure Sockets Layer\n2. HTTPS – സുരക്ഷിതമായ HTTP\n3. DoS – Denial of Service\n4. CERT-In – Computer Emergency Response Team – India",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) കമ്പ്യൂട്ടർ സെക്യൂരിറ്റി ഇൻസിഡന്റ് റിക്വസ്റ്റ് ടീം — R = Response; Request അല്ല.\n• 🪤 PSC Trap: ഒരു വാക്കു മാത്രം മാറ്റിയതിനാൽ.\n\n• (C) സൈബർ സെക്യൂരിറ്റി ഇൻസിഡന്റ് റെസ്പോൺസ് ടീം — C = Computer ആണ് അംഗീകൃത രൂപം.\n• 🪤 PSC Trap: Cyber Security എന്ന പ്രയോഗം ഇന്നു കൂടുതൽ കേൾക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) മുകളിൽ പറഞ്ഞവ ഒന്നുമല്ല — ശരിയായ ഉത്തരം A-യിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'CERT-ഉം CSIRT-ഉം – രണ്ടിലും C Computer.'\n• PSC strategy: CERT = Computer Emergency Response Team എന്നോർത്താൽ CSIRT-ലെ C-യും R-ഉം ഉറപ്പ്."
+  },
+  "176-2025-M-Q70": {
+    "topic": "Computer – Digital Forensics",
+    "correct": "✅ ശരിയുത്തരം: (D) മുകളിൽ പറഞ്ഞവയെല്ലാം\n• Disk, printer, network forensics മൂന്നും digital forensics ശാഖകളാണ്.\n• Digital തെളിവുകൾ ശേഖരിച്ചു പരിശോധിക്കുന്ന ശാസ്ത്രമാണിത്.\n• അതിനാൽ എല്ലാം ശരി.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Digital forensics = Disk + Network + Printer + ...\n• ⭐ PSC ആവർത്തനം: Live forensics 127/2024 E-ൽ.\n• Digital forensics ശാഖകൾ:\n1. Disk forensics – storage പരിശോധന\n2. Network forensics – network വിവരങ്ങൾ\n3. Live forensics – പ്രവർത്തിക്കുന്ന system\n4. Printer forensics – അച്ചടിച്ച printer കണ്ടെത്തൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഡിസ്ക് ഫോറൻസിക്സ് — ശാഖ തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ഉറപ്പുള്ളതു കണ്ട ഉടൻ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) പ്രിന്റർ ഫോറൻസിക് — ശാഖ തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: Printer digital തെളിവല്ലെന്നു തോന്നും.\n\n• (C) നെറ്റ്‌വർക്ക് ഫോറൻസിക്സ് — ശാഖ തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: പരിചിതമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Digital ഉപകരണം ഏതുമാകട്ടെ, forensics പിന്നാലെ.'\n• PSC strategy: രണ്ടെണ്ണം ഉറപ്പായാൽ മൂന്നാമത്തേത് അറിയില്ലെങ്കിലും \"എല്ലാം\"."
+  },
+  "173-2025-M-Q17": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (D) Ransom Ware Methods\n• Ransomware ഒരു malware ആണ്; malware കണ്ടെത്താനുള്ള രീതിയല്ല.\n• Sandbox, data mining, heuristics എന്നിവ കണ്ടെത്തൽ രീതികൾ.\n• Sandbox: സംശയമുള്ള file ഒറ്റപ്പെട്ട സ്ഥലത്തു പ്രവർത്തിപ്പിച്ചു നോക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Ransomware = രോഗം; മറ്റു മൂന്നും = പരിശോധന\n• ⭐ PSC ആവർത്തനം: Antivirus file scan ചെയ്യുന്നത് 16/2023 M-ൽ.\n• കണ്ടെത്തൽ രീതികൾ:\n1. Signature – അറിയാവുന്ന malware-ന്റെ അടയാളം\n2. Heuristics – സംശയകരമായ സ്വഭാവം\n3. Sandbox – ഒറ്റപ്പെട്ട സ്ഥലത്തു പരീക്ഷണം\n4. Data mining – data-യിലെ മാതൃകകൾ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Sand Box Detection — കണ്ടെത്തൽ രീതി.\n• 🪤 PSC Trap: മണൽപ്പെട്ടി എന്ന പേര് അപരിചിതമായതിനാൽ.\n\n• (B) Data Mining Techniques — കണ്ടെത്തൽ രീതി.\n• 🪤 PSC Trap: Database-ലെ വാക്കായതിനാൽ antivirus-മായി ബന്ധമില്ലെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Heuristics — കണ്ടെത്തൽ രീതി.\n• 🪤 PSC Trap: പ്രയാസമുള്ള വാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'കള്ളനെ പിടിക്കാൻ കള്ളനെ ഏൽപ്പിക്കില്ല.'\n• PSC strategy: \"NOT\" കണ്ടാൽ കൂട്ടത്തിലെ വില്ലനെ തിരയൂ: ransomware."
+  },
+  "173-2025-M-Q20": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (B) Identify Theft\n• Raju അനുവിന്റെ account ഉപയോഗിച്ച് അനുവായി നടിക്കുന്നു; ഇതു identity theft.\n• മറ്റൊരാളുടെ തിരിച്ചറിയൽ വിവരം ദുരുപയോഗിക്കലാണിത്.\n• ഉപയോഗം കഴിഞ്ഞാൽ sign out ചെയ്യുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: മറ്റൊരാളായി നടിക്കൽ = Identity theft\n• ⭐ PSC ആവർത്തനം: Identity theft 20/2024 M-ൽ.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Hacking — Raju account പൊളിച്ചു കടന്നില്ല; തുറന്നു കിടക്കുകയായിരുന്നു.\n• 🪤 PSC Trap: മറ്റൊരാളുടെ account ഉപയോഗിച്ചതിനാൽ.\n\n• (C) Cyber Bullying — Online ഉപദ്രവം; ഇവിടെ പ്രധാനം അനുവിന്റെ പേരിൽ അയച്ചതാണ്.\n• 🪤 PSC Trap: പ്രകോപന സന്ദേശം അയച്ചതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Plagiarism — മറ്റൊരാളുടെ രചന സ്വന്തമാക്കൽ.\n• 🪤 PSC Trap: മറ്റൊരാളുടേത് എടുക്കുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'അനുവിന്റെ മുഖംമൂടി ധരിച്ച രാജു.'\n• PSC strategy: \"using Anu's account\" ആണു താക്കോൽ. ആരുടെ പേരിൽ എന്നു ചോദിക്കൂ."
+  },
+  "123-2025-M-Q99": {
+    "topic": "Computer – Cyber Security",
+    "correct": "✅ ശരിയുത്തരം: (B) അംഗീകൃത കക്ഷികൾക്ക് മാത്രമേ ഡാറ്റ ആക്സസ് ചെയ്യാൻ കഴിയൂ എന്ന് ഇത് ഉറപ്പാക്കുന്നു\n• Encryption data-യെ വായിക്കാനാകാത്ത രൂപത്തിലാക്കുന്നു.\n• ശരിയായ key ഉള്ളവർക്കു മാത്രം വായിക്കാം.\n• തിരികെ സാധാരണ രൂപത്തിലാക്കുന്നത് decryption.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Encryption = പൂട്ട് | Key = താക്കോൽ\n• ⭐ PSC ആവർത്തനം: SSL 82/2026 M-ൽ.\n• വിവര സുരക്ഷയുടെ തൂണുകൾ:\n1. Confidentiality – രഹസ്യസ്വഭാവം\n2. Integrity – മാറ്റം വരാതിരിക്കൽ\n3. Availability – ആവശ്യമുള്ളപ്പോൾ ലഭ്യത",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഡാറ്റാ സെന്ററുകളുടെ ഭൗതിക മോഷണം ഇത് തടയുന്നു — ഭൗതിക മോഷണം തടയാൻ കാവലും പൂട്ടും വേണം.\n• 🪤 PSC Trap: മോഷണം എന്ന വാക്ക്.\n\n• (C) ഡാറ്റ ഒരിക്കലും നഷ്ടപ്പെടില്ലെന്ന് ഇത് ഉറപ്പ് നൽകുന്നു — Data നഷ്ടം തടയാൻ backup വേണം.\n• 🪤 PSC Trap: സുരക്ഷ എന്നാൽ നഷ്ടപ്പെടില്ല എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഇത് പ്രാമാണീകരണത്തിന്റെ ആവശ്യകത ഇല്ലാതാക്കുന്നു — Authentication അപ്പോഴും വേണം.\n• 🪤 PSC Trap: Encryption ഉണ്ടെങ്കിൽ എല്ലാം സുരക്ഷിതമെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'രഹസ്യഭാഷയിലെ കത്ത് – താക്കോലുള്ളയാൾ മാത്രം വായിക്കും.'\n• PSC strategy: \"ഒരിക്കലും\", \"ഇല്ലാതാക്കുന്നു\" എന്നീ കടുത്ത വാക്കുകൾ സംശയിക്കൂ."
+  },
+  "109-2025-M-Q68": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (A) DDoS\n• DDoS = Distributed Denial of Service.\n• പല computer-കളിൽ നിന്ന് ഒരേസമയം നടത്തുന്ന DoS ആക്രമണം.\n• Botnet ആണു പലപ്പോഴും ഉപയോഗിക്കുന്നത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: D (Distributed) + DoS = DDoS\n• ⭐ PSC ആവർത്തനം: DoS 176/2025 M, 52/2023 M എന്നിവയിൽ; botnet 118/2022 E-ൽ.\n• ഓർക്കാൻ:\n1. DoS – ഒരു ഉറവിടം\n2. DDoS – പല ഉറവിടം\n3. Botnet – malware നിയന്ത്രിക്കുന്ന ഉപകരണക്കൂട്ടം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) DdSA — ഇങ്ങനെയൊരു ആക്രമണമില്ല.\n• 🪤 PSC Trap: അക്ഷരങ്ങൾ മാറ്റിയ വ്യാജരൂപം.\n\n• (C) DDaS — അക്ഷരക്രമം തെറ്റ്.\n• 🪤 PSC Trap: DDoS-നോട് ഏറ്റവും സാമ്യം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) DDSA — ഇങ്ങനെയൊരു ആക്രമണമില്ല.\n• 🪤 PSC Trap: ആദ്യ രണ്ടക്ഷരം ശരിയായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'DoS ഒരാളുടെ തള്ള്, DDoS ആൾക്കൂട്ടത്തിന്റെ തള്ള്.'\n• PSC strategy: DoS എന്നു മുഴുവൻ ഉള്ളിൽ കാണുന്ന ഓപ്ഷൻ തിരയൂ: D-DoS."
+  },
+  "84-2025-M-Q80": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (B) Black Hat Hacker\n• ദുരുദ്ദേശ്യത്തോടെ കടന്നുകയറുന്നത് Black Hat Hacker.\n• പണം, വിവരമോഷണം എന്നിവയാണു ലക്ഷ്യം.\n• White Hat നിയമപരമായി പ്രവർത്തിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Black = മോശം | White = നല്ലത് | Grey = ഇടയിൽ\n• ⭐ PSC ആവർത്തനം: White hat 64/2022 E-ൽ.\n• Hacker തരങ്ങൾ:\n1. White hat – അനുമതിയോടെ പിഴവു കണ്ടെത്തുന്നു; ethical hacker\n2. Black hat – ദുരുദ്ദേശ്യത്തോടെ കടന്നുകയറുന്നു\n3. Grey hat – അനുമതിയില്ലാതെ കടക്കും; ദുരുദ്ദേശ്യം പതിവില്ല",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) White Hat Hacker — സുരക്ഷാ പിഴവുകൾ കണ്ടെത്തി സഹായിക്കുന്നയാൾ.\n• 🪤 PSC Trap: ജോഡിയായി പഠിക്കുന്നതിനാൽ മാറിപ്പോകും.\n\n• (C) Grey Hat Hacker — അനുമതിയില്ലാതെ കടക്കാം; ക്രിമിനൽ ഉദ്ദേശ്യം പതിവില്ല.\n• 🪤 PSC Trap: നല്ലതിനും ചീത്തയ്ക്കും ഇടയിലായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Red Hat Hacker — ചോദ്യത്തിലെ നിർവ്വചനം ഇതിനു യോജിക്കില്ല.\n• 🪤 PSC Trap: ചുവപ്പ് അപകടനിറമായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പഴയ സിനിമയിലെ വില്ലനു കറുത്ത തൊപ്പി.'\n• PSC strategy: ക്രിമിനൽ, ദുരുദ്ദേശ്യം എന്നു കണ്ടാൽ Black."
+  },
+  "056-2025-M-Q44": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (C) സൈബർ ബുള്ളിയിങ്\n• Online harassment cyber bullying-ൽ പെടുന്നു.\n• Social media, message എന്നിവ വഴി അപമാനിക്കൽ, ഭീഷണി.\n• തെളിവായി screenshot സൂക്ഷിച്ചു പരാതിപ്പെടുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Harassment = ഉപദ്രവം = Bullying\n• ⭐ PSC ആവർത്തനം: Cyber bullying-ന്റെ അർത്ഥം 3/2026 M-ൽ.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഫിഷിംഗ് — രഹസ്യവിവരം തട്ടൽ.\n• 🪤 PSC Trap: ഏറ്റവും പരിചിതമായ പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) സ്പാമിങ് — ആവശ്യപ്പെടാത്ത കൂട്ട സന്ദേശം.\n• 🪤 PSC Trap: ശല്യം എന്ന അർത്ഥം.\n\n• (D) ഹാക്കിംഗ് — അനുമതിയില്ലാതെ കടന്നുകയറൽ.\n• 🪤 PSC Trap: എല്ലാ cyber കുറ്റവും hacking എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'School-ലെ bully phone-ലും വന്നാൽ cyber bully.'\n• PSC strategy: Harassment ഉപദ്രവമാണ്, തട്ടിപ്പല്ല. ഉപദ്രവം = bullying."
+  },
+  "54-2025-M-Q63": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (B) (i)-(d), (ii)-(c), (iii)-(a), (iv)-(b)\n• Cracking – ദുരുദ്ദേശ്യത്തോടെ കടന്നു വിവരം നശിപ്പിക്കൽ (d).\n• Phishing – തെറ്റിദ്ധരിപ്പിച്ചു ചോർത്തൽ (c); squatting – വ്യാജ വിലാസം (a).\n• Cyber terrorism – ദേശസുരക്ഷയ്ക്കെതിരെ (b).",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Terrorism = ദേശസുരക്ഷ | Phishing = ചോർത്തൽ\n• ⭐ PSC ആവർത്തനം: Phishing 84/2022 M-ൽ; cyber squatting 26/2020 E-ൽ.\n• നാലു കുറ്റകൃത്യങ്ങൾ:\n1. Cracking – കടന്നുകയറി നശിപ്പിക്കൽ\n2. Phishing – തെറ്റിദ്ധരിപ്പിച്ചു ചോർത്തൽ\n3. Cyber squatting – പ്രശസ്ത പേരിൽ domain കൈവശപ്പെടുത്തൽ\n4. Cyber terrorism – ദേശസുരക്ഷയ്ക്കെതിരെ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i)-(b), (ii)-(c), (iii)-(a), (iv)-(d) — (i), (iv) പരസ്പരം മാറ്റി.\n• 🪤 PSC Trap: (ii), (iii) ശരിയായതിനാൽ.\n\n• (C) (i)-(d), (ii)-(a), (iii)-(c), (iv)-(b) — (ii), (iii) പരസ്പരം മാറ്റി.\n• 🪤 PSC Trap: Phishing-ലും വ്യാജ website ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) (i)-(a), (ii)-(b), (iii)-(c), (iv)-(d) — നാലും തെറ്റായ ജോഡികൾ.\n• 🪤 PSC Trap: a, b, c, d ക്രമത്തിലായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Squat = കൈയേറി ഇരിക്കുക' – മറ്റൊരാളുടെ പേരിൽ.\n• PSC strategy: (iv)–(b) ആദ്യം ഉറപ്പിക്കൂ; പിന്നെ B-യും C-യും തമ്മിൽ phishing നോക്കി തീരുമാനിക്കൂ."
+  },
+  "173-2024-M-Q63": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (B) റാൻസംവെയർ\n• Ransomware file പൂട്ടി പണം ആവശ്യപ്പെടുന്നു.\n• ആ പണമാണു നിർമ്മിച്ചയാളുടെ വരുമാനം.\n• പണം നൽകിയാലും file തിരികെ കിട്ടുമെന്ന് ഉറപ്പില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Ransom = പണം → വരുമാനം\n• ⭐ PSC ആവർത്തനം: Ransomware 88/2026 M, 38/2026/OL എന്നിവയിൽ.\n• Malware തരങ്ങൾ:\n1. Virus – file-കളിൽ പറ്റിപ്പിടിച്ചു പെരുകുന്നു\n2. Worm – സ്വയം network-ലൂടെ പടരുന്നു\n3. Trojan horse – നല്ല program ആയി വേഷംമാറുന്നു\n4. Spyware – രഹസ്യമായി വിവരം ചോർത്തുന്നു\n5. Ransomware – file പൂട്ടി പണം ചോദിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) സ്പൈവെയർ — രഹസ്യമായി വിവരം ചോർത്തുന്നു; നേരിട്ടു പണം ചോദിക്കില്ല.\n• 🪤 PSC Trap: ചോർത്തിയ വിവരം വിൽക്കാമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ട്രോജൻ ഹോഴ്സ് — നല്ല program ആയി നടിക്കുന്നു.\n• 🪤 PSC Trap: പ്രശസ്തമായ malware.\n\n• (D) ഇതൊന്നുമല്ല — ശരിയായ ഉത്തരം B-യിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Ransom-ൽ രൂപയുണ്ട്.'\n• PSC strategy: വരുമാനം, പണം എന്നീ വാക്കുകൾ കണ്ടാൽ ransomware."
+  },
+  "154-2024-M-Q63": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (B) i, iii ശരി\n• i ശരി: സ്ത്രീകൾക്കും കുട്ടികൾക്കും എതിരെയുള്ള cyber കുറ്റങ്ങൾക്ക് പ്രത്യേക പ്രാധാന്യം.\n• ii തെറ്റ്: കുട്ടികൾക്കെതിരെയുള്ളതു മാത്രമല്ല; എല്ലാത്തരം cyber കുറ്റങ്ങളും അറിയിക്കാം.\n• iii ശരി: 2019 ഓഗസ്റ്റിൽ നിലവിൽ വന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: cybercrime.gov.in | 2019 ഓഗസ്റ്റ് | 1930\n• ⭐ PSC ആവർത്തനം: Helpline 1930 എന്ന് 71/2024 E-ൽ.\n• National Cyber Crime Reporting Portal:\n1. വിലാസം – cybercrime.gov.in\n2. Helpline – 1930\n3. ചുമതല – കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) i, ii ശരി — ii തെറ്റാണ്; iii വിട്ടുപോയി.\n• 🪤 PSC Trap: i-യും ii-യും ഒരുപോലെ തോന്നും.\n\n• (C) എല്ലാം ശരിയാണ് — ii തെറ്റായതിനാൽ എല്ലാം ശരിയല്ല.\n• 🪤 PSC Trap: ii-ലെ \"മാത്രം\" ശ്രദ്ധിക്കാതെ പോയാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ഒന്നും ശരിയല്ല — i, iii ശരിയാണ്.\n• 🪤 PSC Trap: തീയതി ഉറപ്പില്ലാത്തവർക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '1930 – നഷ്ടപ്പെട്ട പണത്തിന്റെ ആദ്യ വിളി.'\n• PSC strategy: i-യും ii-യും ഒരുമിച്ചു ശരിയാകില്ല (\"മാത്രം\"). അതോടെ A, C പോകും."
+  },
+  "135-2024-M-Q61": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (D) ക്രെഡിറ്റ് കാർഡ് തട്ടിപ്പ്\n• Credit card തട്ടിപ്പ് സ്വത്തിനെതിരെയുള്ള (against property) cyber കുറ്റമായി തരംതിരിക്കുന്നു.\n• ബാക്കി മൂന്നും വ്യക്തികൾക്കെതിരെയുള്ളവ.\n• തരംതിരിവ് മൂന്ന്: വ്യക്തി, സ്വത്ത്, സർക്കാർ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: പണം, സ്വത്ത് = Property | ആൾ = Individual\n• മൂന്നു വിഭാഗം:\n1. വ്യക്തികൾക്കെതിരെ – identity theft, harassment, ആൾമാറാട്ടം\n2. സ്വത്തിനെതിരെ – credit card തട്ടിപ്പ്, software piracy\n3. സർക്കാരിനെതിരെ – cyber terrorism",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) സ്വകാര്യ വിവരങ്ങളുടെ മോഷണം — വ്യക്തിക്കെതിരെയുള്ളത്.\n• 🪤 PSC Trap: മോഷണം എന്ന വാക്കു സ്വത്തിനെ ഓർമ്മിപ്പിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ശല്യപ്പെടുത്തൽ — വ്യക്തിക്കെതിരെയുള്ളത്.\n• 🪤 PSC Trap: \"പെടാത്തത്\" വിട്ടുപോയാൽ.\n\n• (C) ആൾമാറാട്ടവും വഞ്ചനയും — വ്യക്തിക്കെതിരെയുള്ളത്.\n• 🪤 PSC Trap: വഞ്ചന പണത്തട്ടിപ്പെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Card-ൽ പണം, പണം സ്വത്ത്.'\n• PSC strategy: ഇര വ്യക്തിയാണോ, സ്വത്താണോ, സർക്കാരാണോ എന്നു ചോദിക്കൂ."
+  },
+  "135-2024-M-Q62": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (A) മാൽവെയർ\n• Daam ഒരു Android malware ആണ്.\n• 2023 മേയിൽ CERT-In മുന്നറിയിപ്പു നൽകി.\n• Call വിവരങ്ങൾ, contacts, camera എന്നിവ ചോർത്താൻ കഴിയും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Daam = Android Malware\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 109/2024 M-ൽ; CERT-In 118/2022 E-ൽ.\n• Malware തരങ്ങൾ:\n1. Virus – file-കളിൽ പറ്റിപ്പിടിച്ചു പെരുകുന്നു\n2. Worm – സ്വയം network-ലൂടെ പടരുന്നു\n3. Trojan horse – നല്ല program ആയി വേഷംമാറുന്നു\n4. Spyware – രഹസ്യമായി വിവരം ചോർത്തുന്നു\n5. Ransomware – file പൂട്ടി പണം ചോദിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) സൂപ്പർ കമ്പ്യൂട്ടർ — വേഗമേറിയ computer; മുന്നറിയിപ്പിന്റെ ആവശ്യമില്ല.\n• 🪤 PSC Trap: അപരിചിത പേരായതിനാൽ.\n\n• (C) ആന്റിവൈറസ് — Malware-നെ തടയുന്ന software.\n• 🪤 PSC Trap: Phone സുരക്ഷയെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ് — യന്ത്രബുദ്ധി; Daam അതല്ല.\n• 🪤 PSC Trap: പുതിയ സാങ്കേതികവിദ്യാ വാർത്തയെന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Daam = വില' – അറിയാത്ത app-നു നൽകേണ്ടിവരുന്ന വില.\n• PSC strategy: \"മുന്നറിയിപ്പ്\" എന്ന വാക്കു മതി: അപകടകാരി = malware."
+  },
+  "109-2024-M-Q59": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (C) ഫിഷിംഗ്\n• Bank വിവരം ചോദിച്ച് വിശ്വസനീയമായി തോന്നുന്ന mail വരുന്നത് phishing.\n• Phone വഴി ആണെങ്കിൽ vishing; SMS വഴി smishing.\n• OTP, PIN ആർക്കും നൽകരുത്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: വ്യാജ ചൂണ്ട + രഹസ്യവിവരം = Phishing\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 91/2026 M, 100/2021 M എന്നിവയിൽ; vishing, smishing 182/2026/OL-ൽ.\n• Phishing തരങ്ങൾ:\n1. Phishing – e-mail, വ്യാജ website\n2. Vishing – phone call (voice)\n3. Smishing – SMS\n4. Quishing – QR code",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) സ്പാം — ആവശ്യപ്പെടാത്ത കൂട്ട mail; പ്രധാനമായി പരസ്യം.\n• 🪤 PSC Trap: അജ്ഞാതരുടെ mail ആയതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഹാക്കിംഗ് — അനുമതിയില്ലാതെ കടന്നുകയറൽ.\n• 🪤 PSC Trap: പണം നഷ്ടപ്പെടുന്നതിനാൽ.\n\n• (D) വൈറസ് — പെരുകുന്ന ദോഷകരമായ program.\n• 🪤 PSC Trap: E-mail വഴി virus വരാറുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ആകർഷകമായ ഇര കണ്ടാൽ ചൂണ്ട ഓർക്കൂ.'\n• PSC strategy: Mail + bank വിവരം = Phishing; mail + പരസ്യം = Spam."
+  },
+  "109-2024-M-Q62": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (B) മാൽവെയർ\n• Daam ഒരു malware ആണ്.\n• Android phone-കളെ ബാധിക്കുന്നു.\n• വിശ്വസനീയമല്ലാത്ത site-കളിലെ app വഴി പടരുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Daam = Android Malware\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 135/2024 M-ൽ.\n• സുരക്ഷിതരാകാൻ:\n1. ഔദ്യോഗിക app store മാത്രം ഉപയോഗിക്കുക\n2. അറിയാത്ത link തുറക്കരുത്\n3. Phone update ചെയ്യുക",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ബാക്ടീരിയ — ജീവിയാണ്; Daam software ആണ്.\n• 🪤 PSC Trap: Virus എന്നു കേട്ടതിനാൽ ജീവശാസ്ത്രം ഓർക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) സൂപ്പർ കമ്പ്യൂട്ടർ — വേഗമേറിയ computer.\n• 🪤 PSC Trap: അപരിചിത പേര്.\n\n• (D) ക്രിപ്റ്റോകറൻസി — Digital നാണയം.\n• 🪤 PSC Trap: Daam = വില എന്ന അർത്ഥം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Daam Android-ന്റെ ഡാം പൊട്ടിക്കും.'\n• PSC strategy: ഒറ്റവാക്കു പേരുകൾ പട്ടികയായി പഠിക്കൂ: Daam, WannaCry, Melissa – എല്ലാം malware."
+  },
+  "108-2024-M-Q20": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (D) All of the above\n• Malware = Malicious software.\n• Virus, worm, spyware എല്ലാം ഇതിൽപ്പെടും.\n• അതിനാൽ All of the above.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Mal (മോശം) + ware = Malware\n• ⭐ PSC ആവർത്തനം: Malware ഉദാഹരണങ്ങൾ 16/2023 M, 81/2023 M എന്നിവയിൽ.\n• Malware തരങ്ങൾ:\n1. Virus – file-കളിൽ പറ്റിപ്പിടിച്ചു പെരുകുന്നു\n2. Worm – സ്വയം network-ലൂടെ പടരുന്നു\n3. Trojan horse – നല്ല program ആയി വേഷംമാറുന്നു\n4. Spyware – രഹസ്യമായി വിവരം ചോർത്തുന്നു\n5. Ransomware – file പൂട്ടി പണം ചോദിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Spyware — Malware തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ware എന്ന സാമ്യം.\n\n• (B) Worm — Malware തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്ത പേര്.\n\n• (C) Virus — Malware തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: Malware എന്നാൽ virus മാത്രമെന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Malware കുടുംബപ്പേര്, virus അതിലെ ഒരംഗം.'\n• PSC strategy: കുടുംബപ്പേരു ചോദിച്ചാൽ All of the above നോക്കൂ."
+  },
+  "108-2024-M-Q24": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (B) Anti-Virus\n• Norton ഒരു antivirus software ആണ്.\n• Virus, malware എന്നിവ കണ്ടെത്തി നീക്കുന്നു.\n• സമാനമായവ: McAfee, Kaspersky, Quick Heal.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Norton = Antivirus\n• ⭐ PSC ആവർത്തനം: Norton antivirus ആയി 13/2017/OL-ലെ ഓപ്ഷനിലും; മറ്റുള്ളവ 81/2023 M-ൽ.\n• Antivirus software:\n1. Norton\n2. McAfee\n3. Kaspersky\n4. Quick Heal\n5. Avira\n6. Panda",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Browser — Web page തുറക്കാൻ; Chrome, Firefox.\n• 🪤 PSC Trap: പരിചിതമായ software വിഭാഗം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Search Engine — വിവരം തിരയാൻ; Google, Bing.\n• 🪤 PSC Trap: Virus തിരയുന്നതിനാൽ.\n\n• (D) None of these — ശരിയായ ഉത്തരം B-യിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Norton – No to virus.'\n• PSC strategy: Antivirus പട്ടിക പഠിച്ചാൽ ഇത്തരം ചോദ്യം ഒരിക്കലും miss ആകില്ല."
+  },
+  "94-2024-M-Q63": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (B) വ്യാജചിത്രങ്ങൾ, വീഡിയോ എന്നിവ നിർമിക്കാൻ AI ഉപയോഗിക്കുന്നതാണ്\n• Deepfake AI ഉപയോഗിച്ചു നിർമ്മിക്കുന്ന വ്യാജ ചിത്രമോ video-യോ ആണ്.\n• Deep learning + fake എന്നതാണു പേര്.\n• ഒരാൾ പറയാത്തതു പറഞ്ഞതായി കാണിക്കാൻ കഴിയും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Deep learning + Fake = Deepfake\n• തിരിച്ചറിയാനുള്ള സൂചനകൾ:\n1. ചുണ്ടിന്റെ ചലനം ശബ്ദവുമായി യോജിക്കാതിരിക്കുക\n2. അസ്വാഭാവിക കണ്ണിമയ്ക്കൽ\n3. മുഖത്തിന്റെ അരികിലെ മങ്ങൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) സൈബർ സെക്യൂരിറ്റിക്ക് ഉപയോഗിക്കുന്ന സോഫ്റ്റ്വെയറാണ് — സുരക്ഷയ്ക്കല്ല; ദുരുപയോഗമാണു പ്രശ്നം.\n• 🪤 PSC Trap: സാങ്കേതിക പേരായതിനാൽ.\n\n• (C) ഒരു കമ്പ്യൂട്ടർ വൈറസാണ് — Virus പെരുകുന്ന program ആണ്; deepfake അതല്ല.\n• 🪤 PSC Trap: അപകടകാരിയെന്നു കേട്ടതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) നെറ്റ്വർക്ക് സംരക്ഷണത്തിനുള്ള ഉപകരണമാണ് — Network സംരക്ഷിക്കുന്നതു firewall പോലുള്ളവ.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Fake എന്നു പേരിൽത്തന്നെ' – വ്യാജം.\n• PSC strategy: പേരു മുറിച്ചു വായിക്കൂ: fake = വ്യാജ. ആ വാക്കുള്ള ഓപ്ഷൻ B മാത്രം."
+  },
+  "20-2024-M-Q100": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (A) തിരിച്ചറിയൽ മോഷണം അഥവാ ഐഡന്റിറ്റി തെഫ്റ്റ്\n• വ്യാജ വ്യക്തിത്വം കാട്ടി സ്വകാര്യവിവരം കൈക്കലാക്കി ഉപയോഗിച്ചതിനാൽ identity theft.\n• ചോർത്തിയ വിവരം കൊണ്ട് 71,000 രൂപ പിൻവലിച്ചു.\n• IT Act-ലെ Section 66C identity theft-നെക്കുറിച്ചാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: സ്വകാര്യവിവരം ചോർത്തി ഉപയോഗിക്കൽ = Identity theft\n• ⭐ PSC ആവർത്തനം: Identity theft 173/2025 M-ലും.\n• IT Act വകുപ്പുകൾ:\n1. 66C – identity theft\n2. 66D – computer ഉപയോഗിച്ച് ആൾമാറാട്ട വഞ്ചന\n3. 66E – സ്വകാര്യതാ ലംഘനം\n4. 66F – cyber terrorism",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) സ്വകാര്യത ലംഘനം — IT Act-ൽ ഇതു സ്വകാര്യഭാഗങ്ങളുടെ ചിത്രം പകർത്തലുമായി ബന്ധപ്പെട്ടത്.\n• 🪤 PSC Trap: സ്വകാര്യ വിവരങ്ങൾ എന്ന വാക്കുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഹാക്കിംഗ് — System പൊളിച്ചു കടന്നിട്ടില്ല; ഇരയിൽ നിന്നു ചോദിച്ചു വാങ്ങി.\n• 🪤 PSC Trap: പണം പോയാൽ hacking എന്നു തോന്നും.\n\n• (D) അധികാര ദുർവിനിയോഗം ചെയ്ത് രഹസ്യ ഭാവത്തിന്റെയും സ്വകാര്യതയുടെയും ലംഘനം — അധികാരമുള്ള ഉദ്യോഗസ്ഥൻ വിവരം വെളിപ്പെടുത്തുമ്പോൾ; ഇവിടെ വ്യാജ ഉദ്യോഗസ്ഥ.\n• 🪤 PSC Trap: Bank ഉദ്യോഗസ്ഥ എന്ന വാക്കുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'C = Copy ചെയ്ത identity' – 66C.\n• PSC strategy: \"എന്ന വ്യാജേന\" കണ്ടാൽ യഥാർത്ഥ അധികാരി അല്ല; D ഉടൻ പോകും."
+  },
+  "135-2023-M-Q87": {
+    "topic": "Computer – Cyber Security",
+    "correct": "✅ ശരിയുത്തരം: (D) All of the above\n• Network, application, information security മൂന്നും cyber security തരങ്ങൾ.\n• ഓരോന്നും വ്യത്യസ്ത ഭാഗത്തെ സംരക്ഷിക്കുന്നു.\n• അതിനാൽ All of the above.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Network + Application + Information = Cyber security\n• Cyber security തരങ്ങൾ:\n1. Network security – network സംരക്ഷണം\n2. Application security – software സംരക്ഷണം\n3. Information security – data സംരക്ഷണം\n4. Cloud security – cloud സേവന സംരക്ഷണം",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Network security — തരം തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: Cyber എന്നാൽ network എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Application security — തരം തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: App-കളുടെ കാലമായതിനാൽ.\n\n• (C) Information security — തരം തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ഏറ്റവും വിശാലമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'NAI' – Network, Application, Information.\n• PSC strategy: മൂന്നിലും security ഉണ്ട്; ഒന്നിനെ മാത്രം തിരഞ്ഞെടുക്കാൻ കാരണമില്ലെങ്കിൽ All."
+  },
+  "135-2023-M-Q88": {
+    "topic": "Computer – Cyber Security",
+    "correct": "✅ ശരിയുത്തരം: (C) Secure Sockets Layer\n• SSL = Secure Sockets Layer.\n• Internet-ലെ data കൈമാറ്റം സുരക്ഷിതമാക്കുന്നു.\n• HTTPS-ന്റെ സുരക്ഷയ്ക്കു പിന്നിൽ ഇത്തരം സംവിധാനമാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: S–Secure | S–Sockets | L–Layer\n• ⭐ PSC ആവർത്തനം: ഇതേ ചോദ്യം 82/2026 M-ൽ.\n• ചുരുക്കപ്പേരുകൾ:\n1. SSL – Secure Sockets Layer\n2. HTTPS – സുരക്ഷിതമായ HTTP\n3. DoS – Denial of Service\n4. CERT-In – Computer Emergency Response Team – India",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Software Security Layer — Software, Security എന്നിവ തെറ്റ്.\n• 🪤 PSC Trap: Security എന്ന വാക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) System Socket Layer — ആദ്യത്തെ S = Secure.\n• 🪤 PSC Trap: Socket Layer ശരിയായതിനാൽ.\n\n• (D) Software Security Layout — മൂന്നു വാക്കും തെറ്റ്.\n• 🪤 PSC Trap: ആദ്യാക്ഷരങ്ങൾ യോജിക്കുന്നതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Secure Socket = shock അടിക്കാത്ത socket.'\n• PSC strategy: L = Layer ഉറപ്പിക്കൂ, പിന്നെ Secure നോക്കൂ. രണ്ടും ഉള്ളതു C മാത്രം."
+  },
+  "81-2023-M-Q28": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (A) Malware\n• Computer virus ഒരു malware ആണ്.\n• സ്വയം പകർപ്പുണ്ടാക്കി മറ്റു file-കളിലേക്കു പടരുന്നു.\n• Data നശിപ്പിക്കാനും computer മന്ദഗതിയിലാക്കാനും കഴിയും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Virus ⊂ Malware\n• ⭐ PSC ആവർത്തനം: Virus-ന്റെ സ്വഭാവം 108/2021 E, 18/2017/OL എന്നിവയിൽ.\n• Malware തരങ്ങൾ:\n1. Virus – file-കളിൽ പറ്റിപ്പിടിച്ചു പെരുകുന്നു\n2. Worm – സ്വയം network-ലൂടെ പടരുന്നു\n3. Trojan horse – നല്ല program ആയി വേഷംമാറുന്നു\n4. Spyware – രഹസ്യമായി വിവരം ചോർത്തുന്നു\n5. Ransomware – file പൂട്ടി പണം ചോദിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Spyware — വിവരം ചോർത്തുന്ന വേറൊരു malware.\n• 🪤 PSC Trap: രണ്ടും malware കുടുംബത്തിലായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) Hardware — തൊടാവുന്ന ഉപകരണം; virus program ആണ്.\n• 🪤 PSC Trap: Computer-നെ കേടാക്കുന്നതിനാൽ.\n\n• (D) None of the above — ശരിയായ ഉത്തരം A-യിൽ ഉണ്ട്.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Malware വീട്ടുപേര്; virus, spyware സഹോദരങ്ങൾ.'\n• PSC strategy: സഹോദരനെയും വീട്ടുപേരിനെയും ഒരുമിച്ചു തന്നാൽ വീട്ടുപേര് തിരഞ്ഞെടുക്കൂ."
+  },
+  "81-2023-M-Q41": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (D) All of the above\n• Quick Heal, Kaspersky, McAfee മൂന്നും antivirus.\n• Quick Heal ഇന്ത്യൻ കമ്പനിയുടേത്.\n• അതിനാൽ All of the above.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: മൂന്നും Antivirus → All of the above\n• ⭐ PSC ആവർത്തനം: Norton 108/2024 M-ൽ; McAfee 13/2017/OL-ലെ ഓപ്ഷനിലും.\n• Antivirus software:\n1. Norton\n2. McAfee\n3. Kaspersky\n4. Quick Heal\n5. Avira\n6. Panda",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Quick Heal — Antivirus തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: ഇന്ത്യയിൽ ഏറ്റവും പരിചിതമായ പേര് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Kaspersky — Antivirus തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: റഷ്യൻ പേരായതിനാൽ ഓർമ്മ നിൽക്കും.\n\n• (C) McAfee — Antivirus തന്നെ; പക്ഷേ ഇതു മാത്രമല്ല.\n• 🪤 PSC Trap: പരിചിതമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'QKM' – Quick Heal, Kaspersky, McAfee.\n• PSC strategy: ആദ്യ ഓപ്ഷൻ ശരിയെന്നു കണ്ടാലും അവസാന ഓപ്ഷൻ വരെ വായിക്കൂ."
+  },
+  "52-2023-M-Q33": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (B) ഡിനയൽ ഓഫ് സർവീസ്\n• Website സേവനം യഥാർത്ഥ ഉപയോക്താക്കൾക്കു മുടക്കുന്നതു Denial of Service.\n• Server-ലേക്ക് അമിതമായ അപേക്ഷകൾ അയയ്ക്കുന്നു.\n• പല computer-കളിൽ നിന്നായാൽ DDoS.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: സേവനം തടയൽ = Denial of Service\n• ⭐ PSC ആവർത്തനം: DoS 176/2025 M, 10/2020/OL എന്നിവയിൽ; DDoS 109/2025 M-ൽ.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഫിഷിംഗ് — രഹസ്യവിവരം തട്ടൽ.\n• 🪤 PSC Trap: Website എന്ന വാക്കുള്ളതിനാൽ.\n\n• (C) സ്പാമിങ്ങ് — ആവശ്യപ്പെടാത്ത കൂട്ട സന്ദേശം.\n• 🪤 PSC Trap: ധാരാളം അയയ്ക്കുന്നു എന്ന സാമ്യം.\n\n• (D) ഹാക്കിംഗ് — അനുമതിയില്ലാതെ കടക്കൽ; DoS-ൽ കടക്കണമെന്നില്ല.\n• 🪤 PSC Trap: Website ആക്രമണം എന്നാൽ hacking എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Denial = തരില്ല! Service = സേവനം.'\n• PSC strategy: ചോദ്യത്തിലെ സേവനം + തടയുന്ന = Service + Denial. നേരിട്ടുള്ള വിവർത്തനം."
+  },
+  "36-2023-M-Q59": {
+    "topic": "Computer – Cyber Security",
+    "correct": "✅ ശരിയുത്തരം: (B) KOOTTU\n• പദ്ധതിയുടെ പേര് KOOTTU (കൂട്ട്).\n• Kerala Police-ഉം Bachpan Bachao Andolan-ഉം ചേർന്നു നടപ്പാക്കി.\n• കുട്ടികളെ online ചൂഷണത്തിൽ നിന്നു സംരക്ഷിക്കുകയാണു ലക്ഷ്യം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: കുട്ടികൾക്കു കൂട്ട് = KOOTTU\n• ⭐ PSC ആവർത്തനം: Kerala Police-ന്റെ മറ്റൊരു പദ്ധതിയായ Kid Glove 41/2024 E-ൽ.\n• Kerala Police-ന്റെ ശ്രമങ്ങൾ:\n1. KOOTTU – Bachpan Bachao Andolan-മായി ചേർന്ന്\n2. Kid Glove – cyber സുരക്ഷാ ബോധവൽക്കരണം\n3. P-Hunt – കുട്ടികൾക്കെതിരെയുള്ള online ചൂഷണം തടയാൻ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) AMMA MANAS — അമ്മമാരുടെ മാനസികാരോഗ്യത്തിനുള്ള പദ്ധതി.\n• 🪤 PSC Trap: അമ്മയും കുട്ടിയും എന്ന ബന്ധം.\n\n• (C) DISHA — ആരോഗ്യ, കൗൺസലിംഗ് helpline സേവനം.\n• 🪤 PSC Trap: കേരളത്തിലെ പ്രശസ്ത സേവനം.\n\n• (D) CHILD LINE — കുട്ടികൾക്കുള്ള helpline 1098.\n• 🪤 PSC Trap: കുട്ടികളുടെ സുരക്ഷയുമായി നേരിട്ടു ബന്ധമുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Police കുട്ടികൾക്കു കൂട്ടിരിക്കും.'\n• PSC strategy: Bachpan Bachao Andolan എന്ന പേരു കണ്ടാൽ KOOTTU."
+  },
+  "36-2023-M-Q61": {
+    "topic": "Computer – Cyber Security",
+    "correct": "✅ ശരിയുത്തരം: (A) ഒക്ടോബർ\n• ഒക്ടോബർ ആണു ദേശീയ cyber സുരക്ഷാ ബോധവൽക്കരണ മാസം.\n• ജനങ്ങളിൽ online സുരക്ഷാ അവബോധം വളർത്തുകയാണു ലക്ഷ്യം.\n• പല രാജ്യങ്ങളിലും ഒക്ടോബർ തന്നെയാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Cyber സുരക്ഷ = ഒക്ടോബർ\n• ഓർക്കാൻ:\n1. ഒക്ടോബർ – cyber സുരക്ഷാ മാസം\n2. IT Act 2000 പ്രാബല്യം – ഒക്ടോബർ 17\n3. Cyber helpline – 1930",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) ജനുവരി — ഈ മാസമല്ല.\n• 🪤 PSC Trap: വർഷത്തിന്റെ ആദ്യമാസം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ജൂൺ — ഈ മാസമല്ല.\n• 🪤 PSC Trap: School തുറക്കുന്ന മാസം.\n\n• (D) മാർച്ച് — ഈ മാസമല്ല.\n• 🪤 PSC Trap: സാമ്പത്തിക വർഷാവസാനം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Octopus-നു 8 കൈ – cyber കാവലിനു October.'\n• PSC strategy: IT Act-ഉം cyber സുരക്ഷാ മാസവും രണ്ടും ഒക്ടോബർ; ഒരുമിച്ചു പഠിക്കൂ."
+  },
+  "34-2023-M-Q62": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (C) സ്പാംസ്\n• ആവശ്യപ്പെടാതെ വരുന്ന പരസ്യ e-mail ആണു spam.\n• ഉപയോക്താവിന്റെ സമ്മതമില്ലാതെ കൂട്ടമായി അയയ്ക്കുന്നു.\n• E-mail-ൽ ഇതിനായി Spam folder ഉണ്ട്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: സമ്മതമില്ല + പരസ്യം = Spam\n• ⭐ PSC ആവർത്തനം: Spam 16/2018/OL-ലും 133/2022 M-ലും.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഹാക്കിങ് — അനുമതിയില്ലാതെ system-ൽ കടക്കൽ.\n• 🪤 PSC Trap: സമ്മതമില്ലാതെ എന്ന വാക്കുള്ളതിനാൽ.\n\n• (B) ഫിഷിങ് — രഹസ്യവിവരം തട്ടാനുള്ള വ്യാജ mail.\n• 🪤 PSC Trap: ഇതും e-mail വഴി വരുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) വൈറസ് — പെരുകുന്ന ദോഷകരമായ program.\n• 🪤 PSC Trap: E-mail വഴി പടരാറുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Spam = വാതിലിനടിയിലെ പരസ്യ notice.'\n• PSC strategy: പരസ്യം = Spam; വിവരമോഷണം = Phishing. ലക്ഷ്യം നോക്കൂ."
+  },
+  "16-2023-M-Q22": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (D) All the above (i), (ii) and (iii)\n• (i) ശരി: Virus, Trojan, worm എന്നിവ malware.\n• (ii) ശരി: Antivirus file scan ചെയ്തു malware കണ്ടെത്തുന്നു.\n• (iii) ശരി: സംശയമുള്ള file മാറ്റി സൂക്ഷിക്കുന്ന സ്ഥലം quarantine.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Scan → കണ്ടെത്തൽ → Quarantine\n• ⭐ PSC ആവർത്തനം: Malware തരങ്ങൾ 108/2024 M-ൽ; quarantine 22/2022 M-ൽ.\n• Malware തരങ്ങൾ:\n1. Virus – file-കളിൽ പറ്റിപ്പിടിച്ചു പെരുകുന്നു\n2. Worm – സ്വയം network-ലൂടെ പടരുന്നു\n3. Trojan horse – നല്ല program ആയി വേഷംമാറുന്നു\n4. Spyware – രഹസ്യമായി വിവരം ചോർത്തുന്നു\n5. Ransomware – file പൂട്ടി പണം ചോദിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (ii) only — (i), (iii) എന്നിവയും ശരിയാണ്.\n• 🪤 PSC Trap: ഏറ്റവും ഉറപ്പുള്ള പ്രസ്താവനയായതിനാൽ.\n\n• (B) (i) and (ii) only — (iii)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: Quarantine രോഗികൾക്കുള്ളതെന്നു മാത്രം അറിയുന്നവർക്ക് – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) (ii) and (iii) only — (i)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: Trojan malware അല്ലെന്നു കരുതിയാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Covid quarantine പോലെ file-നും quarantine.'\n• PSC strategy: (iii) മാത്രമാണു സംശയം വരുന്നത്; quarantine അർത്ഥം അറിഞ്ഞാൽ D ഉറപ്പ്."
+  },
+  "4-2023-M-Q29": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (D) Bing\n• Bing Microsoft-ന്റെ search engine ആണ്; antivirus അല്ല.\n• Amiti, Panda എന്നിവ antivirus.\n• Baidu എന്ന കമ്പനിയും antivirus പുറത്തിറക്കിയിട്ടുണ്ട്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Bing = Search engine\n• ⭐ PSC ആവർത്തനം: മറ്റു antivirus-കൾ 81/2023 M, 108/2024 M എന്നിവയിൽ.\n• Antivirus software:\n1. Norton\n2. McAfee\n3. Kaspersky\n4. Quick Heal\n5. Avira\n6. Panda",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Amiti — Antivirus software.\n• 🪤 PSC Trap: അധികം കേൾക്കാത്ത പേര്.\n\n• (B) Panda — Antivirus software.\n• 🪤 PSC Trap: മൃഗത്തിന്റെ പേരായതിനാൽ.\n\n• (C) Baidu — ചൈനീസ് search engine കമ്പനി; antivirus-ഉം ഉണ്ടായിരുന്നു.\n• 🪤 PSC Trap: Search engine ആയി പ്രശസ്തമായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Bing തിരയും, virus-നെയല്ല.'\n• PSC strategy: Baidu-വും Bing-ഉം സംശയമായാൽ antivirus ഒരിക്കലും ഇല്ലാത്തത് Bing."
+  },
+  "4-2023-M-Q41": {
+    "topic": "Computer – Malware and Antivirus",
+    "correct": "✅ ശരിയുത്തരം: (A) Malicious software\n• Trojan horse ദോഷകരമായ software ആണ്.\n• ഉപകാരമുള്ള program ആണെന്നു നടിച്ച് ഉള്ളിൽ കടക്കുന്നു.\n• Virus പോലെ സ്വയം പെരുകുന്നില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Trojan = വേഷംമാറിയ Malware\n• ⭐ PSC ആവർത്തനം: Trojan 10/2020/OL-ൽ; malware ആയി 16/2023 M-ൽ.\n• Malware തരങ്ങൾ:\n1. Virus – file-കളിൽ പറ്റിപ്പിടിച്ചു പെരുകുന്നു\n2. Worm – സ്വയം network-ലൂടെ പടരുന്നു\n3. Trojan horse – നല്ല program ആയി വേഷംമാറുന്നു\n4. Spyware – രഹസ്യമായി വിവരം ചോർത്തുന്നു\n5. Ransomware – file പൂട്ടി പണം ചോദിക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) Application software — User-ന്റെ ജോലിക്കുള്ള software; Word, Excel.\n• 🪤 PSC Trap: നല്ല application ആയി നടിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) System software — Computer പ്രവർത്തിപ്പിക്കുന്ന software; Windows.\n• 🪤 PSC Trap: System-നെ ബാധിക്കുന്നതിനാൽ.\n\n• (D) Database software — വിവരം സൂക്ഷിക്കാനുള്ള software.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Troy നഗരത്തിലെ മരക്കുതിര – അകത്തു ശത്രു.'\n• PSC strategy: കഥ ഓർത്താൽ അർത്ഥം കിട്ടും: സമ്മാനമായി വന്ന ചതി."
+  },
+  "133-2022-M-Q18": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (D) Spam\n• ശല്യമായും ദുരുദ്ദേശ്യത്തോടെയും അയയ്ക്കുന്ന mail ആണു spam.\n• ആവശ്യപ്പെടാതെ കൂട്ടമായി വരുന്നു.\n• ചിലതിൽ അപകടകരമായ link ഉണ്ടാകാം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: ശല്യ Mail = Spam\n• ⭐ PSC ആവർത്തനം: Spam 34/2023 M, 16/2018/OL എന്നിവയിൽ.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Virus — പെരുകുന്ന program; mail അല്ല.\n• 🪤 PSC Trap: ദുരുദ്ദേശ്യം എന്ന വാക്കു കണ്ടാൽ ആദ്യം ഓർക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Trojan horse — വേഷംമാറിയ malware; mail അല്ല.\n• 🪤 PSC Trap: കുഴപ്പത്തിലാക്കുന്നതിനാൽ.\n\n• (C) Worms — Network-ലൂടെ പടരുന്ന program; mail അല്ല.\n• 🪤 PSC Trap: E-mail വഴി പടരാറുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Spam folder തുറക്കാത്ത ചവറ്റുകുട്ട.'\n• PSC strategy: മൂന്നെണ്ണം program, ഒന്നു mail. ചോദ്യം \"Mails\" എന്നാണു തുടങ്ങുന്നത്."
+  },
+  "84-2022-M-Q38": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (A) ഫിഷിങ്\n• Password, card വിവരം എന്നിവ തെറ്റിദ്ധരിപ്പിച്ചു ചോർത്തുന്നതു phishing.\n• വ്യാജ e-mail, website എന്നിവയാണു മാർഗം.\n• Website-ന്റെ വിലാസം ശ്രദ്ധിച്ചു നോക്കുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: വ്യാജ ചൂണ്ട + രഹസ്യവിവരം = Phishing\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 91/2026 M, 100/2021 M, 103/2021 E എന്നിവയിൽ.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) സ്ക്വാട്ടിങ് — പ്രശസ്ത പേരിൽ domain name കൈവശപ്പെടുത്തൽ.\n• 🪤 PSC Trap: വ്യാജ വിലാസവുമായി ബന്ധമുള്ളതിനാൽ.\n\n• (C) ക്രാക്കിങ് — ദുരുദ്ദേശ്യത്തോടെ system പൊളിച്ചു കടക്കൽ.\n• 🪤 PSC Trap: Password പൊട്ടിക്കുക എന്ന അർത്ഥം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ടെററിസം — ദേശസുരക്ഷയ്ക്കെതിരെയുള്ള cyber പ്രവർത്തനം.\n• 🪤 PSC Trap: ഗുരുതരമായ കുറ്റമായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Ph = Phone, Phish – ph ഉള്ള മീൻപിടുത്തം.'\n• PSC strategy: \"തെറ്റിദ്ധരിപ്പിച്ച് ചോർത്തൽ\" = Phishing. PSC ആവർത്തിക്കുന്ന ചോദ്യം!"
+  },
+  "100-2021-M-Q60": {
+    "topic": "Computer – Cyber Crimes",
+    "correct": "✅ ശരിയുത്തരം: (B) ഫിഷിങ്ങ്\n• വ്യാജ website വഴി username, password മോഷ്ടിക്കുന്നതു phishing.\n• യഥാർത്ഥ site-ന്റെ അതേ രൂപത്തിലായിരിക്കും.\n• വിലാസത്തിലെ ചെറിയ അക്ഷരമാറ്റം ശ്രദ്ധിക്കുക.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: വ്യാജ website + Password = Phishing\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 135/2026/OL, 48/2026 E, 84/2022 M എന്നിവയിൽ.\n• Cyber കുറ്റകൃത്യങ്ങൾ:\n1. Phishing – വ്യാജ e-mail, website വഴി രഹസ്യവിവരം തട്ടൽ\n2. Hacking – അനുമതിയില്ലാതെ computer-ൽ കടക്കൽ\n3. Spoofing – മറ്റൊരാളായി വേഷംമാറൽ\n4. Cyber stalking – online പിന്തുടർന്നു ഭീഷണിപ്പെടുത്തൽ\n5. Spamming – ആവശ്യപ്പെടാത്ത കൂട്ട e-mail\n6. DoS – server-നെ തിരക്കിലാക്കി സേവനം മുടക്കൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഹാക്കിംഗ് — അനുമതിയില്ലാതെ system-ൽ കടക്കൽ.\n• 🪤 PSC Trap: Password മോഷണം എന്നാൽ hacking എന്നു തോന്നും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) സ്പാം — ആവശ്യപ്പെടാത്ത കൂട്ട mail.\n• 🪤 PSC Trap: പരിചിതമായ വാക്ക്.\n\n• (D) പ്ലേജിയറിസം — മറ്റൊരാളുടെ രചന സ്വന്തമാക്കൽ.\n• 🪤 PSC Trap: മോഷ്ടിക്കുക എന്ന വാക്കുള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഒരേ മുഖം, വേറെ വിലാസം' – phishing site.\n• PSC strategy: വ്യാജ website, വ്യാജ mail – രണ്ടും phishing. Guaranteed mark!"
   }
 }
