@@ -18023,5 +18023,166 @@
     "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: 12 അക്കം × 4 bits = 48 bits\n• ⭐ PSC ആവർത്തനം: IP address കൊണ്ടു computer തിരിച്ചറിയുന്നെന്ന് 33/2018/OL-ൽ.\n• വിലാസങ്ങളും വലുപ്പവും:\n1. MAC address – 48 bits\n2. IPv4 address – 32 bits\n3. IPv6 address – 128 bits",
     "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) 8 — 32 bits മാത്രം; അത് IPv4-ന്റെ വലുപ്പം.\n• 🪤 PSC Trap: 8 bits = 1 byte എന്ന ഓർമ്മ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) 10 — 40 bits; MAC address-നു യോജിക്കില്ല.\n• 🪤 PSC Trap: Mobile നമ്പറിലെ 10 അക്കം.\n\n• (D) 14 — 56 bits; MAC address-നു യോജിക്കില്ല.\n• 🪤 PSC Trap: 12-നോട് അടുത്ത സംഖ്യ.",
     "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ഒരു ഡസൻ MAC' – 12 അക്കം.\n• PSC strategy: രണ്ടു വീതമുള്ള ആറു ജോഡി: 6 × 2 = 12. ഉദാഹരണം ഒന്ന് എഴുതി നോക്കിയാൽ മതി."
+  },
+  "094-2026-M-Q61": {
+    "topic": "Computer – Hub and Switch",
+    "correct": "✅ ശരിയുത്തരം: (B) സ്വിച്ച് (Switch)\n• Switch data frame ലക്ഷ്യസ്ഥാനത്തേക്കുള്ള port-ലേക്കു മാത്രം അയയ്ക്കുന്നു.\n• MAC address നോക്കിയാണു port കണ്ടെത്തുന്നത്.\n• അതിനാൽ network-ൽ തിരക്കു കുറയുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Switch = ആൾക്കു മാത്രം | Hub = എല്ലാവർക്കും\n• ⭐ PSC ആവർത്തനം: Switch forward ചെയ്യുന്നത് MAC address നോക്കിയെന്ന് 141/2026/OL-ൽ; ഇതേ ആശയം 134/2024 M, 228/2023 M എന്നിവയിൽ.\n• Hub-ഉം Switch-ഉം:\n1. Hub – data എല്ലാ computer-ലേക്കും\n2. Switch – ലക്ഷ്യ computer-ലേക്കു മാത്രം\n3. Hub – Physical Layer\n4. Switch – Data Link Layer",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഹബ് (Hub) — വരുന്ന data എല്ലാ port-ലേക്കും അയയ്ക്കുന്നു.\n• 🪤 PSC Trap: Switch-നോട് ഏറ്റവും സാമ്യമുള്ള ഉപകരണം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഗേറ്റ്വേ (Gateway) — വ്യത്യസ്ത protocol ഉള്ള network-കളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: വലിയ ഉപകരണമെന്നു തോന്നും.\n\n• (D) മീഡിയ (Media) — Data സഞ്ചരിക്കുന്ന മാധ്യമം; ഉപകരണമല്ല.\n• 🪤 PSC Trap: Network-ന്റെ ഭാഗമായ പരിചിത വാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Hub മൈക്കിൽ വിളിച്ചുപറയും, Switch ചെവിയിൽ പറയും.'\n• PSC strategy: \"മാത്രം\" എന്ന വാക്കാണു താക്കോൽ. \"എല്ലാ\" കണ്ടാൽ hub, \"മാത്രം\" കണ്ടാൽ switch."
+  },
+  "069-2026-M-Q61": {
+    "topic": "Computer – Router and Gateway",
+    "correct": "✅ ശരിയുത്തരം: (B) റൂട്ടർ\n• Router വ്യത്യസ്ത network-കളെ ബന്ധിപ്പിക്കുന്നു.\n• Data-യ്ക്കു പോകാൻ ഏറ്റവും നല്ല വഴി കണ്ടെത്തുന്നു.\n• IP address നോക്കിയാണു തീരുമാനം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Route = വഴി → Router = വഴികാട്ടി\n• ⭐ PSC ആവർത്തനം: മികച്ച പാത കണ്ടെത്തുന്നതു router എന്ന് 122/2025 M-ൽ; IP address അടിസ്ഥാനമെന്ന് 141/2026/OL-ൽ.\n• ഉപകരണങ്ങളും ജോലിയും:\n1. Hub – എല്ലാവർക്കും അയയ്ക്കുന്നു\n2. Switch – ലക്ഷ്യസ്ഥാനത്തേക്കു മാത്രം; MAC address\n3. Router – network-കൾക്കിടയിൽ മികച്ച വഴി; IP address\n4. Gateway – വ്യത്യസ്ത protocol ഉള്ള network-കൾ\n5. Repeater – ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു\n6. Modem – digital ↔ analog",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഹബ് — ഒരേ network-ലെ computer-കളെ ചേർക്കുന്നു; വഴി കണ്ടെത്തില്ല.\n• 🪤 PSC Trap: ഏറ്റവും ലളിതമായ ഉപകരണം.\n\n• (C) സ്വിച്ച് — LAN-നുള്ളിൽ MAC address നോക്കി data എത്തിക്കുന്നു.\n• 🪤 PSC Trap: ശരിയായ ആളിലേക്ക് എത്തിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ബ്രിഡ്ജ് — ഒരേ തരം network ഭാഗങ്ങളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: പാലം എന്ന അർത്ഥം ബന്ധിപ്പിക്കലിനെ ഓർമ്മിപ്പിക്കും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Google Maps = Router' – മികച്ച വഴി പറഞ്ഞുതരും.\n• PSC strategy: \"മികച്ച പാത\", \"best path\" എന്നു കണ്ടാൽ router. Guaranteed mark!"
+  },
+  "043-2026-M-Q44": {
+    "topic": "Computer – Hub and Switch",
+    "correct": "✅ ശരിയുത്തരം: (B) സ്വിച്ച്\n• Switch Data Link Layer-ൽ പ്രവർത്തിക്കുന്നു.\n• Network-നെ ചെറിയ segment-കളായി വിഭജിക്കുന്നു.\n• ഇതുവഴി data കൂട്ടിമുട്ടൽ കുറയുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Layer 1 – Hub | Layer 2 – Switch | Layer 3 – Router\n• ⭐ PSC ആവർത്തനം: Hub Physical Layer-ൽ എന്ന് 174/2025 M-ൽ; collision തടയുന്നതു switch എന്ന് 101/2024 E-ലും 17/2025/OL-ലും.\n• OSI layer-ഉം ഉപകരണവും:\n1. Physical Layer – Hub, Repeater\n2. Data Link Layer – Switch, Bridge\n3. Network Layer – Router",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) റൂട്ടർ — Network Layer-ൽ പ്രവർത്തിക്കുന്നു.\n• 🪤 PSC Trap: Network വിഭജിക്കാൻ router-നും കഴിയുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ഗേറ്റ്വേ — വ്യത്യസ്ത protocol ഉള്ള network-കളെ ചേർക്കുന്നു; ഉയർന്ന layer-കളിലും പ്രവർത്തിക്കും.\n• 🪤 PSC Trap: പേരിലെ പരിചയം.\n\n• (D) മോഡം — Digital-ഉം analog-ഉം തമ്മിൽ മാറ്റുന്നു.\n• 🪤 PSC Trap: Internet-മായി ബന്ധപ്പെട്ട ഉപകരണം.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'H-S-R = 1-2-3' – Hub, Switch, Router.\n• PSC strategy: Data Link Layer എന്ന സൂചന കണ്ടാൽ switch അല്ലെങ്കിൽ bridge. ഓപ്ഷനിൽ switch മാത്രം."
+  },
+  "115-2025-M-Q61": {
+    "topic": "Computer – Transmission Media",
+    "correct": "✅ ശരിയുത്തരം: (B) (ii) & (iv) മാത്രം\n• Microwave-ഉം infrared-ഉം unguided media ആണ്.\n• ഇവയ്ക്കു cable വേണ്ട; തരംഗമായി സഞ്ചരിക്കുന്നു.\n• Optical fibre, coaxial cable എന്നിവ guided media ആണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Guided = Cable ഉണ്ട് | Unguided = Cable ഇല്ല\n• ⭐ PSC ആവർത്തനം: Transmission media 72/2025 M-ലും 117/2024 M-ലും.\n• Media തരങ്ങൾ:\n1. Guided (cable) – Twisted pair, Coaxial, Optical fibre\n2. Unguided (wireless) – Radio wave, Microwave, Infrared",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (ii) മാത്രം — (ii) ശരി; പക്ഷേ (iv)-ഉം unguided ആണ്.\n• 🪤 PSC Trap: ഒന്നു കണ്ടെത്തിയാൽ നിർത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) (i) & (iv) മാത്രം — Optical fibre ഒരു cable ആണ്; guided media.\n• 🪤 PSC Trap: പ്രകാശം ഉപയോഗിക്കുന്നതിനാൽ wireless എന്നു തോന്നും.\n\n• (D) (i) & (iii) മാത്രം — രണ്ടും guided media ആണ്.\n• 🪤 PSC Trap: \"അല്ലാത്തത്\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Guide കൈപിടിച്ചു നടത്തും' – cable ആണു guide.\n• PSC strategy: പേരിൽ wave ഉണ്ടെങ്കിൽ unguided: Radio wave, Microwave, Infrared wave."
+  },
+  "174-2025-M-Q61": {
+    "topic": "Computer – Hub and Switch",
+    "correct": "✅ ശരിയുത്തരം: (B) ഫിസിക്കൽ ലെയർ\n• Hub Physical Layer-ൽ പ്രവർത്തിക്കുന്നു.\n• വരുന്ന signal അതേപടി എല്ലാ port-ലേക്കും അയയ്ക്കുന്നു.\n• വിലാസം വായിക്കാൻ അതിനു കഴിയില്ല.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Hub = Layer 1 = Physical\n• ⭐ PSC ആവർത്തനം: Hub-ന്റെ layer 47/2023 E-ലും; switch Data Link Layer-ൽ എന്ന് 43/2026 M-ൽ.\n• OSI layer-ഉം ഉപകരണവും:\n1. Physical Layer – Hub, Repeater\n2. Data Link Layer – Switch, Bridge\n3. Network Layer – Router",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഡാറ്റ ലിങ്ക് ലെയർ — Switch, bridge എന്നിവയുടെ layer.\n• 🪤 PSC Trap: Hub-ഉം switch-ഉം മാറിപ്പോകും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) നെറ്റ‌്വർക്ക് ലെയർ — Router-ന്റെ layer.\n• 🪤 PSC Trap: Hub ഒരു network ഉപകരണമായതിനാൽ.\n\n• (D) ട്രാൻസ്പോർട്ട് ലെയർ — TCP, UDP എന്നിവയുടെ layer.\n• 🪤 PSC Trap: Data കൈമാറ്റം transport എന്നു തോന്നും.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Hub-നു ബുദ്ധിയില്ല, ശരീരം (Physical) മാത്രം.'\n• PSC strategy: വിലാസം വായിക്കാത്ത ഉപകരണങ്ങൾ (hub, repeater) Physical Layer-ൽ."
+  },
+  "125-2025-M-Q59": {
+    "topic": "Computer – Transmission Media",
+    "correct": "✅ ശരിയുത്തരം: (A) RJ45\n• Twisted pair network cable-നു RJ45 connector ആണ്.\n• RJ = Registered Jack.\n• LAN cable-ന്റെ അറ്റത്തു കാണുന്നത് ഇതാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: RJ45 = LAN cable | RJ11 = Telephone\n• Connector-ഉം cable-ഉം:\n1. RJ45 – Twisted pair (network)\n2. RJ11 – Telephone line\n3. BNC – Coaxial cable\n4. ST – Optical fibre",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) RJ11 — Telephone line-ന്റെ ചെറിയ connector.\n• 🪤 PSC Trap: RJ45-ഉമായി രൂപത്തിലും പേരിലും സാമ്യം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) BNC — Coaxial cable-ന്റെ connector.\n• 🪤 PSC Trap: പഴയ network-കളിൽ ഉപയോഗിച്ചിരുന്നതിനാൽ.\n\n• (D) ST Connector — Optical fibre cable-ന്റെ connector.\n• 🪤 PSC Trap: പേരിൽ തന്നെ Connector ഉള്ളതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: '45 വലുത് – computer; 11 ചെറുത് – phone.'\n• PSC strategy: RJ45, RJ11 രണ്ടും വന്നാൽ computer-നു വലിയ സംഖ്യ. ഇത് ഓർത്തിരുന്നാൽ miss ആകില്ല."
+  },
+  "122-2025-M-Q57": {
+    "topic": "Computer – Hub and Switch",
+    "correct": "✅ ശരിയുത്തരം: (A) സ്വിച്ച്\n• Switch LAN-ലെ പല computer-കളെ ബന്ധിപ്പിക്കുന്നു.\n• MAC address നോക്കി data filter ചെയ്യുന്നു.\n• Data ആവശ്യമുള്ള computer-ലേക്കു മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Switch = LAN + MAC address\n• ⭐ PSC ആവർത്തനം: Switch-ന്റെ അടിസ്ഥാനം MAC address എന്ന് 141/2026/OL-ൽ; ലക്ഷ്യസ്ഥാനത്തേക്കു മാത്രമെന്ന് 94/2026 M-ൽ.\n• ഉപകരണവും ആശ്രയിക്കുന്ന വിലാസവും:\n1. Switch – MAC address\n2. Bridge – MAC address\n3. Router – IP address\n4. Hub – വിലാസം നോക്കില്ല",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) റൂട്ടർ — IP address നോക്കി network-കൾക്കിടയിൽ data അയയ്ക്കുന്നു.\n• 🪤 PSC Trap: വിലാസം നോക്കുന്ന പ്രശസ്ത ഉപകരണം.\n\n• (C) ഹബ് — വിലാസം നോക്കാതെ എല്ലാവർക്കും അയയ്ക്കുന്നു.\n• 🪤 PSC Trap: പല computer-കളെ ചേർക്കുന്നതിനാൽ.\n\n• (D) ബ്രിഡ്ജ് — MAC address നോക്കുമെങ്കിലും പ്രധാനമായി network ഭാഗങ്ങളെ ചേർക്കാനാണ്.\n• 🪤 PSC Trap: MAC address അടിസ്ഥാനം ഇതിനും ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'S-M, R-I' – Switch MAC, Router IP.\n• PSC strategy: \"ഒന്നിലധികം കമ്പ്യൂട്ടറുകൾ\" + MAC = Switch. \"network ഭാഗങ്ങൾ\" + MAC = Bridge."
+  },
+  "122-2025-M-Q58": {
+    "topic": "Computer – Router and Gateway",
+    "correct": "✅ ശരിയുത്തരം: (C) റൂട്ടർ\n• Router packet switching നടത്തുന്നു.\n• Data-യ്ക്ക് ഏറ്റവും അനുയോജ്യമായ പാത നിശ്ചയിക്കുന്നു.\n• Network Layer-ൽ പ്രവർത്തിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Packet + Optimal path = Router\n• ⭐ PSC ആവർത്തനം: മികച്ച പാത 69/2026 M-ൽ; packet കൈമാറുന്നതു router എന്ന് 173/2024 M, 109/2024 M എന്നിവയിൽ.\n• ഉപകരണങ്ങളും ജോലിയും:\n1. Hub – എല്ലാവർക്കും അയയ്ക്കുന്നു\n2. Switch – ലക്ഷ്യസ്ഥാനത്തേക്കു മാത്രം; MAC address\n3. Router – network-കൾക്കിടയിൽ മികച്ച വഴി; IP address\n4. Gateway – വ്യത്യസ്ത protocol ഉള്ള network-കൾ\n5. Repeater – ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു\n6. Modem – digital ↔ analog",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) സ്വിച്ച് — LAN-നുള്ളിൽ frame എത്തിക്കുന്നു; പാത കണ്ടെത്തില്ല.\n• 🪤 PSC Trap: ചോദ്യത്തിൽ \"സ്വിച്ചിംഗ്\" എന്ന വാക്കുള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ഹബ് — എല്ലാവർക്കും ഒരുപോലെ അയയ്ക്കുന്നു.\n• 🪤 PSC Trap: പരിചിതമായ പേര്.\n\n• (D) ബ്രിഡ്ജ് — ഒരേ തരം network ഭാഗങ്ങളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: ബന്ധിപ്പിക്കുന്ന ഉപകരണമായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Packet courier, Router വഴി നിശ്ചയിക്കുന്ന office.'\n• PSC strategy: Switching എന്ന വാക്കിൽ കുടുങ്ങരുത്; \"പാത്ത്\" ആണു സൂചന."
+  },
+  "072-2025-M-Q43": {
+    "topic": "Computer – Transmission Media",
+    "correct": "✅ ശരിയുത്തരം: (C) ഓപ്റ്റിക്കൽ ഫൈബർ\n• Optical fibre ദീർഘദൂരത്തിനും ഉയർന്ന bandwidth-നും ഏറ്റവും നല്ലത്.\n• Data പ്രകാശരൂപത്തിൽ സഞ്ചരിക്കുന്നു.\n• Signal നഷ്ടം വളരെ കുറവ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Fibre = പ്രകാശം + ദൂരം + Bandwidth\n• ⭐ PSC ആവർത്തനം: ഏറ്റവും വേഗമുള്ള media 117/2024 M-ൽ; fibre-ന്റെ പ്രത്യേകതകൾ 52/2024 M-ൽ.\n• Optical fibre പ്രത്യേകതകൾ:\n1. പ്രകാശരൂപത്തിൽ data അയയ്ക്കുന്നു\n2. Bandwidth വളരെ കൂടുതൽ\n3. ദീർഘദൂരത്തിനു യോജിച്ചത്\n4. Electromagnetic interference ബാധിക്കില്ല\n5. ചെലവു കൂടുതൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) കോആക്സിയൽ കേബിൾ — Cable TV-യിൽ ഉപയോഗിക്കുന്നു; bandwidth fibre-നേക്കാൾ കുറവ്.\n• 🪤 PSC Trap: ദൂരെ നിന്നു TV signal കൊണ്ടുവരുന്നതിനാൽ.\n\n• (B) മൈക്രോവേവ് — Wireless ദീർഘദൂര മാർഗം; bandwidth fibre-നേക്കാൾ കുറവ്, കാലാവസ്ഥ ബാധിക്കാം.\n• 🪤 PSC Trap: ഉപഗ്രഹ ആശയവിനിമയം ഓർമ്മ വരും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) ട്വിസ്റ്റഡ് പെയർ കേബിൾ — LAN പോലുള്ള ചെറിയ ദൂരത്തിന്.\n• 🪤 PSC Trap: ഏറ്റവും സാധാരണമായ network cable.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പ്രകാശത്തേക്കാൾ വേഗം ആർക്ക്?' – അതാണു fibre.\n• PSC strategy: \"ഉയർന്ന ബാൻഡ്‌വിഡ്ത്\" + \"ദീർഘദൂരം\" = Optical fibre. Guaranteed mark!"
+  },
+  "32-2025-M-Q61": {
+    "topic": "Computer – Router and Gateway",
+    "correct": "✅ ശരിയുത്തരം: (B) റൗട്ടർ\n• LAN-നെ Internet-മായി ബന്ധിപ്പിക്കുന്നതു router ആണ്.\n• LAN-ഉം Internet-ഉം രണ്ടു വ്യത്യസ്ത network-കൾ.\n• വീട്ടിലെ Wi-Fi router ഇതിന് ഉദാഹരണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: LAN + Internet → Router\n• ⭐ PSC ആവർത്തനം: Router-ന്റെ ജോലി വ്യത്യസ്ത network-കളെ ചേർക്കലെന്ന് 43/2025/OL-ലും 69/2026 M-ലും.\n• ഉപകരണങ്ങളും ജോലിയും:\n1. Hub – എല്ലാവർക്കും അയയ്ക്കുന്നു\n2. Switch – ലക്ഷ്യസ്ഥാനത്തേക്കു മാത്രം; MAC address\n3. Router – network-കൾക്കിടയിൽ മികച്ച വഴി; IP address\n4. Gateway – വ്യത്യസ്ത protocol ഉള്ള network-കൾ\n5. Repeater – ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു\n6. Modem – digital ↔ analog",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഹബ്ബ് — LAN-നുള്ളിലെ computer-കളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: LAN എന്ന വാക്കു കണ്ടാൽ.\n\n• (C) റിപീറ്റർ — ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു.\n• 🪤 PSC Trap: R-ൽ തുടങ്ങുന്നതിനാൽ router-മായി മാറിപ്പോകും.\n\n• (D) സ്വിച്ച് — LAN-നുള്ളിൽ data ശരിയായ computer-ൽ എത്തിക്കുന്നു.\n• 🪤 PSC Trap: LAN-ലെ പ്രധാന ഉപകരണമായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വീട്ടിലെ Internet പോയാൽ ആദ്യം restart ചെയ്യുന്നത് Router.'\n• PSC strategy: LAN-നുള്ളിൽ = Hub / Switch; LAN-നു പുറത്തേക്ക് = Router."
+  },
+  "173-2024-M-Q62": {
+    "topic": "Computer – Router and Gateway",
+    "correct": "✅ ശരിയുത്തരം: (D) റൂട്ടർ\n• Router data packet-കളായി കൈമാറുന്നു.\n• ഓരോ packet-ലും ലക്ഷ്യസ്ഥാനത്തിന്റെ IP address ഉണ്ട്.\n• Network Layer-ൽ പ്രവർത്തിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Hub–Bits | Switch–Frames | Router–Packets\n• ⭐ PSC ആവർത്തനം: Packet forward ചെയ്യുന്നതു router എന്ന് 109/2024 M-ൽ; packet switching 122/2025 M-ൽ.\n• Data-യുടെ രൂപം:\n1. Physical Layer – Bits (Hub)\n2. Data Link Layer – Frames (Switch, Bridge)\n3. Network Layer – Packets (Router)",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ബ്രിഡ്ജ് — Data Link Layer-ൽ frame-കളായി കൈമാറുന്നു.\n• 🪤 PSC Trap: Network-കളെ ചേർക്കുന്നതിനാൽ.\n\n• (B) ഹബ്ബ് — Signal / bits അതേപടി കൈമാറുന്നു.\n• 🪤 PSC Trap: ലളിതമായ ഉപകരണം.\n\n• (C) സ്വിച്ച് — Frame-കളായി കൈമാറുന്നു.\n• 🪤 PSC Trap: Packet switching എന്ന പ്രയോഗം ഓർമ്മ വരും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'B-F-P: Bit, Frame, Packet' – 1, 2, 3 layer.\n• PSC strategy: Packet = Router, Frame = Switch. ഈ ജോഡി പഠിച്ചാൽ ഒരിക്കലും miss ആകില്ല."
+  },
+  "134-2024-M-Q60": {
+    "topic": "Computer – Hub and Switch",
+    "correct": "✅ ശരിയുത്തരം: (B) എല്ലാം ശരിയാണ്\n• (i) ശരി: Hub-ഉം switch-ഉം computer-കൾ തമ്മിൽ വിവരം കൈമാറാൻ സഹായിക്കുന്നു.\n• (ii) ശരി: Hub എല്ലാ computer-ലേക്കും അയയ്ക്കുന്നു.\n• (iii) ശരി: Switch ലക്ഷ്യ computer-ലേക്കു മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Hub = എല്ലാവർക്കും | Switch = ഒരാൾക്ക്\n• ⭐ PSC ആവർത്തനം: ഇതേ പ്രസ്താവനകൾ 228/2023 M-ൽ; hub എല്ലാവർക്കും അയയ്ക്കുന്നെന്ന് 178/2026/OL-ൽ.\n• Hub-ഉം Switch-ഉം:\n1. Hub – data എല്ലാ computer-ലേക്കും\n2. Switch – ലക്ഷ്യ computer-ലേക്കു മാത്രം\n3. Hub – Physical Layer\n4. Switch – Data Link Layer",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഒന്നും ശരിയല്ല — മൂന്നും ശരിയായതിനാൽ നേരെ വിപരീതം.\n• 🪤 PSC Trap: പ്രസ്താവനകൾ സംശയിക്കുന്നവർക്ക്.\n\n• (C) (i), (ii) ശരി — (iii)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: \"മാത്രമേ\" എന്ന കടുത്ത വാക്ക് (iii) തെറ്റെന്നു തോന്നിക്കും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) (ii), (iii) ശരി — (i)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: (ii), (iii) വിപരീത ജോഡിയായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Hub ഉച്ചഭാഷിണി, Switch ഫോൺ കോൾ.'\n• PSC strategy: Hub–എല്ലാവർക്കും, Switch–ഒരാൾക്ക് എന്നതു ശരിയാണെങ്കിൽ ബാക്കി പേടിക്കേണ്ട."
+  },
+  "122-2024-M-Q59": {
+    "topic": "Computer – Hub and Switch",
+    "correct": "✅ ശരിയുത്തരം: (C) i മാത്രം\n• i ശരി: Hub ഒരു network-ലെ computer-കളെ ബന്ധിപ്പിക്കുന്നു.\n• ii തെറ്റ്: Hub എല്ലാവർക്കും അയയ്ക്കുന്നു; സ്വീകർത്താവിനു മാത്രം അയയ്ക്കുന്നതു switch.\n• iii തെറ്റ്: Hub-ന് പല port-കൾ ഉണ്ട്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Hub = പല port + എല്ലാവർക്കും\n• ⭐ PSC ആവർത്തനം: Hub ഒരു multiport repeater ആണെന്ന് 41/2024 E-ൽ; എല്ലാവർക്കും അയയ്ക്കുന്നെന്ന് 134/2024 M-ൽ.\n• Hub-ഉം Switch-ഉം:\n1. Hub – data എല്ലാ computer-ലേക്കും\n2. Switch – ലക്ഷ്യ computer-ലേക്കു മാത്രം\n3. Hub – Physical Layer\n4. Switch – Data Link Layer",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ii and iii മാത്രം — രണ്ടും തെറ്റായ പ്രസ്താവനകൾ.\n• 🪤 PSC Trap: ii switch-ന്റെ ശരിയായ വിവരണമായതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) i and iii മാത്രം — i ശരി, പക്ഷേ iii തെറ്റ്.\n• 🪤 PSC Trap: i ശരിയെന്ന ഉറപ്പിൽ അടയാളപ്പെടുത്തും.\n\n• (D) മുകളിൽ പറഞ്ഞവ എല്ലാം — ii, iii തെറ്റായതിനാൽ എല്ലാം ശരിയല്ല.\n• 🪤 PSC Trap: പ്രസ്താവനകൾ ശരിയെന്നു തോന്നുന്ന ഭാഷയിലാണ്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Hub ഒരു power strip' – പല port, എല്ലാത്തിലും ഒരേ current.\n• PSC strategy: ii-ൽ \"മാത്രം\" കണ്ടാൽ switch ആണെന്നു തിരിച്ചറിയൂ. A, D ഉടൻ പോകും."
+  },
+  "122-2024-M-Q61": {
+    "topic": "Computer – Network Devices",
+    "correct": "✅ ശരിയുത്തരം: (A) വയർലെസ്സ് റിപ്പീറ്റർ\n• Wireless repeater router-ന്റെ signal സ്വീകരിച്ചു വീണ്ടും അയയ്ക്കുന്നു.\n• അതോടെ Wi-Fi കൂടുതൽ ദൂരത്തെത്തും.\n• Range extender എന്ന പേരിലും ലഭിക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Repeat = ആവർത്തിക്കുക → Repeater = പരിധി കൂട്ടുക\n• ⭐ PSC ആവർത്തനം: Repeater signal പുനർനിർമ്മിക്കുന്നെന്ന് 128/2025 M-ൽ; signal ശക്തിപ്പെടുത്തുന്നെന്ന് 38/2024 E-ൽ.\n• ഉപകരണങ്ങളും ജോലിയും:\n1. Hub – എല്ലാവർക്കും അയയ്ക്കുന്നു\n2. Switch – ലക്ഷ്യസ്ഥാനത്തേക്കു മാത്രം; MAC address\n3. Router – network-കൾക്കിടയിൽ മികച്ച വഴി; IP address\n4. Gateway – വ്യത്യസ്ത protocol ഉള്ള network-കൾ\n5. Repeater – ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു\n6. Modem – digital ↔ analog",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (B) സ്വിച്ച് — LAN-ൽ computer-കളെ ചേർക്കുന്നു; Wi-Fi പരിധി കൂട്ടില്ല.\n• 🪤 PSC Trap: പൊതുവായ network ഉപകരണം.\n\n• (C) വയർലെസ്സ് ബ്രിഡ്ജ് — രണ്ടു network ഭാഗങ്ങളെ wireless ആയി ചേർക്കുന്നു; പ്രധാന ലക്ഷ്യം പരിധി കൂട്ടലല്ല.\n• 🪤 PSC Trap: പേരിൽ വയർലെസ്സ് ഉള്ളതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) നെറ്റ്വർക്ക് ഇന്റർഫേസ് കാർഡ് — Computer-നെ network-ൽ ചേർക്കാനുള്ള card.\n• 🪤 PSC Trap: Wi-Fi card എന്ന പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'പറഞ്ഞത് ആവർത്തിച്ചാൽ പിന്നിലുള്ളവരും കേൾക്കും' – Repeater.\n• PSC strategy: \"പരിധി\", \"range\", \"ദുർബലമായ signal\" എന്നു കണ്ടാൽ repeater."
+  },
+  "117-2024-M-Q59": {
+    "topic": "Computer – Transmission Media",
+    "correct": "✅ ശരിയുത്തരം: (C) ഒപ്റ്റിക്കൽ ഫൈബർ കേബിൾ\n• Optical fibre cable ആണ് ഏറ്റവും വേഗമേറിയ media.\n• Data പ്രകാശമായി സഞ്ചരിക്കുന്നു.\n• ബാക്കി മൂന്നും ചെമ്പുകമ്പിയിലൂടെ വൈദ്യുത signal അയയ്ക്കുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: പ്രകാശം = Fibre = ഏറ്റവും വേഗം\n• ⭐ PSC ആവർത്തനം: ദീർഘദൂരത്തിനും bandwidth-നും fibre എന്ന് 72/2025 M-ൽ; fibre പ്രത്യേകതകൾ 52/2024 M-ൽ.\n• Optical fibre പ്രത്യേകതകൾ:\n1. പ്രകാശരൂപത്തിൽ data അയയ്ക്കുന്നു\n2. Bandwidth വളരെ കൂടുതൽ\n3. ദീർഘദൂരത്തിനു യോജിച്ചത്\n4. Electromagnetic interference ബാധിക്കില്ല\n5. ചെലവു കൂടുതൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ട്വിസ്റ്റഡ് പെയർ കേബിൾ — ഏറ്റവും സാധാരണമായ, ചെലവു കുറഞ്ഞ cable.\n• 🪤 PSC Trap: LAN-ൽ എപ്പോഴും കാണുന്നതിനാൽ.\n\n• (B) കൊആക്സിയൽ കേബിൾ — Cable TV-യിൽ ഉപയോഗിക്കുന്നു.\n• 🪤 PSC Trap: Twisted pair-നേക്കാൾ മെച്ചമെന്നു പഠിച്ചതിനാൽ.\n\n• (D) ഷിൽഡഡ് ട്വിസ്റ്റഡ് പെയർ കേബിൾ — Interference കുറയ്ക്കാൻ കവചമുള്ള twisted pair.\n• 🪤 PSC Trap: പേരു നീണ്ടതും മെച്ചപ്പെട്ടതുമായി തോന്നും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'ചെമ്പ് നടക്കും, പ്രകാശം പറക്കും.'\n• PSC strategy: ഓപ്ഷനിൽ optical fibre ഉണ്ടെങ്കിൽ \"ഏറ്റവും വേഗം\" അതിനു തന്നെ."
+  },
+  "109-2024-M-Q60": {
+    "topic": "Computer – Router and Gateway",
+    "correct": "✅ ശരിയുത്തരം: (D) റൂട്ടർ\n• Router packet-ലെ വിവരം വായിച്ച് അടുത്ത network-ലേക്ക് അയയ്ക്കുന്നു.\n• IP address നോക്കിയാണു തീരുമാനം.\n• Network-കൾക്കിടയിലെ വഴികാട്ടിയാണ്.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Packet + Network-കൾക്കിടയിൽ = Router\n• ⭐ PSC ആവർത്തനം: Packet കൈമാറ്റം 173/2024 M, 122/2025 M എന്നിവയിലും.\n• ഉപകരണങ്ങളും ജോലിയും:\n1. Hub – എല്ലാവർക്കും അയയ്ക്കുന്നു\n2. Switch – ലക്ഷ്യസ്ഥാനത്തേക്കു മാത്രം; MAC address\n3. Router – network-കൾക്കിടയിൽ മികച്ച വഴി; IP address\n4. Gateway – വ്യത്യസ്ത protocol ഉള്ള network-കൾ\n5. Repeater – ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു\n6. Modem – digital ↔ analog",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) ഫയർവാൾ — അപകടകരമായ data തടയുന്ന സുരക്ഷാ സംവിധാനം.\n• 🪤 PSC Trap: Packet പരിശോധിക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) ബ്രിഡ്ജ് — ഒരേ തരം network ഭാഗങ്ങളെ ചേർക്കുന്നു; frame-കൾ കൈമാറുന്നു.\n• 🪤 PSC Trap: \"നെറ്റ്‌വർക്കുകൾക്കിടയിൽ\" എന്ന പ്രയോഗം.\n\n• (C) ഹബ്ബ് — വിവരം വായിക്കാതെ എല്ലാവർക്കും അയയ്ക്കുന്നു.\n• 🪤 PSC Trap: ലളിതമായ പരിചിത പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Firewall കാവൽക്കാരൻ, Router postman.'\n• PSC strategy: Forward ചെയ്യുന്നതു router; തടയുന്നതു firewall. ക്രിയാപദം നോക്കൂ."
+  },
+  "108-2024-M-Q16": {
+    "topic": "Computer – Network Devices",
+    "correct": "✅ ശരിയുത്തരം: (C) Modem\n• Modem digital signal-നെ analogue ആക്കുന്നു, തിരിച്ചും.\n• Modem = Modulator + Demodulator.\n• Telephone line വഴി Internet ഉപയോഗിക്കാൻ സഹായിച്ചു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: MO-dulator + DEM-odulator = MODEM\n• ⭐ PSC ആവർത്തനം: Modem-ന്റെ ഇതേ ജോലി 128/2025 M-ലും 228/2023 M-ലും.\n• Modem-ന്റെ രണ്ടു ജോലികൾ:\n1. Modulation – Digital → Analogue\n2. Demodulation – Analogue → Digital",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Router — Network-കൾക്കിടയിൽ data-യ്ക്കു വഴി കാണിക്കുന്നു.\n• 🪤 PSC Trap: വീട്ടിൽ modem-ഉം router-ഉം ഒരു പെട്ടിയിൽ വരുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Switch — LAN-നുള്ളിൽ data എത്തിക്കുന്നു.\n• 🪤 PSC Trap: പൊതുവായ network ഉപകരണം.\n\n• (D) Repeater — ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു; രൂപം മാറ്റില്ല.\n• 🪤 PSC Trap: Signal എന്ന വാക്ക്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'MOdem = MOdify' – signal-ന്റെ രൂപം മാറ്റും.\n• PSC strategy: Digital, analogue എന്നീ രണ്ടു വാക്കും ഒരുമിച്ചു കണ്ടാൽ modem. Guaranteed mark!"
+  },
+  "59-2024-M-Q45": {
+    "topic": "Computer – Router and Gateway",
+    "correct": "✅ ശരിയുത്തരം: (B) Gateway\n• വ്യത്യസ്തങ്ങളായ network-കളെ ബന്ധിപ്പിക്കുന്നതു gateway ആണ്.\n• Protocol വ്യത്യസ്തമായാലും പ്രവർത്തിക്കും.\n• Protocol-കൾ തമ്മിൽ പരിവർത്തനം ചെയ്യുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: വ്യത്യസ്ത network = Gateway | ഒരേ തരം = Bridge\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 100/2023/OL, 85/2022/OL എന്നിവയിൽ; protocol പരിവർത്തനം 100/2021 M-ൽ.\n• ഉപകരണങ്ങളും ജോലിയും:\n1. Hub – എല്ലാവർക്കും അയയ്ക്കുന്നു\n2. Switch – ലക്ഷ്യസ്ഥാനത്തേക്കു മാത്രം; MAC address\n3. Router – network-കൾക്കിടയിൽ മികച്ച വഴി; IP address\n4. Gateway – വ്യത്യസ്ത protocol ഉള്ള network-കൾ\n5. Repeater – ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു\n6. Modem – digital ↔ analog",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Switch — ഒരേ LAN-നുള്ളിലെ computer-കളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: പരിചിതമായ പേര്.\n\n• (C) Bridge — ഒരേ തരം network ഭാഗങ്ങളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: പാലം രണ്ടിനെ ചേർക്കുമെന്ന അർത്ഥം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (D) Hub — ഒരേ network-ലെ computer-കളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: Computer-കളെ ചേർക്കുന്ന ഉപകരണമായതിനാൽ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Gate-way = മറ്റൊരു രാജ്യത്തേക്കുള്ള കവാടം.'\n• PSC strategy: \"വ്യത്യസ്തങ്ങളായ\" എന്ന വാക്കാണു സൂചന. Router ഓപ്ഷനിലില്ല; ഉത്തരം Gateway."
+  },
+  "52-2024-M-Q63": {
+    "topic": "Computer – Transmission Media",
+    "correct": "✅ ശരിയുത്തരം: (C) കൂടിയ Electromagnetic Interference\n• ശരിയല്ലാത്തതു കൂടിയ Electromagnetic Interference ആണ്.\n• Fibre-ൽ പ്രകാശം സഞ്ചരിക്കുന്നതിനാൽ ഈ തടസ്സം ബാധിക്കില്ല.\n• കൂടിയ bandwidth-ഉം കൂടിയ ചെലവും ശരിയായ പ്രത്യേകതകൾ.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Fibre: Bandwidth ↑, ചെലവ് ↑, Interference ഇല്ല\n• ⭐ PSC ആവർത്തനം: Fibre-ന്റെ bandwidth 72/2025 M-ൽ; വേഗം 117/2024 M-ൽ.\n• Optical fibre പ്രത്യേകതകൾ:\n1. പ്രകാശരൂപത്തിൽ data അയയ്ക്കുന്നു\n2. Bandwidth വളരെ കൂടുതൽ\n3. ദീർഘദൂരത്തിനു യോജിച്ചത്\n4. Electromagnetic interference ബാധിക്കില്ല\n5. ചെലവു കൂടുതൽ",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) കൂടിയ ബാന്റ് വിഡ്ത്ത് — Fibre-ന്റെ ശരിയായ പ്രത്യേകത.\n• 🪤 PSC Trap: \"ശരിയല്ലാത്തത്\" വിട്ടുപോയാൽ അടയാളപ്പെടുത്തും – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) കൂടിയ ചിലവ് — Fibre-ഉം സ്ഥാപിക്കലും ചെമ്പുകമ്പിയേക്കാൾ ചെലവേറിയതാണ്; ശരി.\n• 🪤 PSC Trap: ഇന്നു വീടുകളിൽ fibre സാധാരണമായതിനാൽ.\n\n• (D) None of these — C തെറ്റായ പ്രസ്താവനയായതിനാൽ ഇതു ശരിയല്ല.\n• 🪤 PSC Trap: സംശയം വന്നാൽ എത്തുന്ന ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വെളിച്ചത്തിനു current-നെ പേടിയില്ല.'\n• PSC strategy: Fibre-ന്റെ ഒരേയൊരു പ്രധാന ദോഷം ചെലവാണ്. മറ്റു ദോഷം പറഞ്ഞാൽ സംശയിക്കൂ."
+  },
+  "228-2023-M-Q59": {
+    "topic": "Computer – Network Devices",
+    "correct": "✅ ശരിയുത്തരം: (B) മുകളിൽ പറഞ്ഞ എല്ലാ പ്രസ്താവനകളും\n• (i) ശരി: Modem digital-ഉം analogue-ഉം തമ്മിൽ മാറ്റുന്നു.\n• (ii) ശരി: Hub എല്ലാ computer-ലേക്കും അയയ്ക്കുന്നു.\n• (iii) ശരി: Switch ലക്ഷ്യ computer-ലേക്കു മാത്രം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Modem–മാറ്റും | Hub–എല്ലാവർക്കും | Switch–ഒരാൾക്ക്\n• ⭐ PSC ആവർത്തനം: Hub, switch പ്രസ്താവനകൾ 134/2024 M-ൽ; modem 108/2024 M-ൽ.\n• ഉപകരണങ്ങളും ജോലിയും:\n1. Hub – എല്ലാവർക്കും അയയ്ക്കുന്നു\n2. Switch – ലക്ഷ്യസ്ഥാനത്തേക്കു മാത്രം; MAC address\n3. Router – network-കൾക്കിടയിൽ മികച്ച വഴി; IP address\n4. Gateway – വ്യത്യസ്ത protocol ഉള്ള network-കൾ\n5. Repeater – ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു\n6. Modem – digital ↔ analog",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) (i) ഉം (iii) ഉം  മാത്രം — (ii)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: Hub എല്ലാവർക്കും അയയ്ക്കുന്നതു വിചിത്രമെന്നു തോന്നും.\n\n• (C) (iii)  മാത്രം — (i), (ii) എന്നിവയും ശരിയാണ്.\n• 🪤 PSC Trap: അവസാനം വായിച്ചത് ഓർമ്മയിൽ നിൽക്കും.\n\n• (D) (i) ഉം (ii) ഉം മാത്രം — (iii)-ഉം ശരിയാണ്.\n• 🪤 PSC Trap: (iii)-ലെ \"മാത്രമേ\" എന്ന വാക്കു സംശയിപ്പിക്കും – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'M-H-S: മാറ്റും, ഹാജർ എല്ലാവർക്കും, സ്വന്തം ആൾക്ക്.'\n• PSC strategy: മൂന്നും പാഠപുസ്തകത്തിലെ നിർവ്വചനങ്ങൾ. ഓരോന്നും പഠിച്ചാൽ ഇത്തരം ചോദ്യം എളുപ്പം."
+  },
+  "81-2023-M-Q36": {
+    "topic": "Computer – Network Devices",
+    "correct": "✅ ശരിയുത്തരം: (C) Dongle\n• Dongle കൊണ്ടുനടക്കാവുന്ന ചെറിയ Internet ഉപകരണമാണ്.\n• USB port-ൽ ഘടിപ്പിക്കാം.\n• SIM card ഉപയോഗിച്ചു mobile network വഴി Internet നൽകുന്നു.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Portable + USB + Internet = Dongle\n• ⭐ PSC ആവർത്തനം: USB-യുടെ പൂർണ്ണരൂപം 81/2017/OL-ൽ.\n• Internet ഉപകരണങ്ങൾ:\n1. Dongle – കൊണ്ടുനടക്കാം; USB\n2. Modem – signal രൂപം മാറ്റുന്നു\n3. Router – network-കളെ ചേർക്കുന്നു",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) Router — സാധാരണ ഒരിടത്തു സ്ഥാപിക്കുന്നു; network-കളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: Wi-Fi എന്നാൽ router എന്ന ശീലം – ഏറ്റവും ശക്തമായ കെണി!\n\n• (B) Modem — Digital-ഉം analogue-ഉം തമ്മിൽ മാറ്റുന്നു.\n• 🪤 PSC Trap: Internet ബന്ധത്തിനു പ്രശസ്തം.\n\n• (D) Bridge — ഒരേ തരം network ഭാഗങ്ങളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: എണ്ണം തികയ്ക്കാനുള്ള ഓപ്ഷൻ.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Dangle = തൂങ്ങിക്കിടക്കുക' – laptop-ൽ തൂങ്ങുന്ന dongle.\n• PSC strategy: \"Portable\" എന്ന ഒറ്റ വാക്കാണ് ഉത്തരം നൽകുന്നത്."
+  },
+  "34-2023-M-Q60": {
+    "topic": "Computer – Router and Gateway",
+    "correct": "✅ ശരിയുത്തരം: (B) ഗേറ്റ്വേ\n• Gateway വ്യത്യസ്ത protocol ഉള്ള network-കളെ ബന്ധിപ്പിക്കുന്നു.\n• Protocol പരിവർത്തനം ചെയ്യാൻ കഴിയും.\n• അതിനാൽ രണ്ടു കൂട്ടർക്കും തമ്മിൽ മനസ്സിലാകും.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: വ്യത്യസ്ത Protocol = Gateway\n• ⭐ PSC ആവർത്തനം: ഇതേ ആശയം 171/2026/OL, 48/2026 E, 127/2022 E എന്നിവയിൽ.\n• ഉപകരണങ്ങളും ജോലിയും:\n1. Hub – എല്ലാവർക്കും അയയ്ക്കുന്നു\n2. Switch – ലക്ഷ്യസ്ഥാനത്തേക്കു മാത്രം; MAC address\n3. Router – network-കൾക്കിടയിൽ മികച്ച വഴി; IP address\n4. Gateway – വ്യത്യസ്ത protocol ഉള്ള network-കൾ\n5. Repeater – ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു\n6. Modem – digital ↔ analog",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) റൂട്ടർ — Network-കൾക്കിടയിൽ മികച്ച വഴി കണ്ടെത്തുന്നു; protocol മാറ്റലല്ല പ്രധാന ജോലി.\n• 🪤 PSC Trap: Network-കളെ ചേർക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!\n\n• (C) ബ്രിഡ്ജ് — ഒരേ തരം network ഭാഗങ്ങളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: പാലം എന്ന അർത്ഥം.\n\n• (D) സ്വിച്ച് — LAN-നുള്ളിൽ data എത്തിക്കുന്നു.\n• 🪤 PSC Trap: പരിചിതമായ പേര്.",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'Gateway ദ്വിഭാഷി' – രണ്ടു ഭാഷ (protocol) അറിയാം.\n• PSC strategy: Protocol എന്ന വാക്കു കണ്ടാൽ gateway; \"path\" കണ്ടാൽ router. PSC ആവർത്തിക്കുന്ന ചോദ്യം!"
+  },
+  "100-2021-M-Q59": {
+    "topic": "Computer – Router and Gateway",
+    "correct": "✅ ശരിയുത്തരം: (D) ഗേറ്റ്വേ\n• Protocol പരിവർത്തനത്തിനു കഴിവുള്ളതു gateway-ക്കാണ്.\n• ഒരു network-ന്റെ രീതി മറ്റേതിനു മനസ്സിലാകുന്ന രൂപത്തിലാക്കുന്നു.\n• വ്യത്യസ്ത network-കളെ ചേർക്കാൻ ഇതു വേണം.",
+    "rule": "📌 ഓർക്കേണ്ട നിയമം\n• 🔑 Quick Formula: Protocol conversion = Gateway\n• ⭐ PSC ആവർത്തനം: വ്യത്യസ്ത protocol ഉള്ള network 34/2023 M, 23/2025/OL, 27/2019 E എന്നിവയിൽ.\n• ഉപകരണങ്ങളും ജോലിയും:\n1. Hub – എല്ലാവർക്കും അയയ്ക്കുന്നു\n2. Switch – ലക്ഷ്യസ്ഥാനത്തേക്കു മാത്രം; MAC address\n3. Router – network-കൾക്കിടയിൽ മികച്ച വഴി; IP address\n4. Gateway – വ്യത്യസ്ത protocol ഉള്ള network-കൾ\n5. Repeater – ദുർബലമായ signal പുനർനിർമ്മിക്കുന്നു\n6. Modem – digital ↔ analog",
+    "wrong": "❌ തെറ്റായ ഉത്തരങ്ങൾ\n• (A) റിപ്പീറ്റർ — Signal പുനർനിർമ്മിക്കുന്നു; protocol അറിയില്ല.\n• 🪤 PSC Trap: ആദ്യം കാണുന്ന ഓപ്ഷൻ.\n\n• (B) ബ്രിഡ്ജ് — ഒരേ തരം network ഭാഗങ്ങളെ ചേർക്കുന്നു.\n• 🪤 PSC Trap: രണ്ടു വശത്തെ ചേർക്കുന്നതിനാൽ.\n\n• (C) റൗട്ടർ — വഴി കണ്ടെത്തുന്നു; protocol പരിവർത്തനം gateway-യുടെ ജോലി.\n• 🪤 PSC Trap: വ്യത്യസ്ത network-കളെ ചേർക്കുന്നതിനാൽ – ഏറ്റവും ശക്തമായ കെണി!",
+    "tip": "💡 HOW COME Tip\n• 🧠 Memory trick: 'വിമാനത്താവളത്തിലെ currency മാറ്റുന്ന counter' – Gateway.\n• PSC strategy: \"പരിവർത്തനം\" രണ്ടു തരം: signal പരിവർത്തനം = Modem, protocol പരിവർത്തനം = Gateway."
   }
 }
