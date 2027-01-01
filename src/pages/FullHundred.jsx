@@ -13,7 +13,7 @@ import { useAuth } from '../contexts/AuthContext'
 import { useResults } from '../hooks/useResults'
 import { useStreak } from '../hooks/useStreak'
 import { usePaperProgress } from '../hooks/usePaperProgress'
-import { STATUS_META, DUE_COLOR, daysAgo, matchesRevisionBucket, revisionBucket, parsePaperDate } from '../utils/paperStatus'
+import { DUE_COLOR, daysAgo, matchesRevisionBucket, revisionBucket, parsePaperDate } from '../utils/paperStatus'
 import { getDraft, saveDraft, clearDraft, getAllDrafts, draftAttemptedCount } from '../utils/fullHundredDraft'
 import { getFull100LangPref } from '../utils/full100Lang'
 import { fixOrdinals } from '../utils/malayalam'
@@ -265,6 +265,46 @@ const FULL_YEARS = [...new Set(fullPapers.map(paperYear))].filter(Boolean).sort(
 // The year pick survives the trip into an exam and back (PaperList remounts).
 const YEAR_KEY = 'full100Year'
 
+/* "178-2026-OL-M" → { no: '178', rest: '/2026', online: true } for the big
+   number on the card, the way candidates refer to a paper. */
+function paperNumber(p) {
+  const m = /^(\d+)-(\d{4})(-OL)?/.exec(p.id)
+  return m ? { no: m[1], rest: '/' + m[2], online: !!m[3] } : { no: p.paperCode, rest: '', online: false }
+}
+
+const MONTHS = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', May: 'May', Jun: 'June', Jul: 'July', Aug: 'August', Sep: 'September', Oct: 'October', Nov: 'November', Dec: 'December' }
+// "12-Nov-2026" → "November 2026", the heading papers are listed under.
+function paperMonth(p) {
+  const m = /^\d{1,2}-([A-Za-z]{3})-(\d{4})$/.exec(String(p.date || '').trim())
+  return m && MONTHS[m[1]] ? `${MONTHS[m[1]]} ${m[2]}` : 'Date not known'
+}
+
+// Best status across a paper's languages: finished beats started beats untouched.
+function groupStatus(langs, displayProgress) {
+  const all = langs.map(({ paper }) => displayProgress[paper.id]?.status)
+  return all.includes('completed') ? 'completed' : all.includes('in-progress') ? 'in-progress' : 'not-started'
+}
+
+/* Ten bubbles, one for every ten questions (or ten marks out of 100). */
+function TenBubbles({ value, tone }) {
+  const filled = value > 0 ? Math.max(1, Math.round(value / 10)) : 0
+  return (
+    <span className="f100-ten" data-tone={tone} aria-hidden="true">
+      {Array.from({ length: 10 }, (_, i) => <i key={i} data-on={i < filled || undefined} />)}
+    </span>
+  )
+}
+
+/* The paper's number, big, on the accent panel used by the start and result screens. */
+function PaperNumber({ paper }) {
+  const { no, rest, online } = paperNumber(paper)
+  return (
+    <div className="f100-number">
+      {no}<span>{rest}{online && ' online'}</span>
+    </div>
+  )
+}
+
 /* ── Paper list ─────────────────────────────────────────────────────── */
 function PaperList({ onStart, onResume, initialQuery = '' }) {
   const [status, setStatus] = useState('')
@@ -295,7 +335,7 @@ function PaperList({ onStart, onResume, initialQuery = '' }) {
   const revisionEnabled = useMemo(() => isRevisionScheduleEnabled(), [])
   const revisionStages = useMemo(() => activeRevisionStages(revisionGaps), [revisionGaps])
   const effectiveStages = revisionEnabled ? revisionStages : 0
-  const { progress, loading, summary } = usePaperProgress(fullPapers, SCOREABLE_FULL_QUESTIONS, revisionGaps, revisionEnabled)
+  const { progress, loading } = usePaperProgress(fullPapers, SCOREABLE_FULL_QUESTIONS, revisionGaps, revisionEnabled)
 
   // Local-only autosave drafts (never synced to Firestore — see
   // utils/fullHundredDraft.js). Read once per mount; PaperList remounts
@@ -323,12 +363,6 @@ function PaperList({ onStart, onResume, initialQuery = '' }) {
     Object.values(displayProgress).forEach(p => { c[revisionBucket(p, effectiveStages)]++ })
     return c
   }, [displayProgress, effectiveStages])
-
-  const counts = useMemo(() => {
-    const map = {}
-    fullQuestions.forEach(q => { map[q.paperId] = (map[q.paperId] || 0) + 1 })
-    return map
-  }, [])
 
   // One card per real paper, not per archived medium. Each group carries at
   // most one Malayalam-flavoured entry (native "M", or an "E-ML" study
@@ -376,8 +410,8 @@ function PaperList({ onStart, onResume, initialQuery = '' }) {
   // dropped entirely rather than showing an empty card.
   function visibleLangs(g) {
     return [
-      g.malayalam && showMalayalam && { paper: g.malayalam, label: 'മലയാളം', tag: 'മല' },
-      g.english && showEnglish && { paper: g.english, label: 'English', tag: 'EN' },
+      g.malayalam && showMalayalam && { paper: g.malayalam, label: 'മലയാളം' },
+      g.english && showEnglish && { paper: g.english, label: 'English' },
     ].filter(Boolean)
   }
 
@@ -390,172 +424,175 @@ function PaperList({ onStart, onResume, initialQuery = '' }) {
     })
     .filter(groupMatchesQuery)
 
-  return (
-    <div className="max-w-3xl mx-auto px-4 py-6">
-      <h1 className="font-bold text-2xl mb-1">Full 100</h1>
-      <p className="text-sm mb-5" style={{ color: 'var(--text2)' }}>
-        Real, complete PSC question papers — all 100 questions, every subject, exactly as printed
-        in the original medium, with the official Final Answer Key. Many GK questions also have a
-        Malayalam explanation, shown in the review after you finish. Sign up to start.
-        {!loading && (
-          <>
-            {' '}{summary.completed} completed
-            {summary.dueForRevision > 0 && (
-              <span style={{ color: DUE_COLOR }}> · {summary.dueForRevision} due for revision</span>
-            )}
-            .
-          </>
-        )}
-      </p>
+  // One bubble per paper on the header sheet, in the same order as the list.
+  const sheet = groups.map(g => ({ g, langs: visibleLangs(g) })).filter(({ langs }) => langs.length > 0)
+  const finished = sheet.filter(({ langs }) => groupStatus(langs, displayProgress) === 'completed').length
+  const dueCount = sheet.filter(({ langs }) => langs.some(({ paper }) => displayProgress[paper.id]?.dueForRevision)).length
 
-      <div className="flex gap-2 mb-3">
-      <div className="relative flex-1 min-w-0">
-        <input
-          value={query}
-          onChange={e => setQuery(e.target.value)}
-          placeholder="Search by exam code or exam name..."
-          className="w-full rounded-xl px-4 py-2.5 pr-8 text-sm"
-          style={{ background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--text)', outline: 'none' }}
-        />
-        {query && (
-          <button onClick={() => setQuery('')}
-            className="absolute right-3 top-1/2 -translate-y-1/2 text-sm cursor-pointer"
-            style={{ color: 'var(--text2)', background: 'transparent', border: 'none' }}
-            aria-label="Clear search">
-            ✕
-          </button>
-        )}
-      </div>
+  const months = []
+  shownGroups.forEach(g => {
+    const month = paperMonth(g.malayalam || g.english)
+    const last = months[months.length - 1]
+    if (last && last.month === month) last.items.push(g)
+    else months.push({ month, items: [g] })
+  })
+
+  return (
+    <div className="max-w-3xl mx-auto px-4 py-4">
+      <header className="f100-hero mb-5">
+        <h1>Full 100</h1>
+        <p className="f100-hero-text">
+          Complete PSC question papers, exactly as printed, with the official Final Answer Key.
+        </p>
+        <div className="f100-sheet" aria-hidden="true">
+          {sheet.map(({ g, langs }) => (
+            <i key={g.key}
+              data-state={loading ? undefined : groupStatus(langs, displayProgress)}
+              data-dim={(year && !langs.some(({ paper }) => paperYear(paper) === year)) || undefined} />
+          ))}
+        </div>
+        <p className="f100-hero-count">
+          {loading ? `${sheet.length} papers` : `${finished} of ${sheet.length} papers finished`}
+          {!loading && dueCount > 0 && <span>{dueCount} due for revision</span>}
+        </p>
+      </header>
+
+      <div className="f100-find flex gap-2 mb-3">
+        <div className="relative flex-1 min-w-0">
+          <input
+            value={query}
+            onChange={e => setQuery(e.target.value)}
+            placeholder="Exam code or name"
+            aria-label="Search by exam code or exam name"
+            className="w-full rounded-lg px-4 pr-9 text-sm"
+            style={{ background: 'var(--input-bg)', border: '1px solid var(--border-strong)', color: 'var(--text)' }}
+          />
+          {query && (
+            <button onClick={() => setQuery('')}
+              className="absolute right-0 top-0 h-full px-3 text-sm cursor-pointer"
+              style={{ color: 'var(--text2)', background: 'transparent', border: 'none' }}
+              aria-label="Clear search">
+              ✕
+            </button>
+          )}
+        </div>
         <Dropdown value={year} onChange={setYear} placeholder="All Years" className="w-32 shrink-0"
           options={[{ value: '', label: 'All Years' }, ...FULL_YEARS.map(y => ({ value: y, label: y }))]} />
       </div>
 
-      <div className="mb-4">
+      <div className="mb-5">
         <StatusTabs value={status} onChange={setStatus} counts={bucketCounts} loading={loading} />
       </div>
 
       {needsSignup && (
-        <div className="rounded-xl p-5 mb-4 text-center"
-          style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
-          <div className="text-2xl mb-1">👋</div>
-          <div className="font-semibold text-sm mb-2">Sign up to take Full 100 papers</div>
-          <div className="text-xs mb-3" style={{ color: 'var(--text2)' }}>
-            These are scored, timed attempts and your progress is saved to your profile —
-            that needs an account.
+        <div className="f100-panel p-5 mb-5">
+          <div className="font-bold text-lg mb-1">Sign up to take these papers</div>
+          <div className="text-sm mb-4" style={{ color: 'var(--text2)' }}>
+            Each attempt is timed and scored, and your progress is saved to your profile.
           </div>
           <Link to="/register" state={{ from }}
-            className="inline-block w-full py-2.5 rounded-xl font-semibold text-sm"
-            style={{ background: 'var(--accent)', color: 'var(--accent-text)', textDecoration: 'none' }}>
-            Sign Up →
+            className="btn-solid block w-full py-3 rounded-xl font-bold text-sm text-center"
+            style={{ textDecoration: 'none' }}>
+            Sign up
           </Link>
-          <div className="text-xs mt-2">
+          <div className="text-sm mt-3 text-center">
             <Link to="/login" state={{ from }} style={{ color: 'var(--accent)' }}>Already have an account? Log in</Link>
           </div>
         </div>
       )}
 
       {shownGroups.length === 0 && (
-        <div className="rounded-xl p-5 text-center" style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
-          <div className="text-2xl mb-1">📄</div>
-          <div className="font-semibold text-sm">
+        <div className="f100-panel p-5">
+          <div className="font-bold">
             {trimmedQuery
               ? `No papers match "${query.trim()}"${year ? ` in ${year}` : ''}`
-              : year ? `No papers from ${year} here` : 'No papers archived yet'}
+              : year ? `No papers from ${year} here` : 'No papers here yet'}
           </div>
-          <div className="text-xs mt-1" style={{ color: 'var(--text2)' }}>
-            {trimmedQuery ? 'Try a different exam code or name.' : year ? 'Try another year or tab.' : 'Check back soon.'}
+          <div className="text-sm mt-1" style={{ color: 'var(--text2)' }}>
+            {trimmedQuery ? 'Try a different exam code or name.' : year ? 'Try another year or tab.' : 'Try another tab.'}
           </div>
         </div>
       )}
 
-      {shownGroups.map(g => {
-        const primary = g.malayalam || g.english
-        const langs = visibleLangs(g)
+      {months.map(({ month, items }) => (
+        <section key={month} className="mb-6">
+          <h2 className="f100-month">{month}</h2>
+          {items.map(g => {
+            const primary = g.malayalam || g.english
+            const langs = visibleLangs(g)
+            const number = paperNumber(primary)
 
-        return (
-          <div key={g.key} className="card rounded-xl p-3.5 mb-2.5 flex flex-col gap-2.5">
-            <div>
-              <div className="font-semibold text-sm leading-snug">{primary.post}</div>
-              <div className="text-xs mt-1 flex flex-wrap gap-x-2 gap-y-0.5" style={{ color: 'var(--text2)' }}>
-                <span>📅 {primary.date}</span>
-              </div>
-            </div>
+            return (
+              <article key={g.key} className="f100-ticket" data-state={loading ? 'not-started' : groupStatus(langs, displayProgress)}>
+                <div className="f100-stub">
+                  <b>{number.no}</b>
+                  <span>{number.rest}</span>
+                  {number.online && <span>Online</span>}
+                </div>
 
-            <div className="flex flex-col gap-1.5">
-              {langs.map(({ paper: p, label, tag }) => {
-                const prog = displayProgress[p.id]
-                const meta = prog ? STATUS_META[prog.status] : null
-                const due = prog?.dueForRevision
-                const fullyRevised = !due && revisionBucket(prog, effectiveStages) === 'completed' && prog?.lastAttemptDate
-                const isResumable = prog?.status === 'in-progress'
-                const isCompleted = prog?.status === 'completed'
-                const actionColor = !loading && meta ? meta.color : 'var(--accent)'
-                const actionText = loading || !meta
-                  ? '✏️ Start'
-                  : isCompleted ? `🔁 Retake · ${prog.score}%`
-                  : isResumable ? `▶️ ${prog.attempted}/${prog.total}`
-                  : '✏️ Start'
+                <div className="f100-body">
+                  <h3>{primary.post}</h3>
+                  <div className="text-xs mt-1" style={{ color: 'var(--text2)' }}>Held on {primary.date}</div>
 
-                const row = (
-                  <>
-                    <span
-                      className="text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0"
-                      style={{ background: 'var(--bg)', color: 'var(--text2)' }}
-                      title={label}
-                    >
-                      {tag}
-                    </span>
-                    <span
-                      className="text-xs min-w-0 flex-1"
-                      style={{ color: 'var(--text2)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}
-                    >
-                      {p.paperCode} · {counts[p.id] || 0}q
-                      {due && <span style={{ color: DUE_COLOR }}> · due {daysAgo(prog.lastAttemptDate)}d ago</span>}
-                      {fullyRevised && <span style={{ color: 'var(--accent-green)' }}> · revision completed {daysAgo(prog.lastAttemptDate)}d ago</span>}
-                    </span>
-                    <span
-                      className="text-xs font-bold shrink-0 whitespace-nowrap"
-                      style={{ color: needsSignup ? 'var(--text2)' : actionColor }}
-                    >
-                      {needsSignup ? '🔒 Sign up' : actionText}
-                    </span>
-                  </>
-                )
+                  {langs.map(({ paper: p, label }) => {
+                    const prog = displayProgress[p.id]
+                    const due = prog?.dueForRevision
+                    const fullyRevised = !due && revisionBucket(prog, effectiveStages) === 'completed' && prog?.lastAttemptDate
+                    const isResumable = !loading && prog?.status === 'in-progress'
+                    const isCompleted = !loading && prog?.status === 'completed'
+                    const study = /study/i.test(p.medium || '')
 
-                // Copy-link icon sits beside the row (not inside it) — a button
-                // nested in the row's own button/link would be invalid markup.
-                return (
-                  <div key={p.id} className="flex items-center gap-1.5">
-                    {needsSignup ? (
-                      <Link to="/register" state={{ from }}
-                        title="Sign up to take Full 100 papers"
-                        className="paper-row rounded-lg px-3 py-2.5 flex items-center gap-2 flex-1 min-w-0"
-                        style={{ background: 'var(--bg2)', border: '1px solid var(--border)', textDecoration: 'none' }}>
-                        {row}
-                      </Link>
-                    ) : (
-                      <button onClick={() => (isResumable ? onResume(p) : onStart(p))}
-                        className="paper-row rounded-lg px-3 py-2.5 flex items-center gap-2 text-left cursor-pointer flex-1 min-w-0"
-                        style={{ background: 'var(--bg2)', border: '1px solid var(--border)', touchAction: 'manipulation' }}>
-                        {row}
-                      </button>
-                    )}
-                    <ShareLinkButton
-                      url={paperShareUrl(`/full100?paper=${encodeURIComponent(p.id)}`)}
-                      label={`Copy link to ${p.paperCode} (${label})`}
-                    />
-                  </div>
-                )
-              })}
-            </div>
-          </div>
-        )
-      })}
+                    const row = (
+                      <>
+                        <span className="min-w-0 flex-1">
+                          <span className="block text-sm font-semibold">
+                            {label}{study && ' study version'}
+                            {isCompleted && <span className="f100-row-note" style={{ color: 'var(--ok)' }}>{prog.score}%</span>}
+                            {isResumable && <span className="f100-row-note">{prog.attempted}/{prog.total}</span>}
+                          </span>
+                          {isCompleted && <TenBubbles value={prog.score} tone="done" />}
+                          {isResumable && <TenBubbles value={(prog.attempted / prog.total) * 100} />}
+                          {due && <span className="block text-xs mt-1" style={{ color: DUE_COLOR }}>Revision due, last done {daysAgo(prog.lastAttemptDate)}d ago</span>}
+                          {fullyRevised && <span className="block text-xs mt-1" style={{ color: 'var(--ok)' }}>Revision completed {daysAgo(prog.lastAttemptDate)}d ago</span>}
+                        </span>
+                        <span className="f100-go" data-kind={needsSignup ? 'locked' : isResumable ? 'resume' : undefined}>
+                          {needsSignup ? 'Sign up' : isCompleted ? 'Retake' : isResumable ? 'Resume' : 'Start'}
+                        </span>
+                      </>
+                    )
+
+                    // Copy-link icon sits beside the row (not inside it) — a button
+                    // nested in the row's own button/link would be invalid markup.
+                    return (
+                      <div key={p.id} className="f100-lang">
+                        {needsSignup ? (
+                          <Link to="/register" state={{ from }} title="Sign up to take Full 100 papers" className="f100-row">
+                            {row}
+                          </Link>
+                        ) : (
+                          <button onClick={() => (isResumable ? onResume(p) : onStart(p))} className="f100-row">
+                            {row}
+                          </button>
+                        )}
+                        <ShareLinkButton
+                          url={paperShareUrl(`/full100?paper=${encodeURIComponent(p.id)}`)}
+                          label={`Copy link to ${p.paperCode} (${label})`}
+                        />
+                      </div>
+                    )
+                  })}
+                </div>
+              </article>
+            )
+          })}
+        </section>
+      ))}
 
       <div className="text-xs mt-4 leading-relaxed" style={{ color: 'var(--text2)' }}>
-        These are archived exactly as PSC published them — deleted questions are marked and excluded
-        from scoring. For the English section with full Malayalam explanations, see{' '}
-        <a href="/papers" style={{ color: 'var(--accent)' }}>Papers</a>.
+        Questions PSC deleted are marked and left out of the score. Many GK questions have a Malayalam
+        explanation, shown in the review after you finish. For the English section with full
+        Malayalam explanations, see{' '}
+        <Link to="/papers" style={{ color: 'var(--accent)' }}>Papers</Link>.
       </div>
     </div>
   )
@@ -564,89 +601,59 @@ function PaperList({ onStart, onResume, initialQuery = '' }) {
 /* ── Instructions screen ────────────────────────────────────────────── */
 function InstructionsScreen({ paper, questionCount, onBegin, onBack }) {
   return (
-    <div className="max-w-2xl mx-auto px-4 py-6 pb-10">
+    <div className="max-w-2xl mx-auto px-4 py-4 pb-10">
       <button onClick={onBack}
-        className="text-xs font-semibold mb-3 cursor-pointer"
-        style={{ color: 'var(--text2)' }}>
-        ← Back to papers
+        className="text-sm font-semibold py-2 mb-2 cursor-pointer"
+        style={{ color: 'var(--accent)' }}>
+        Back to papers
       </button>
 
-      <div className="rounded-xl p-4 mb-4" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
-        <div className="font-semibold text-sm leading-snug">{paper.post}</div>
-        <div className="text-xs mt-1.5 flex flex-wrap gap-x-2 gap-y-1" style={{ color: 'var(--text2)' }}>
-          <span>🧾 {paper.paperCode}</span>
-          <span>·</span>
-          <span>📅 {paper.date}</span>
-          <span>·</span>
-          <span>📝 {questionCount} questions</span>
-        </div>
+      <div className="f100-hero mb-4">
+        <PaperNumber paper={paper} />
+        <h1 className="f100-post">{paper.post}</h1>
+        <p className="f100-hero-count">
+          {questionCount} questions <span>Held on {paper.date}</span>
+        </p>
       </div>
 
-      <h2 className="font-bold text-lg mb-3">Before you start</h2>
-
-      <div className="flex flex-col gap-2.5 mb-5">
-        <div className="rounded-xl p-3.5 flex gap-3" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
-          <span className="text-xl shrink-0">⚠️</span>
-          <div>
-            <div className="text-sm font-semibold">Negative marking</div>
-            <div className="text-xs mt-0.5 leading-relaxed" style={{ color: 'var(--text2)' }}>
-              Every wrong answer deducts <b>⅓ (0.33) mark</b>. Unanswered questions carry
-              <b> no penalty</b> — skip a question if you're not sure, rather than guessing blindly.
-            </div>
-          </div>
-        </div>
-
-        <div className="rounded-xl p-3.5 flex gap-3" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
-          <span className="text-xl shrink-0">⏱️</span>
-          <div>
-            <div className="text-sm font-semibold">Timing</div>
-            <div className="text-xs mt-0.5 leading-relaxed" style={{ color: 'var(--text2)' }}>
-              There's no fixed time limit — a stopwatch runs in the header so you can track your
-              pace. Try to finish at a real-exam speed (roughly <b>45–60 seconds</b> per question).
-            </div>
-          </div>
-        </div>
-
-        <div className="rounded-xl p-3.5 flex gap-3" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
-          <span className="text-xl shrink-0">📊</span>
-          <div>
-            <div className="text-sm font-semibold">Live mark</div>
-            <div className="text-xs mt-0.5 leading-relaxed" style={{ color: 'var(--text2)' }}>
-              Your running score updates in the header the moment you pick an option, so you always
-              know where you stand.
-            </div>
-          </div>
-        </div>
-
-        <div className="rounded-xl p-3.5 flex gap-3" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
-          <span className="text-xl shrink-0">🚫</span>
-          <div>
-            <div className="text-sm font-semibold">Deleted questions</div>
-            <div className="text-xs mt-0.5 leading-relaxed" style={{ color: 'var(--text2)' }}>
-              Questions PSC deleted in the Final Answer Key are shown for reference only and don't
-              count toward your score, positively or negatively.
-            </div>
-          </div>
-        </div>
-
-        <div className="rounded-xl p-3.5 flex gap-3" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
-          <span className="text-xl shrink-0">🧭</span>
-          <div>
-            <div className="text-sm font-semibold">Navigation</div>
-            <div className="text-xs mt-0.5 leading-relaxed" style={{ color: 'var(--text2)' }}>
-              Move freely between questions with Previous/Next or the ⊞ question palette, and mark
-              questions for review. Once you pick an option the correct answer is revealed
-              immediately — this is a practice run, not a locked exam.
-            </div>
-          </div>
+      <div className="f100-panel mb-4">
+        <div className="f100-marks">
+          <div style={{ color: 'var(--ok)' }}><b>+1</b><span>Right</span></div>
+          <div style={{ color: 'var(--bad)' }}><b>−⅓</b><span>Wrong</span></div>
+          <div style={{ color: 'var(--text2)' }}><b>0</b><span>Left blank</span></div>
         </div>
       </div>
 
       <button onClick={onBegin}
-        className="w-full text-center py-3 rounded-xl text-sm font-bold cursor-pointer"
-        style={{ background: 'var(--accent)', color: 'var(--accent-text)', border: '2px solid var(--accent)', touchAction: 'manipulation' }}>
-        ✅ I understand, start the exam
+        className="btn-solid w-full mb-4 text-center py-3.5 rounded-xl text-base font-bold cursor-pointer"
+        style={{ touchAction: 'manipulation' }}>
+        Start the exam
       </button>
+
+      <div className="f100-panel">
+        <dl className="f100-rules">
+          <div>
+            <dt>Not sure? Skip it</dt>
+            <dd>A blank answer costs nothing. A wrong guess costs 0.33 mark.</dd>
+          </div>
+          <div>
+            <dt>No time limit</dt>
+            <dd>A stopwatch runs at the top. Exam speed is about 45–60 seconds a question.</dd>
+          </div>
+          <div>
+            <dt>Answers show at once</dt>
+            <dd>Pick an option and you see the correct answer and your mark so far.</dd>
+          </div>
+          <div>
+            <dt>Move around freely</dt>
+            <dd>Open the question sheet to jump to any question, and mark the ones you want to review.</dd>
+          </div>
+          <div>
+            <dt>Deleted questions</dt>
+            <dd>Questions PSC deleted in the Final Answer Key are shown but never counted in your score.</dd>
+          </div>
+        </dl>
+      </div>
     </div>
   )
 }
@@ -717,51 +724,60 @@ function ExamScreen({ paper, questions, onSubmit, initial }) {
     } else playChime('wrong')
   }
 
+  // How question i stands, for the strip at the top and the question sheet.
+  function questionState(i) {
+    if (questions[i].status === 'deleted') return 'deleted'
+    if (answers[i] == null) return marked[i] ? 'marked' : undefined
+    return answers[i] === questions[i].correctAnswer ? 'right' : 'wrong'
+  }
+
   return (
     <div className="max-w-3xl mx-auto px-4 py-4 pb-28">
       <Confetti active={showConfetti} variant="answer" />
-      <div className="mb-3 sticky top-14 z-10 rounded-lg px-3 py-2 flex flex-col gap-1.5"
-        style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
-        <div className="flex items-center justify-between">
-          <span className="text-sm font-semibold truncate" style={{ maxWidth: '42%' }}>{paper.paperCode}</span>
-          <span className="text-xs" style={{ color: 'var(--text2)' }}>{answered}/{total} answered</span>
-          <span className="font-mono font-bold text-sm" style={{ color: 'var(--accent)' }}>{fmtClock(elapsed)}</span>
+      <div className="f100-panel f100-status mb-4 sticky top-14 z-10">
+        <div className="flex items-baseline justify-between gap-3">
+          <span className="text-sm font-semibold truncate">{paper.paperCode}</span>
+          <span className="f100-clock">{fmtClock(elapsed)}</span>
         </div>
-        <div className="flex items-center justify-between text-xs pt-1.5" style={{ borderTop: '1px solid var(--border)' }}>
-          <span style={{ color: 'var(--text2)' }}>📊 Live mark</span>
-          <span className="flex items-center gap-2">
-            <span style={{ color: 'var(--accent-green)' }}>✓ {liveMark.correct}</span>
-            <span style={{ color: '#ef4444' }}>✗ {liveMark.wrong}</span>
-            <span className="font-mono font-bold" style={{ color: 'var(--accent)' }}>{liveMark.score.toFixed(2)}</span>
+        <div className="f100-strip" aria-hidden="true">
+          {questions.map((qq, i) => <i key={i} data-state={questionState(i)} data-current={i === current || undefined} />)}
+        </div>
+        <div className="flex items-center justify-between text-xs">
+          <span className="flex gap-3">
+            <span style={{ color: 'var(--ok)' }}>{liveMark.correct} right</span>
+            <span style={{ color: 'var(--bad)' }}>{liveMark.wrong} wrong</span>
+            <span style={{ color: 'var(--text2)' }}>{answered}/{total} answered</span>
           </span>
+          <span className="font-bold text-sm" style={{ fontVariantNumeric: 'tabular-nums' }}>Mark {liveMark.score.toFixed(2)}</span>
         </div>
       </div>
 
-      <div className="rounded-xl p-4" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
+      <div className="f100-panel p-4">
         <div className="flex items-center justify-between mb-3">
-          <span className="text-xs font-semibold" style={{ color: 'var(--text2)' }}>
-            Question {current + 1} of {total}
+          <span className="f100-qno" aria-label={`Question ${current + 1} of ${total}`}>
+            {current + 1}<span>/{total}</span>
           </span>
           <div className="flex items-center gap-2">
           <QuestionTools question={q} />
           <button
             onClick={() => setMarked(m => ({ ...m, [current]: !m[current] }))}
-            className="text-xs rounded-full px-3 py-1 cursor-pointer"
+            aria-pressed={!!marked[current]}
+            className="text-xs font-semibold rounded-full px-3 py-1.5 cursor-pointer"
             style={{
-              background: marked[current] ? 'rgba(236,72,153,0.15)' : 'var(--bg2)',
-              color: marked[current] ? 'var(--accent-pink)' : 'var(--text2)',
-              border: '1px solid ' + (marked[current] ? 'var(--accent-pink)' : 'var(--border)'),
+              background: marked[current] ? 'var(--accent-pink)' : 'transparent',
+              color: marked[current] ? '#fff' : 'var(--text2)',
+              border: '1px solid ' + (marked[current] ? 'var(--accent-pink)' : 'var(--border-strong)'),
             }}>
-            {marked[current] ? '★ Marked' : '☆ Mark for review'}
+            {marked[current] ? 'Marked' : 'Mark'}
           </button>
           </div>
         </div>
 
-        <QuestionText num={current + 1} text={q.questionText} />
+        <QuestionText text={q.questionText} />
 
         {isDeleted && (
-          <div className="text-xs rounded-lg px-3 py-2 mt-3" style={{ background: 'var(--bg2)', border: '1px dashed var(--border)', color: 'var(--text2)' }}>
-            🚫 PSC deleted this question in the Final Answer Key — it's shown for reference only and
+          <div className="text-xs rounded-lg px-3 py-2 mt-3" style={{ background: 'var(--bg2)', border: '1px dashed var(--border-strong)', color: 'var(--text2)' }}>
+            PSC deleted this question in the Final Answer Key. It's shown for reference only and
             doesn't count toward your score.
           </div>
         )}
@@ -770,19 +786,15 @@ function ExamScreen({ paper, questions, onSubmit, initial }) {
           {['A', 'B', 'C', 'D'].map(letter => {
             const chosen = answers[current] === letter
             const isRight = q.correctAnswer === letter
-            let bg = chosen ? 'rgba(26,157,142,0.15)' : 'var(--bg2)'
-            let bd = chosen ? 'var(--accent)' : 'var(--border)'
-            let lc = chosen ? 'var(--accent)' : 'var(--text2)'
-            if (revealed && isRight) { bg = 'rgba(34,197,94,0.12)'; bd = 'var(--accent-green)'; lc = 'var(--accent-green)' }
-            else if (revealed && chosen) { bg = 'rgba(239,68,68,0.12)'; bd = '#ef4444'; lc = '#ef4444' }
+            const tone = revealed && isRight ? 'right' : revealed && chosen ? 'wrong' : undefined
             return (
               <button key={letter} onClick={() => select(letter)} disabled={revealed || isDeleted}
-                className="omr-option rounded-2xl px-3.5 py-3 text-[15px]"
-                style={{ background: bg, border: '1px solid ' + bd, color: 'var(--text)', cursor: (revealed || isDeleted) ? 'default' : 'pointer' }}>
+                data-tone={tone}
+                className="omr-option f100-option text-[15px]"
+                style={{ cursor: (revealed || isDeleted) ? 'default' : 'pointer' }}>
                 <OmrBubble letter={letter} state={bubbleState({ chosen, isRight, revealed })} />
                 <span className="leading-snug">{renderWithUnderlines(q['option' + letter])}</span>
-                {revealed && isRight && <span className="ml-auto shrink-0" style={{ color: 'var(--accent-green)' }}>✓</span>}
-                {revealed && chosen && !isRight && <span className="ml-auto shrink-0" style={{ color: '#ef4444' }}>✗</span>}
+                {tone && <span className="f100-verdict">{tone === 'right' ? 'Correct' : 'Your answer'}</span>}
               </button>
             )
           })}
@@ -792,81 +804,66 @@ function ExamScreen({ paper, questions, onSubmit, initial }) {
       <div className="flex gap-2 mt-4">
         <button onClick={() => { setCurrent(c => Math.max(0, c - 1)); window.scrollTo(0, 0) }}
           disabled={current === 0}
-          className="flex-1 rounded-lg py-2.5 text-sm font-semibold cursor-pointer"
-          style={{ background: 'var(--bg2)', border: '1px solid var(--border)', color: current === 0 ? 'var(--text2)' : 'var(--text)' }}>
-          ← Previous
+          className="f100-quiet flex-1">
+          Previous
         </button>
-        <button onClick={() => setShowPalette(p => !p)}
-          className="rounded-lg px-4 py-2.5 text-sm font-semibold cursor-pointer"
-          style={{ background: 'var(--bg2)', border: '1px solid var(--border)', color: 'var(--text)' }}>
-          ⊞
+        <button onClick={() => setShowPalette(p => !p)} aria-expanded={showPalette} className="f100-quiet px-4">
+          Sheet
         </button>
         {current < total - 1 ? (
           <button onClick={() => { setCurrent(c => Math.min(total - 1, c + 1)); window.scrollTo(0, 0) }}
-            className="flex-1 rounded-lg py-2.5 text-sm font-semibold cursor-pointer"
-            style={{ background: 'var(--accent)', border: 'none', color: 'var(--accent-text)' }}>
-            Next →
+            className="btn-solid flex-1 rounded-xl py-3 text-sm font-bold cursor-pointer">
+            Next
           </button>
         ) : (
           <button onClick={() => setConfirmSubmit(true)}
-            className="flex-1 rounded-lg py-2.5 text-sm font-semibold cursor-pointer"
-            style={{ background: 'var(--accent-green)', border: 'none', color: '#fff' }}>
+            className="btn-solid flex-1 rounded-xl py-3 text-sm font-bold cursor-pointer">
             See result
           </button>
         )}
       </div>
 
-      <button onClick={() => setConfirmSubmit(true)}
-        className="w-full mt-3 rounded-lg py-2 text-xs font-semibold cursor-pointer"
-        style={{ background: 'transparent', border: '1px dashed var(--border)', color: 'var(--text2)' }}>
-        Finish & see result
-      </button>
-
       {showPalette && (
-        <div className="rounded-xl p-3 mt-4" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
-          <div className="text-xs mb-2 flex gap-4 flex-wrap" style={{ color: 'var(--text2)' }}>
-            <span><span style={{ color: 'var(--accent)' }}>●</span> answered</span>
-            <span><span style={{ color: 'var(--accent-pink)' }}>●</span> marked</span>
-            <span><span style={{ color: 'var(--text2)' }}>○</span> not answered</span>
+        <div className="f100-panel p-4 mt-4">
+          <div className="f100-answers">
+            {questions.map((qq, i) => (
+              <button key={i} onClick={() => { setCurrent(i); setShowPalette(false); window.scrollTo(0, 0) }}
+                data-state={questionState(i)}
+                data-marked={marked[i] || undefined}
+                aria-current={i === current || undefined}
+                aria-label={`Question ${i + 1}, ${questionState(i) || 'not answered'}`}>
+                {i + 1}
+              </button>
+            ))}
           </div>
-          <div className="grid gap-1.5" style={{ gridTemplateColumns: 'repeat(10, minmax(0, 1fr))' }}>
-            {questions.map((qq, i) => {
-              const isAns = answers[i] != null
-              const isMark = marked[i]
-              return (
-                <button key={i} onClick={() => { setCurrent(i); setShowPalette(false) }}
-                  className="rounded text-xs py-1.5 cursor-pointer font-semibold"
-                  style={{
-                    background: i === current ? 'var(--accent)' : isAns ? 'rgba(26,157,142,0.2)' : qq.status === 'deleted' ? 'var(--bg2)' : 'var(--bg2)',
-                    color: i === current ? 'var(--accent-text)' : isMark ? 'var(--accent-pink)' : isAns ? 'var(--accent)' : qq.status === 'deleted' ? 'var(--text2)' : 'var(--text2)',
-                    border: '1px solid ' + (isMark ? 'var(--accent-pink)' : isAns ? 'var(--accent)' : 'var(--border)'),
-                    opacity: qq.status === 'deleted' ? 0.5 : 1,
-                  }}>
-                  {i + 1}
-                </button>
-              )
-            })}
+          <div className="text-xs mt-3 flex gap-x-4 gap-y-1 flex-wrap">
+            <span style={{ color: 'var(--ok)' }}>Right</span>
+            <span style={{ color: 'var(--bad)' }}>Wrong</span>
+            <span style={{ color: 'var(--accent-pink)' }}>Marked</span>
+            <span style={{ color: 'var(--text2)' }}>Empty means not answered</span>
           </div>
         </div>
       )}
 
+      <button onClick={() => setConfirmSubmit(true)}
+        className="w-full mt-3 py-3 text-sm font-semibold cursor-pointer"
+        style={{ background: 'transparent', border: 'none', color: 'var(--accent)' }}>
+        Finish and see result
+      </button>
+
       {confirmSubmit && (
         <div className="fixed inset-0 z-50 flex items-center justify-center px-6" style={{ background: 'rgba(0,0,0,0.7)' }}>
-          <div className="rounded-xl p-5 w-full max-w-sm" style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
-            <div className="font-semibold mb-2">Finish and see your result?</div>
+          <div className="f100-panel p-5 w-full max-w-sm" role="dialog" aria-modal="true" aria-label="Finish and see your result?">
+            <div className="font-bold text-lg mb-2">Finish and see your result?</div>
             <div className="text-sm mb-4" style={{ color: 'var(--text2)' }}>
-              Answered: {answered} · Unanswered: {total - answered}
-              <br />Unanswered questions carry no penalty.
+              You answered {answered} and left {total - answered} blank.
+              Blank answers carry no penalty.
             </div>
             <div className="flex gap-2">
-              <button onClick={() => setConfirmSubmit(false)}
-                className="flex-1 rounded-lg py-2 text-sm font-semibold cursor-pointer"
-                style={{ background: 'var(--bg2)', border: '1px solid var(--border)', color: 'var(--text)' }}>
+              <button onClick={() => setConfirmSubmit(false)} className="f100-quiet flex-1">
                 Keep going
               </button>
-              <button onClick={doSubmit}
-                className="flex-1 rounded-lg py-2 text-sm font-semibold cursor-pointer"
-                style={{ background: 'var(--accent-green)', border: 'none', color: '#fff' }}>
+              <button onClick={doSubmit} className="btn-solid flex-1 rounded-xl py-3 text-sm font-bold cursor-pointer">
                 Finish
               </button>
             </div>
@@ -882,7 +879,7 @@ function GkExplanation({ explanation }) {
   return (
     <details className="mt-3">
       <summary className="text-sm font-semibold cursor-pointer py-1" style={{ color: 'var(--accent)' }}>
-        💡 Malayalam explanation
+        Malayalam explanation
       </summary>
       <div className="mt-2 flex flex-col gap-2">
         {['correct', 'rule', 'wrong', 'tip'].map(key => explanation[key] && (
@@ -947,81 +944,105 @@ function ResultScreen({ paper, questions, answers, timeTaken, onRetake, onExit }
       return true
     })
 
+  // Tapping a bubble on the answer sheet goes to that question below. The
+  // filter may be hiding it, so show all first and scroll once it is there.
+  const [jumpTo, setJumpTo] = useState(null)
+  useEffect(() => {
+    if (jumpTo == null) return
+    document.getElementById('f100-q' + jumpTo)?.scrollIntoView({ block: 'start' })
+    setJumpTo(null)
+  }, [jumpTo])
+
+  function questionState(i) {
+    if (questions[i].status === 'deleted') return 'deleted'
+    if (answers[i] == null) return undefined
+    return answers[i] === questions[i].correctAnswer ? 'right' : 'wrong'
+  }
+
   return (
-    <div className="max-w-3xl mx-auto px-4 py-6 pb-24">
+    <div className="max-w-3xl mx-auto px-4 py-4 pb-24">
       <Confetti active={showConfetti} tier={confettiTier} />
-      <div className="rounded-xl p-5 text-center mb-4" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
-        <div className="text-xs mb-1" style={{ color: 'var(--text2)' }}>{paper.post}</div>
-        <div className="font-bold" style={{ fontSize: 40, color: 'var(--accent)' }}>
-          {stats.score.toFixed(2)}<span className="text-lg" style={{ color: 'var(--text2)' }}> / {stats.scored}</span>
+      <div className="f100-hero mb-4">
+        <p className="f100-hero-text" style={{ marginTop: 0 }}>{paper.paperCode}, {paper.post}</p>
+        <div className="f100-number f100-score">
+          {stats.score.toFixed(2)}<span>/{stats.scored}</span>
         </div>
-        <div className="text-sm mt-1" style={{ color: 'var(--text2)' }}>
-          {pct}% · Time taken: {fmtClock(timeTaken)}
+        <p className="f100-hero-count">{pct}% <span>Time taken {fmtClock(timeTaken)}</span></p>
+      </div>
+
+      <div className="f100-panel p-4 mb-4">
+        <div className="f100-answers">
+          {questions.map((q, i) => (
+            <button key={q.id} onClick={() => { setFilter('all'); setJumpTo(i) }}
+              data-state={questionState(i)}
+              aria-label={`Go to question ${i + 1}, ${questionState(i) || 'skipped'}`}>
+              {i + 1}
+            </button>
+          ))}
         </div>
-        <div className="flex justify-center gap-4 mt-3 text-sm flex-wrap">
-          <span style={{ color: 'var(--accent-green)' }}>✓ {stats.correct} correct</span>
-          <span style={{ color: '#ef4444' }}>✗ {stats.wrong} wrong (−{(stats.wrong * NEGATIVE_MARK).toFixed(2)})</span>
-          <span style={{ color: 'var(--text2)' }}>— {stats.skipped} skipped</span>
-          {stats.deleted > 0 && <span style={{ color: 'var(--text2)' }}>🚫 {stats.deleted} deleted</span>}
+        <div className="flex gap-x-4 gap-y-1 mt-4 text-sm font-semibold flex-wrap">
+          <span style={{ color: 'var(--ok)' }}>{stats.correct} correct</span>
+          <span style={{ color: 'var(--bad)' }}>{stats.wrong} wrong (−{(stats.wrong * NEGATIVE_MARK).toFixed(2)})</span>
+          <span style={{ color: 'var(--text2)' }}>{stats.skipped} skipped</span>
+          {stats.deleted > 0 && <span style={{ color: 'var(--text2)' }}>{stats.deleted} deleted</span>}
         </div>
-        <div className="flex justify-center gap-2 mt-4">
-          <button onClick={onRetake} className="rounded-lg px-4 py-2 text-sm font-semibold cursor-pointer"
-            style={{ background: 'var(--accent)', border: 'none', color: 'var(--accent-text)' }}>
-            Retake
-          </button>
-          <button onClick={onExit} className="rounded-lg px-4 py-2 text-sm font-semibold cursor-pointer"
-            style={{ background: 'var(--bg2)', border: '1px solid var(--border)', color: 'var(--text)' }}>
-            All Papers
-          </button>
+        <div className="flex gap-2 mt-4">
+          <button onClick={onExit} className="f100-quiet flex-1">All papers</button>
+          <button onClick={onRetake} className="btn-solid flex-1 rounded-xl py-3 text-sm font-bold cursor-pointer">Retake</button>
         </div>
       </div>
 
       <div className="flex gap-2 mb-3">
-        {[['all', 'All'], ['wrong', 'Wrong'], ['skipped', 'Skipped']].map(([val, label]) => (
-          <button key={val} onClick={() => setFilter(val)}
-            className="rounded-full px-4 py-1.5 text-xs font-semibold cursor-pointer"
+        {[['all', 'All', questions.length], ['wrong', 'Wrong', stats.wrong], ['skipped', 'Skipped', stats.skipped]].map(([val, label, n]) => (
+          <button key={val} onClick={() => setFilter(val)} aria-pressed={filter === val}
+            className="rounded-full px-4 py-2 text-xs font-semibold cursor-pointer"
             style={{
-              background: filter === val ? 'var(--accent)' : 'var(--bg2)',
+              background: filter === val ? 'var(--accent)' : 'transparent',
               color: filter === val ? 'var(--accent-text)' : 'var(--text2)',
-              border: '1px solid ' + (filter === val ? 'var(--accent)' : 'var(--border)'),
+              border: '1px solid ' + (filter === val ? 'var(--accent)' : 'var(--border-strong)'),
             }}>
-            {label}
+            {label} {n}
           </button>
         ))}
       </div>
+
+      {visible.length === 0 && (
+        <div className="f100-panel p-5 text-sm">
+          {filter === 'wrong' ? 'No wrong answers in this attempt.' : 'You did not skip any question.'}
+        </div>
+      )}
 
       {visible.map(({ q, i }) => {
         const chosen = answers[i]
         const isDeleted = q.status === 'deleted'
         return (
-          <div key={q.id} className="rounded-xl p-4 mb-3" style={{ background: 'var(--card)', border: '1px solid var(--border)' }}>
-            <div className="flex justify-end mb-1"><QuestionTools question={q} /></div>
-            <QuestionText num={i + 1} text={q.questionText} />
+          <div key={q.id} id={'f100-q' + i} className="f100-panel p-4 mb-3" style={{ scrollMarginTop: 72 }}>
+            <div className="flex items-center justify-between mb-2">
+              <span className="f100-qno" data-state={questionState(i)}>{i + 1}</span>
+              <QuestionTools question={q} />
+            </div>
+            <QuestionText text={q.questionText} />
             {isDeleted && (
-              <div className="text-xs rounded-lg px-3 py-2 mt-2 mb-1" style={{ background: 'var(--bg2)', border: '1px dashed var(--border)', color: 'var(--text2)' }}>
-                🚫 Deleted by PSC — excluded from scoring
+              <div className="text-xs rounded-lg px-3 py-2 mt-2 mb-1" style={{ background: 'var(--bg2)', border: '1px dashed var(--border-strong)', color: 'var(--text2)' }}>
+                Deleted by PSC and left out of the score
               </div>
             )}
             <div className="flex flex-col gap-1.5 mt-3">
               {['A', 'B', 'C', 'D'].map(letter => {
                 const isCorrect = q.correctAnswer === letter
                 const isChosen = chosen === letter
+                const tone = isCorrect ? 'right' : isChosen ? 'wrong' : undefined
                 return (
-                  <div key={letter} className="rounded-xl px-3 py-2 text-sm flex items-center gap-2.5"
-                    style={{
-                      background: isCorrect ? 'rgba(34,197,94,0.12)' : isChosen ? 'rgba(239,68,68,0.12)' : 'var(--bg2)',
-                      border: '1px solid ' + (isCorrect ? 'var(--accent-green)' : isChosen ? '#ef4444' : 'var(--border)'),
-                    }}>
+                  <div key={letter} data-tone={tone} className="omr-option f100-option f100-option-sm text-sm">
                     <OmrBubble small letter={letter} state={bubbleState({ chosen: isChosen, isRight: isCorrect, revealed: true })} />
                     <span>{renderWithUnderlines(q['option' + letter])}</span>
-                    {isCorrect && <span className="ml-auto shrink-0" style={{ color: 'var(--accent-green)' }}>✓</span>}
-                    {isChosen && !isCorrect && <span className="ml-auto shrink-0" style={{ color: '#ef4444' }}>✗</span>}
+                    {tone && <span className="f100-verdict">{tone === 'right' ? 'Correct' : 'Your answer'}</span>}
                   </div>
                 )
               })}
             </div>
             {!isDeleted && chosen == null && (
-              <div className="text-xs mt-2" style={{ color: 'var(--text2)' }}>Not answered — no penalty</div>
+              <div className="text-xs mt-2" style={{ color: 'var(--text2)' }}>Not answered, no penalty</div>
             )}
             {!isDeleted && gkExplanations[q.id] && <GkExplanation explanation={gkExplanations[q.id]} />}
           </div>

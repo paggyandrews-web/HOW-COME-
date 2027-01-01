@@ -174,6 +174,7 @@ export function AuthProvider({ children }) {
     // Clear locally-stored account/usage data
     LOCAL_KEYS_TO_CLEAR.forEach(k => localStorage.removeItem(k))
     localStorage.removeItem(`cs-streak:${uid}`)
+    localStorage.removeItem(`cs-planner:${uid}`)
     setProfile(null)
   }
 
