@@ -12,6 +12,7 @@ Also: question_report_alert / question_report_fallback_alert send each "Report t
 to the owner's Telegram (set up with shop-setup/14 TELEGRAM REPORT ALERTS.bat).
 And: daily_mock_polls posts the day's mock test to the Telegram channel as quiz polls,
 and daily_mock_revision posts an older mock again every morning (set up with shop-setup/15 DAILY MOCK POLLS.bat).
+daily_english_paper posts one real PSC English paper at 2 PM, oldest first (same setup file).
 And: psc_updates posts new keralapsc.gov.in uploads (notifications, lists, answer keys) to the same channel.
 
 Secrets (set once with `firebase functions:secrets:set NAME`):
@@ -637,12 +638,16 @@ def mock_messages(m):
 
 
 def post_todays_polls(prefix):
-    """Post <prefix>-<today> to the channel, once. A repeat run carries on from the last message sent."""
-    mock_id = f"{prefix}-{datetime.datetime.now(IST).date().isoformat()}"
+    post_poll_set(f"{prefix}-{datetime.datetime.now(IST).date().isoformat()}")
+
+
+def post_poll_set(mock_id):
+    """Post one set to the channel, once. A repeat run carries on from the last message sent.
+    True when the whole set is in the channel."""
     r = requests.get(f"{SITE.value}/telegram-polls/{mock_id}.json", timeout=20)
     if r.status_code == 404 or "json" not in r.headers.get("content-type", ""):
         print("No Telegram polls for", mock_id, "- nothing posted.")
-        return
+        return False
     r.raise_for_status()
     msgs = mock_messages(r.json())
 
@@ -655,13 +660,14 @@ def post_todays_polls(prefix):
         start = log.get("sent", 0)
         if start >= len(msgs) or now() - log["updatedAt"] < datetime.timedelta(minutes=5):
             print("Already posted or being posted:", mock_id)
-            return
+            return start >= len(msgs)
     for i in range(start, len(msgs)):
         tg_post(*msgs[i])
         ref.set({"sent": i + 1, "updatedAt": now()}, merge=True)
         if i < len(msgs) - 1:
             time.sleep(4)
     print(f"{mock_id}: {len(msgs) - start} messages posted to {TG_CHANNEL}")
+    return True
 
 
 # 5 minutes after the mock goes live. If a run fails, it is tried again.
@@ -676,6 +682,27 @@ def daily_mock_polls(event: scheduler_fn.ScheduledEvent) -> None:
                           timeout_sec=300, secrets=[TG_QUIZ_TOKEN], retry_count=3, min_backoff_seconds=360)
 def daily_mock_revision(event: scheduler_fn.ScheduledEvent) -> None:
     post_todays_polls("REVISION")
+
+
+# 2 PM: the oldest PSC English paper not posted yet, one a day (2026-12-31). The order is <site>/telegram-polls/PAPERS.json.
+@scheduler_fn.on_schedule(schedule="every day 14:00", timezone=scheduler_fn.Timezone("Asia/Kolkata"),
+                          timeout_sec=540, secrets=[TG_QUIZ_TOKEN], retry_count=3, min_backoff_seconds=360)
+def daily_english_paper(event: scheduler_fn.ScheduledEvent) -> None:
+    today = datetime.datetime.now(IST).date().isoformat()
+    ref = db().collection("telegramLog").document("english-papers")
+    log = ref.get().to_dict() or {}
+    if log.get("lastDay") == today:
+        print("Today's English paper is already posted.")
+        return
+    r = requests.get(f"{SITE.value}/telegram-polls/PAPERS.json", timeout=20)
+    r.raise_for_status()
+    done = set(log.get("posted") or [])
+    paper = next((p for p in r.json() if p not in done), None)
+    if not paper:
+        print("Every English paper has been posted.")
+        return
+    if post_poll_set(f"PAPER-{paper}"):
+        ref.set({"posted": firestore.ArrayUnion([paper]), "lastDay": today}, merge=True)
 
 
 # ------------------------------------------------------------------ keralapsc.gov.in uploads -> Telegram channel (2026-12-31)

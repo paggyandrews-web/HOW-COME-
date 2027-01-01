@@ -3,7 +3,7 @@
 Run through '15 DAILY MOCK POLLS.bat'. It uses the quiz bot token already saved in telegram_polls/config.txt:
   1. checks the bot can post in the channel, and that comments are on,
   2. checks howcome.in has the ready-made poll files,
-  3. saves the token as a Firebase secret and deploys only daily_mock_polls and daily_mock_revision.
+  3. saves the token as a Firebase secret and deploys only daily_mock_polls, daily_mock_revision and daily_english_paper.
 `python telegram_daily_polls.py --check` does 1 and 2 only and changes nothing.
 """
 import datetime, os, re, sys, tempfile
@@ -50,6 +50,10 @@ def main():
     if not r.ok or "json" not in r.headers.get("content-type", ""):
         sys.exit("!!  howcome.in does not have today's poll file yet. Push the app, wait for it to go live, then run this again.")
     print(f"OK  Today's polls are ready: Mock #{r.json()['mockNumber']}")
+    r = requests.get("https://howcome.in/telegram-polls/PAPERS.json", timeout=20)
+    if not r.ok or "json" not in r.headers.get("content-type", ""):
+        sys.exit("!!  howcome.in does not have the English papers yet. Push the app, wait for it to go live, then run this again.")
+    print(f"OK  English papers are ready: {len(r.json())}, starting with {r.json()[0]}")
     if "--check" in sys.argv:
         return
 
@@ -63,8 +67,9 @@ def main():
     finally:
         os.remove(path)
     print("\nDeploying (a few minutes)...")
-    s.deploy("functions:daily_mock_polls,functions:daily_mock_revision")
-    print("\nDone. The mock test will post to the channel every day at 7:05 PM, and the revision at 10:30 AM.")
+    s.deploy("functions:daily_mock_polls,functions:daily_mock_revision,functions:daily_english_paper")
+    print("\nDone. The mock test will post to the channel every day at 7:05 PM, the revision at 10:30 AM,\n"
+          "and one PSC English paper at 2:00 PM.")
 
 
 if __name__ == "__main__":
