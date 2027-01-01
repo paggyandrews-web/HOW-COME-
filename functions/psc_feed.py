@@ -12,7 +12,7 @@ BASE = "https://www.keralapsc.gov.in/"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
 # "latest" is last: the same ranked/short lists are on their own pages with more details.
 SOURCES = ("notifications", "answerkey_omrexams", "answerkey_onlineexams", "rankedlist", "shortlists", "latest")
-OLD_DAYS = 15         # an entry uploaded longer ago than this is recorded, not posted (site clean-ups, moved files)
+OLD_DAYS = 5          # an entry uploaded longer ago than this is recorded, not posted (site clean-ups, moved files)
 ICONS = {"New Notification": "📢", "Final Answer Key": "✅", "Provisional Answer Key": "📝", "Ranked List": "🏆",
          "Short List": "📋", "Probability List": "📋", "Addendum/Erratum": "✏️"}
 FOOTER = '\n\n📲 <b>HOW COME?</b> - Kerala PSC\n<a href="https://t.me/howcomepsc">t.me/howcomepsc</a>'   # under every post
@@ -30,8 +30,11 @@ def clean(s):
 
 
 def links(s):
-    """[(full address, text)] of the links in a piece of HTML."""
-    return [(re.sub("^http:", "https:", quote(urljoin(BASE, html.unescape(u).strip()), safe=":/?&=%#+,;@()~!*'")), clean(t))
+    """[(full address, text)] of the links in a piece of HTML.
+
+    The site sometimes serves the same page with /index.php/ in every link (2027-01-01: 20 old keys looked new),
+    so every address is brought to one form."""
+    return [(re.sub(r"^https?://(?:www\.)?keralapsc\.gov\.in/+(?:index\.php/+)?", BASE, quote(urljoin(BASE, html.unescape(u).strip()), safe=":/?&=%#+,;@()~!*'")), clean(t))
             for u, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', s, re.S)]
 
 
@@ -56,6 +59,14 @@ def upload_date(cells):
     return datetime.date(int(m[3]), int(m[2]), int(m[1])) if m else None
 
 
+def gazette_date(title):
+    m = re.search(r"(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})", title)
+    try:
+        return datetime.date(int(m[3]), int(m[2]), int(m[1])) if m else None
+    except ValueError:
+        return None
+
+
 def field(body, name):
     """A line such as 'Question Paper Code: 110/26' from an answer key's details (one or many on a line)."""
     m = re.search(name + r"\s*:\s*(.*?)\s*(?=,?\s*(?:Question Paper|Category Code|Name Of Post|Exam\s*:|Department"
@@ -72,7 +83,7 @@ def parse(source, page):
             last = re.search(r'<time datetime="(\d{4})-(\d{2})-(\d{2})', tr)
             if found and last:
                 items.append({"kind": "New Notification", "title": found[0][1], "cat": found[-1][1], "url": found[0][0],
-                              "last": f"{last[3]}-{last[2]}-{last[1]}", "date": None, "ids": [mark(found[0][0])],
+                              "last": f"{last[3]}-{last[2]}-{last[1]}", "date": gazette_date(found[0][1]), "ids": [mark(found[0][0])],
                               "closes": datetime.date(int(last[1]), int(last[2]), int(last[3]))})
             continue
 
@@ -87,7 +98,7 @@ def parse(source, page):
                 continue
             page_url = (links(cells["title"]) or [(files[0], "")])[0][0]
             # The kind is part of the id, so a provisional key that becomes final is posted again.
-            item.update(kind=kind, ids=[mark(page_url, kind)], code=field(body, "Question Paper Code"),
+            item.update(kind=kind, ids=[mark(page_url, kind)], was=mark(page_url, "Provisional Answer Key"), code=field(body, "Question Paper Code"),
                         test=re.sub(r"\s", "", field(body, "Date Of Test")), cat=field(body, r"Category\s*Code"),
                         medium=field(body, "Question Paper Medium"), files=files,
                         questions=[u for u, _ in links(cells.get("field-omr-question-paper", ""))])
@@ -122,7 +133,9 @@ def collect(seen, known, get=fetch, today=None):
         done.append(source)
         fresh = [i for i in items if not seen.intersection(i["ids"])]
         for i in reversed(fresh):
-            old = (i["date"] and (today - i["date"]).days > OLD_DAYS) or (i.get("closes") and i["closes"] < today)
+            # A provisional key turned final keeps its old upload date, but it is news.
+            turned_final = i["kind"] == "Final Answer Key" and i["was"] in seen
+            old = (i["date"] and (today - i["date"]).days > OLD_DAYS and not turned_final) or (i.get("closes") and i["closes"] < today)
             if source not in known or old:
                 quiet += i["ids"]
             elif not seen.intersection(i["ids"]):   # not the same file twice in one reading
