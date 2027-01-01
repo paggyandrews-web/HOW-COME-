@@ -493,28 +493,6 @@ export default function Home() {
         </div>
       )}
 
-      {/* ── My Planner ───────────────────────────────────────────── */}
-      <Link to="/planner" className="card rounded-2xl p-3.5 flex items-center gap-3"
-        style={{ textDecoration: 'none', color: 'var(--text)' }}>
-        <div style={{
-          width: 44, height: 44, borderRadius: 14, flexShrink: 0,
-          background: 'var(--accent-soft)', color: 'var(--accent)',
-          display: 'flex', alignItems: 'center', justifyContent: 'center',
-        }}>
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-            <rect x="4" y="3" width="16" height="18" rx="3"/>
-            <path d="M8 9l1.5 1.5L12 8M8 15.5l1.5 1.5L12 14.5M15 9.5h1.5M15 16h1.5"/>
-          </svg>
-        </div>
-        <div style={{ flex: 1, minWidth: 0 }}>
-          <div className="font-semibold text-[15px] leading-tight">My Planner</div>
-          <div className="text-xs mt-0.5" style={{ color: 'var(--text2)' }}>
-            Today's topics, daily habits and your 100-day challenge.
-          </div>
-        </div>
-        <span className="text-sm font-semibold shrink-0" style={{ color: 'var(--accent)' }}>Open →</span>
-      </Link>
-
       <TelegramBanner />
 
       {/* ── Saved Exams ──────────────────────────────────────────── */}
